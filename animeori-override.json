@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "updatedAt": "2026-12-05T18:32:40.324Z",
+  "version": 5,
+  "updatedAt": "2026-12-05T18:34:59.206Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -30,9 +30,7 @@
   "calendarOverrides": {
     "days": {
       "sat": {
-        "hiddenSlugs": [
-          "im-looking-for-zombie.PuzK7"
-        ],
+        "hiddenSlugs": [],
         "addedItems": [],
         "editedItems": {}
       }
@@ -42,6 +40,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796495699206-z5bzv",
+      "timestamp": "2026-12-05T18:34:59.206Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
+    },
     {
       "id": "1796495560324-j9oxl",
       "timestamp": "2026-12-05T18:32:40.324Z",
