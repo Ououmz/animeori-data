@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 8,
-  "updatedAt": "2026-12-05T18:45:20.155Z",
+  "version": 9,
+  "updatedAt": "2026-12-05T18:45:51.325Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -28,69 +28,17 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "sat": {
-        "hiddenSlugs": [],
-        "addedItems": [],
-        "editedItems": {
-          "im-looking-for-zombie.PuzK7": {
-            "title": "#I'm Looking For a Zombie",
-            "episode": "Episodio 9",
-            "time": "16:09",
-            "releaseState": "released",
-            "isReleased": true,
-            "status": "Uscito",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg"
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
     {
-      "id": "1796496320155-54l8b",
-      "timestamp": "2026-12-05T18:45:20.155Z",
+      "id": "1796496351325-8vucx",
+      "timestamp": "2026-12-05T18:45:51.325Z",
       "section": "json",
-      "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796495788509-s4lad",
-      "timestamp": "2026-12-05T18:36:28.509Z",
-      "section": "json",
-      "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796495771185-2jy4v",
-      "timestamp": "2026-12-05T18:36:11.185Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" in calendario"
-    },
-    {
-      "id": "1796495699206-z5bzv",
-      "timestamp": "2026-12-05T18:34:59.206Z",
-      "section": "calendar",
-      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
-    },
-    {
-      "id": "1796495560324-j9oxl",
-      "timestamp": "2026-12-05T18:32:40.324Z",
-      "section": "json",
-      "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796495529985-1pwlj",
-      "timestamp": "2026-12-05T18:32:09.985Z",
-      "section": "calendar",
-      "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
-    },
-    {
-      "id": "1796495443216-ic9qz",
-      "timestamp": "2026-12-05T18:30:43.216Z",
-      "section": "json",
-      "summary": "Modifica diretta del file JSON"
+      "summary": "Ripristinata configurazione JSON predefinita"
     }
   ]
 }
