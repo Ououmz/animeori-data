@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": 13,
-  "updatedAt": "2026-12-05T19:10:57.820Z",
+  "version": 14,
+  "updatedAt": "2026-12-05T19:11:42.227Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
     "announcementEnabled": false,
     "announcementText": "",
-    "announcementVariant": "info",
+    "announcementVariant": "danger",
     "announcementLink": "",
     "maintenanceMode": true,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
@@ -52,6 +52,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796497902227-0r4z0",
+      "timestamp": "2026-12-05T19:11:42.227Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni banner e stato sito"
+    },
     {
       "id": "1796497857820-n48dd",
       "timestamp": "2026-12-05T19:10:57.820Z",
