@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 2,
-  "updatedAt": "2026-12-05T18:30:43.216Z",
+  "version": 3,
+  "updatedAt": "2026-12-05T18:32:09.985Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -28,12 +28,26 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "sat": {
+        "hiddenSlugs": [
+          "im-looking-for-zombie.PuzK7"
+        ],
+        "addedItems": [],
+        "editedItems": {}
+      }
+    },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796495529985-1pwlj",
+      "timestamp": "2026-12-05T18:32:09.985Z",
+      "section": "calendar",
+      "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
+    },
     {
       "id": "1796495443216-ic9qz",
       "timestamp": "2026-12-05T18:30:43.216Z",
