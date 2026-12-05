@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": 18,
-  "updatedAt": "2026-12-05T19:16:30.831Z",
+  "version": 19,
+  "updatedAt": "2026-12-05T19:39:49.798Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
-    "announcementEnabled": false,
-    "announcementText": "",
-    "announcementVariant": "info",
+    "announcementEnabled": true,
+    "announcementText": "Miao",
+    "announcementVariant": "danger",
     "announcementLink": "",
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
@@ -52,6 +52,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796499589798-z6zex",
+      "timestamp": "2026-12-05T19:39:49.798Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni banner e stato sito"
+    },
     {
       "id": "1796498190831-amhn0",
       "timestamp": "2026-12-05T19:16:30.831Z",
