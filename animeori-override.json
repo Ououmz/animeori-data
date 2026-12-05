@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 3,
-  "updatedAt": "2026-12-05T18:32:09.985Z",
+  "version": 4,
+  "updatedAt": "2026-12-05T18:32:40.324Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -42,6 +42,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796495560324-j9oxl",
+      "timestamp": "2026-12-05T18:32:40.324Z",
+      "section": "json",
+      "summary": "Modifica diretta del file JSON"
+    },
     {
       "id": "1796495529985-1pwlj",
       "timestamp": "2026-12-05T18:32:09.985Z",
