@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 5,
-  "updatedAt": "2026-12-05T18:34:59.206Z",
+  "version": 6,
+  "updatedAt": "2026-12-05T18:36:11.185Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -32,7 +32,17 @@
       "sat": {
         "hiddenSlugs": [],
         "addedItems": [],
-        "editedItems": {}
+        "editedItems": {
+          "im-looking-for-zombie.PuzK7": {
+            "title": "#I'm Looking For a Zombie",
+            "episode": "Episodio 9",
+            "time": "16:09",
+            "releaseState": "released",
+            "isReleased": true,
+            "status": "Uscito",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg"
+          }
+        }
       }
     },
     "hiddenUnscheduledSlugs": [],
@@ -40,6 +50,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796495771185-2jy4v",
+      "timestamp": "2026-12-05T18:36:11.185Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" in calendario"
+    },
     {
       "id": "1796495699206-z5bzv",
       "timestamp": "2026-12-05T18:34:59.206Z",
