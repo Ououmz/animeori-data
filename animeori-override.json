@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-05T17:21:27.890Z",
+  "sourceOrigin": "https://animeori.ai.studio",
+  "siteSettings": {
+    "siteTitle": "AnimeOri",
+    "announcementEnabled": false,
+    "announcementText": "",
+    "announcementVariant": "info",
+    "announcementLink": "",
+    "maintenanceMode": false,
+    "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
+  },
+  "animeOverrides": {},
+  "customAnime": [],
+  "heroOverrides": {
+    "replaceAll": false,
+    "hiddenSlugs": [],
+    "editedSlides": {},
+    "customSlides": []
+  },
+  "homeOverrides": {
+    "hiddenLatestSlugs": [],
+    "pinnedLatestItems": [],
+    "hiddenNewestSlugs": [],
+    "pinnedNewestItems": [],
+    "hiddenOngoingSlugs": []
+  },
+  "calendarOverrides": {
+    "days": {},
+    "hiddenUnscheduledSlugs": [],
+    "addedUnscheduledItems": [],
+    "editedUnscheduledItems": {}
+  },
+  "changelog": []
+}
