@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 25,
-  "updatedAt": "2026-12-06T02:09:13.064Z",
+  "version": 27,
+  "updatedAt": "2026-12-06T02:11:43.939Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -563,6 +563,421 @@
         "looking for zombie"
       ],
       "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "a-wild-last-boss-appeared-2.tf6DO": {
+      "slug": "a-wild-last-boss-appeared-2.tf6DO",
+      "title": "A Wild Last Boss Appeared! 2",
+      "jtitle": "Yasei no Last Boss ga Arawareta! 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYPeyErRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "A Wild Last Boss Appeared 2",
+        "Yasei no Last Boss ga Arawareta 2",
+        "Wild Last Boss 2",
+        "Yasei no Last Boss 2",
+        "A Wild Last Boss Appeared Season 2",
+        "Yasei no Rasuto Bosu 2",
+        "Wild Last Boss Appeared 2",
+        "Yasei no Last Boss ga Arawareta Stagione 2",
+        "A Wild Last Boss Apered 2",
+        "Yasei no Last Bos 2",
+        "Wild Last Boss 2 ita"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "a-tale-of-the-secret-saint.QTLvI": {
+      "slug": "a-tale-of-the-secret-saint.QTLvI",
+      "title": "A Tale of the Secret Saint",
+      "jtitle": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCM9ARMtRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tensei shita Daiseijo wa Seijo de Aru Koto wo Hitakakusu",
+        "Tensei shita Daiseijo",
+        "Secret Saint",
+        "Tale of the Secret Saint",
+        "The Secret Saint",
+        "Tensei Daiseijo",
+        "Tensei scita Daiseijo",
+        "A Tale of the Secret Seint",
+        "Tensei shita Daisejio",
+        "Hitakakusu"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "romelia-war-chronicle.L1Qk-": {
+      "slug": "romelia-war-chronicle.L1Qk-",
+      "title": "Romelia War Chronicle",
+      "jtitle": "Romelia Senki",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD5YHA5JRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Romeria Senki",
+        "Romelia War Chronicles",
+        "Romelia Cronache di Guerra",
+        "Romelia",
+        "Romelia Senchi",
+        "Romelia War Cronicle",
+        "Romellia Senki",
+        "Romelia War Croniche"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "detective-conan-ag.D2-hr": {
+      "slug": "detective-conan-ag.D2-hr",
+      "title": "Detective Conan (AG)",
+      "jtitle": "Case Closed (AG)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDcADCw0W09YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Detective Conan",
+        "Case Closed",
+        "Meitantei Conan",
+        "Detektive Conan",
+        "Detectiv Conan",
+        "Detective Connan",
+        "Conan",
+        "Detective Conan AG",
+        "Case Closed AG",
+        "Meitantei Connan",
+        "Detective Conan ita"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "the-vermilion-mask.03dMB": {
+      "slug": "the-vermilion-mask.03dMB",
+      "title": "The Vermilion Mask",
+      "jtitle": "Shuiro no Kamen",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEJaKSgmRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Vermilion Mask",
+        "Sciuiro no Kamen",
+        "Shuiro no Chamen",
+        "The Vermillion Mask",
+        "La Maschera Vermiglia",
+        "Vermilion Masc",
+        "Shuiro no Camen",
+        "Shuiro Kamen"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "firefly-wedding-ita.zRBGG": {
+      "slug": "firefly-wedding-ita.zRBGG",
+      "title": "Firefly Wedding (ITA)",
+      "jtitle": "Hotaru no Yomeiri (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAg7DyIjRxFcVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Firefly Wedding",
+        "Firefly Wedding ita",
+        "Hotaru no Yomeiri",
+        "Hotaru no Yomeiri ita",
+        "Il matrimonio della lucciola",
+        "Firefly Weding",
+        "Fireflai Wedding",
+        "Hotaru no Iomeiri",
+        "Otaru no Yomeiri",
+        "Firefly Wedding doppiaggio ita",
+        "Hotaru Yomeiri"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "rilakkuma.UDw7r": {
+      "slug": "rilakkuma.UDw7r",
+      "title": "Rilakkuma",
+      "jtitle": "Rilakkuma",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCctOlIWRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Rilakuma",
+        "Rilaccuma",
+        "Rillakuma",
+        "Rirakkuma",
+        "Rilakkuma and Kaoru",
+        "Rilakkuma e Kaoru",
+        "Rilakuma ita",
+        "Rilachuma",
+        "Rilakkuma anime"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "keroro-gunsou.qpFOr": {
+      "slug": "keroro-gunsou.qpFOr",
+      "title": "Keroro Gunsou☆",
+      "jtitle": "Keroro Gunsou☆",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAMZCyoWRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Keroro Gunsou",
+        "Keroro",
+        "Sergente Keroro",
+        "Sgt. Frog",
+        "Sergeant Frog",
+        "Keroro Gunso",
+        "Cheroro",
+        "Keroro Gunsou ita",
+        "Sergente Cheroro",
+        "Keroro Gunzo"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "the-apothecary-diaries-3-ita.aWtCX": {
+      "slug": "the-apothecary-diaries-3-ita.aWtCX",
+      "title": "The Apothecary Diaries 3 (ITA)",
+      "jtitle": "Kusuriya no Hitorigoto 3 (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCgDeBcQRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "The Apothecary Diaries 3",
+        "The Apothecary Diaries 3 ita",
+        "Kusuriya no Hitorigoto 3",
+        "Kusuriya no Hitorigoto 3 ita",
+        "I diari della speziale 3",
+        "I diari della speziale 3 ita",
+        "Apothecary Diaries 3",
+        "Cusuriya no Hitorigoto 3",
+        "Kusuriya no Itorigoto 3",
+        "The Apotecary Diaries 3",
+        "Maomao 3"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "waccha-primagi.Jha-y": {
+      "slug": "waccha-primagi.Jha-y",
+      "title": "Waccha PriMagi!",
+      "jtitle": "Waccha PriMagi!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgBLEgdRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Waccha PriMagi",
+        "PriMagi",
+        "Waccha Pri Magi",
+        "Wacha PriMagi",
+        "Waccha PriMaji",
+        "Uaccha PriMagi",
+        "Waccha Purimaji",
+        "Watcha PriMagi",
+        "Waccha PriMagi ita"
+      ],
+      "updatedAt": "2026-12-06T02:11:12.179Z"
+    },
+    "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
+      "slug": "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb",
+      "title": "Tokyo Revengers: War of the Three Titan Arc (ITA)",
+      "jtitle": "Tokyo Revengers: Santen Sensou-hen (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "tokyo revengers santen sensou ita",
+        "tokyo revengers 4 ita",
+        "tokyo revengers stagione 4 ita",
+        "tokyo revengers war of the three titans ita",
+        "tokyo revenger santen senso ita",
+        "tokio revengers santen sensou ita",
+        "tr santen sensou ita",
+        "tokyo revengers tre titani ita",
+        "tokyo revengers 3 titani ita",
+        "tokyo revengers ita s4",
+        "tokyo revengers santen sensou hen ita"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
+      "slug": "tokyo-revengers-war-of-the-three-titan-arc.kZBdr",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
+      "jtitle": "Tokyo Revengers: Santen Sensou-hen",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "tokyo revengers santen sensou",
+        "tokyo revengers 4",
+        "tokyo revengers stagione 4",
+        "tokyo revengers war of the three titans",
+        "tokyo revenger santen senso",
+        "tokio revengers santen sensou",
+        "tr santen sensou",
+        "tokyo revengers tre titani",
+        "tokyo revengers 3 titani",
+        "tokyo revengers s4",
+        "tokyo revengers santen sensou hen"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "now-that-i-can-control-reality-with-a-mouse-cursor-im-gonna-click-away-on-the-girls.GKYFF": {
+      "slug": "now-that-i-can-control-reality-with-a-mouse-cursor-im-gonna-click-away-on-the-girls.GKYFF",
+      "title": "Now That I Can Control Reality with a Mouse Cursor, I'm Gonna Click Away on the Girls!",
+      "jtitle": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDUiFCMiRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "mouse cursor de genjitsu",
+        "control reality with a mouse cursor",
+        "mouse cursor genjitsu sousa",
+        "click away on the girls",
+        "mouse cursor anime",
+        "onna no ko wo ippai click",
+        "mouse cursor reality",
+        "genjitsu wo sousa dekiru",
+        "click shimaasu",
+        "mouse cursor control reality"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "ghost-meets-gal.0H0eO": {
+      "slug": "ghost-meets-gal.0H0eO",
+      "title": "Ghost Meets Gal!",
+      "jtitle": "Ghost Meets Gal!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEIhfQArRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "ghost meets gal",
+        "ghost meet gal",
+        "gost meets gal",
+        "ghosts meets gal",
+        "ghost meets girl",
+        "ghost meets gyaru",
+        "ghost gal",
+        "fantasma incontra gal",
+        "ghostmeetsgal",
+        "ghost mees gal"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "uchi-no-otouto-domo-ga-sumimasen.xXQtu": {
+      "slug": "uchi-no-otouto-domo-ga-sumimasen.xXQtu",
+      "title": "Please Excuse My Younger Brothers",
+      "jtitle": "Uchi no Otouto-domo ga Sumimasen",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAoxHBERRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "uchi no otouto domo ga sumimasen",
+        "uchi no otouto",
+        "uchi no ototo domo ga sumimasen",
+        "uchino otouto domo ga sumimasen",
+        "otouto domo ga sumimasen",
+        "scusate i miei fratelli minori",
+        "please excuse my younger brother",
+        "uchi no otouto sumimasen",
+        "uchi no ototo"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "firefly-wedding.ul7Gm": {
+      "slug": "firefly-wedding.ul7Gm",
+      "title": "Firefly Wedding",
+      "jtitle": "Hotaru no Yomeiri",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAcFeiIJRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "hotaru no yome iri",
+        "il matrimonio della lucciola",
+        "matrimonio delle lucciole",
+        "firefly weding",
+        "hotaru yomeiri",
+        "fire fly wedding",
+        "hotarunoyomeiri",
+        "fireflywedding"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "tougen-anki-nikko-kegon-falls-arc.Oyije": {
+      "slug": "tougen-anki-nikko-kegon-falls-arc.Oyije",
+      "title": "Tougen Anki: Nikko Kegon Falls Arc",
+      "jtitle": "Tougen Anki: Nikko Kegon no Taki-hen",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD0QJA8BRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "tougen anki nikko kegon",
+        "tougen anki 2",
+        "tougen anki stagione 2",
+        "togen anki nikko kegon",
+        "tougen anki nikko kegon no taki",
+        "tougen anki falls arc",
+        "togen anki",
+        "tougen anki s2",
+        "tougenanki nikko kegon",
+        "tougen anki kegon falls"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "toaru-anbu-no-item.8V1z9": {
+      "slug": "toaru-anbu-no-item.8V1z9",
+      "title": "A Certain Dark Item",
+      "jtitle": "Toaru Anbu no Item",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEo_fB9dRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "to aru anbu no item",
+        "toaru item",
+        "certain dark item",
+        "toaru anbu item",
+        "toaru anbu no aitemu",
+        "toaruanbu no item",
+        "toaru dark item",
+        "anbu no item"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "devils-crest-ita.T6LXb": {
+      "slug": "devils-crest-ita.T6LXb",
+      "title": "Devils' Crest (ITA)",
+      "jtitle": "mons' Crest (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCMAPQcWRxFcVw.jpg",
+      "type": "ONA",
+      "isDub": true,
+      "aliases": [
+        "devils crest ita",
+        "demons crest ita",
+        "devil's crest ita",
+        "demon's crest ita",
+        "devil crest ita",
+        "demon crest ita",
+        "devils crest doppiato ita",
+        "demons crest doppiato ita",
+        "devilscrest ita",
+        "demonscrest ita"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "demons-crest.Qipbr": {
+      "slug": "demons-crest.Qipbr",
+      "title": "Devils' Crest",
+      "jtitle": "Demons' Crest",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCMAPQcWRxFcVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "demons crest",
+        "devils crest",
+        "demon's crest",
+        "devil's crest",
+        "demon crest",
+        "devil crest",
+        "demonscrest",
+        "devilscrest",
+        "demons crest anime",
+        "devils crest anime"
+      ],
+      "updatedAt": "2026-12-06T02:11:43.938Z"
     }
   },
   "customAnime": [],
