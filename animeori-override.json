@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 268,
-  "updatedAt": "2026-12-06T11:00:49.066Z",
+  "version": 269,
+  "updatedAt": "2026-12-06T11:00:55.259Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -12,49 +12,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
-  "animeOverrides": {
-    "my-girlfriends-friend.JZBR4": {
-      "slug": "my-girlfriends-friend.JZBR4",
-      "updatedAt": "2026-12-06T01:58:03.678Z",
-      "title": "My Girlfriend's Friend",
-      "jtitle": "Kanojo no Tomodachi",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgzDzdQRwtCVw.jpg",
-      "type": "ONA",
-      "isDub": false,
-      "searchAliases": [
-        "test",
-        "My Girlfriends Friend",
-        "My Girlfriend Friend",
-        "My Girlfrend's Friend",
-        "My Girlfrends Friend",
-        "My Girlfriends Frend",
-        "My Girlfrend Frend",
-        "My Girlfreind's Friend",
-        "My Girlfriend's Freind",
-        "My Girlfrind's Friend",
-        "My Girlfriend's Frind",
-        "MyGirlfriendsFriend",
-        "Girlfriend's Friend",
-        "Girlfriends Friend",
-        "L'amica della mia ragazza",
-        "L amica della mia ragazza",
-        "Amica della mia ragazza",
-        "L'amica della mia ragaza",
-        "Kanojono Tomodachi",
-        "Kanojo Tomodachi",
-        "Kanojo no Tomodaci",
-        "Canogio no Tomodachi",
-        "Kanojo no Tomodaki",
-        "Kanojo no Tomodashi",
-        "Kanojo no Tomodach",
-        "Kanojo no Tomodacchi",
-        "Kanojyo no Tomodachi",
-        "Kanjo no Tomodachi",
-        "Kanojo no Tomdachi",
-        "Kanojo no Tomodchi"
-      ]
-    }
-  },
+  "animeOverrides": {},
   "searchIndex": {
     "black-clover-2.tYyeV": {
       "slug": "black-clover-2.tYyeV",
@@ -50720,6 +50678,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796554855259-mmxu0",
+      "timestamp": "2026-12-06T11:00:55.259Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"my-girlfriends-friend.JZBR4\""
+    },
     {
       "id": "1796554849066-qvo01",
       "timestamp": "2026-12-06T11:00:49.066Z",
