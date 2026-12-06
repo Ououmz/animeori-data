@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 27,
-  "updatedAt": "2026-12-06T02:11:43.939Z",
+  "version": 28,
+  "updatedAt": "2026-12-06T02:14:28.444Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -978,6 +978,220 @@
         "devils crest anime"
       ],
       "updatedAt": "2026-12-06T02:11:43.938Z"
+    },
+    "le-bizzarre-avventure-di-jojo-steel-ball-run-ita.tblVT": {
+      "slug": "le-bizzarre-avventure-di-jojo-steel-ball-run-ita.tblVT",
+      "title": "Le Bizzarre Avventure di JoJo: Steel Ball Run (ITA)",
+      "jtitle": "Steel Ball Run: JoJo no Kimyou na Bouken (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYLITMwRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": true,
+      "aliases": [
+        "JoJo Steel Ball Run ITA",
+        "Steel Ball Run ITA",
+        "SBR ITA",
+        "JoJo parte 7 ITA",
+        "JoJo 7 ITA",
+        "Le bizzarre avventure di Giogio Steel Ball Run ITA",
+        "Stil Boll Ran ITA",
+        "Steel Bal Run ITA",
+        "JoJo no Kimyou na Bouken Steel Ball Run ITA",
+        "Le bizare avventure di JoJo Steel Ball Run ITA",
+        "JoJo Steel Bal Run doppiato"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "le-bizzarre-avventure-di-jojo-steel-ball-run.Wtwgu": {
+      "slug": "le-bizzarre-avventure-di-jojo-steel-ball-run.Wtwgu",
+      "title": "Le Bizzarre Avventure di JoJo: Steel Ball Run",
+      "jtitle": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCUdOgIRRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "JoJo Steel Ball Run",
+        "Steel Ball Run",
+        "SBR",
+        "JoJo parte 7",
+        "JoJo 7",
+        "JoJo no Kimyo na Boken Steel Ball Run",
+        "Le bizzarre avventure di Giogio Steel Ball Run",
+        "Stil Boll Ran",
+        "Steel Bal Run",
+        "Le bizare avventure di JoJo Steel Ball Run",
+        "JoJo's Bizarre Adventure Steel Ball Run"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "with-vengeance-sincerely-your-broken-saintess-2.y686a": {
+      "slug": "with-vengeance-sincerely-your-broken-saintess-2.y686a",
+      "title": "With Vengeance, Sincerely, Your Broken Saintess 2",
+      "jtitle": "Kizu darake Seijo yori Houfuku wo Komete 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAtfdVMFRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kizu darake Seijo 2",
+        "Broken Saintess 2",
+        "With Vengeance Sincerely Your Broken Saintess 2",
+        "Kizudarake Seijo yori Hofuku o Komete 2",
+        "With Vengance Your Broken Saintess 2",
+        "Broken Saintes 2",
+        "Kizu darake Sejio 2",
+        "With Vengeance Broken Saintess 2",
+        "Kizudarake Seijo 2",
+        "La santa spezzata 2"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "the-iceblade-sorcerer-shall-rule-the-world-2.fFixi": {
+      "slug": "the-iceblade-sorcerer-shall-rule-the-world-2.fFixi",
+      "title": "The Iceblade Sorcerer Shall Rule the World 2",
+      "jtitle": "Hyouken no Majutsushi ga Sekai wo Suberu 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBQvJB0NRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Iceblade Sorcerer 2",
+        "The Iceblade Sorcerer 2",
+        "Hyoken no Majutsushi 2",
+        "Hyouken no Majutsushi 2",
+        "The Iceblade Sorcerer Shall Rule the World stagione 2",
+        "Iceblade Sorserer 2",
+        "The Ice Blade Sorcerer 2",
+        "Hyouken no Magiutsushi 2",
+        "Lo stregone della lama di ghiaccio 2",
+        "Hyouken no Majutsushi ga Sekai o Suberu 2"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "the-ramparts-of-ice-2-ita.tIRf9": {
+      "slug": "the-ramparts-of-ice-2-ita.tIRf9",
+      "title": "The Ramparts of Ice 2 (ITA)",
+      "jtitle": "Koori no Jouheki 2 (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4cKx0VRxFcVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "The Ramparts of Ice 2 ITA",
+        "Ramparts of Ice 2 ITA",
+        "Koori no Jouheki 2 ITA",
+        "Kori no Joheki 2 ITA",
+        "Koori no Joheki 2 ITA",
+        "The Ramparts of Ice stagione 2 ITA",
+        "Rampart of Ice 2 ITA",
+        "Koori no Giouheki 2 ITA",
+        "The Ramparts of Ice 2 doppiato",
+        "I bastioni di ghiaccio 2 ITA",
+        "Kori no Jouheki 2 ITA"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "the-ramparts-of-ice-2.lufxq": {
+      "slug": "the-ramparts-of-ice-2.lufxq",
+      "title": "The Ramparts of Ice 2",
+      "jtitle": "Koori no Jouheki 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4cKx0VRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Ramparts of Ice 2",
+        "Kori no Joheki 2",
+        "Koori no Joheki 2",
+        "The Ramparts of Ice stagione 2",
+        "Rampart of Ice 2",
+        "Koori no Giouheki 2",
+        "I bastioni di ghiaccio 2",
+        "Kori no Jouheki 2",
+        "The Ramparts of Ice II",
+        "Koorino Jouheki 2"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "choujun-choujou-senpai.fspzM": {
+      "slug": "choujun-choujou-senpai.fspzM",
+      "title": "Super Psychic Policeman Chojo",
+      "jtitle": "Choujun! Choujou-senpai",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBQaPR8pRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Choujun Choujou-senpai",
+        "Chojun Chojo-senpai",
+        "Chojo-senpai",
+        "Choujou-senpai",
+        "Super Psychic Policeman Chojou",
+        "Choujun Choujou senpai",
+        "Super Psichic Policeman Chojo",
+        "Ciojo senpai",
+        "Choujun! Choujou senpai",
+        "Super Psychic Policeman"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "psyren.3pGZY": {
+      "slug": "psyren.3pGZY",
+      "title": "Psyren",
+      "jtitle": "Psyren",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEEZCj89RwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Psyren anime",
+        "Psiren",
+        "Psairen",
+        "Psyren sub ita",
+        "Psyren ita",
+        "Sairen",
+        "Psayren",
+        "Psyren serie",
+        "Psyrenn",
+        "Pysren"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "sasaki-and-peeps-2.Mymqz": {
+      "slug": "sasaki-and-peeps-2.Mymqz",
+      "title": "Sasaki and Peeps 2",
+      "jtitle": "Sasaki to Pii-chan 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD8QIBQeRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Sasaki to Pi-chan 2",
+        "Sasaki and Peeps stagione 2",
+        "Sasaki e Peeps 2",
+        "Sasaki to Pichan 2",
+        "Sasaki and Peeps II",
+        "Sasaki to Piichan 2",
+        "Sasakii and Peeps 2",
+        "Sasaki and Peps 2",
+        "Sasaki to Pii chan 2",
+        "Sasaki & Peeps 2"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
+    },
+    "the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv": {
+      "slug": "the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv",
+      "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
+      "jtitle": "Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBswJRESRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Prince of Tennis II U-17 World Cup",
+        "Shin Tennis no Oujisama U-17 World Cup",
+        "Shin Tennis no Ojisama U-17",
+        "Il principe del tennis 2 U-17",
+        "Prince of Tennis U-17 Final Member",
+        "Shin Tennis no Oujisama Kesshou Member Ketteisen",
+        "Prince of Tennis 2 U17 World Cup",
+        "Tenipuri U-17 World Cup",
+        "The Prince of Tennis II U17",
+        "Shin Tennis no Oujisama Kessho Member Ketteisen",
+        "Prince of Tennis U17 World Cup"
+      ],
+      "updatedAt": "2026-12-06T02:14:28.443Z"
     }
   },
   "customAnime": [],
