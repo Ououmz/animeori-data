@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 56,
-  "updatedAt": "2026-12-06T12:00:17.556Z",
+  "version": 57,
+  "updatedAt": "2026-12-06T12:06:54.131Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-06T11:51:08.108Z",
+    "settings": "2026-12-06T12:06:54.131Z",
     "hero": "2026-12-06T11:51:08.108Z",
     "home": "2026-12-06T11:51:08.108Z",
     "calendar": "2026-12-06T11:51:08.108Z"
@@ -15,7 +15,7 @@
     "announcementText": "",
     "announcementVariant": "info",
     "announcementLink": "",
-    "maintenanceMode": false,
+    "maintenanceMode": true,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
   "animeOverrides": {
@@ -6670,6 +6670,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796558814134-pu3cf",
+      "timestamp": "2026-12-06T12:06:54.131Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni banner e stato sito"
+    },
     {
       "id": "1796557504722-d2kl3",
       "timestamp": "2026-12-06T11:45:04.722Z",
