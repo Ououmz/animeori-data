@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 84,
-  "updatedAt": "2026-12-06T10:12:55.384Z",
+  "version": 85,
+  "updatedAt": "2026-12-06T10:13:12.895Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -12815,6 +12815,212 @@
         "Akagami no Shirayuki hime s2"
       ],
       "updatedAt": "2026-12-06T10:12:55.377Z"
+    },
+    "akagami-no-shirayuki-hime-2.8uat8": {
+      "slug": "akagami-no-shirayuki-hime-2.8uat8",
+      "title": "Akagami no Shirayuki-hime 2",
+      "jtitle": "Snow White with the Red Hair 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVedVZQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Biancaneve dai capelli rossi 2",
+        "Akagami no Shirayukihime seconda stagione",
+        "Akagami no shirayukime 2",
+        "Akagami no shiraiuki hime 2",
+        "Akagami shirayuki 2",
+        "Akagami no shirayuki hime due",
+        "Biancaneve capelli rossi 2",
+        "Akagami 2",
+        "Shirayuki hime 2"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "yu-gi-oh-vrains.L1VD2": {
+      "slug": "yu-gi-oh-vrains.L1VD2",
+      "title": "Yu-Gi-Oh! VRAINS",
+      "jtitle": "Yu☆Gi☆Oh! VRAINS",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENZfFxTWA0cWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Yugioh Vrains",
+        "Yu Gi Oh Vrains",
+        "Yughio Vrains",
+        "Yugi oh vrains",
+        "Yu gi oh vrain",
+        "Yugio vrains",
+        "Yugioh vrainz",
+        "Yugioh vrins",
+        "Yugi oh vrans",
+        "Yugioh vrain s"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "reikenzan-hoshikuzu-tachi-no-utage.EoFvM": {
+      "slug": "reikenzan-hoshikuzu-tachi-no-utage.EoFvM",
+      "title": "Reikenzan: Hoshikuzu-tachi no Utage",
+      "jtitle": "Reikenzan: Hoshikuzu-tachi no Utage",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVRfFxSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Reikenzan",
+        "Reikenzan hoshikuzu tachi no utage",
+        "Reikenzan 1",
+        "Reikenzan stagione 1",
+        "Reikenzan anime",
+        "Reikenzan hoshikuzu",
+        "Reikenzan hoshikuzutachi",
+        "Reikenzan hoshikuzu tachi",
+        "Reikenzan prima serie",
+        "Reikenzan utage"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "reikenzan-eichi-e-no-shikaku.MgPwG": {
+      "slug": "reikenzan-eichi-e-no-shikaku.MgPwG",
+      "title": "Reikenzan: Eichi e no Shikaku",
+      "jtitle": "Reikenzan: Eichi e no Shikaku",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaeVxdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Reikenzan 2",
+        "Reikenzan stagione 2",
+        "Reikenzan Eichi e no Shikaku",
+        "Reikenzan eichi",
+        "Reikenzan shikaku",
+        "Reikenzan seconda stagione",
+        "Reikenzan 2 serie",
+        "Reikenzan eichi e no sikaku",
+        "Reikenzan eichi e no shikako",
+        "Reikenzan 2 sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "hotarubi-no-mori-e-ita.CLexT": {
+      "slug": "hotarubi-no-mori-e-ita.CLexT",
+      "title": "Hotarubi no Mori e (ITA)",
+      "jtitle": "Into the Forest of Fireflies' Light (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFRf1ddBU9YQFU.jpg",
+      "type": "Movie",
+      "isDub": true,
+      "aliases": [
+        "Hotarubi no Mori e",
+        "Hotarubi no Mori e ITA",
+        "Into the Forest of Fireflies' Light",
+        "Hotarubi no morie",
+        "Hotarubi no mori e film",
+        "Hotarubi no morie ita",
+        "Hotarubi no mori",
+        "Hotarubi no mori e sub ita",
+        "Hotarubi no mori e film completo",
+        "Hotarubi no mori e tradotto"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "made-in-abyss.pIzmnA": {
+      "slug": "made-in-abyss.pIzmnA",
+      "title": "Made in Abyss",
+      "jtitle": "Made in Abyss",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtYdFVUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Made in Abiss",
+        "Made in abis",
+        "Madeinabyss",
+        "Made in abyss prima stagione",
+        "Made in abyss ita",
+        "Made in abyss serie",
+        "Made in abyss anime",
+        "Made in abyss 1",
+        "Made in abyss sub ita",
+        "Made in abis serie"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "black-butler.4Pbis": {
+      "slug": "black-butler.4Pbis",
+      "title": "Black Butler",
+      "jtitle": "Kuroshitsuji",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkcPwoXAQhGQ0dcKEADHQI.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Black Butler 1",
+        "Kuroshitsuji stagione 1",
+        "Black butler serie 1",
+        "Black butler ita",
+        "Black buter",
+        "Black butler anime",
+        "Kuroshitsuji prima stagione",
+        "Black butler sub ita",
+        "Kuroshitsuji ita"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "black-butler-ii.5G71p": {
+      "slug": "black-butler-ii.5G71p",
+      "title": "Black Butler 2",
+      "jtitle": "Kuroshitsuji II",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBceVNQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Black Butler II",
+        "Kuroshitsuji 2",
+        "Black Butler seconda stagione",
+        "Kuroshitsuji seconda stagione",
+        "Black butler 2 ita",
+        "Black butler 2 sub ita",
+        "Black butler ii anime",
+        "Kuroshitsuji 2 serie",
+        "Black butler due"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "black-butler-book-of-circus.ijFDo": {
+      "slug": "black-butler-book-of-circus.ijFDo",
+      "title": "Black Butler: Book of Circus",
+      "jtitle": "Kuroshitsuji: Book of Circus",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERddVRVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Black Butler Book of Circus",
+        "Kuroshitsuji Book of Circus",
+        "Black Butler circo",
+        "Kuroshitsuji circus",
+        "Black Butler 3",
+        "Book of Circus",
+        "Black butler book of circus ita",
+        "Kuroshitsuji book of circus sub ita",
+        "Black butler circus arc"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
+    },
+    "mahoujin-guru-guru.hUGB5": {
+      "slug": "mahoujin-guru-guru.hUGB5",
+      "title": "Mahoujin Guru Guru (2017)",
+      "jtitle": "Magical Circle",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfdVZRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Mahoujin Guru Guru 2017",
+        "Mahoujin Guru Guru",
+        "Mahoujin Guru Guru remake",
+        "Mahoujin guruguru",
+        "Mahoujin guru guru 2017 ita",
+        "Mahoujin guru guru nuovo",
+        "Magical circle guru guru",
+        "Mahojin guru guru",
+        "Mahoujin guru guru sub ita",
+        "Mahoujin guru guru serie 2017"
+      ],
+      "updatedAt": "2026-12-06T10:13:12.885Z"
     }
   },
   "customAnime": [],
