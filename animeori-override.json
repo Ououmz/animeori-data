@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 24,
-  "updatedAt": "2026-12-06T02:08:19.869Z",
+  "version": 25,
+  "updatedAt": "2026-12-06T02:09:13.064Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -140,7 +140,431 @@
       ]
     }
   },
-  "searchIndex": {},
+  "searchIndex": {
+    "black-clover-2.tYyeV": {
+      "slug": "black-clover-2.tYyeV",
+      "title": "Black Clover 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9cflwZIwI.jpg",
+      "isDub": false,
+      "aliases": [
+        "black clover season 2",
+        "black clover s2",
+        "bc 2",
+        "bc2",
+        "black clover seconda stagione",
+        "blak clover 2",
+        "black clovr 2",
+        "black clver 2",
+        "blackclover 2",
+        "blac clover 2",
+        "black clover ii",
+        "black clower 2"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "overgeared.0fShh": {
+      "slug": "overgeared.0fShh",
+      "title": "Overgeared",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9delwZIwJbWQ.jpg",
+      "isDub": false,
+      "aliases": [
+        "overgeared anime",
+        "overgearedita",
+        "overgered",
+        "overgeard",
+        "overgeared manhwa",
+        "over geard",
+        "over geered",
+        "overgired",
+        "temppal",
+        "overgeared ita",
+        "overgiard"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "the-apothecary-diaries-3.Zj5rt": {
+      "slug": "the-apothecary-diaries-3.Zj5rt",
+      "title": "The Apothecary Diaries 3",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9cfVwZIwI.jpg",
+      "isDub": false,
+      "aliases": [
+        "apothecary diaries 3",
+        "kusuriya no hitorigoto 3",
+        "i diari della speziale 3",
+        "diari della speziale 3",
+        "apothecary diaries s3",
+        "kusuriya 3",
+        "kusuriya no hitorigoto s3",
+        "apotecary diaries 3",
+        "apothecary diares 3",
+        "the apothecary diaries season 3",
+        "diari speziale 3",
+        "kusuria no hitorigoto 3"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "the-exiled-heavy-knight-knows-how-to-game-the-system.3eEys": {
+      "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system.3eEys",
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9SeFwZIwI.jpg",
+      "isDub": false,
+      "aliases": [
+        "exiled heavy knight",
+        "the exiled heavy knight",
+        "heavy knight anime",
+        "tsuihou sareta juukishi",
+        "tsuiho sareta jukishi",
+        "exiled heavy knight knows how to game the system",
+        "heavy knight game system",
+        "exiled heavy knigth",
+        "exiled hevy knight",
+        "tsuihou sareta juukishi wa game chishiki",
+        "heavy knight",
+        "the exiled heavy knigth"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "fx-fighter-kurumi-chan.M32Ff": {
+      "slug": "fx-fighter-kurumi-chan.M32Ff",
+      "title": "FX Fighter Kurumi-chan",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9deFwZIwI.jpg",
+      "isDub": false,
+      "aliases": [
+        "fx fighter kurumi chan",
+        "fx fighter kurumi",
+        "kurumi chan",
+        "fx senshi kurumi chan",
+        "fx senshi kurumi",
+        "fx figher kurumi chan",
+        "fx kurumi",
+        "kurumi-chan",
+        "fx figther kurumi",
+        "fx fighter kurumichan",
+        "f x fighter kurumi chan"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "dragon-ball-super-beerus.Lmyxo": {
+      "slug": "dragon-ball-super-beerus.Lmyxo",
+      "title": "Dragon Ball Super: Beerus",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9dd1wZIwI.jpg",
+      "isDub": false,
+      "aliases": [
+        "dragon ball super beerus",
+        "dbs beerus",
+        "dragon ball beerus",
+        "dragonball super beerus",
+        "dragon ball super berus",
+        "dragon ball super birus",
+        "dragon ball s beerus",
+        "dbs: beerus",
+        "dragonbal super beerus",
+        "dragon ball super bills",
+        "dbs bills"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance.lfTrq": {
+      "slug": "even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance.lfTrq",
+      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9ddlwZIwI.jpg",
+      "isDub": false,
+      "aliases": [
+        "super timid noble girl",
+        "timid noble girl",
+        "cunning fiance",
+        "even though im a super timid noble girl",
+        "cho okubyo na kizoku",
+        "chou okubyou na kizoku reijou",
+        "okubyou na kizoku reijou",
+        "timid noble girl bet",
+        "super timid noble girl anime",
+        "timid noble girl cunning fiance",
+        "chou okubyou",
+        "even though i'm a super timid noble girl"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "a-returners-magic-should-be-special-2.psLV9": {
+      "slug": "a-returners-magic-should-be-special-2.psLV9",
+      "title": "A Returner's Magic Should Be Special 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOQVxbUiQcRl9cf1wZIwI.jpg",
+      "isDub": false,
+      "aliases": [
+        "a returners magic should be special 2",
+        "returners magic 2",
+        "returner magic 2",
+        "kikansha no mahou wa tokubetsu desu 2",
+        "kikansha no mahou 2",
+        "returners magic s2",
+        "returner's magic season 2",
+        "a returners magic 2",
+        "returners magick 2",
+        "kikansha no maho 2",
+        "returner magic should be special 2"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "dreamland.oQSzc": {
+      "slug": "dreamland.oQSzc",
+      "title": "Dreamland",
+      "jtitle": "Dreamland",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB04Hh8HRxFcVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "dreamland anime",
+        "dream land",
+        "dreamland manfra",
+        "drimland",
+        "dreamlnd",
+        "dreamland sub ita",
+        "dreamland ita",
+        "dremaland",
+        "dream land anime",
+        "dreamland french anime",
+        "dreamland serie"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "ranma-2024-3-ita.4bNHd": {
+      "slug": "ranma-2024-3-ita.4bNHd",
+      "title": "Ranma ½ (2024) 3 (ITA)",
+      "jtitle": "Ranma ½ (2024) 3 (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRdGQEhRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "ranma 2024 3 ita",
+        "ranma 1/2 2024 3 ita",
+        "ranma 1 2 2024 3 ita",
+        "ranma 3 ita",
+        "ranma 2024 s3 ita",
+        "ranma remake 3 ita",
+        "ranma 1/2 remake 3 ita",
+        "ranma ½ 3 ita",
+        "ranma 2024 terza stagione ita",
+        "ranma 2024 season 3 ita",
+        "ranma 3 2024 ita",
+        "ranma 1/2 s3 ita"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "ranma-2024-3.F4TdE": {
+      "slug": "ranma-2024-3.F4TdE",
+      "title": "Ranma ½ (2024) 3",
+      "jtitle": "Ranma ½ (2024) 3",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRdGQEhRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "ranma 2024 3",
+        "ranma 1/2 2024 3",
+        "ranma 1 2 2024 3",
+        "ranma 3",
+        "ranma 2024 s3",
+        "ranma remake 3",
+        "ranma 1/2 remake 3",
+        "ranma ½ 3",
+        "ranma 2024 terza stagione",
+        "ranma 2024 season 3",
+        "ranma 3 2024",
+        "ranma 1/2 s3"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "horror-collector.C8ntg": {
+      "slug": "horror-collector.C8ntg",
+      "title": "Horror Collector",
+      "jtitle": "Kyoufu Collector",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDFRIxEDRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "kyofu collector",
+        "horror collector anime",
+        "kyoufu korekuta",
+        "horror colector",
+        "horor collector",
+        "horror collector sub ita",
+        "kyoufu colector",
+        "horror collector ita",
+        "kyoufu",
+        "horor colector"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "there-is-also-a-hole-in-the-student-organization.TA0Wy": {
+      "slug": "there-is-also-a-hole-in-the-student-organization.TA0Wy",
+      "title": "Even the Student Council Has Its Holes!",
+      "jtitle": "Seitokai ni mo Ana wa Aru!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYofTIdRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "even the student council has its holes",
+        "seitokai ni mo ana wa aru",
+        "there is also a hole in the student organization",
+        "seitokai ana",
+        "student council holes",
+        "seitokai nimo ana wa aru",
+        "seitokai ana aru",
+        "student council has its holes",
+        "seitokai no ana",
+        "seitokai ni mo ana"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "spare-me-great-lord-3.T4xDw": {
+      "slug": "spare-me-great-lord-3.T4xDw",
+      "title": "Spare Me, Great Lord! 3",
+      "jtitle": "Da Wang Rao Ming 3",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCZdNSETRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "spare me great lord 3",
+        "spare me great lord s3",
+        "da wang rao ming s3",
+        "spare me great lord season 3",
+        "dawang raoming 3",
+        "spare me great lord iii",
+        "spare me great lord 3 donghua",
+        "da wang rao ming season 3",
+        "spare me great lord3",
+        "da wang rao ming3"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "magicalexplorer.5jpUp": {
+      "slug": "magicalexplorer.5jpUp",
+      "title": "Magical Explorer",
+      "jtitle": "Magical★Explorer",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEcDPTAURxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "magical explorer anime",
+        "majikaru ekusupurora",
+        "magical explorer sub ita",
+        "magical explorer ita",
+        "majical explorer",
+        "magical eksplorer",
+        "magicalexplorer",
+        "magical explorer light novel",
+        "magicalxexplorer",
+        "magica explorer"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "vertex-force.9NQVh": {
+      "slug": "vertex-force.9NQVh",
+      "title": "Vertex Force",
+      "jtitle": "Vertex Force",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsnHDMMRwtCVw0G.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "vertex force anime",
+        "vertexforce",
+        "vertex forse",
+        "verteks force",
+        "vertex force sub ita",
+        "vertex force ita",
+        "vertx force",
+        "vertex force donghua",
+        "v force",
+        "vertex fource",
+        "vertex-force"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "the-seven-knights-of-the-marronnier-kingdom-ita.sGqic": {
+      "slug": "the-seven-knights-of-the-marronnier-kingdom-ita.sGqic",
+      "title": "The Seven Knights of the Marronnier Kingdom (ITA)",
+      "jtitle": "Marronnier Oukoku no Shichinin no Kishi (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD48ND8WRxFcVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "seven knights of the marronnier kingdom ita",
+        "the seven knights of the marronnier kingdom ita",
+        "marronnier oukoku no shichinin no kishi ita",
+        "marronnier okoku ita",
+        "seven knights marronnier ita",
+        "marronnier kingdom ita",
+        "7 knights marronnier ita",
+        "shichinin no kishi ita",
+        "marronnier oukoku ita",
+        "seven knights of marronnier ita",
+        "maronier kingdom ita"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "the-seven-knights-of-the-marronnier-kingdom.LUyZr": {
+      "slug": "the-seven-knights-of-the-marronnier-kingdom.LUyZr",
+      "title": "The Seven Knights of the Marronnier Kingdom",
+      "jtitle": "Marronnier Oukoku no Shichinin no Kishi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD48ND8WRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "seven knights of the marronnier kingdom",
+        "marronnier okoku",
+        "seven knights marronnier",
+        "marronnier kingdom",
+        "7 knights marronnier",
+        "shichinin no kishi",
+        "marronnier oukoku",
+        "seven knights of marronnier",
+        "maronier kingdom",
+        "marronnier oukoku no shichinin"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "black-clover-2-ita.F1O53": {
+      "slug": "black-clover-2-ita.F1O53",
+      "title": "Black Clover 2 (ITA)",
+      "jtitle": "Black Clover 2 (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRYAlBXRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "black clover 2 ita",
+        "black clover season 2 ita",
+        "black clover s2 ita",
+        "bc 2 ita",
+        "bc2 ita",
+        "black clover seconda stagione ita",
+        "blak clover 2 ita",
+        "black clovr 2 ita",
+        "black clver 2 ita",
+        "blackclover 2 ita"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    },
+    "im-looking-for-zombie.PuzK7": {
+      "slug": "im-looking-for-zombie.PuzK7",
+      "title": "#I'm Looking For a Zombie",
+      "jtitle": "#Zombie Sagashitemasu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "im looking for a zombie",
+        "i'm looking for a zombie",
+        "im looking for zombie",
+        "zombie sagashitemasu",
+        "looking for a zombie",
+        "zombie sagashiteimasu",
+        "zombi sagashitemasu",
+        "zombie sagasitemasu",
+        "i'm looking for zombie",
+        "looking for zombie"
+      ],
+      "updatedAt": "2026-12-06T02:09:13.063Z"
+    }
+  },
   "customAnime": [],
   "heroOverrides": {
     "replaceAll": false,
