@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 262,
-  "updatedAt": "2026-12-06T10:47:03.559Z",
+  "version": 264,
+  "updatedAt": "2026-12-06T10:47:44.320Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -49946,6 +49946,420 @@
         "Fragtime film ita"
       ],
       "updatedAt": "2026-12-06T10:47:03.534Z"
+    },
+    "whited-nighttime.DuOsk": {
+      "slug": "whited-nighttime.DuOsk",
+      "title": "Whited Nighttime",
+      "jtitle": "Bai Ye Ling Long",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBYdFRRUE9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "WhitedNigtim",
+        "White Nighttime",
+        "Baiye Linglong",
+        "Whited Night time",
+        "Baye Ling Long",
+        "Whited Nighttime anime",
+        "Whited Nighttime sub ita",
+        "WhitedNighttime",
+        "Baie Linglong"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "tales-of-exorcism.qluDF": {
+      "slug": "tales-of-exorcism.qluDF",
+      "title": "Tales of Exorcism",
+      "jtitle": "Xiang Ling Ji",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBZeldVWU9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Tales of Esorsismo",
+        "Tales of Exorcism ita",
+        "XiangLingJi",
+        "Tales of Esorcismo",
+        "Tales of Exorcism anime",
+        "Tales of Exorcism sub",
+        "Xiang Lingji",
+        "Tales of Exorcism 2020",
+        "Tales of Exorcism serie"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "plunderer.t0uIx": {
+      "slug": "plunderer.t0uIx",
+      "title": "Plunderer",
+      "jtitle": "Plunderer",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtZfV1UXVYBbwAAeV9dXlF6Slx5V1NaVgpvAQB2WkcHFSg.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Plunderer anime",
+        "Plunderer ita",
+        "Plunderer sub ita",
+        "Plunder",
+        "Plunderer streaming",
+        "Plunderer serie",
+        "Plundere",
+        "Plunderer episodi",
+        "Plunderer prima stagione",
+        "Plunderer ita sub"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "looking-up-at-the-half-moon.fT57f": {
+      "slug": "looking-up-at-the-half-moon.fT57f",
+      "title": "Looking Up At The Half-Moon",
+      "jtitle": "Hanbun no Tsuki ga Noboru Sora",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVcf1VVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hanbun no Tsuki",
+        "Looking Up at the Half Moon",
+        "Hanbun no Tsuki anime",
+        "Looking up at half moon",
+        "Hanbun no Tsuki ga Noboru",
+        "Looking Up At The Half Moon ita",
+        "Looking Up At The Halfmoon",
+        "Looking Up At The Half Moon sub"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "yubisaki-kara-no-honki-no-netsujou-osananajimi-wa-shouboushi.Xtj59": {
+      "slug": "yubisaki-kara-no-honki-no-netsujou-osananajimi-wa-shouboushi.Xtj59",
+      "title": "Yubisaki kara Honki no Netsujou: Osananajimi wa Shouboushi",
+      "jtitle": "Yubisaki kara Honki no Netsujou: Osananajimi wa Shouboushi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBaflJdWk9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Yubisaki kara Honki no Netsujou",
+        "Osananajimi wa Shouboushi",
+        "Yubisaki kara",
+        "Shouboushi anime",
+        "Yubisaki kara Honki no Netsujou ita",
+        "Yubisaki kara Honki no Netsujou sub",
+        "Yubisaki kara shouboushi",
+        "Yubisaki kara no Honki no Netsujou",
+        "Osananajimi wa Shouboushi sub",
+        "Yubisaki kara anime",
+        "Yubisaki kara ita"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "suzumiya-haruhi-no-shoushitsu.szwrw": {
+      "slug": "suzumiya-haruhi-no-shoushitsu.szwrw",
+      "title": "La scomparsa di Haruhi Suzumiya",
+      "jtitle": "Suzumiya Haruhi no Shoushitsu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAETOhcTRwtCVw.jpg",
+      "type": "Movie",
+      "isDub": false,
+      "aliases": [
+        "Haruhi Suzumiya Film",
+        "Scomparsa Haruhi Suzumiya",
+        "Suzumiya Haruhi Shoushitsu",
+        "La scomparsa di Haruhi",
+        "Suzumiya Haruhi no Shoushits",
+        "La scomparsa di Haruhi Suzumiya ita",
+        "Suzumiya Haruhi movie",
+        "Scomparsa di Haruhi Suzumiya",
+        "Haruhi Suzumiya scomparsa"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "shokugeki-no-souma-ova.F0qZ7": {
+      "slug": "shokugeki-no-souma-ova.F0qZ7",
+      "title": "Food Wars! Shokugeki no Soma OVA",
+      "jtitle": "Shokugeki no Souma OVA",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaf1xSBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "Food Wars OVA",
+        "Food Wars Shokugeki no Soma OVA",
+        "Shokugeki no Souma OAV",
+        "Food Wars OVA ita",
+        "Shokugeki no Soma OVA sub",
+        "Shokugeki no Souma OVA ita",
+        "Food Wars Episodi Speciali",
+        "Food Wars OVA serie",
+        "Shokugeki no Soma OAV",
+        "Shokugeki no Souma OAV ita"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "piano-no-mori-2-ita.gYYe0": {
+      "slug": "piano-no-mori-2-ita.gYYe0",
+      "title": "Piano no Mori 2 (ITA)",
+      "jtitle": "Forest of Piano 2 (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtafFJSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Piano no Mori 2",
+        "Forest of Piano 2",
+        "Piano no Mori seconda stagione",
+        "Piano no Mori 2 ITA",
+        "Piano no Mori 2 stagione",
+        "Forest of Piano 2 ita",
+        "Piano no Mori 2 sub",
+        "Piano no Mori 2 streaming",
+        "Piano no Mori s2",
+        "Piano no Mori 2 hd"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "isekai-quartet-2.tsAOm": {
+      "slug": "isekai-quartet-2.tsAOm",
+      "title": "Isekai Quartet 2",
+      "jtitle": "Isekai Quartet 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYaDCoJRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Isekai Quartet stagione 2",
+        "Isekai Quartet 2 ita",
+        "Isekai Quartet 2 sub",
+        "Isekai Quartet seconda stagione",
+        "Isekai Quartet 2 streaming",
+        "Isekai Quartet s2",
+        "Isekai Quartet 2 episodi",
+        "Isekai Quartet 2 sub ita",
+        "Isekai Quartet 2 ita sub",
+        "Isekai Quartet due"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "tamayomi.6ryde": {
+      "slug": "tamayomi.6ryde",
+      "title": "Tamayomi",
+      "jtitle": "TAMAYOMI: The Baseball Girls",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBdeVRXXU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "TAMAYOMI The Baseball Girls",
+        "Tamayomi anime",
+        "Tamayomi ita",
+        "Tamayomi sub",
+        "Tamayomi serie",
+        "Tamayomi baseball",
+        "Tamayomi sub ita",
+        "Tamayomi baseball girls",
+        "Tamayomi anime ita",
+        "Tamayomi 2020"
+      ],
+      "updatedAt": "2026-12-06T10:47:34.754Z"
+    },
+    "bokutachi-wa-benkyou-ga-dekinai-2.2zntv": {
+      "slug": "bokutachi-wa-benkyou-ga-dekinai-2.2zntv",
+      "title": "Bokutachi wa Benkyou ga Dekinai 2",
+      "jtitle": "Bokutachi wa Benkyou ga Dekinai!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBadVVRXU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "We Never Learn 2",
+        "Bokuben 2",
+        "Boku tachi wa Benkyo ga Dekinai",
+        "Bokutachi wa Benkyou ga Dekinai stagione 2",
+        "Bokuben seconda stagione",
+        "Bokutachi wa benkyo ga dekinai due",
+        "Boku ben 2",
+        "We never learn seconda stagione",
+        "Bokutachiwa benkyouga dekinai",
+        "Bokutachi wa benkyu ga dekinai"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "kakegurui-2-ita.KpZJiA": {
+      "slug": "kakegurui-2-ita.KpZJiA",
+      "title": "Kakegurui 2 (ITA)",
+      "jtitle": "Kakegurui×× (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtae1BXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Kakegurui 2 ITA",
+        "Kakegurui xx",
+        "Kakegurui seconda stagione",
+        "Kakeguri 2",
+        "Kakegurui due",
+        "Kakeguri stagione 2",
+        "Kakegurui doppia x",
+        "Kakegurui xx ita",
+        "Cakegurui 2",
+        "Kakegurui 2 sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "ishuzoku-reviewers.Up5rv": {
+      "slug": "ishuzoku-reviewers.Up5rv",
+      "title": "Ishuzoku Reviewers",
+      "jtitle": "Interspecies Reviewers",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBdfVNUXU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Ishuzoku Reviewer",
+        "Ishuzoku riviewers",
+        "Interspecies reviewers ita",
+        "Recensori interspecie",
+        "Ishuzoku riviuers",
+        "Ishuzoku review",
+        "Ishu zoku reviewers",
+        "Interspecies reviewer",
+        "Ishuzoku reviewrs"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "7-seeds-ita.DdAqD": {
+      "slug": "7-seeds-ita.DdAqD",
+      "title": "7 Seeds (ITA)",
+      "jtitle": "7 Seeds (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDYNDBQgRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": true,
+      "aliases": [
+        "7 Seeds ITA",
+        "Seven Seeds",
+        "7 Seeds anime",
+        "7 Seeds stagioni",
+        "Sette seeds",
+        "Seven seeds ita",
+        "7 seeds netflix",
+        "Seven sid",
+        "7 seeds serie",
+        "7 seeds italia"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "nekopara.jSCqD": {
+      "slug": "nekopara.jSCqD",
+      "title": "Nekopara",
+      "jtitle": "NekoparA",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBdfFNUUU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nekopara anime",
+        "Neko para",
+        "Nekopara sub ita",
+        "Nekopara serie",
+        "Nekopara italia",
+        "Necopara",
+        "Nekopra",
+        "Nekopara episode",
+        "Nekopara sub ita completo"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "jibaku-shounen-hanako-kun.opM2Z": {
+      "slug": "jibaku-shounen-hanako-kun.opM2Z",
+      "title": "Jibaku Shounen Hanako-kun",
+      "jtitle": "Toilet-bound Hanako-kun",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENZeVdUUQ0cWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hanako-kun",
+        "Jibaku shonen hanako kun",
+        "Hanako kun anime",
+        "Jibaku shounen",
+        "Jibaku shonen hanako",
+        "Hanako kun sub ita",
+        "Hanako kun serie",
+        "Jibaku shonen hanako-kun",
+        "Jibaku shounen hanako kun ita"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "number24.I96qX": {
+      "slug": "number24.I96qX",
+      "title": "number24",
+      "jtitle": "number24",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBae11RUU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "number 24",
+        "number24 anime",
+        "number 24 anime",
+        "number 24 sub ita",
+        "Number24 serie",
+        "Number 24 italia",
+        "Number24 netflix",
+        "Number 24 rugby",
+        "Number24 ita",
+        "Namber24"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "ichu-etoile-stage.n2zBw": {
+      "slug": "ichu-etoile-stage.n2zBw",
+      "title": "I★Chu: Halfway Through the Idol",
+      "jtitle": "I★Chu: Halfway Through the Idol",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBxbNycTRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "I-Chu",
+        "I Chu Etoile Stage",
+        "Ichu anime",
+        "I chu anime",
+        "I-Chu stage",
+        "I chu etoile",
+        "I chu serie",
+        "Ichu idol",
+        "I chu ita",
+        "I-chu half way through the idol"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "uchi-tama-uchi-no-tama-shirimasen-ka.3Nu8L": {
+      "slug": "uchi-tama-uchi-no-tama-shirimasen-ka.3Nu8L",
+      "title": "Uchi Tama?! Uchi no Tama Shirimasen ka?",
+      "jtitle": "Uchitama?! Have you seen my Tama?",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENZflRSWw0cWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Uchi Tama?!",
+        "Uchi no Tama Shirimasen ka?",
+        "Uchitama",
+        "Uchi Tama Uchi no Tama",
+        "Uchi tama anime",
+        "Uchi no tama",
+        "Uchi tama sub ita",
+        "Uchi tama shirimasen ka",
+        "Uchi tama serie",
+        "Uchi tama ita",
+        "Uchi tama italia"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
+    },
+    "hakata-mentai-pirikarako-chan.VtaC9": {
+      "slug": "hakata-mentai-pirikarako-chan.VtaC9",
+      "title": "Hakata Mentai! Pirikarako-chan",
+      "jtitle": "Hakata Mentai! Pirikarako-chan",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBARfFVdUFMLHQNzBhQcAFI7Cw86E0oDEVU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hakata Mentai Pirikarako chan",
+        "Pirikarako-chan",
+        "Hakata mentai",
+        "Pirikarako chan anime",
+        "Hakata mentai pirikarako chan ita",
+        "Hakata mentai sub ita",
+        "Hakata mentai anime",
+        "Pirikarako chan",
+        "Hakata mentai pirikarako-chan",
+        "Hakata mentai pirikarako chan serie"
+      ],
+      "updatedAt": "2026-12-06T10:47:44.288Z"
     }
   },
   "customAnime": [],
