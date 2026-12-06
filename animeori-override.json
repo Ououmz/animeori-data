@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 21,
-  "updatedAt": "2026-12-05T19:40:31.806Z",
+  "version": 22,
+  "updatedAt": "2026-12-06T01:55:39.012Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -12,7 +12,50 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
-  "animeOverrides": {},
+  "animeOverrides": {
+    "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W": {
+      "slug": "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W",
+      "updatedAt": "2026-12-06T01:55:39.012Z",
+      "title": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "jtitle": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAUHe1UzRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "searchAliases": [
+        "atack on titan",
+        "Magic Repo Man",
+        "Magic Repoman",
+        "Majic Repo Man",
+        "Magic Repo Men",
+        "Magic Repo Man Dumped by My Party",
+        "Dumped by My Party",
+        "Cute Support Fairy",
+        "Magic Repo Man Cute Support Fairy",
+        "Magic Repo Man Ill Cash In",
+        "Kashita Maryoku",
+        "Kashita Marioku",
+        "Cashita Maryoku",
+        "Kashita Maryoku wa Revo Barai",
+        "Kashita Maryoku Revo Barai",
+        "Revo Barai",
+        "Rebo Barai",
+        "Revo Barai de Kyousei Choushuu",
+        "Kyousei Choushuu",
+        "Kyosei Choshu",
+        "Kyousei Choushu",
+        "Kyosei Choushuu",
+        "Kiose Choshu",
+        "Kyousei Choshuu",
+        "Kashita Maryoku wa Rebo Barai",
+        "Kashita Maryoku de Kyousei Choushuu",
+        "Kashita Maryoku wa Revo Barai de Kyosei Choshu",
+        "Magic Repo Man Become the Strongest",
+        "Magic Repo Man Ita",
+        "Kashita Maryoku Ita",
+        "Revo Barai Ita"
+      ]
+    }
+  },
   "customAnime": [],
   "heroOverrides": {
     "replaceAll": false,
@@ -52,6 +95,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796522139012-xeozw",
+      "timestamp": "2026-12-06T01:55:39.012Z",
+      "section": "anime",
+      "summary": "Auto-memorizzati 31 alias AI per \"Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!\""
+    },
     {
       "id": "1796499631806-at3zl",
       "timestamp": "2026-12-05T19:40:31.806Z",
