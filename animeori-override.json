@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 36,
-  "updatedAt": "2026-12-06T09:56:08.599Z",
+  "version": 37,
+  "updatedAt": "2026-12-06T09:57:10.963Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -2836,6 +2836,215 @@
         "assassination classroom ita"
       ],
       "updatedAt": "2026-12-06T09:56:08.597Z"
+    },
+    "ansatsu-kyoushitsu-2.CAZ58": {
+      "slug": "ansatsu-kyoushitsu-2.CAZ58",
+      "title": "Assassination Classroom 2",
+      "jtitle": "Ansatsu Kyoushitsu 2nd Season",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVedFNSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Ansatsu Kyoushitsu 2",
+        "Assassination Classroom stagione 2",
+        "Assassination Classroom 2nd season",
+        "Ansatsu Kyoshitsu 2",
+        "Asassination Classroom 2",
+        "Assassination Clasroom 2",
+        "Ansatsu Kyoushitsu S2",
+        "AssClass 2",
+        "Assassination Classroom seconda stagione",
+        "Ansatsu Kyousitsu 2"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "asura-cryin.MdMuw": {
+      "slug": "asura-cryin.MdMuw",
+      "title": "Asura Cryin'",
+      "jtitle": "Asura Kurain",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERZPDMVCjYcWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Asura Cryin",
+        "Asura Crying",
+        "Asura Crin",
+        "Asura Cryn",
+        "Asura Cryin 1",
+        "Asura Kurain 1",
+        "Ashura Cryin",
+        "Asura Cryin stagione 1",
+        "Asuracryin"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "asura-cryin-2.UNsAW": {
+      "slug": "asura-cryin-2.UNsAW",
+      "title": "Asura Cryin' 2",
+      "jtitle": "Asura Kurain 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBbeFxTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Asura Cryin 2",
+        "Asura Crying 2",
+        "Asura Crin 2",
+        "Asura Cryn 2",
+        "Asura Cryin seconda stagione",
+        "Asura Cryin S2",
+        "Ashura Cryin 2",
+        "Asura Cryin 2nd season",
+        "Asuracryin 2"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "campione.MOgKoE": {
+      "slug": "campione.MOgKoE",
+      "title": "Campione!",
+      "jtitle": "Campione!: Matsurowanu Kamigami to Kamigoroshi no Maou",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZffVxXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Campione",
+        "Campione Matsurowanu Kamigami",
+        "Campione anime",
+        "Canpione",
+        "Kampione",
+        "Campione Godou",
+        "Campione 1",
+        "Campione ita",
+        "Campionee",
+        "Campione Kamigoroshi no Maou"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "chaos-head.gmdqO": {
+      "slug": "chaos-head.gmdqO",
+      "title": "Chaos;Head",
+      "jtitle": "ChäoS;HEAd",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENceVFXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chaos Head",
+        "Chaoshead",
+        "Caos Head",
+        "Chaos Hed",
+        "Chaos Haed",
+        "Kaos Head",
+        "Chaos Head anime",
+        "Chaos-Head",
+        "Caos Hed"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "chaos-dragon.L-fUE": {
+      "slug": "chaos-dragon.L-fUE",
+      "title": "Chaos Dragon",
+      "jtitle": "Chaos Dragon: Sekiryuu Seneki",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVdflJRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chaos Dragon Sekiryuu Seneki",
+        "Chaos Dragon Sekiryu Seneki",
+        "Caos Dragon",
+        "Chaosdragon",
+        "Kaos Dragon",
+        "Chaos Dragon anime",
+        "Chaos Dragon Red Dragon",
+        "Sekiryuu Seneki",
+        "Chaos Drgaon",
+        "Caos Dregon"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "charlotte.5ceAb": {
+      "slug": "charlotte.5ceAb",
+      "title": "Charlotte",
+      "jtitle": "Charlotte",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVbdFFVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Charlote",
+        "Sharlotte",
+        "Scarlott",
+        "Charlotte anime",
+        "Charlot",
+        "Charlott",
+        "Ciarlotte",
+        "Charlotte ita",
+        "Charllotte",
+        "Charlotta"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "cheating-craft.HoB_R": {
+      "slug": "cheating-craft.HoB_R",
+      "title": "Cheating Craft",
+      "jtitle": "Cheating Craft",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpYflVTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Cheatingcraft",
+        "Cheating Kraft",
+        "Chiting Craft",
+        "Cheating Craf",
+        "Cheating Crafft",
+        "Citing Craft",
+        "Cheating Craft anime",
+        "Cheting Craft",
+        "Cheating Craft ita",
+        "Cheating Crft"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "chuunibyou-demo-koi-ga-shitai.EJ7g1": {
+      "slug": "chuunibyou-demo-koi-ga-shitai.EJ7g1",
+      "title": "Chuunibyou demo Koi ga Shitai!",
+      "jtitle": "Love, Chunibyo & Other Delusions!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDcjegJVRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chuunibyou demo Koi ga Shitai",
+        "Chunibyo demo Koi ga Shitai",
+        "Love Chunibyo and Other Delusions",
+        "Chuunibyou",
+        "Chunibyo",
+        "Chu2",
+        "Chunibyou",
+        "Chuunibyou demo Koi ga Shitai 1",
+        "Love Chunibyo & Other Delusions",
+        "Ciunibio",
+        "Chunibio"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
+    },
+    "chuunibyou-demo-koi-ga-shitai-ren.VJdeR": {
+      "slug": "chuunibyou-demo-koi-ga-shitai-ren.VJdeR",
+      "title": "Chuunibyou demo Koi ga Shitai! Ren",
+      "jtitle": "Love, Chunibyo & Other Delusions!: Heart Throb",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdfe1FXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chuunibyou demo Koi ga Shitai Ren",
+        "Chunibyo demo Koi ga Shitai Ren",
+        "Chuunibyou 2",
+        "Chunibyo 2",
+        "Love Chunibyo Heart Throb",
+        "Chuunibyou Ren",
+        "Chunibyo Ren",
+        "Chuunibyou seconda stagione",
+        "Chuunibyou S2",
+        "Chunibio 2",
+        "Ciunibio Ren"
+      ],
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     }
   },
   "customAnime": [],
