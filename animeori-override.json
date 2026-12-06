@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 218,
-  "updatedAt": "2026-12-06T10:37:27.695Z",
+  "version": 219,
+  "updatedAt": "2026-12-06T10:37:35.586Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -40697,6 +40697,212 @@
         "Inugami-san to Nekoyama-san speciale"
       ],
       "updatedAt": "2026-12-06T10:37:27.676Z"
+    },
+    "kirepapa.UgxXQ": {
+      "slug": "kirepapa.UgxXQ",
+      "title": "Kirepapa.",
+      "jtitle": "Kirepapa",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFYeVdVBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "Kirei Papa",
+        "Kire papa",
+        "Kire papà",
+        "Kirei Papà",
+        "Kirepapa anime",
+        "Kirei Papa anime",
+        "Chirepapa",
+        "Kirepappa",
+        "Kire papa sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "chiruran-nibun-no-ichi.EZQu9": {
+      "slug": "chiruran-nibun-no-ichi.EZQu9",
+      "title": "Chiruran: Nibun no Ichi",
+      "jtitle": "Chiruran 1/2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbdFFcBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chiruran Nibun no Ichi",
+        "Chiruran mezzo",
+        "Chiruran nibunnoichi",
+        "Chiruran 1 2",
+        "Ciruran 1/2",
+        "Chiruran one half",
+        "Chiruran nibun no ichi sub ita",
+        "Ciruran nibunnoichi",
+        "Chiruran 1/2 anime",
+        "Chiruran mezz"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "fudanshi-koukou-seikatsu.J7uqT": {
+      "slug": "fudanshi-koukou-seikatsu.J7uqT",
+      "title": "Fudanshi Koukou Seikatsu",
+      "jtitle": "The Highschool Life of a Fudanshi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZdFNSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Fudanshi highschool life",
+        "Fudanshi koku seikatsu",
+        "Fudanshi koukouseikatsu",
+        "Fudanshi kokoseikatsu",
+        "Vita da fudanshi",
+        "Fudanshi koukou seikatsu sub ita",
+        "Fudanshi kouko",
+        "Fudansi koukou seikatsu",
+        "Highschool life of a fudanshi"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "ga-rei-zero.H0UK7": {
+      "slug": "ga-rei-zero.H0UK7",
+      "title": "Ga-Rei: Zero",
+      "jtitle": "Ga-Rei-Zero",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpadFJRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Ga Rei Zero",
+        "Garei Zero",
+        "Ga Rei",
+        "Ga-Rei",
+        "Ga rei zero sub ita",
+        "Gareizero",
+        "Ga rei zero anime",
+        "Ga rey zero",
+        "Ga-rei zero sub ita",
+        "Ga rei zero ita"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "glass-no-hana-to-kowasu-sekai.nfkaU": {
+      "slug": "glass-no-hana-to-kowasu-sekai.nfkaU",
+      "title": "Glass no Hana to Kowasu Sekai",
+      "jtitle": "Garakowa -Restore the World-",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVefFFQBU9YQFU.jpg",
+      "type": "Movie",
+      "isDub": false,
+      "aliases": [
+        "Garakowa",
+        "Garakowa Restore the World",
+        "Restore the World",
+        "Glass no hana",
+        "Gara kowa",
+        "Glass no hana to kowasusekai",
+        "Garakowa sub ita",
+        "Glass no hana to kowasu sekai sub",
+        "Garakowa restore the world sub ita",
+        "Gara kowa restore the world"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "go-go-575.BOWoD": {
+      "slug": "go-go-575.BOWoD",
+      "title": "Go! Go! 575",
+      "jtitle": "Go! Go! 575",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVcf1dcBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Go Go 575",
+        "Gogo 575",
+        "Go Go Cinque sette cinque",
+        "Go go 575 anime",
+        "Go go 575 sub ita",
+        "Go-go 575",
+        "Gogo575",
+        "Go go cinque sette cinque anime",
+        "575 anime",
+        "Go go 575 ita"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "hacka-doll-the-animation.ej0Iq": {
+      "slug": "hacka-doll-the-animation.ej0Iq",
+      "title": "Hacka Doll The Animation",
+      "jtitle": "Hackadoll The Animation",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENee1ddWk9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hacka Doll",
+        "Hackadoll",
+        "Hacka doll anime",
+        "Hackadoll anime",
+        "Hacka doll sub ita",
+        "Hackadoll sub ita",
+        "Haka doll",
+        "Hacka doll the animation sub ita",
+        "Hackadoll the animation ita"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "hanayamata.yj595H": {
+      "slug": "hanayamata.yj595H",
+      "title": "Hanayamata",
+      "jtitle": "Hanayamata",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtZdVZVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hana yamata",
+        "Hanayammata",
+        "Hanamata",
+        "Hanayamata anime",
+        "Hanayamata sub ita",
+        "Hanayamata ita",
+        "Hana yamata anime",
+        "Hanayamata sub",
+        "Hana-yamata",
+        "Hanayamata serie"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "hora-mimi-ga-mieteru-yo-2.2l8mL": {
+      "slug": "hora-mimi-ga-mieteru-yo-2.2l8mL",
+      "title": "Hora, Mimi ga Mieteru yo! 2",
+      "jtitle": "Wei, Kanjian Erduo La! 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtQeVRdBU9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Hora Mimi ga Mieteru yo 2",
+        "Wei Kanjian Erduo La 2",
+        "Hora mimi ga mieteru yo 2 sub ita",
+        "Hora mimi ga mieteruyo 2",
+        "Hora mimi ga mieteru yo seconda stagione",
+        "Hora mimi ga mieteruyo",
+        "Hora mimi ga mieteru 2",
+        "Hora mimi ga mieteru yo 2 ita",
+        "Mimi ga mieteru yo 2",
+        "Hora mimi 2"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
+    },
+    "kimi-to-nami-ni-noretara.M1mSI": {
+      "slug": "kimi-to-nami-ni-noretara.M1mSI",
+      "title": "Kimi to, Nami ni Noretara",
+      "jtitle": "Ride Your Wave",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtQelVVBU9YQFU.jpg",
+      "type": "Movie",
+      "isDub": false,
+      "aliases": [
+        "Kimi to Nami ni Noretara",
+        "Ride your wave film",
+        "Kimi to nami ni noretara ita",
+        "Ride your wave sub ita",
+        "Kimitonami ni noretara",
+        "Kimi to nami ni noretara sub ita",
+        "Ride your wave anime",
+        "Kimi to nami ni noretara film",
+        "Ride your wave movie"
+      ],
+      "updatedAt": "2026-12-06T10:37:35.563Z"
     }
   },
   "customAnime": [],
