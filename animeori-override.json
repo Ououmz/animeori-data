@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 28,
-  "updatedAt": "2026-12-06T02:14:28.444Z",
+  "version": 29,
+  "updatedAt": "2026-12-06T02:14:45.940Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -990,16 +990,16 @@
         "JoJo Steel Ball Run ITA",
         "Steel Ball Run ITA",
         "SBR ITA",
-        "JoJo parte 7 ITA",
-        "JoJo 7 ITA",
-        "Le bizzarre avventure di Giogio Steel Ball Run ITA",
-        "Stil Boll Ran ITA",
+        "JoJo Parte 7 ITA",
+        "JoJo Part 7 ITA",
+        "JoJo no Kimyou na Bouken SBR ITA",
+        "Le bizzare avventure di JoJo Steel Ball Run ITA",
+        "Giogio Steel Ball Run ITA",
+        "Stel Ball Run ITA",
         "Steel Bal Run ITA",
-        "JoJo no Kimyou na Bouken Steel Ball Run ITA",
-        "Le bizare avventure di JoJo Steel Ball Run ITA",
-        "JoJo Steel Bal Run doppiato"
+        "JoJo 7 ITA"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "le-bizzarre-avventure-di-jojo-steel-ball-run.Wtwgu": {
       "slug": "le-bizzarre-avventure-di-jojo-steel-ball-run.Wtwgu",
@@ -1012,16 +1012,16 @@
         "JoJo Steel Ball Run",
         "Steel Ball Run",
         "SBR",
-        "JoJo parte 7",
-        "JoJo 7",
-        "JoJo no Kimyo na Boken Steel Ball Run",
-        "Le bizzarre avventure di Giogio Steel Ball Run",
-        "Stil Boll Ran",
+        "JoJo Parte 7",
+        "JoJo Part 7",
+        "JoJo no Kimyou na Bouken SBR",
+        "Le bizzare avventure di JoJo Steel Ball Run",
+        "Giogio Steel Ball Run",
+        "Stel Ball Run",
         "Steel Bal Run",
-        "Le bizare avventure di JoJo Steel Ball Run",
-        "JoJo's Bizarre Adventure Steel Ball Run"
+        "JoJo 7"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "with-vengeance-sincerely-your-broken-saintess-2.y686a": {
       "slug": "with-vengeance-sincerely-your-broken-saintess-2.y686a",
@@ -1031,18 +1031,17 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Kizu darake Seijo 2",
-        "Broken Saintess 2",
         "With Vengeance Sincerely Your Broken Saintess 2",
-        "Kizudarake Seijo yori Hofuku o Komete 2",
-        "With Vengance Your Broken Saintess 2",
-        "Broken Saintes 2",
-        "Kizu darake Sejio 2",
-        "With Vengeance Broken Saintess 2",
         "Kizudarake Seijo 2",
-        "La santa spezzata 2"
+        "Broken Saintess 2",
+        "Kizu darake Seijo 2",
+        "With Vengance Your Broken Saintess 2",
+        "Kizu darake Seijo yori Hofuku wo Komete 2",
+        "Broken Saintes 2",
+        "Kizudarake Seijou 2",
+        "With Vengeance Broken Saintess 2"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "the-iceblade-sorcerer-shall-rule-the-world-2.fFixi": {
       "slug": "the-iceblade-sorcerer-shall-rule-the-world-2.fFixi",
@@ -1053,17 +1052,15 @@
       "isDub": false,
       "aliases": [
         "Iceblade Sorcerer 2",
-        "The Iceblade Sorcerer 2",
-        "Hyoken no Majutsushi 2",
         "Hyouken no Majutsushi 2",
-        "The Iceblade Sorcerer Shall Rule the World stagione 2",
-        "Iceblade Sorserer 2",
-        "The Ice Blade Sorcerer 2",
-        "Hyouken no Magiutsushi 2",
-        "Lo stregone della lama di ghiaccio 2",
-        "Hyouken no Majutsushi ga Sekai o Suberu 2"
+        "Hyoken no Majutsushi 2",
+        "Ice Blade Sorcerer 2",
+        "The Iceblade Sorcerer 2",
+        "Hyouken no Majutsushi ga Sekai o Suberu 2",
+        "Iceblade Sorceror 2",
+        "Hyoken no Majutushi 2"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "the-ramparts-of-ice-2-ita.tIRf9": {
       "slug": "the-ramparts-of-ice-2-ita.tIRf9",
@@ -1078,14 +1075,13 @@
         "Koori no Jouheki 2 ITA",
         "Kori no Joheki 2 ITA",
         "Koori no Joheki 2 ITA",
-        "The Ramparts of Ice stagione 2 ITA",
+        "The Rampart of Ice 2 ITA",
         "Rampart of Ice 2 ITA",
-        "Koori no Giouheki 2 ITA",
-        "The Ramparts of Ice 2 doppiato",
-        "I bastioni di ghiaccio 2 ITA",
+        "Koori no Joueki 2 ITA",
+        "The Ramparts of Ice ITA 2",
         "Kori no Jouheki 2 ITA"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "the-ramparts-of-ice-2.lufxq": {
       "slug": "the-ramparts-of-ice-2.lufxq",
@@ -1098,15 +1094,13 @@
         "Ramparts of Ice 2",
         "Kori no Joheki 2",
         "Koori no Joheki 2",
-        "The Ramparts of Ice stagione 2",
+        "The Rampart of Ice 2",
         "Rampart of Ice 2",
-        "Koori no Giouheki 2",
-        "I bastioni di ghiaccio 2",
+        "Koori no Joueki 2",
         "Kori no Jouheki 2",
-        "The Ramparts of Ice II",
-        "Koorino Jouheki 2"
+        "Ramparts of Ice Stagione 2"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "choujun-choujou-senpai.fspzM": {
       "slug": "choujun-choujou-senpai.fspzM",
@@ -1118,16 +1112,15 @@
       "aliases": [
         "Choujun Choujou-senpai",
         "Chojun Chojo-senpai",
-        "Chojo-senpai",
-        "Choujou-senpai",
-        "Super Psychic Policeman Chojou",
         "Choujun Choujou senpai",
-        "Super Psichic Policeman Chojo",
-        "Ciojo senpai",
-        "Choujun! Choujou senpai",
-        "Super Psychic Policeman"
+        "Chojo senpai",
+        "Choujou senpai",
+        "Super Psychic Policeman Choujou",
+        "Chojun Chojo senpai",
+        "Psychic Policeman Chojo",
+        "Choujun Choujo senpai"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "psyren.3pGZY": {
       "slug": "psyren.3pGZY",
@@ -1137,18 +1130,17 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Psyren anime",
         "Psiren",
-        "Psairen",
-        "Psyren sub ita",
-        "Psyren ita",
-        "Sairen",
-        "Psayren",
-        "Psyren serie",
         "Psyrenn",
-        "Pysren"
+        "Psirenn",
+        "Psyren anime",
+        "Psyren sub ita",
+        "Psiren anime",
+        "Syren",
+        "Psyrem",
+        "Psirem"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "sasaki-and-peeps-2.Mymqz": {
       "slug": "sasaki-and-peeps-2.Mymqz",
@@ -1158,18 +1150,16 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Sasaki to Pi-chan 2",
-        "Sasaki and Peeps stagione 2",
-        "Sasaki e Peeps 2",
         "Sasaki to Pichan 2",
-        "Sasaki and Peeps II",
-        "Sasaki to Piichan 2",
-        "Sasakii and Peeps 2",
-        "Sasaki and Peps 2",
         "Sasaki to Pii chan 2",
-        "Sasaki & Peeps 2"
+        "Sasaki and Peeps Stagione 2",
+        "Sasaki & Peeps 2",
+        "Sasaki to Piichan 2",
+        "Sasaki and Peps 2",
+        "Sasaki e Peeps 2",
+        "Sasaki to P-chan 2"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
     },
     "the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv": {
       "slug": "the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv",
@@ -1179,19 +1169,219 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Prince of Tennis II U-17 World Cup",
-        "Shin Tennis no Oujisama U-17 World Cup",
-        "Shin Tennis no Ojisama U-17",
-        "Il principe del tennis 2 U-17",
-        "Prince of Tennis U-17 Final Member",
-        "Shin Tennis no Oujisama Kesshou Member Ketteisen",
+        "The Prince of Tennis II U-17 World Cup",
         "Prince of Tennis 2 U17 World Cup",
-        "Tenipuri U-17 World Cup",
-        "The Prince of Tennis II U17",
-        "Shin Tennis no Oujisama Kessho Member Ketteisen",
-        "Prince of Tennis U17 World Cup"
+        "Shin Tennis no Oujisama U-17 World Cup",
+        "Shin Tennis no Ojisama U17 World Cup",
+        "Prince of Tennis U-17 Final Member Selection",
+        "Il Principe del Tennis II U-17 World Cup",
+        "Tennis no Oujisama U17 World Cup",
+        "Prince of Tennis 2 U-17",
+        "Shin Tennis no Oujisama Kesshou Member Ketteisen",
+        "Prince of Tennis U17 Selection Match"
       ],
-      "updatedAt": "2026-12-06T02:14:28.443Z"
+      "updatedAt": "2026-12-06T02:14:32.086Z"
+    },
+    "from-far-away.Rg8nh": {
+      "slug": "from-far-away.Rg8nh",
+      "title": "From Far Away",
+      "jtitle": "Kanata kara",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCAOdQsMRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kanatakara",
+        "Canata cara",
+        "Kanata cara",
+        "From faraway",
+        "Fromfaraway",
+        "Da molto lontano",
+        "Kanata no kara",
+        "Kanata-kara",
+        "From Far Awey"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "dungeons-and-television.amhXs": {
+      "slug": "dungeons-and-television.amhXs",
+      "title": "Dungeons & Television",
+      "jtitle": "Dungeons & Television",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBMEJT0XRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Dungeons and Television",
+        "Dungeon and Television",
+        "Dungeons Television",
+        "Dungeon & Television",
+        "Dungeonsandtelevision",
+        "Dangeons and Television",
+        "Dungeons e Television",
+        "Dungeons and Televison",
+        "Dungeon e Television"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "magic-knight-rayearth-2026-ita.dVFs7": {
+      "slug": "magic-knight-rayearth-2026-ita.dVFs7",
+      "title": "Magic Knight Rayearth (2026) (ITA)",
+      "jtitle": "Magic Knight Rayearth (2026) (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAQ5HAsDRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Magic Knight Rayearth 2026 ITA",
+        "Magic Knight Rayearth 2026",
+        "Magic Knight Rayearth ITA",
+        "Magic Knight Rayearth",
+        "Una porta socchiusa ai confini del sole",
+        "Una porta socchiusa ai confini del sole 2026",
+        "Rayearth 2026",
+        "Rayearth ITA",
+        "Magic Night Rayearth",
+        "Magic Knight Raiearth",
+        "MKR 2026"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "onegai-aipri.xMK9p": {
+      "slug": "onegai-aipri.xMK9p",
+      "title": "Onegai AiPri",
+      "jtitle": "Onegai AiPri",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAokBlwURxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Onegaiaipri",
+        "Onegai Ai Pri",
+        "Onegai Ipri",
+        "Onegai Aipuri",
+        "Onegai Apri",
+        "Onegay Aipri",
+        "AiPri"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "paw-and-palaces.zoZiA": {
+      "slug": "paw-and-palaces.zoZiA",
+      "title": "Paw & Palaces",
+      "jtitle": "Zi Jin: Yu Miao Fang",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAgGFwwlRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Paw and Palaces",
+        "Pawandpalaces",
+        "Paws and Palaces",
+        "Paw and Palace",
+        "Zi Jin Yu Miao Fang",
+        "Zijin Yumiaofang",
+        "Yu Miao Fang",
+        "Zi Jin",
+        "Paw & Palace"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "tank-chair-ita.hnz4o": {
+      "slug": "tank-chair-ita.hnz4o",
+      "title": "Tank Chair (ITA)",
+      "jtitle": "Tank Chair (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERYCDIBRxFcVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Tank Chair ITA",
+        "Tank Chair",
+        "Tankchair ITA",
+        "Tankchair",
+        "Tank Cheir ITA",
+        "Tanc Chair ITA",
+        "Tank Chiar ITA",
+        "Tank Chair doppiato",
+        "Tank Chair italiano",
+        "Tank-Chair ITA"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "one-piece-subita.qzG-LE": {
+      "slug": "one-piece-subita.qzG-LE",
+      "title": "One Piece",
+      "jtitle": "One Piece",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD0HKDUNDAJXdV5UIAg5BAZhAgcq.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "One Piece sub ita",
+        "Onepiece",
+        "One Pice",
+        "One Piese",
+        "Wan Pisu",
+        "Wanpisu",
+        "All'arrembaggio",
+        "OP",
+        "One Pece",
+        "One Piss"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "reincarnated-as-a-sword-2.WJy2x": {
+      "slug": "reincarnated-as-a-sword-2.WJy2x",
+      "title": "Reincarnated as a Sword 2",
+      "jtitle": "Tensei shitara Ken deshita 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCUjNFccRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tenken 2",
+        "Tenseishitarakendeshita 2",
+        "Tensei scitara ken descita 2",
+        "Reincarnated as a Sword season 2",
+        "Reincarnated as a Sword S2",
+        "Reincarnated as Sword 2",
+        "Tensei shitara Ken 2",
+        "Ten Ken 2"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "tank-chair.61EWe": {
+      "slug": "tank-chair.61EWe",
+      "title": "Tank Chair",
+      "jtitle": "Tank Chair",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERYCDIBRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tankchair",
+        "Tank Cheir",
+        "Tanc Chair",
+        "Tank Chiar",
+        "Tank-Chair",
+        "Tank Chair sub ita",
+        "Tank Chare",
+        "Tank Cher",
+        "Tank Shair"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
+    },
+    "he-does-a-body-good.yMFc-": {
+      "slug": "he-does-a-body-good.yMFc-",
+      "title": "He Does a Body Good",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAskCwZJRwtCVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "isDub": false,
+      "aliases": [
+        "Hedoesabodygood",
+        "He Does Body Good",
+        "He Do a Body Good",
+        "He Does a Bodi Good",
+        "He Does a Body Gud",
+        "He Does a Boddy Good",
+        "Hi Does a Body Good",
+        "He Does a Body God",
+        "He Does A Body-Good"
+      ],
+      "updatedAt": "2026-12-06T02:14:45.939Z"
     }
   },
   "customAnime": [],
