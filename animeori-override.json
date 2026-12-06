@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 75,
-  "updatedAt": "2026-12-06T10:09:59.428Z",
+  "version": 83,
+  "updatedAt": "2026-12-06T10:11:44.385Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -10918,6 +10918,1621 @@
         "Kara no Kyoukai film 6"
       ],
       "updatedAt": "2026-12-06T10:09:59.422Z"
+    },
+    "kara-no-kyoukai-7-remix.jfeN4": {
+      "slug": "kara-no-kyoukai-7-remix.jfeN4",
+      "title": "Kara no Kyoukai 7: Remix",
+      "jtitle": "Kara no Kyoukai 7: Satsujin Kousatsu (Kou)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBReFBWBU9YQFU.jpg",
+      "type": "Movie",
+      "isDub": false,
+      "aliases": [
+        "Kara no Kyoukai 7 Remix",
+        "Kara no Kyoukai 7 Satsujin Kousatsu Kou",
+        "Garden of Sinners 7",
+        "Kara no Kyokai 7",
+        "Karanokyoukai 7 Remix",
+        "Kara no Kyoukai parte 7",
+        "Satsujin Kousatsu Kou",
+        "Kara no Kyoukai 7 remix ita",
+        "Kara no Kyoukai 7 sub ita",
+        "Kara no Kyokai settimo film",
+        "Karanokyoukai7"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "kara-no-kyoukai-8-indagine-per-omicidio-seconda-parte.KKj5T": {
+      "slug": "kara-no-kyoukai-8-indagine-per-omicidio-seconda-parte.KKj5T",
+      "title": "Kara no Kyoukai 8: Indagine per omicidio (Seconda Parte)",
+      "jtitle": "Kara no Kyoukai 8: Shuushou",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBUmFS4nXzMcWkJR.jpg",
+      "type": "Special",
+      "isDub": false,
+      "aliases": [
+        "Kara no Kyoukai 8",
+        "Kara no Kyoukai 8 Indagine per omicidio",
+        "Kara no Kyoukai Shuushou",
+        "Garden of Sinners 8",
+        "Kara no Kyokai 8",
+        "Indagine per omicidio seconda parte",
+        "Kara no Kyoukai finale",
+        "Karanokyoukai 8",
+        "Kara no Kyoukai 8 sub ita",
+        "Kara no Kyoukai 8 film",
+        "Kara no Kyokai Indagine omicidio"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "kara-no-kyoukai-9-epilogo.LrfJq": {
+      "slug": "kara-no-kyoukai-9-epilogo.LrfJq",
+      "title": "Kara no Kyoukai 9: Epilogo",
+      "jtitle": "Kara no Kyoukai 9: Epilogo",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD1RFCksLCkcWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kara no Kyoukai 9",
+        "Kara no Kyoukai Epilogo",
+        "Garden of Sinners 9",
+        "Kara no Kyokai 9",
+        "Karanokyoukai 9 Epilogo",
+        "Kara no Kyoukai 9 epilogo ita",
+        "Kara no Kyoukai 9 sub ita",
+        "Kara no Kyokai nove",
+        "Karanokyoukai epilogo"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "kara-no-kyoukai-mirai-fukuin.ITSPd": {
+      "slug": "kara-no-kyoukai-mirai-fukuin.ITSPd",
+      "title": "Kara no Kyoukai: Mirai Fukuin",
+      "jtitle": "Kara no Kyoukai: Mirai Fukuin",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdfe1dVBU9YQFU.jpg",
+      "type": "Movie",
+      "isDub": false,
+      "aliases": [
+        "Kara no Kyoukai Mirai Fukuin",
+        "Garden of Sinners Mirai Fukuin",
+        "Kara no Kyokai Mirai Fukuin",
+        "Mirai Fukuin",
+        "Kara no Kyoukai film 9",
+        "Kara no Kyoukai futuro vangelo",
+        "Karanokyoukai Mirai Fukuin",
+        "Mirai Fukuin sub ita",
+        "Kara no Kyoukai Mirai Fukuin ita",
+        "Kara no Kyokai futuro vangelo",
+        "Mirafukuin"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "kara-no-kyoukai-mirai-fukuin-extra-chorus.WVFuH": {
+      "slug": "kara-no-kyoukai-mirai-fukuin-extra-chorus.WVFuH",
+      "title": "Kara no Kyoukai: Mirai Fukuin - Extra Chorus",
+      "jtitle": "Kara no Kyoukai: Mirai Fukuin - Extra Chorus",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVadFZUBU9YQFU.jpg",
+      "type": "Special",
+      "isDub": false,
+      "aliases": [
+        "Kara no Kyoukai Extra Chorus",
+        "Mirai Fukuin Extra Chorus",
+        "Garden of Sinners Extra Chorus",
+        "Kara no Kyoukai Mirai Fukuin Extra",
+        "Kara no Kyokai Extra Chorus",
+        "Extra Chorus Kara no Kyoukai",
+        "Mirai Fukuin Extra Chorus ita",
+        "Karanokyoukai Extra Chorus",
+        "Kara no Kyoukai 9 extra",
+        "Mirai Fukuin extra chorus sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "18if.db_NH": {
+      "slug": "18if.db_NH",
+      "title": "18if",
+      "jtitle": "18if",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelFXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "18 if",
+        "Eighteen If",
+        "18if anime",
+        "18if sub ita",
+        "18if ita",
+        "18 if serie",
+        "18if streaming",
+        "diciotto if",
+        "18if anime ita",
+        "18if completa"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "action-heroine-cheer-fruits.BvZTY": {
+      "slug": "action-heroine-cheer-fruits.BvZTY",
+      "title": "Action Heroine Cheer Fruits",
+      "jtitle": "Action Heroine Cheer Fruits",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelFVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Cheer Fruits",
+        "Action Heroine Cher Fruits",
+        "Action Heroine CheerFruits",
+        "Cheer Fruits anime",
+        "Action Heroine Cheer Fruits sub ita",
+        "Action Heroine Cheer Fruits ita",
+        "Cheer Fruits ita",
+        "Action Heroine Cheer Fruits streaming",
+        "Cher Fruts",
+        "Action Heroine Cheer Fruit"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "aho-girl.THOio": {
+      "slug": "aho-girl.THOio",
+      "title": "Aho Girl",
+      "jtitle": "AHO-GIRL",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENReVBRWA0cWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "AhoGirl",
+        "Aho Garl",
+        "Aho Girl anime",
+        "Aho Girl sub ita",
+        "Aho Girl ita",
+        "Aho Girl serie",
+        "Aho Girl episodi",
+        "Aho Girl streaming",
+        "Aho Girl comico",
+        "Aho Girl completo"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "ballroom-e-youkoso.VQ1bn": {
+      "slug": "ballroom-e-youkoso.VQ1bn",
+      "title": "Ballroom e Youkoso",
+      "jtitle": "Welcome to the Ballroom",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelZdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Ballroom e Youkoso sub ita",
+        "Ballroom e Youkoso ita",
+        "Ballroom e Youkoso anime",
+        "Ballroom e Yokoso",
+        "Ballroom e Youkoso streaming",
+        "Welcome to the Ballroom ita",
+        "Ballroom e Youkoso completo",
+        "Ballroom e Youkoso episodi",
+        "Welcome to the Ballroom sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "battle-girl-high-school-battle-girl-project.2pAHFE": {
+      "slug": "battle-girl-high-school-battle-girl-project.2pAHFE",
+      "title": "Battle Girl High School",
+      "jtitle": "Battle Girl High School",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1FSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Battle Girl HighSchool",
+        "Battle Girl High School anime",
+        "Battle Girl High School sub ita",
+        "Battle Girl High School ita",
+        "Battle Girl High School streaming",
+        "Battle Girl High School completo",
+        "Battle Girl High School episodi",
+        "Battle Girl HighSchool anime",
+        "Batoru Garu Hai Sukuru",
+        "Battle Girl High"
+      ],
+      "updatedAt": "2026-12-06T10:11:08.633Z"
+    },
+    "centaur-no-nayami.iWvIl": {
+      "slug": "centaur-no-nayami.iWvIl",
+      "title": "Centaur no Nayami",
+      "jtitle": "A Centaur's Life",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelNTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Centaur Life",
+        "Sentaur no Nayami",
+        "Centauros Life",
+        "Vita da Centauro",
+        "Centaur no Naiami",
+        "Centaurnonnayami",
+        "Centaur no Naymi",
+        "A Centaurs Life",
+        "Centaur life anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "clione-no-akari.Fssd1": {
+      "slug": "clione-no-akari.Fssd1",
+      "title": "Clione no Akari",
+      "jtitle": "Clione no Akari",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdelVSRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Clione no Akari anime",
+        "Clione no Akari ita",
+        "Clione no Acari",
+        "Clionenoakari",
+        "Clione no Akary",
+        "Luci di Clione",
+        "Clione Akari",
+        "Clione no akkari",
+        "Clione no akri"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "dive.3c7x2": {
+      "slug": "dive.3c7x2",
+      "title": "Dive!!",
+      "jtitle": "DIVE!!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAfHzEIJykcWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Dive",
+        "Dive anime",
+        "Dive sport",
+        "Dive anime ita",
+        "Dive serie tv",
+        "Dive 2017",
+        "Dive anime sub",
+        "Dive tuffi",
+        "Dives anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "enmusubi-no-youko-chan.mfzPo": {
+      "slug": "enmusubi-no-youko-chan.mfzPo",
+      "title": "Enmusubi no Youko-chan",
+      "jtitle": "Fox Spirit Matchmaker 5th Season",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVfeVJUBU9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Fox Spirit Matchmaker",
+        "Enmusubi no Yoko chan",
+        "Enmusubi no Youko chan",
+        "Enmusubi no Ioko chan",
+        "Enmusubi no Youkochan",
+        "Enmusubino Youkochan",
+        "Enmusubi no Youko chan anime",
+        "Enmusubi no Yokochan",
+        "Enmusubi"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "fate-apocrypha.guQ8J": {
+      "slug": "fate-apocrypha.guQ8J",
+      "title": "Fate/Apocrypha",
+      "jtitle": "Fate/Apocrypha",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfeFJXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Fate Apocrypha",
+        "FateApocrypha",
+        "Fate Apocrifa",
+        "Fate Apochrypha",
+        "Fate Apocrypha anime",
+        "Fate Apocrypha ita",
+        "Fate Apocryfa",
+        "Fate serie",
+        "Fate Apocrypha streaming",
+        "Fate Apocrypha sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "gamers.7pZFV": {
+      "slug": "gamers.7pZFV",
+      "title": "Gamers!",
+      "jtitle": "Gamers!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfdVdTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Gamers",
+        "Gamers anime",
+        "Gamers ita",
+        "Gamers sub ita",
+        "Gamer anime",
+        "Gamers serie",
+        "Gamers streaming",
+        "Gamers 2017",
+        "Gamers anime ita",
+        "Gammers"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "hajimete-no-gal.nAX42": {
+      "slug": "hajimete-no-gal.nAX42",
+      "title": "Hajimete no Gal",
+      "jtitle": "My First Girlfriend is a Gal",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdeVRTRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hajimete no Garu",
+        "Hajimete no Gal anime",
+        "Hajimete no Gal ita",
+        "Hajimete no Gall",
+        "Hajimeteno Gal",
+        "Hajimete no Gal sub ita",
+        "My First Girlfriend is a Gal anime",
+        "Hajimete no Gal streaming",
+        "Hajimete no Girl"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "hitorijime-my-hero.KYd8jA": {
+      "slug": "hitorijime-my-hero.KYd8jA",
+      "title": "Hitorijime My Hero",
+      "jtitle": "Hitorijime My Hero",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfdVdRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hitorijime My Hero anime",
+        "Hitorijime My Hero ita",
+        "Hitorijime My Hero sub",
+        "Hitorijime My Hero streaming",
+        "Hitorijime Mai Hero",
+        "Hitorijime",
+        "Hitorijime My Hero 2017",
+        "Hitorijime MyHero",
+        "Hitorijime My Hero serie",
+        "Hitorijime My Hero sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "ikemen-sengoku-toki-wo-kakeru-ga-koi-wa-hajimaranai.dREYR": {
+      "slug": "ikemen-sengoku-toki-wo-kakeru-ga-koi-wa-hajimaranai.dREYR",
+      "title": "Ikemen Sengoku: Toki wo Kakeru ga Koi wa Hajimaranai",
+      "jtitle": "Ikemen Sengoku: Bromances Across Time",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpffVBQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Ikemen Sengoku",
+        "Ikemen Sengoku anime",
+        "Ikemen Sengoku Toki wo Kakeru",
+        "Ikemen Sengoku Bromances Across Time",
+        "Ikemen Sengoku ita",
+        "Ikemen Sengoku sub ita",
+        "Ikemen Sengoku serie",
+        "Ikemen Sengoku streaming",
+        "Ikemen Sengoku Toki wo",
+        "Ikemen Sengoku 2017",
+        "Ikemen Sengoku koi wa hajimaranai"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "isekai-shokudou.qjJIP": {
+      "slug": "isekai-shokudou.qjJIP",
+      "title": "Isekai Shokudou",
+      "jtitle": "Restaurant to Another World",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1NSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Isekai Shokudo",
+        "Isekai Shokudou anime",
+        "Isekai Shokudou ita",
+        "Isekai Shokudo Restaurant to Another World",
+        "Isekai Shokudou sub ita",
+        "Isekai Shokudou streaming",
+        "Isekai Shokudo anime",
+        "Isekai Shokudou serie",
+        "Isekai Shokudu"
+      ],
+      "updatedAt": "2026-12-06T10:11:13.847Z"
+    },
+    "isekai-wa-smartphone-to-tomo-ni.rRVU6": {
+      "slug": "isekai-wa-smartphone-to-tomo-ni.rRVU6",
+      "title": "Isekai wa Smartphone to Tomo ni.",
+      "jtitle": "In Another World With My Smartphone",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelxQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Isekai wa Smartphone",
+        "Smartphone Isekai",
+        "Isekai con smartphone",
+        "Isekai wa smartfone",
+        "Isekai wasmartphone",
+        "In another world with smartphone",
+        "Isekai con lo smartphone",
+        "Isekai smartfone",
+        "Isekai smartphone to tomo ni"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "jigoku-shoujo-yoi-no-togi.j1mJAA": {
+      "slug": "jigoku-shoujo-yoi-no-togi.j1mJAA",
+      "title": "Jigoku Shoujo: Yoi no Togi",
+      "jtitle": "Hell Girl: Fourth Twilight",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtbfFRTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Jigoku Shoujo Yoi no Togi",
+        "Hell Girl Fourth Twilight",
+        "Jigoku Scioio Yoi no Togi",
+        "Jigoku Shojo 4",
+        "Jigoku Shoujo quarta stagione",
+        "Hell Girl 4",
+        "Gigoku Shojo Yoi no Togi",
+        "Jigoku Shiojo Yoi no Togi",
+        "Jigoku Shojo Yoinotogi",
+        "Hell Girl Yoi no Togi"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "jikan-no-shihaisha.V2rQ_": {
+      "slug": "jikan-no-shihaisha.V2rQ_",
+      "title": "Jikan no Shihaisha",
+      "jtitle": "Chronos Ruler",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelBWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Gikan no Shihaisha",
+        "Jikan no Scihaisha",
+        "Ikan no Shihaisha",
+        "Jikan no Shihaisa",
+        "Chronos Ruller",
+        "Jikan no Shihaiscia",
+        "Jikan no Shihaisha anime",
+        "Jikanno Shihaisha"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "kakegurui.osgE8A": {
+      "slug": "kakegurui.osgE8A",
+      "title": "Kakegurui",
+      "jtitle": "Kakegurui: Compulsive Gambler",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfeFJcBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kakegurui Compulsive Gambler",
+        "Kakeguri",
+        "Kachegurui",
+        "Kakegurui anime",
+        "Kakegulu",
+        "Kakeguruii",
+        "Cakegurui",
+        "Kakegurui scommettitori",
+        "Kakegurui serie"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "katsugeki-touken-ranbu.U66-S": {
+      "slug": "katsugeki-touken-ranbu.U66-S",
+      "title": "Katsugeki/Touken Ranbu",
+      "jtitle": "Katsugeki Touken Ranbu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCdfe0g3RwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Katsugeki Touken Ranbu anime",
+        "Touken Ranbu Katsugeki",
+        "Katsugeki Token Ranbu",
+        "Katsugechi Touken Ranbu",
+        "Katsugeki Touken Ranbu serie",
+        "Katsugeki Tocken Ranbu",
+        "Katsugeki Touken Ranbo",
+        "KatsugekiTouken Ranbu",
+        "Katsugeki ToukenRanbu"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "keppeki-danshi-aoyama-kun.s1ciT": {
+      "slug": "keppeki-danshi-aoyama-kun.s1ciT",
+      "title": "Keppeki Danshi! Aoyama-kun",
+      "jtitle": "Clean Freak! Aoyama-kun",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1FXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Keppeki Danshi Aoyama-kun",
+        "Clean Freak Aoyama-kun",
+        "Keppeki Danshi Aoyama kun",
+        "Keppeki Aoyama-kun",
+        "Keppeki Dansi Aoyama-kun",
+        "Keppechii Danshi Aoyama",
+        "Aoyama-kun anime",
+        "Keppeki Danshi Aoyamakun",
+        "Keppeki Danshi Aoyama kun anime",
+        "Keppeki Danshi Aoyama-cun"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "knight-s-magic.jJbpE": {
+      "slug": "knight-s-magic.jJbpE",
+      "title": "Knight's & Magic",
+      "jtitle": "Knight's & Magic",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtadVRXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Knights and Magic",
+        "Knight and Magic",
+        "Knight s Magic",
+        "Knights Magic",
+        "Knight's and Magic",
+        "Knights & Magic",
+        "Knight s and Magic",
+        "Knight s Magic anime",
+        "Knights and Magic serie"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "koi-to-uso.DFYTZ": {
+      "slug": "koi-to-uso.DFYTZ",
+      "title": "Koi to Uso",
+      "jtitle": "Love and Lies",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1NXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Koi to Uso anime",
+        "Koi to Uzo",
+        "Koi tho Uso",
+        "Koi to Uso serie",
+        "Koi to Uso romance",
+        "Koi to uso love and lies",
+        "Koito Uso",
+        "Koi to Uso ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "konbini-kareshi.rUmmm": {
+      "slug": "konbini-kareshi.rUmmm",
+      "title": "Konbini Kareshi",
+      "jtitle": "Convenience Store Boy Friends",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpff1FXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Konbini Karesi",
+        "Konbini Kareshi anime",
+        "Conbini Kareshi",
+        "Konbini Kareshi serie",
+        "Konbini Kareschi",
+        "Konbini Kareshi romance",
+        "Konbini Kareshi ita",
+        "Konbini Kareshi boy friends"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "nana-maru-san-batsu.5XP7X": {
+      "slug": "nana-maru-san-batsu.5XP7X",
+      "title": "Nana Maru San Batsu",
+      "jtitle": "Fastest Finger First",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelZVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nana Maru San Batsu anime",
+        "Nana Maru Sanbatsu",
+        "Nanamaru Sanbatsu",
+        "Nana Maru San Batsu 7O3X",
+        "7O3X",
+        "Nana Maru San Batsu serie",
+        "Nana Maru Sanbatsu anime",
+        "Nanamaru San Batsu"
+      ],
+      "updatedAt": "2026-12-06T10:11:19.403Z"
+    },
+    "netsuzou-trap.AcLsu": {
+      "slug": "netsuzou-trap.AcLsu",
+      "title": "Netsuzou TRap",
+      "jtitle": "Netsuzou Trap -NTR-",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1NTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Netsuzou Trap NTR",
+        "NTR anime",
+        "Netsuzo Trap",
+        "NetsuzouTrap",
+        "Netzuzo Trap",
+        "Netsuzou Trapp",
+        "Netsouzu Trap",
+        "Netsuzou Trap sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "new-game-2.STh56": {
+      "slug": "new-game-2.STh56",
+      "title": "New Game! 2",
+      "jtitle": "New Game!!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelxUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "New Game 2",
+        "New Game season 2",
+        "New Game seconda stagione",
+        "New Game 2 stagione",
+        "New Game due",
+        "New Game 2 sub ita",
+        "Nuovo gioco 2",
+        "New game 2nd season"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "nora-to-oujo-to-noraneko-heart.YL1PP": {
+      "slug": "nora-to-oujo-to-noraneko-heart.YL1PP",
+      "title": "Nora to Oujo to Noraneko Heart",
+      "jtitle": "Nora, Princess, and Stray Cat",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpcdVNcRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nora Princess and Stray Cat",
+        "Noraneko Heart",
+        "Nora to Oujo",
+        "Nora e la principessa",
+        "Nora to Ojo to Noraneko Heart",
+        "Noraneko Heart anime",
+        "Nora to Oujo no Noraneko"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "owarimonogatari-2.nR6yc": {
+      "slug": "owarimonogatari-2.nR6yc",
+      "title": "Owarimonogatari 2",
+      "jtitle": "Owarimonogatari Second Season",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpefldWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Owarimonogatari 2 stagione",
+        "Owarimonogatari seconda stagione",
+        "Owarimonogatari 2 sub ita",
+        "Owari monogatari 2",
+        "Owarimonogatari 2th season"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "princess-principal.35888E": {
+      "slug": "princess-principal.35888E",
+      "title": "Princess Principal",
+      "jtitle": "Princess Principal",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelNcBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Principessa Principal",
+        "Princess Principal anime",
+        "Princess Principal sub ita",
+        "Principal Princess",
+        "Princess Principale",
+        "Principess Principal",
+        "PuriPuri",
+        "Princess Principal stagione 1"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "robomasters-the-animated-series.no2B9": {
+      "slug": "robomasters-the-animated-series.no2B9",
+      "title": "RoboMasters the Animated Series",
+      "jtitle": "RoboMasters the Animated Series",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpff1xTRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "RoboMasters",
+        "Robo Masters",
+        "Robo Masters anime",
+        "Robomasters serie",
+        "RoboMasters sub ita",
+        "Robomasters il cartone",
+        "Robomasters serie animata"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "saiyuki-reload-blast.HL162E": {
+      "slug": "saiyuki-reload-blast.HL162E",
+      "title": "Saiyuuki Reload Blast",
+      "jtitle": "Saiyuki Reload Blast",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDolfFNWLE9CXlU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Saiyuki Reload",
+        "Saiyuki Blast",
+        "Saiyuki nuovo",
+        "Saiyuki Reload Blast sub ita",
+        "Saiyuki serie",
+        "Saiuki Reload Blast",
+        "Saiyuki Reload Blast ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "shoukoku-no-altair.i9z4UE": {
+      "slug": "shoukoku-no-altair.i9z4UE",
+      "title": "Shoukoku no Altair",
+      "jtitle": "Altair: A Record of Battles",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelBVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Altair A Record of Battles",
+        "Altair",
+        "Shoukoku no Altair sub ita",
+        "Altair anime",
+        "Shokoku no Altair",
+        "Shoukoku Altair",
+        "Altair serie",
+        "Altair record of battles"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "skirt-no-naka-wa-kedamono-deshita.eHlnc": {
+      "slug": "skirt-no-naka-wa-kedamono-deshita.eHlnc",
+      "title": "Skirt no Naka wa Kedamono Deshita.",
+      "jtitle": "Skirt no Naka wa Kedamono Deshita.",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1FTBU9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Skirt no Naka wa Kedamono Deshita",
+        "Skirt no Naka",
+        "Kedamono Deshita",
+        "Skirt no Naka wa Kedamono Deshita sub ita",
+        "Skirt no Naka anime",
+        "Skirt no Naka wa Kedamono",
+        "Kedamono anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "tenshi-no-3p.06SrT": {
+      "slug": "tenshi-no-3p.06SrT",
+      "title": "Tenshi no 3P!",
+      "jtitle": "Angel's 3Piece!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaf1RVRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tenshi no 3P",
+        "Tenshi no 3 Piece",
+        "Tenshi no 3P sub ita",
+        "Tenshi no 3P anime",
+        "Tenshi no 3P ita",
+        "Tenshi 3P",
+        "Angel's 3Piece"
+      ],
+      "updatedAt": "2026-12-06T10:11:24.239Z"
+    },
+    "the-reflection.fVY-l": {
+      "slug": "the-reflection.fVY-l",
+      "title": "The Reflection",
+      "jtitle": "The Reflection",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpafVRcRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "TheReflecion",
+        "The Reflecion",
+        "The Reflection Anime",
+        "De Reflection",
+        "The Riflection",
+        "TheReflexion",
+        "The Reflection Stan Lee",
+        "Reflection Anime",
+        "The Reflession",
+        "The Refletcion"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "tsurezure-children.s5yup": {
+      "slug": "tsurezure-children.s5yup",
+      "title": "Tsurezure Children",
+      "jtitle": "Tsuredure Children",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1JSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tsurezure Chidren",
+        "Tsurezure",
+        "Tsurezure Cildren",
+        "Tsurezure Cildren anime",
+        "Tsurezure Scildren",
+        "Tsurezure Children sub ita",
+        "Tsurezure Cildren ita",
+        "Tsurezure Cildrenn",
+        "TsurezureCildren"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "vatican-kiseki-chousakan.Fepfe": {
+      "slug": "vatican-kiseki-chousakan.Fepfe",
+      "title": "Vatican Kiseki Chousakan",
+      "jtitle": "Vatican Miracle Examiner",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfelFSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Vatican Kiseki",
+        "Vatican Miracle",
+        "Vatican Kiseki Cosakan",
+        "Vatican Kiseki Chosakan",
+        "Vatican Chousakan",
+        "Vatican Kiseki Sciosakan",
+        "Vatican Miracle Exam",
+        "Vatican Kiseki Ciosakan",
+        "Vatican Kiseki Scousakan"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "youkai-apartment-no-yuuga-na-nichijou.xbuiZ": {
+      "slug": "youkai-apartment-no-yuuga-na-nichijou.xbuiZ",
+      "title": "Youkai Apartment no Yuuga na Nichijou",
+      "jtitle": "Elegant Yokai Apartment Life",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsrLgESDC4cWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Youkai Apartment",
+        "Yokai Apartment",
+        "Youkai Apartment no Yuuga",
+        "Youkai Apartament",
+        "Yukai Apartment",
+        "Youkai Nichijou",
+        "Yokai Apartment Life",
+        "Youkai Apartament no Iuga"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e.1txF2": {
+      "slug": "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e.1txF2",
+      "title": "Classroom of the Elite",
+      "jtitle": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfdVddBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Youkoso Jitsuryoku",
+        "You-Zitsu",
+        "Classroom of the Elite anime",
+        "Youkoso Jitsuryoku Shijou Shugi",
+        "Classrom of the Elite",
+        "Classroom Elite",
+        "Youkoso Jitsurio",
+        "Cote anime",
+        "Youkoso Jitsuryoku Scisci",
+        "Classroom of Elite"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "natsume-yuujinchou-roku.MoIKZ": {
+      "slug": "natsume-yuujinchou-roku.MoIKZ",
+      "title": "Natsume Yuujinchou Roku",
+      "jtitle": "Natsume's Book of Friends Season 6",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdeVRSRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Natsume Book of Friends 6",
+        "Natsume Yuujinchou 6",
+        "Natsume Sesta Stagione",
+        "Natsume Yujinchou Roku",
+        "Natsume Yuujinchu Roku",
+        "Natsume Yujinchu",
+        "Natsume Yuujinchou 6th season",
+        "Natsume Roku",
+        "Natsume Yuujinchou S6",
+        "Natsume Yuujincho"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "bakemonogatari.hBWy1": {
+      "slug": "bakemonogatari.hBWy1",
+      "title": "Bakemonogatari",
+      "jtitle": "Bakemonogatari",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVcf1JQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Bake",
+        "Bakemonogatari anime",
+        "Bakemonogatari sub ita",
+        "Bakemonogatari serie",
+        "Bakemonogatary",
+        "Bakemonogattari",
+        "Bakemonogatari prima stagione",
+        "Bake monogatari",
+        "Bakemonogatari ita",
+        "Bakemonogatari sub"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "nisemonogatari.nrf26": {
+      "slug": "nisemonogatari.nrf26",
+      "title": "Nisemonogatari",
+      "jtitle": "Nisemonogatari",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFce1RdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nisemonogatary",
+        "Nisemonogatari anime",
+        "Nisemonogattari",
+        "Nisemonogatari sub ita",
+        "Nise monogatari",
+        "Nisemonogatari seconda serie",
+        "Nisemonogatari ita",
+        "Nisemonogatari serie",
+        "Nisemonogatari 2",
+        "Nisemonogatar"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "nekomonogatari.bpfCi": {
+      "slug": "nekomonogatari.bpfCi",
+      "title": "Nekomonogatari: Kuro",
+      "jtitle": "Nekomonogatari Black",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdfVVVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nekomonogatari Kuro",
+        "Nekomonogatari",
+        "Neko monogatari",
+        "Nekomonogatari Koro",
+        "Nekomonogatari Kuro sub ita",
+        "Nekomonogatari Black sub ita",
+        "Nekomonogatari Kuro anime",
+        "Nekomonogatary",
+        "Nekomonogatari Black series",
+        "Neko monogatari kuro"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "monogatari-second-season.IsTc4": {
+      "slug": "monogatari-second-season.IsTc4",
+      "title": "Monogatari Series: Second Season",
+      "jtitle": "Monogatari Series: Second Season",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZQeVFXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Monogatari Second Season",
+        "Monogatari Serie Second Season",
+        "Monogatari S2",
+        "Monogatari 2nd season",
+        "Monogatari Seconda Stagione",
+        "Monogatari Season 2",
+        "Monogatari 2 stagione",
+        "Monogatari Second Season sub ita",
+        "Monogatari Seconda",
+        "Monogatari 2nd",
+        "Monogatari Second Season anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:29.042Z"
+    },
+    "hanamonogatari.TW3Ec": {
+      "slug": "hanamonogatari.TW3Ec",
+      "title": "Hanamonogatari",
+      "jtitle": "Hanamonogatari",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERcelBRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Hana monogatari",
+        "Hanamonogatari sub ita",
+        "Hanamonogatari anime",
+        "Hana monogatari serie",
+        "Hanamono gatari",
+        "Hanamonogattari",
+        "Hana monogatari streaming",
+        "Hanamonogatari ita",
+        "Storia di Hana Monogatari",
+        "Hanamonogatari episodio"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "tsukimonogatari-yotsugi-doll.QJWFN": {
+      "slug": "tsukimonogatari-yotsugi-doll.QJWFN",
+      "title": "Tsukimonogatari",
+      "jtitle": "Tsukimonogatari",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpYfFVQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tsukimonogatari Yotsugi Doll",
+        "Tsuki monogatari",
+        "Tsukimonogatari sub ita",
+        "Tsuki monogatari yotsugi doll",
+        "Tsukimonogatari ita",
+        "Tsukimonogattari",
+        "Tsukimono gatari",
+        "Tsukimonogatari anime",
+        "Tsukimonogatari streaming",
+        "Yotsugi Doll serie"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "koyomimonogatari.9LOHz": {
+      "slug": "koyomimonogatari.9LOHz",
+      "title": "Koyomimonogatari",
+      "jtitle": "Koyomimonogatari",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVeelFQBU9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Koyomi monogatari",
+        "Koyomimonogatari sub ita",
+        "Koyomimonogatari ita",
+        "Koyomimonogattari",
+        "Koyomimono gatari",
+        "Koyomimonogatari anime",
+        "Koyomimonogatari streaming",
+        "Koyomimonogatari puntate",
+        "Koyomi monogatari serie",
+        "Koyomimonogatari completo"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "fairies-albums-2.rNOvw": {
+      "slug": "fairies-albums-2.rNOvw",
+      "title": "Fairies Albums 2",
+      "jtitle": "Bai Yao Pu 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAAnAhMTRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Fairies Albums stagione 2",
+        "Fairies Albums due",
+        "Bai Yao Pu seconda stagione",
+        "Fairies Album 2",
+        "Fairies Albums ii",
+        "Bai yaopu 2",
+        "Fairies Albums 2 sub ita",
+        "Fairies Albums 2 ita",
+        "Bai Yao Pu serie 2"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "soushin-shoujo-matoi.uVD9E": {
+      "slug": "soushin-shoujo-matoi.uVD9E",
+      "title": "Soushin Shoujo Matoi",
+      "jtitle": "Matoi the Sacred Slayer",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZdF1TRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Soushin Shoujo Matoi sub ita",
+        "Matoi the Sacred Slayer ita",
+        "Soushin shojo matoi",
+        "Soshin shoujo matoi",
+        "Soushin shoujo matoyi",
+        "Matoi Sacred Slayer",
+        "Soushin Shoujo Matoi streaming",
+        "Matoi the sacred slayer sub",
+        "Soushin Shoujo Matoi anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "negima.6iYY0E": {
+      "slug": "negima.6iYY0E",
+      "title": "Negima!?",
+      "jtitle": "Negima!? Magister Negi Magi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBae1ZUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Negima anime",
+        "Negima ita",
+        "Magister Negi Magi",
+        "Negima serie",
+        "Negima 2006",
+        "Negima studio shaft",
+        "Negima magister negi magi sub ita",
+        "Negimart",
+        "Negima puntate",
+        "Negima streaming"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "tactics.NvSqT": {
+      "slug": "tactics.NvSqT",
+      "title": "Tactics",
+      "jtitle": "Tactics",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFeeFFdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tactics anime",
+        "Tactics sub ita",
+        "Tactics serie",
+        "Anime Tactics",
+        "Taktics",
+        "Tactics ita",
+        "Tactics streaming",
+        "Tactics episodio",
+        "Tactics puntate",
+        "Tatics anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "paradise-kiss-ita.mbd64": {
+      "slug": "paradise-kiss-ita.mbd64",
+      "title": "Paradise Kiss (ITA)",
+      "jtitle": "Paradise Kiss (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZe1ZSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Paradise Kiss",
+        "Paradise Kiss ITA",
+        "Paradise Kiss sub ita",
+        "ParaKiss",
+        "Paradise Kiss anime",
+        "Paradise kiss italiano",
+        "Paradais Kiss",
+        "Paradise Kis",
+        "Paradise kiss serie",
+        "Paradise Kiss streaming",
+        "Paradise Kiss completo"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "nanbaka.bFHUO": {
+      "slug": "nanbaka.bFHUO",
+      "title": "Nanbaka",
+      "jtitle": "Nanbaka",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpYflxdRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nanbaka sub ita",
+        "Nanbaka anime",
+        "Nanbaka ita",
+        "Nanbaka serie",
+        "Nanbaka puntate",
+        "Nanbaka streaming",
+        "Nambaka",
+        "Nanbaka 1",
+        "Nanbaka episodio",
+        "Nanbaka prima stagione"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "nanbaka-2.ovYnj": {
+      "slug": "nanbaka-2.ovYnj",
+      "title": "Nanbaka 2",
+      "jtitle": "Nanbaka: Season 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaf1NXRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Nanbaka stagione 2",
+        "Nanbaka seconda stagione",
+        "Nanbaka 2 sub ita",
+        "Nanbaka 2 ita",
+        "Nanbaka due",
+        "Nanbaka season 2",
+        "Nanbaka 2 streaming",
+        "Nambaka 2",
+        "Nanbaka 2 serie",
+        "Nanbaka seconda serie"
+      ],
+      "updatedAt": "2026-12-06T10:11:33.864Z"
+    },
+    "mitsudomoe.wbdtY": {
+      "slug": "mitsudomoe.wbdtY",
+      "title": "Mitsudomoe",
+      "jtitle": "Mitsudomoe",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdadFFTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Mitsu domoe",
+        "Mitso domoe",
+        "Mitzudomoe",
+        "Mitsudome",
+        "Mitsudomoi",
+        "Mitsudomoe ita",
+        "Mitsu domo",
+        "Mitzu domoe",
+        "Mitsudomo e",
+        "Mitsudomoe anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "mitsudomoe-zouryouchuu.NWeu6": {
+      "slug": "mitsudomoe-zouryouchuu.NWeu6",
+      "title": "Mitsudomoe Zouryouchuu!",
+      "jtitle": "Mitsudomoe Zouryouchuu!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVYeFBQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Mitsudomoe Zouryouchuu",
+        "Mitsudomoe 2",
+        "Mitsudomoe Zoryouchu",
+        "Mitsu domoe Zouryouchuu",
+        "Mitsudomoe Zouryuchu",
+        "Zouryouchuu",
+        "Mitsudomoe season 2",
+        "Mitsudomoe Zouryouchu ita",
+        "Mitsudomoe st 2",
+        "Mitsudomoe Zouryouchuu anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "hyperdimension-neptunia-the-animation.wNKiP": {
+      "slug": "hyperdimension-neptunia-the-animation.wNKiP",
+      "title": "Choujigen Game Neptune The Animation",
+      "jtitle": "Hyperdimension Neptunia",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdbfFFVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Neptunia",
+        "Choujigen Game Neptune",
+        "Hyper Dimension Neptunia",
+        "Hyperdimension Neptunia anime",
+        "Neptune The Animation",
+        "Hyperdimension Neptunia ita",
+        "Iperdimension Neptunia",
+        "Hyperdimension Neptunia serie",
+        "Neptunia animation",
+        "Hyperdimension Neptunia eng"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "seikon-no-qwaser.dDec8e": {
+      "slug": "seikon-no-qwaser.dDec8e",
+      "title": "Seikon no Qwaser",
+      "jtitle": "The Qwaser of Stigmata",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEReelJVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Seikon no Quaser",
+        "Qwaser",
+        "Seikon no Qwaser ita",
+        "Seikon no Kwasser",
+        "Seikon no Kwaser",
+        "Seikon no Quaser ita",
+        "Qwaser of Stigmata",
+        "Seikon no Qwaser anime"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "seikon-no-qwaser-2.rz09oE": {
+      "slug": "seikon-no-qwaser-2.rz09oE",
+      "title": "Seikon no Qwaser 2",
+      "jtitle": "The Qwaser of Stigmata II",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVceVBUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Seikon no Qwaser season 2",
+        "Qwaser of Stigmata 2",
+        "Seikon no Qwaser ii",
+        "Seikon no Qwaser s2",
+        "Seikon no Qwaser 2 ita",
+        "Qwaser 2",
+        "Seikon no Quaser 2",
+        "Seikon no Qwaser seconda stagione",
+        "Seikon no Qwaser due"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "samurai-champloo-ita.eR6CK": {
+      "slug": "samurai-champloo-ita.eR6CK",
+      "title": "Samurai Champloo (ITA)",
+      "jtitle": "Samurai Champloo (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBc7eyYvRxFcVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Samurai Champloo",
+        "Samurai Camploo",
+        "Samurai Ciamploo",
+        "Samurai Champlu",
+        "Samurai Champlo",
+        "Samurai Champloo ita",
+        "Samurai Champloo sub ita",
+        "Champloo",
+        "Samurai Cianploo",
+        "Samurai Champloo streaming"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "pandora-hearts.RRmlP": {
+      "slug": "pandora-hearts.RRmlP",
+      "title": "Pandora Hearts",
+      "jtitle": "PandoraHearts",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVceFZRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Pandora Heart",
+        "Pandorahearts ita",
+        "Pandora Harts",
+        "Pandora Hearts anime",
+        "Pandora Hearts serie",
+        "Pandora Hearts sub ita",
+        "Pandora Hearts streaming",
+        "Pandora Hart"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "watashi-ga-motete-dousunda.Li8js": {
+      "slug": "watashi-ga-motete-dousunda.Li8js",
+      "title": "Kiss Him, Not Me!",
+      "jtitle": "Watashi ga Motete Dousunda",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD4AdQ8XRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kiss Him Not Me",
+        "Watashi ga Motete",
+        "Watashi ga motete dousunda ita",
+        "Kiss Him Not Me ita",
+        "Kiss Him Not Me anime",
+        "Watashi ga motete dusunda",
+        "Watashi ga motete dousunda sub ita",
+        "Watashi ga motete dousunda serie",
+        "Kiss him not me sub"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "haibane-renmei.4yJAg": {
+      "slug": "haibane-renmei.4yJAg",
+      "title": "Haibane Renmei",
+      "jtitle": "Haibane Renmei",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENafFZQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Haibane Renmei ita",
+        "Haibane Renmei anime",
+        "Haibane Renmey",
+        "Haibane Renmai",
+        "Haibane Remmei",
+        "Haibane Renmei sub ita",
+        "Haibane Renmei streaming",
+        "Haibane Renmei serie",
+        "Haibane Renmei completa"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "love-stage.COc4NA": {
+      "slug": "love-stage.COc4NA",
+      "title": "Love Stage!!",
+      "jtitle": "Love Stage!!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVfeFxdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Love Stage",
+        "Love Stage ita",
+        "Love Stage anime",
+        "Love Stage sub ita",
+        "Love Stage streaming",
+        "Love Stage serie",
+        "Love Stage 2",
+        "Love Stage!",
+        "Love Stage serie completa",
+        "Love Stage sub"
+      ],
+      "updatedAt": "2026-12-06T10:11:38.792Z"
+    },
+    "soredemo-sekai-wa-utsukushii._fINdE": {
+      "slug": "soredemo-sekai-wa-utsukushii._fINdE",
+      "title": "Soredemo Sekai wa Utsukushii",
+      "jtitle": "The World is Still Beautiful",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVdfVxdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Soredemo Sekai wa Utsukushii anime",
+        "Soredemo Sekai wa Utsukushii sub ita",
+        "Sore demo Sekai wa Utsukushii",
+        "Soredemo sekaiwa utsukushii",
+        "The world is still beautiful anime",
+        "Soredemo Sekai wa Utsukushii ita",
+        "Soredemo Sekai wa Utsukushii streaming",
+        "Soredemo sekai",
+        "Soredemo sekaiwa"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "goshuushou-sama-ninomiya-kun.OicM5": {
+      "slug": "goshuushou-sama-ninomiya-kun.OicM5",
+      "title": "Goshuushou-sama Ninomiya-kun",
+      "jtitle": "Good Luck! Ninomiya-kun",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVce1VXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Good Luck Ninomiya-kun",
+        "Goshuushou sama Ninomiya kun",
+        "Goshusho-sama Ninomiya-kun",
+        "Ninomiya-kun anime",
+        "Goshuushou-sama Ninomiya-kun ita",
+        "Goshuushou sama Ninomiya",
+        "Goshu-sho-sama Ninomiya-kun",
+        "Gosushu-sama Ninomiya-kun",
+        "Goshuushou sama ninomiyakun",
+        "Goshuushou-sama Ninomiya-kun streaming"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "higurashi-no-naku-koro-ni.vNGwcA": {
+      "slug": "higurashi-no-naku-koro-ni.vNGwcA",
+      "title": "Higurashi no Naku Koro ni",
+      "jtitle": "When They Cry",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENQe1ZQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Higurashi",
+        "Higurashi no naku koro ni anime",
+        "Higurashi no Naku Koro ni ita",
+        "Higurashi sub ita",
+        "Higurashi no naku koro ni streaming",
+        "Higurashi when they cry",
+        "Higurashi naku koro ni",
+        "Igurashi no naku koro ni",
+        "Higurashi no naku koro ni stagione 1"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "higurashi-no-naku-koro-ni-kai.AtnYhA": {
+      "slug": "higurashi-no-naku-koro-ni-kai.AtnYhA",
+      "title": "Higurashi no Naku Koro ni Kai",
+      "jtitle": "When They Cry: Kai",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENdfFRQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "When They Cry Kai",
+        "Higurashi Kai",
+        "Higurashi no naku koro ni Kai ita",
+        "Higurashi Kai anime",
+        "Higurashi 2 stagione",
+        "Higurashi no naku koro ni Kai sub ita",
+        "Higurashi Kai streaming",
+        "Higurashi Kai ita",
+        "Higurashi no naku koro ni Kai stagione 2"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "higurashi-no-naku-koro-ni-rei.ggNP5A": {
+      "slug": "higurashi-no-naku-koro-ni-rei.ggNP5A",
+      "title": "Higurashi no Naku Koro ni Rei",
+      "jtitle": "When They Cry: Rei",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENdfFRXBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "When They Cry Rei",
+        "Higurashi Rei",
+        "Higurashi Rei anime",
+        "Higurashi no naku koro ni Rei ita",
+        "Higurashi Rei sub ita",
+        "Higurashi Rei streaming",
+        "Higurashi no naku koro ni Rei ita sub",
+        "Higurashi Rei ova"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "higurashi-no-naku-koro-ni-kira.210luA": {
+      "slug": "higurashi-no-naku-koro-ni-kira.210luA",
+      "title": "Higurashi no Naku Koro ni Kira",
+      "jtitle": "When They Cry Kira",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBQelVSBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "Higurashi Kira",
+        "Higurashi Kira anime",
+        "Higurashi no naku koro ni Kira ita",
+        "Higurashi Kira sub ita",
+        "Higurashi Kira streaming",
+        "Higurashi no naku koro ni Kira ova",
+        "Higurashi Kira ita"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "boruto-naruto-the-movie.o5o1v": {
+      "slug": "boruto-naruto-the-movie.o5o1v",
+      "title": "Boruto: Naruto the Movie",
+      "jtitle": "Boruto: Naruto the Movie",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBARf1RWW1EfA1FhADsdP1QGGlwlSw4ZBg.jpg",
+      "type": "Movie",
+      "isDub": false,
+      "aliases": [
+        "Boruto Naruto the Movie",
+        "Boruto il film",
+        "Boruto film",
+        "Boruto movie",
+        "Boruto Naruto Movie",
+        "Boruto naruto the movie ita",
+        "Boruto movie ita",
+        "Boruto naruto movie sub ita",
+        "Boruto film completo",
+        "Boruto Naruto the movie sub ita",
+        "Boruto naruto the movie streaming"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "diabolik-lovers.-XLLk": {
+      "slug": "diabolik-lovers.-XLLk",
+      "title": "Diabolik Lovers",
+      "jtitle": "Diabolik Lovers",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdYdF1dBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Diabolik Lovers anime",
+        "Diabolik Lovers ita",
+        "Diabolik lovers streaming",
+        "Diabolik Lovers sub ita",
+        "Diabolik Lovers stagione 1",
+        "Diabolik lovers sub",
+        "Diabolik lovers serie",
+        "Diabolik lovers ita sub",
+        "Diabolik lovers ita completa"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "diabolik-lovers-more-blood.Pow-8": {
+      "slug": "diabolik-lovers-more-blood.Pow-8",
+      "title": "Diabolik Lovers More Blood",
+      "jtitle": "Diabolik Lovers II: More,Blood",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVYdVJTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Diabolik Lovers 2",
+        "Diabolik Lovers II",
+        "Diabolik Lovers More Blood ita",
+        "Diabolik Lovers More Blood anime",
+        "Diabolik Lovers More Blood streaming",
+        "Diabolik Lovers 2 stagione",
+        "Diabolik Lovers More Blood sub ita",
+        "Diabolik Lovers seconda stagione"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
+    },
+    "yuru-yuri.PIpje": {
+      "slug": "yuru-yuri.PIpje",
+      "title": "Yuru Yuri",
+      "jtitle": "YuruYuri: Happy Go Lily",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIgPQ8BRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "YuruYuri",
+        "Yuru Yuri Happy Go Lily",
+        "Yuru Yuri anime",
+        "Yuru Yuri ita",
+        "Yuru Yuri sub ita",
+        "Yuru Yuri streaming",
+        "Yuru Yuri 1 stagione",
+        "Yuru yuri sub",
+        "Yuru yuri serie",
+        "Yuru yuri ita sub"
+      ],
+      "updatedAt": "2026-12-06T10:11:44.377Z"
     }
   },
   "customAnime": [],
