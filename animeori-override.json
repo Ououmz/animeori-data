@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 58,
-  "updatedAt": "2026-12-06T12:07:02.259Z",
+  "version": 59,
+  "updatedAt": "2026-12-06T12:08:25.982Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:07:02.259Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -6629,6 +6629,226 @@
         "FLCL 1999"
       ],
       "updatedAt": "2026-12-06T12:00:17.371Z"
+    },
+    "cinderella-girls-gekijou.IvMyR": {
+      "slug": "cinderella-girls-gekijou.IvMyR",
+      "title": "Cinderella Girls Gekijou",
+      "jtitle": "THE IDOLM@STER CINDERELLA GIRLS Theater",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpReVddBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Idolm@ster Cinderella Girls Theater",
+        "Cinderellagirls Gekijo",
+        "Cinderella Girls teatro",
+        "The Idolmaster Cinderella Girls",
+        "Cinderela Girls Gekijio",
+        "Cinderella Girls Gekijo",
+        "Cinderellagirlsgekijou",
+        "Cinderella Girls corto",
+        "Idolm@ster Theater",
+        "Cinderela Gekijo",
+        "Cinderella Girls anime"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "danmachi.Rt228": {
+      "slug": "danmachi.Rt228",
+      "title": "DanMachi",
+      "jtitle": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVZfF1TBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Is It Wrong to Try to Pick Up Girls in a Dungeon",
+        "Dan Machi",
+        "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
+        "Danmaci",
+        "Danmachi ita",
+        "Dungeon anime",
+        "Danmachi prima stagione",
+        "Danmachi serie",
+        "Is it wrong to pick up girls",
+        "Danjon anime",
+        "Danmachi italiano"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "claymore.Qvtkw": {
+      "slug": "claymore.Qvtkw",
+      "title": "Claymore (ITA)",
+      "jtitle": "Claymore (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCMfOQ4TRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Claymore",
+        "Claymore ITA",
+        "Klaymore",
+        "Cleimore",
+        "Claymore anime",
+        "Claymore sub ita",
+        "Claymore serie",
+        "Cleyemore",
+        "Claymor",
+        "Claymore italiano",
+        "Claymore completo",
+        "Guerriere Claymore"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "aldnoah-zero.H3hlG": {
+      "slug": "aldnoah-zero.H3hlG",
+      "title": "Aldnoah.Zero",
+      "jtitle": "Aldnoah.Zero",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERZf1NXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Aldnoah Zero",
+        "AldnoahZero",
+        "Aldnoa Zero",
+        "Aldnoah Zero stagione 1",
+        "Aldnoah Zero ita",
+        "AldnoahZero anime",
+        "AldnoaZero",
+        "Aldnoah Zero prima stagione",
+        "Aldnoah Zero serie",
+        "Aldnoa.Zero",
+        "Aldnoah Zero 1"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "aldnoah-zero-2.iLlN8": {
+      "slug": "aldnoah-zero-2.iLlN8",
+      "title": "Aldnoah.Zero 2",
+      "jtitle": "Aldnoah.Zero 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEReeF1VRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Aldnoah Zero seconda stagione",
+        "Aldnoah Zero 2",
+        "AldnoahZero 2",
+        "Aldnoa Zero 2",
+        "Aldnoah Zero due",
+        "Aldnoah Zero seconda parte",
+        "AldnoahZero seconda stagione",
+        "Aldnoah Zero season 2",
+        "Aldnoah Zero s2",
+        "Aldnoa Zero due",
+        "Aldnoah Zero stagione 2"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "nodame-cantabile.JhaNp": {
+      "slug": "nodame-cantabile.JhaNp",
+      "title": "Nodame Cantabile",
+      "jtitle": "Nodame Cantabile",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENYdF1SBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nodame Cantabile serie",
+        "Nodame Cantabile ita",
+        "Nodame",
+        "Nodame Cantabile 1",
+        "Nodame Cantabile prima stagione",
+        "Nodame Kantabile",
+        "Nodame Cantabile anime",
+        "Nodame Cantabile sub ita",
+        "Nodame Cantabile italiano",
+        "Nodame Cantabile completa",
+        "Cantabile anime"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "nodame-cantabile-paris-hen.nEehP": {
+      "slug": "nodame-cantabile-paris-hen.nEehP",
+      "title": "Nodame Cantabile: Paris-hen",
+      "jtitle": "Nodame Cantabile: Paris-hen",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENYdFRcBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nodame Cantabile Parigi",
+        "Nodame Cantabile Paris Hen",
+        "Nodame Cantabile Paris",
+        "Nodame Cantabile stagione 2",
+        "Nodame Paris",
+        "Nodame Cantabile Parigi stagione",
+        "Nodame Cantabile 2",
+        "Nodame Cantabile Paris-hen ita",
+        "Nodame Cantabile Paris Hen sub",
+        "Nodame Cantabile serie parigi",
+        "Nodame Cantabile parishen"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "nodame-cantabile-finale.yl5OC": {
+      "slug": "nodame-cantabile-finale.yl5OC",
+      "title": "Nodame Cantabile: Finale",
+      "jtitle": "Nodame Cantabile Finale",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBZelRWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Nodame Cantabile terza stagione",
+        "Nodame Finale",
+        "Nodame Cantabile ultima stagione",
+        "Nodame Cantabile 3",
+        "Nodame Cantabile finale ita",
+        "Nodame Cantabile finale sub",
+        "Nodame finale serie",
+        "Nodame finale stagione",
+        "Nodame Cantabile epilogo",
+        "Nodame Cantabile 3 stagione"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "chihayafuru.Z0frz": {
+      "slug": "chihayafuru.Z0frz",
+      "title": "Chihayafuru",
+      "jtitle": "Chihayafuru",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYChZKxceRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chihayafuru ita",
+        "Chihayafuru anime",
+        "Chihayafuru serie",
+        "Chihayafuru prima stagione",
+        "Chihayafuru 1",
+        "Chihaya furu",
+        "Chihayafuru sub ita",
+        "Chihayafuru italiano",
+        "Chihayafuru completo",
+        "Cihayafuru",
+        "Chihayafuru season 1"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "chihayafuru-2.doZCD": {
+      "slug": "chihayafuru-2.doZCD",
+      "title": "Chihayafuru 2",
+      "jtitle": "Chihayafuru 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZeeVZRRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chihayafuru seconda stagione",
+        "Chihayafuru 2 stagione",
+        "Chihayafuru due",
+        "Chihayafuru season 2",
+        "Chihayafuru 2 ita",
+        "Chihayafuru 2 sub ita",
+        "Chihayafuru seconda serie",
+        "Chihayafuru s2",
+        "Chihayafuru 2 puntate",
+        "Chihayafuru 2 completo",
+        "Chihayafuru 2 italiana"
+      ],
+      "updatedAt": "2026-12-06T12:08:25.982Z"
     }
   },
   "customAnime": [],
