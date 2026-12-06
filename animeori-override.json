@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 47,
-  "updatedAt": "2026-12-06T10:05:47.248Z",
+  "version": 49,
+  "updatedAt": "2026-12-06T10:06:17.036Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -5106,6 +5106,428 @@
         "Freezing stag 2"
       ],
       "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z": {
+      "slug": "tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z",
+      "title": "Tougen Anki: Nikko Kegon Falls Arc (ITA)",
+      "jtitle": "Tougen Anki: Nikko Kegon no Taki-hen (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD0RdUgeRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Tougen Anki Nikko Kegon",
+        "Tougen Anki Kegon Falls",
+        "Togen Anki ITA",
+        "Togen Anki Nikko",
+        "Tougen Anki sub ita",
+        "Tougen Anki arcita",
+        "Tougen Anki Nikko Kegon Taki",
+        "Togen Anchi",
+        "Togenanki ita",
+        "Tougen Anki Kegon Falls Arc"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "demi-chan-wa-kataritai.T6W1h": {
+      "slug": "demi-chan-wa-kataritai.T6W1h",
+      "title": "Demi-chan wa Kataritai",
+      "jtitle": "Interviews With Monster Girls",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaeVRTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Demi-chan",
+        "Interviews With Monster Girls ita",
+        "Demi chan wa kataritai ita",
+        "Demichan",
+        "Demi-chan ita",
+        "Demi-cian",
+        "Demi chan monster girls",
+        "Interviews with monster girls sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "91-days.WA5D7": {
+      "slug": "91-days.WA5D7",
+      "title": "91 Days",
+      "jtitle": "91 Days",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVQfFNURwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Novantuno giorni",
+        "91 Days ita",
+        "Novantunogiorni",
+        "91 Days anime",
+        "91Days",
+        "91 Days sub ita",
+        "91 days serie",
+        "Novantuno giorni anime",
+        "91 days ita sub"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "yu-gi-oh-the-dark-side-of-dimensions-ita.cGjHs": {
+      "slug": "yu-gi-oh-the-dark-side-of-dimensions-ita.cGjHs",
+      "title": "Yu-Gi-Oh! - The Dark Side of Dimensions (ITA)",
+      "jtitle": "Yu☆Gi☆Oh! The Dark Side of Dimensions (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVee1RQRwtCVw.jpg",
+      "type": "Movie",
+      "isDub": true,
+      "aliases": [
+        "Yu-Gi-Oh! The Dark Side of Dimensions",
+        "Dark Side of Dimensions",
+        "Yugioh Dark Side of Dimensions",
+        "Yu Gi Oh film dark side",
+        "Yu-Gi-Oh! film ita",
+        "Yugioh film ita",
+        "Dark side of dimensions ita",
+        "Yu gi oh dimensions",
+        "Yugioh the dark side",
+        "Yu-gi-oh dark side ita"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "netoge-no-yome-wa-onnanoko-ja-nai-to-omotta.xV0G6": {
+      "slug": "netoge-no-yome-wa-onnanoko-ja-nai-to-omotta.xV0G6",
+      "title": "Netoge no Yome wa Onnanoko ja Nai to Omotta?",
+      "jtitle": "And you thought there is never a girl online?",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVQeVRQRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Netoge no Yome",
+        "And you thought there is never a girl online",
+        "Netoge no yome ita",
+        "Netoge no yome anime",
+        "Netoge no yome sub ita",
+        "Netoge no yome onnanoko",
+        "Netoge no yome girl online",
+        "Netoge no yome ita sub",
+        "Netogeyome",
+        "And you thought there is never a girl online ita"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "bang-dream.NvK6NE": {
+      "slug": "bang-dream.NvK6NE",
+      "title": "BanG Dream!",
+      "jtitle": "BanG Dream!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbeVRQRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Bang Dream",
+        "BanG Dream ita",
+        "Bang Dream anime",
+        "Bangdream",
+        "BanG Dream sub ita",
+        "BanG Dream! ita",
+        "BanG Dream! sub ita",
+        "Bang Dream serie",
+        "BanG Dream season 1"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "tiger-mask-w.t6rhF": {
+      "slug": "tiger-mask-w.t6rhF",
+      "title": "Tiger Mask W",
+      "jtitle": "Tiger Mask W",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpYdFVXRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tiger Mask W ita",
+        "Tiger Mask Double",
+        "Tiger Mask W anime",
+        "Tiger Mask W sub ita",
+        "Tiger Mask W ita sub",
+        "Tiger Mask W streaming",
+        "Tiger Mask W serie",
+        "Tiger Mask W ita completo",
+        "Tiga mask w"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "chaos-child.zFebU": {
+      "slug": "chaos-child.zFebU",
+      "title": "Chaos;Child",
+      "jtitle": "ChäoS;Child",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtZfFZTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Chaos Child",
+        "Chaos Child ita",
+        "Chaos;Child ita",
+        "Chaos Child anime",
+        "Chaos;Child sub ita",
+        "Chaos Child sub ita",
+        "Chaos;Child serie",
+        "Chaos Child streaming",
+        "Chaoschild"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "boku-no-hero-academia-2.eQyYF": {
+      "slug": "boku-no-hero-academia-2.eQyYF",
+      "title": "Boku no Hero Academia 2",
+      "jtitle": "My Hero Academia 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpcf1dVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Boku no Hero Academia season 2",
+        "My Hero Academia stagione 2",
+        "Hero Academia 2 ita",
+        "Boku no Hero 2",
+        "Boku no Hero Academia 2 ita",
+        "My Hero Academia 2 ita",
+        "Boku no hero academia seconda stagione",
+        "My hero academia 2 sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "boruto-naruto-next-generations.lYBFQ": {
+      "slug": "boruto-naruto-next-generations.lYBFQ",
+      "title": "Boruto: Naruto Next Generations",
+      "jtitle": "Boruto: Naruto Next Generations",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAcRezNSRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Boruto Naruto Next Generations",
+        "Boruto",
+        "Boruto Naruto",
+        "Boruto ita",
+        "Boruto Naruto Next Generations ita",
+        "Boruto sub ita",
+        "Boruto anime",
+        "Boruto naruto next generations sub ita",
+        "Boruto ita streaming",
+        "Boruto next generations"
+      ],
+      "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "busou-shoujo-machiavellianism.hKqD3": {
+      "slug": "busou-shoujo-machiavellianism.hKqD3",
+      "title": "Busou Shoujo Machiavellianism",
+      "jtitle": "Armed Girl's Machiavellism",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpadFxRRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Busou Shojo Machiavellism",
+        "Busou Shoujo Machiavelianism",
+        "Busuo Shujo Machiavellism",
+        "Busou Shoujo Macchiavellism",
+        "Busou Shoujo Makiavellianism",
+        "Busou Shojo Machiavellian",
+        "Armed Girls Machiavellism",
+        "Busou Shoujo Machiavellianismo",
+        "Busoshoujo Machiavellianism",
+        "Busou Shoujo Machiavellism Anime"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "clockwork-planet.knl3R": {
+      "slug": "clockwork-planet.knl3R",
+      "title": "Clockwork Planet",
+      "jtitle": "Clockwork Planet",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpcf1dTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Clocwork Planet",
+        "Clock work Planet",
+        "Clokwork Planet",
+        "Clockwork Pianet",
+        "Klokwork Planet",
+        "Clockwork Planet Anime",
+        "Clockwork Planet Sub Ita",
+        "Clock work Planet Anime",
+        "ClockworkPlanet",
+        "Clochwork Planet",
+        "Clock workPlanet"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "danmachi-gaiden-sword-oratoria.xtz4zC": {
+      "slug": "danmachi-gaiden-sword-oratoria.xtz4zC",
+      "title": "DanMachi Gaiden: Sword Oratoria",
+      "jtitle": "Sword Oratoria: Is it Wrong to Try to Pick Up Girls in a Dungeon? On the Side",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaflRcRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "DanMachi Gaiden Sword Oratoria",
+        "Sword Oratoria",
+        "DanMachi Sword Oratoria",
+        "Danmachi Gaiden",
+        "Sword Oratoria Danmachi",
+        "Danmachi Gaiden SwordOratoria",
+        "Danmachi Gaiden Sword Oratoria Ita",
+        "Sword Oratoria Is it Wrong",
+        "Sword Oratoria Side Story",
+        "Dan Machi Gaiden Sword Oratoria",
+        "Sword Oratoria Danmachi Gaiden",
+        "Danmachi Sword Oratoria Gaiden"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "eromanga-sensei.5Eln7": {
+      "slug": "eromanga-sensei.5Eln7",
+      "title": "Eromanga-sensei",
+      "jtitle": "Eromanga Sensei",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEcsIQtTRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Eromanga-sensei Ita",
+        "Eromanga Sensei Anime",
+        "Ero manga sensei",
+        "Eromanga sensei sub ita",
+        "Eromanga sensai",
+        "Eromanga sense",
+        "Eromangasensei",
+        "Eromangah sensei",
+        "Eromanga-sensei serie",
+        "Eromanga sensei italia"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "hinako-note.fjE3k": {
+      "slug": "hinako-note.fjE3k",
+      "title": "Hinako Note",
+      "jtitle": "Hinako Note",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpddVBcRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "HinakoNote",
+        "Hinako Not",
+        "Hinacco Note",
+        "Hinako Note Anime",
+        "Hinako Note sub ita",
+        "Hinako Note serie",
+        "Hinnako Note",
+        "Hinako Noote",
+        "Hinako Note Italia",
+        "Hinako Note ITA",
+        "Hinako-Note"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "kenka-banchou-otome-girl-beats-boys.YoyYQ": {
+      "slug": "kenka-banchou-otome-girl-beats-boys.YoyYQ",
+      "title": "Kenka Banchou Otome: Girl Beats Boys",
+      "jtitle": "Kenka Bancho Otome -Girl Beats Boys-",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpcfVdWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kenka Banchou Otome Girl Beats Boys",
+        "Kenka Bancho Otome",
+        "Kenka Banchou Otome",
+        "Girl Beats Boys",
+        "Kenka Banchou Otome Girl Beats Boys Ita",
+        "Kenka Banchou Otome Anime",
+        "Kenka Bancho Otome Girl Beats Boys",
+        "Kenka Banchou Otome Girl Beats",
+        "Kenka Banchou Otome Sub Ita",
+        "Kenka Banchou Otome Ita",
+        "Kenka Bancho Otome Anime",
+        "Kenka Banchou Otome Girl Beats Boys Italia"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "re-creators.C2L9z": {
+      "slug": "re-creators.C2L9z",
+      "title": "Re:Creators",
+      "jtitle": "Re:CREATORS",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpceVNdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Re Creators",
+        "ReCreators",
+        "Re Creators Anime",
+        "ReCreators Anime",
+        "Re Creators Sub Ita",
+        "ReCreators Ita",
+        "Re Creator",
+        "Re:Creators Anime",
+        "Re Creaters",
+        "Re:Creaters",
+        "Re Creators serie"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "renai-boukun.M6qAt": {
+      "slug": "renai-boukun.M6qAt",
+      "title": "Renai Boukun",
+      "jtitle": "Love Tyrant",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdf1NSRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Renai Bokun",
+        "Renai Bouken",
+        "Renai Boukun Ita",
+        "Renai Boukun Anime",
+        "Renai Boukun Sub Ita",
+        "Renai-boukun",
+        "Love Tyrant Anime",
+        "Renai Boukun Italia",
+        "Renai Boukun serie",
+        "Renai Boukun Eng"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "sakura-quest.Vc6ax": {
+      "slug": "sakura-quest.Vc6ax",
+      "title": "Sakura Quest",
+      "jtitle": "Sakura Quest",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpcf1dWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "SakuraQuest",
+        "Sakura Quest Anime",
+        "Sakura Quest Ita",
+        "Sakura Quest Sub Ita",
+        "Sakura Quest Italia",
+        "Sakura Quest serie",
+        "Sakura Quest sub",
+        "Sakura Cuest",
+        "Sakura Kuest",
+        "Sakura Quest anime ita",
+        "Sakura Quest 2017"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "lattacco-dei-giganti-2.Gr23j": {
+      "slug": "lattacco-dei-giganti-2.Gr23j",
+      "title": "L'attacco dei Giganti 2 (ITA)",
+      "jtitle": "Shingeki no Kyojin Season 2 (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdfFJTRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "L'attacco dei Giganti 2",
+        "Shingeki no Kyojin Season 2",
+        "L'attacco dei Giganti seconda stagione",
+        "Attacco dei Giganti 2",
+        "Attack on Titan Season 2",
+        "Shingeki no Kyojin 2",
+        "Lattacco dei Giganti 2",
+        "L'attacco dei Giganti stagione 2",
+        "Shingeki no Kyojin 2 ita",
+        "L'attacco dei giganti 2 ita",
+        "Attacco dei giganti seconda stagione",
+        "Shingeki no Kyojin seconda stagione"
+      ],
+      "updatedAt": "2026-12-06T10:06:17.035Z"
     }
   },
   "customAnime": [],
