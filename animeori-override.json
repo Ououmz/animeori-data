@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 49,
-  "updatedAt": "2026-12-06T10:06:17.036Z",
+  "version": 51,
+  "updatedAt": "2026-12-06T10:06:35.345Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -5528,6 +5528,411 @@
         "Shingeki no Kyojin seconda stagione"
       ],
       "updatedAt": "2026-12-06T10:06:17.035Z"
+    },
+    "shuumatsu-nani-shitemasu-ka-isogashii-desu-ka-sukutte-moratte-ii-desu-ka.yH-ca": {
+      "slug": "shuumatsu-nani-shitemasu-ka-isogashii-desu-ka-sukutte-moratte-ii-desu-ka.yH-ca",
+      "title": "SukaSuka",
+      "jtitle": "Shuumatsu Nani Shitemasu ka? Isogashii Desu ka? Sukutte Moratte Ii Desu ka?",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAshYAYFRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Shuumatsu Nani",
+        "WorldEnd",
+        "Shumatsu Nani Shitemasu ka",
+        "Suka Suka",
+        "Scuka Scuka",
+        "Shumatsu Nani Shitemasu",
+        "SukaSuka anime",
+        "SukaSuka sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "sin-nanatsu-no-taizai.GgkW6E": {
+      "slug": "sin-nanatsu-no-taizai.GgkW6E",
+      "title": "Sin: Nanatsu no Taizai",
+      "jtitle": "Seven Mortal Sins",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1dUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Sin Nanatsu no Taizai",
+        "Nanatsu no Taizai Sin",
+        "Seven Mortal Sins anime",
+        "Sin Nanatsu no Taizai ita",
+        "Nanatsu no Taizai peccati",
+        "Seven Mortal Sins sub ita",
+        "Sin Nanatsu no Taizai sub",
+        "Sin Nanatsu"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "zero-kara-hajimeru-mahou-no-sho.6yRnp": {
+      "slug": "zero-kara-hajimeru-mahou-no-sho.6yRnp",
+      "title": "Zero kara Hajimeru Mahou no Sho",
+      "jtitle": "Grimoire of Zero",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpcf1dQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Zero kara Mahou no Sho",
+        "Zero kara Hajimeru",
+        "Grimoire of Zero ita",
+        "Grimoire of Zero sub ita",
+        "Zero kara maho no sho",
+        "Zero kara hajimaru mahou",
+        "Grimoire of Zero anime",
+        "Zero kara mahou"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "alice-to-zouroku.BoB5Q": {
+      "slug": "alice-to-zouroku.BoB5Q",
+      "title": "Alice to Zouroku",
+      "jtitle": "Alice & Zoroku",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdeFxcRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Alice to Zoroku",
+        "Alice e Zoroku",
+        "Alice to Zouroku anime",
+        "Alice to Zouroku ita",
+        "Alice e Zouroku",
+        "Alice to Zoroku sub ita",
+        "Alice e Zoroku anime",
+        "Alice to Zouroku sub"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "boku-no-hero-academia.B20Ry": {
+      "slug": "boku-no-hero-academia.B20Ry",
+      "title": "Boku no Hero Academia",
+      "jtitle": "My Hero Academia",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDBbfTcdRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "MHA",
+        "Hero Academia",
+        "Boku no Hero",
+        "Boku no hero academia ita",
+        "MHA anime",
+        "Boku no hero academia sub ita",
+        "My hero academia ita",
+        "Boko no hero academia"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "starmyu.W28Cm": {
+      "slug": "starmyu.W28Cm",
+      "title": "Starmyu",
+      "jtitle": "Starmyu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVcelNRRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Star Myu",
+        "High School Star Musical",
+        "Star Myu anime",
+        "Starmyu sub ita",
+        "Starmyu ita",
+        "Star Myu sub",
+        "Starmyu serie",
+        "Starmyu prima stagione",
+        "Star Myu musica"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "starmyu-2.xK4RF": {
+      "slug": "starmyu-2.xK4RF",
+      "title": "Starmyu 2",
+      "jtitle": "Starmyu 2nd Season",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpde1BRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Starmyu seconda stagione",
+        "Star Myu 2",
+        "Starmyu 2 ita",
+        "Starmyu 2 sub ita",
+        "Starmyu stagione 2",
+        "Star Myu 2nd season",
+        "Starmyu 2 anime",
+        "Starmyu 2 sub"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "re-zero-kara-hajimeru-isekai-seikatsu.V_qgZ": {
+      "slug": "re-zero-kara-hajimeru-isekai-seikatsu.V_qgZ",
+      "title": "Re:ZERO -Starting Life in Another World-",
+      "jtitle": "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCQ2PAI-RwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Re Zero",
+        "ReZero",
+        "Re Zero kara Hajimeru Isekai Seikatsu",
+        "Starting Life in Another World",
+        "ReZero anime",
+        "Re zero ita",
+        "Rezero sub ita",
+        "Re Zero kara Hajimeru",
+        "Re Zero stagione 1",
+        "Rezero serie"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "little-witch-academia.Ge8jY": {
+      "slug": "little-witch-academia.Ge8jY",
+      "title": "Little Witch Academia",
+      "jtitle": "Little Witch Academia (TV)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbf1xdRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "LWA",
+        "Little Witch Academia TV",
+        "Little Witch Academia anime",
+        "Little Witch Academia ita",
+        "Little Witch Academia sub ita",
+        "Little Witch",
+        "Little witch academia serie",
+        "LWA anime",
+        "Little witch academia sub"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "golden-time.C-QxTA": {
+      "slug": "golden-time.C-QxTA",
+      "title": "Golden Time",
+      "jtitle": "Golden Time",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDFEHB0wKE9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Golden Time anime",
+        "Golden Time ita",
+        "Golden Time sub ita",
+        "Golden Time serie",
+        "Golden Time sub",
+        "Golden Time romantico",
+        "Golden Time episodi",
+        "Golden time anime ita"
+      ],
+      "updatedAt": "2026-12-06T10:06:29.825Z"
+    },
+    "rokudenashi-majutsu-koushi-to-akashic-records.GM4G_": {
+      "slug": "rokudenashi-majutsu-koushi-to-akashic-records.GM4G_",
+      "title": "Rokudenashi Majutsu Koushi to Akashic Records",
+      "jtitle": "Akashic Records of Bastard Magic Instructor",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpceFxXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Rokudenashi Majutsu Koushi",
+        "Akashic Records",
+        "Bastard Magic Instructor",
+        "Rokudenashi anime",
+        "Rokudenashi",
+        "Akashic Record",
+        "Rokudenashi Magutsu",
+        "Rokudenashi Maciutsu",
+        "Akashic Records of Bastard Magic",
+        "Rokudenashi Akashic Records",
+        "Akashik Records"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "tsuki-ga-kirei.R4f_q": {
+      "slug": "tsuki-ga-kirei.R4f_q",
+      "title": "Tsuki ga Kirei",
+      "jtitle": "Tsukigakirei",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBMfDwgPWhscWkJR.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Tsuki ga Kirei anime",
+        "Tsuki ga Kirei sub ita",
+        "Tsukigakirey",
+        "Tsuki ga Kirei romance",
+        "Tsukiga Kirei",
+        "Tsuki ga Kire",
+        "Tsukigakirei ita",
+        "Tsuki ga Kirei streaming",
+        "Tsukigakirei sub"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "souryo-to-majiwaru-shikiyoku-no-yoru-ni.M8d62": {
+      "slug": "souryo-to-majiwaru-shikiyoku-no-yoru-ni.M8d62",
+      "title": "Souryo to Majiwaru Shikiyoku no Yoru ni...",
+      "jtitle": "Souryo to Majiwaru Shikiyoku no Yoru ni...",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1VSBU9YQFU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Souryo to Majiwaru",
+        "Souryo to Majiwaru Shikiyoku",
+        "Souryo to Majiwaru Shikiyoku no Yoru ni",
+        "Souryo to Majiwaru ita",
+        "Souryo to Majiwaru streaming",
+        "Souryo to Majiwaru sub",
+        "Souryo",
+        "Souryo to Majiwaru anime",
+        "Souryo to Majiwalu",
+        "Souryo to Magiuaru",
+        "Souryo Shikiyoku"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "sakurada-reset.2zpZr": {
+      "slug": "sakurada-reset.2zpZr",
+      "title": "Sakurada Reset",
+      "jtitle": "Sagrada Reset",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdeVJURwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Sakurada Reset anime",
+        "Sakurada Reset sub ita",
+        "Sagrada Reset sub",
+        "Sakurada Resett",
+        "Sakurada Reset streaming",
+        "SakuradaReset",
+        "SagradaReset",
+        "Sakurada Reset ita",
+        "Sakurada Riset"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "twin-angel-break.CJcp4": {
+      "slug": "twin-angel-break.CJcp4",
+      "title": "Twin Angel Break",
+      "jtitle": "Twin Angels Break",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfeFVRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Twin Angel Break anime",
+        "Twin Angel Break sub ita",
+        "Twin Angel Break ita",
+        "Twin Angel Break streaming",
+        "Twin Angel Break sub",
+        "TwinAngel Break",
+        "Twin Angel Breack",
+        "Twin Angel Break 2",
+        "Twin Angel Break serie"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "berserk-2017.PrCfn": {
+      "slug": "berserk-2017.PrCfn",
+      "title": "Berserk 2",
+      "jtitle": "Berserk (2017)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpcf1xSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Berserk 2017",
+        "Berserk 2 serie",
+        "Berserk 2 anime",
+        "Berserk 2 sub ita",
+        "Berserk 2017 ita",
+        "Berserk 2017 sub",
+        "Berserk seconda stagione",
+        "Berserk 2 streaming",
+        "Berserk 2017 streaming",
+        "Berserk 2 2017"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "berserk-2016.V7rwu": {
+      "slug": "berserk-2016.V7rwu",
+      "title": "Berserk",
+      "jtitle": "Berserk (2016)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVQflBWRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Berserk 2016",
+        "Berserk anime",
+        "Berserk 2016 ita",
+        "Berserk sub ita",
+        "Berserk 2016 streaming",
+        "Berserk 2016 sub",
+        "Berserk nuova serie",
+        "Berserk 2016 anime",
+        "Berserk 2016 serie",
+        "Berserk 16"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "shingeki-no-bahamut-virgin-soul.XC_h6": {
+      "slug": "shingeki-no-bahamut-virgin-soul.XC_h6",
+      "title": "Shingeki no Bahamut: Virgin Soul",
+      "jtitle": "Rage of Bahamut: Virgin Soul",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpceFNQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Shingeki no Bahamut Virgin Soul",
+        "Rage of Bahamut Virgin Soul",
+        "Virgin Soul",
+        "Bahamut Virgin Soul",
+        "Shingeki no Bahamut 2",
+        "Shingeki no Bahamut Virgin Soul ita",
+        "Shingeki no Bahamut Virgin Soul sub",
+        "Rage of Bahamut 2",
+        "Shingeki no Bahamut Virgin Soul streaming",
+        "Virgin Soul anime",
+        "Bahamut Virgin Soul sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "shingeki-no-bahamut-genesis.wgeaV": {
+      "slug": "shingeki-no-bahamut-genesis.wgeaV",
+      "title": "Shingeki no Bahamut: Genesis",
+      "jtitle": "Rage of Bahamut: Genesis",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEReeFRXRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Shingeki no Bahamut Genesis",
+        "Rage of Bahamut Genesis",
+        "Shingeki no Bahamut",
+        "Bahamut Genesis",
+        "Shingeki no Bahamut Genesis ita",
+        "Shingeki no Bahamut Genesis sub",
+        "Rage of Bahamut",
+        "Shingeki no Bahamut streaming",
+        "Shingeki no Bahamut 1",
+        "Bahamut Genesis sub ita",
+        "Shingeki no Bahamut anime"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
+    },
+    "naruto-shippuden.v3U8a": {
+      "slug": "naruto-shippuden.v3U8a",
+      "title": "Naruto Shippuden",
+      "jtitle": "Naruto: Shippuuden",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEJYKAZXX1ZQBAZQcQ9cW117QVksXFFeBAIEAAByVwgLSz8cDg.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Naruto Shippuuden",
+        "Naruto Shippuden ita",
+        "Naruto Shippuden sub ita",
+        "Naruto Shippuden streaming",
+        "Naruto Shippuden anime",
+        "Naruto Shippuden completo",
+        "Naruto Shipuden",
+        "Naruto Shippuuden sub",
+        "Naruto Shippuden serie",
+        "Naruto Shippuden sub ita completo"
+      ],
+      "updatedAt": "2026-12-06T10:06:35.343Z"
     }
   },
   "customAnime": [],
