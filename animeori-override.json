@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 38,
-  "updatedAt": "2026-12-06T09:57:29.748Z",
+  "version": 41,
+  "updatedAt": "2026-12-06T09:58:21.672Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -2837,29 +2837,6 @@
       ],
       "updatedAt": "2026-12-06T09:56:08.597Z"
     },
-    "tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z": {
-      "slug": "tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z",
-      "title": "Tougen Anki: Nikko Kegon Falls Arc (ITA)",
-      "jtitle": "Tougen Anki: Nikko Kegon no Taki-hen (ITA)",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD0RdUgeRwtCVw.jpg",
-      "type": "TV",
-      "isDub": true,
-      "aliases": [
-        "Tougen Anki",
-        "Tougen Anki ita",
-        "Togen Anki",
-        "Togen Anki ita",
-        "Tougen Anki Nikko Kegon",
-        "Tougen Anki Nikko Kegon no Taki",
-        "Tougen Anki Nikko Kegon Falls",
-        "Togen Anki Nikko Kegon",
-        "Tougenanki",
-        "Tougen Anki doppiato",
-        "Tougen Anki 2",
-        "Tougen Anki arco Nikko Kegon"
-      ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
-    },
     "ansatsu-kyoushitsu-2.CAZ58": {
       "slug": "ansatsu-kyoushitsu-2.CAZ58",
       "title": "Assassination Classroom 2",
@@ -2869,17 +2846,17 @@
       "isDub": false,
       "aliases": [
         "Ansatsu Kyoushitsu 2",
-        "Ansatsu Kyoshitsu 2",
         "Assassination Classroom stagione 2",
+        "Assassination Classroom 2nd season",
+        "Ansatsu Kyoshitsu 2",
         "Asassination Classroom 2",
-        "Assasination Classroom 2",
         "Assassination Clasroom 2",
-        "Koro sensei 2",
-        "Assassination Classroom S2",
-        "Ansatsu Kyoshitsu S2",
-        "Assassination Classroom II"
+        "Ansatsu Kyoushitsu S2",
+        "AssClass 2",
+        "Assassination Classroom seconda stagione",
+        "Ansatsu Kyousitsu 2"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "asura-cryin.MdMuw": {
       "slug": "asura-cryin.MdMuw",
@@ -2891,15 +2868,15 @@
       "aliases": [
         "Asura Cryin",
         "Asura Crying",
-        "Asura Cryn",
         "Asura Crin",
+        "Asura Cryn",
         "Asura Cryin 1",
-        "Asuracryin",
-        "Asura Crying 1",
-        "Asura Kuraing",
-        "Asura Cryin ita"
+        "Asura Kurain 1",
+        "Ashura Cryin",
+        "Asura Cryin stagione 1",
+        "Asuracryin"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "asura-cryin-2.UNsAW": {
       "slug": "asura-cryin-2.UNsAW",
@@ -2911,15 +2888,15 @@
       "aliases": [
         "Asura Cryin 2",
         "Asura Crying 2",
-        "Asura Cryin 2nd Season",
-        "Asura Cryin S2",
-        "Asura Cryn 2",
         "Asura Crin 2",
-        "Asuracryin 2",
-        "Asura Cryin stagione 2",
-        "Asura Cryin II"
+        "Asura Cryn 2",
+        "Asura Cryin seconda stagione",
+        "Asura Cryin S2",
+        "Ashura Cryin 2",
+        "Asura Cryin 2nd season",
+        "Asuracryin 2"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "campione.MOgKoE": {
       "slug": "campione.MOgKoE",
@@ -2930,16 +2907,17 @@
       "isDub": false,
       "aliases": [
         "Campione",
-        "Campione anime",
-        "Campione ita",
-        "Campione sub ita",
         "Campione Matsurowanu Kamigami",
-        "Matsurowanu Kamigami to Kamigoroshi no Maou",
-        "Campione 2012",
-        "Campione stagione 1",
-        "Campione S1"
+        "Campione anime",
+        "Canpione",
+        "Kampione",
+        "Campione Godou",
+        "Campione 1",
+        "Campione ita",
+        "Campionee",
+        "Campione Kamigoroshi no Maou"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "chaos-head.gmdqO": {
       "slug": "chaos-head.gmdqO",
@@ -2951,15 +2929,15 @@
       "aliases": [
         "Chaos Head",
         "Chaoshead",
-        "Kaos Head",
         "Caos Head",
         "Chaos Hed",
         "Chaos Haed",
+        "Kaos Head",
         "Chaos Head anime",
-        "Chaos Head ita",
-        "Chaos Head 1"
+        "Chaos-Head",
+        "Caos Hed"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "chaos-dragon.L-fUE": {
       "slug": "chaos-dragon.L-fUE",
@@ -2971,15 +2949,16 @@
       "aliases": [
         "Chaos Dragon Sekiryuu Seneki",
         "Chaos Dragon Sekiryu Seneki",
+        "Caos Dragon",
         "Chaosdragon",
         "Kaos Dragon",
-        "Caos Dragon",
         "Chaos Dragon anime",
-        "Chaos Dragon ita",
+        "Chaos Dragon Red Dragon",
         "Sekiryuu Seneki",
-        "Chaos Dragon Red Dragon War"
+        "Chaos Drgaon",
+        "Caos Dregon"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "charlotte.5ceAb": {
       "slug": "charlotte.5ceAb",
@@ -2989,17 +2968,18 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Charlotte anime",
-        "Sharlotte",
         "Charlote",
+        "Sharlotte",
+        "Scarlott",
+        "Charlotte anime",
         "Charlot",
+        "Charlott",
+        "Ciarlotte",
         "Charlotte ita",
-        "Charlotte sub ita",
-        "Charlotte 2015",
-        "Charlotte S1",
-        "Sciarlotte"
+        "Charllotte",
+        "Charlotta"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "cheating-craft.HoB_R": {
       "slug": "cheating-craft.HoB_R",
@@ -3012,14 +2992,15 @@
         "Cheatingcraft",
         "Cheating Kraft",
         "Chiting Craft",
-        "Cheeting Craft",
+        "Cheating Craf",
+        "Cheating Crafft",
+        "Citing Craft",
         "Cheating Craft anime",
+        "Cheting Craft",
         "Cheating Craft ita",
-        "Cheating Craft sub ita",
-        "Cheating Craft 2016",
-        "Cheating Craft S1"
+        "Cheating Crft"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "chuunibyou-demo-koi-ga-shitai.EJ7g1": {
       "slug": "chuunibyou-demo-koi-ga-shitai.EJ7g1",
@@ -3031,17 +3012,17 @@
       "aliases": [
         "Chuunibyou demo Koi ga Shitai",
         "Chunibyo demo Koi ga Shitai",
-        "Love Chunibyo & Other Delusions",
         "Love Chunibyo and Other Delusions",
         "Chuunibyou",
         "Chunibyo",
+        "Chu2",
         "Chunibyou",
-        "Chuunibyo",
-        "Chu2koi",
-        "Rikka Takanashi",
+        "Chuunibyou demo Koi ga Shitai 1",
+        "Love Chunibyo & Other Delusions",
+        "Ciunibio",
         "Chunibio"
       ],
-      "updatedAt": "2026-12-06T09:57:18.895Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "chuunibyou-demo-koi-ga-shitai-ren.VJdeR": {
       "slug": "chuunibyou-demo-koi-ga-shitai-ren.VJdeR",
@@ -3051,18 +3032,19 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Love Chunibyo & Other Delusions Heart Throb",
-        "Chuunibyou demo Koi ga Shitai 2",
-        "Chunibyo Ren",
+        "Chuunibyou demo Koi ga Shitai Ren",
+        "Chunibyo demo Koi ga Shitai Ren",
+        "Chuunibyou 2",
+        "Chunibyo 2",
+        "Love Chunibyo Heart Throb",
         "Chuunibyou Ren",
-        "Love Chunibyo 2",
-        "Chunibio demo koi ga shitai ren",
-        "Chuunibyou s2",
-        "Chunibyou",
-        "Love Chunibyo and Other Delusions",
-        "Chu2byo Ren"
+        "Chunibyo Ren",
+        "Chuunibyou seconda stagione",
+        "Chuunibyou S2",
+        "Chunibio 2",
+        "Ciunibio Ren"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:10.962Z"
     },
     "soniani-super-sonico.Rp53oA": {
       "slug": "soniani-super-sonico.Rp53oA",
@@ -3072,18 +3054,19 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "SoniAni Super Sonico The Animation",
-        "Soni-Ani",
         "Super Sonico",
-        "Super Sonico The Animation",
+        "SoniAni",
         "Soni Ani",
-        "Soniani",
+        "Super Sonico The Animation",
+        "Sonico",
+        "Super Sonico anime",
+        "SoniAni Super Sonico",
+        "Supa Soniko",
         "Super Soniko",
-        "Supersonico",
-        "Soni-Ani Super Sonico",
-        "Sonico anime"
+        "Soni-Ani",
+        "Super Sonico animazione"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "sakamoto-desu-ga.tdy3BE": {
       "slug": "sakamoto-desu-ga.tdy3BE",
@@ -3093,17 +3076,20 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Havent You Heard Im Sakamoto",
         "Sakamoto desu ga",
-        "Sakamoto desuga",
-        "Non lo sai Sono Sakamoto",
-        "Sakamoto",
-        "Sakamoto kun",
-        "Sakamoto desu ka",
+        "Haven't You Heard I'm Sakamoto",
         "I'm Sakamoto",
-        "Sakamoto-kun"
+        "Sakamoto",
+        "Sakamoto desuga",
+        "Sakamoto-desu ga",
+        "Havent You Heard Im Sakamoto",
+        "Sakamoto desu",
+        "Sono Sakamoto",
+        "Sakamoto anime",
+        "Sakamoto desu ka",
+        "Sakamoto kun"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "sankarea.PHU7q": {
       "slug": "sankarea.PHU7q",
@@ -3115,15 +3101,17 @@
       "aliases": [
         "Sankarea Undying Love",
         "Sanka Rea",
-        "Sankaria",
-        "Sancarea",
-        "Sankarea zombie",
-        "Sanka-rea",
         "Sankarea anime",
-        "Sancaria",
-        "Sankarea ita"
+        "Sankarea zombie",
+        "Sancarea",
+        "Sankarea ita",
+        "Sankarea sub ita",
+        "Sankareia",
+        "Sanka-rea",
+        "Rea Sanka",
+        "Sankarea: Undying Love"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "schwarzesmarken.YXqHs": {
       "slug": "schwarzesmarken.YXqHs",
@@ -3134,15 +3122,18 @@
       "isDub": false,
       "aliases": [
         "Schwarzes Marken",
+        "Muv-Luv Schwarzesmarken",
+        "Schwarzesmarken anime",
         "Shwarzesmarken",
-        "Schwarzemarken",
+        "Schwarzesmarken ita",
         "Svarzesmarken",
-        "Muv Luv Schwarzesmarken",
-        "Muv-Luv Alternative Schwarzesmarken",
-        "Shwarzes marken",
-        "Schwarzesmarken anime"
+        "Schwarzesmarken sub ita",
+        "Schwarzmarken",
+        "Schwarzesmarken Muv Luv",
+        "Shwarzes Marken",
+        "Schwarzesmarken 666"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "sekkou-boys.ZgHwA": {
       "slug": "sekkou-boys.ZgHwA",
@@ -3152,16 +3143,18 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Seko Boys",
-        "Sekkou Boizu",
-        "Sekko Boizu",
-        "Sekkou-Boys",
-        "Seko Boizu",
-        "Sekko",
+        "Sekkou Boyz",
+        "Sekko Boyz",
         "Sekkou",
-        "Sekkou Boys anime"
+        "Sekko",
+        "Sekkou Boys anime",
+        "Sekou Boys",
+        "Seko Boys",
+        "Sekko-Boys",
+        "Sekkou-Boys",
+        "Ragazzi di gesso"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "shigatsu-wa-kimi-no-uso.YdhtB": {
       "slug": "shigatsu-wa-kimi-no-uso.YdhtB",
@@ -3172,14 +3165,17 @@
       "isDub": false,
       "aliases": [
         "Bugie d'aprile",
-        "La tua bugia d'aprile",
+        "La tua bugia in aprile",
         "Shigatsu",
-        "Kimi no Uso",
         "YLIA",
+        "Shigatsu wa kimi no uso ita",
         "Scigatsu wa kimi no uso",
-        "Shigatsu wakimi no uso"
+        "Shigatsu wa kimi",
+        "Your Lie in April ita",
+        "Shigatsuwa kimi no uso",
+        "Shigatsu wa Kimi no Uso sub ita"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "shimoneta.8MjhJ": {
       "slug": "shimoneta.8MjhJ",
@@ -3189,17 +3185,19 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "SHIMONETA A Boring World",
-        "Shimoneta to Iu Gainen ga Sonzai Shinai",
-        "A Boring World Where the Concept",
-        "Shimoneta dirty jokes",
-        "Scimoneta",
+        "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
+        "Shimoseka",
+        "A Boring World Where the Concept of Dirty Jokes Doesn't Exist",
         "Shimoneta anime",
+        "Scimoneta",
         "Shimoneta ita",
         "Shimoneta sub ita",
-        "Shimoneta uncensored"
+        "Shimoneta dirty jokes",
+        "Un mondo noioso",
+        "Shimoneta-to-iu-gainen",
+        "Shimoneta SOX"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "trinity-seven-7-nin-no-mahoutsukai.1QNQPE": {
       "slug": "trinity-seven-7-nin-no-mahoutsukai.1QNQPE",
@@ -3209,17 +3207,19 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Trinity Seven 7-nin no Mahoutsukai",
         "Trinity 7",
-        "7-nin no Mahoutsukai",
-        "Triniti Seven",
-        "TrinitySeven",
+        "Trinity Seven 7-nin no Mahoutsukai",
+        "Trinity Seven: 7-nin no Mahoutsukai",
         "Trinity Seven anime",
-        "7 nin no mahoutsukai",
-        "Trinity 7 anime",
-        "Trinity Seven ita"
+        "Trinity Seven ita",
+        "Triniti Seven",
+        "Trinity-Seven",
+        "7-nin no Mahoutsukai",
+        "Trinity Seven sub ita",
+        "Trinity7",
+        "Trinity Seven The Seven Magicians"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
     },
     "tsuritama.HkbFIA": {
       "slug": "tsuritama.HkbFIA",
@@ -3229,17 +3229,633 @@
       "type": "TV",
       "isDub": false,
       "aliases": [
-        "Tsuri Tama",
+        "Tsuri tama",
         "Tsuritama anime",
-        "Tsuritama pesca",
-        "Suritama",
-        "Zuritama",
         "Tsuritama ita",
+        "Zuritama",
         "Tsuritama sub ita",
+        "Tsuritama pesca",
+        "Tsuritama alieni",
+        "Tsuritama Enoshima",
+        "Tsuritama-anime",
         "Tsuri-tama",
-        "Tsuritama enoshima"
+        "Tsuritama 2012"
       ],
-      "updatedAt": "2026-12-06T09:57:29.746Z"
+      "updatedAt": "2026-12-06T09:57:52.723Z"
+    },
+    "pan-de-peace.bDrSw": {
+      "slug": "pan-de-peace.bDrSw",
+      "title": "Pan de Peace!",
+      "jtitle": "Pan de Peace!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVQeVVUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Pan de Peace",
+        "Pandepeace",
+        "Pan de Peace anime",
+        "Pan de Peace ita",
+        "Pan de Peace sub ita",
+        "Pan-de-Peace",
+        "Pan de Piss",
+        "Pan de Pis",
+        "Pan de Peace pane",
+        "Bread for Peace",
+        "Pan de Peace 2016"
+      ],
+      "updatedAt": "2026-12-06T09:57:52.723Z"
+    },
+    "plastic-memories.07IwK": {
+      "slug": "plastic-memories.07IwK",
+      "title": "Plastic Memories",
+      "jtitle": "Plastic Memories",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVbelBUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Plamemo",
+        "Pla Memo",
+        "Plastic Memori",
+        "Plastic Memory",
+        "Plastik Memories",
+        "Plasticmemories",
+        "Plastick Memories",
+        "Purasutikku Memorizu",
+        "Plastic Memorie",
+        "Pla-Memo"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "rewrite.nh1G_": {
+      "slug": "rewrite.nh1G_",
+      "title": "Rewrite",
+      "jtitle": "Rewrite",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZf1FXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Re Write",
+        "Re-Write",
+        "Riwraite",
+        "Riwrite",
+        "Rewite",
+        "Rewriite",
+        "Rewrite anime",
+        "Riraito",
+        "Rewrte"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "robotics-notes._-dWn": {
+      "slug": "robotics-notes._-dWn",
+      "title": "Robotics;Notes",
+      "jtitle": "Robotics;Notes",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZbfVRXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Robotics Notes",
+        "RoboticsNotes",
+        "Robotics Note",
+        "Robotic Notes",
+        "Robotic;Notes",
+        "R;N",
+        "Robonotes",
+        "Robotiks Notes",
+        "Roboticss Notes",
+        "Robotics Nots"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "steins-gate-ita.8YRZD": {
+      "slug": "steins-gate-ita.8YRZD",
+      "title": "Steins;Gate (ITA)",
+      "jtitle": "Steins;Gate (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEowHz8gRwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "Steins;Gate",
+        "Steins Gate",
+        "SteinsGate",
+        "Steins Gate ITA",
+        "S;G",
+        "Stains Gate",
+        "Steins;Gate ITA",
+        "Steinsgate ita",
+        "Stein Gate",
+        "Stains;Gate",
+        "Steins Gate italiano"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "to-be-hero.kbShp": {
+      "slug": "to-be-hero.kbShp",
+      "title": "To Be Hero",
+      "jtitle": "To Be Hero",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbflFTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "ToBeHero",
+        "To Be Hiro",
+        "Tu Bi Hero",
+        "To Be Ero",
+        "2 Be Hero",
+        "To Be Heros",
+        "Tu Be Hero",
+        "Tobe Hero",
+        "To Be Her"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "amnesia.xLRti": {
+      "slug": "amnesia.xLRti",
+      "title": "Amnesia",
+      "jtitle": "Amnesia",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZcflVcBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Amnesia anime",
+        "Amneisa",
+        "Amnesya",
+        "Amneesia",
+        "Amnessia",
+        "Amnesya anime",
+        "Amnezia",
+        "Amnsia",
+        "Amnesiaa"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "aoharu-x-kikanjuu.GBkar": {
+      "slug": "aoharu-x-kikanjuu.GBkar",
+      "title": "Aoharu x Kikanjuu",
+      "jtitle": "Aoharu x Machinegun",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVff1JVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Aoharu Kikanjuu",
+        "Aoharu Machinegun",
+        "Aoharu x Kikanju",
+        "Aoharu Kikanju",
+        "Aoharu Machine Gun",
+        "Ao Haru x Kikanjuu",
+        "AoharuxKikanjuu",
+        "Aoharu x Kikanjyuu",
+        "Aoharu x Kikanjyu"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "aquarion-evol.oL6jU": {
+      "slug": "aquarion-evol.oL6jU",
+      "title": "Aquarion Evol",
+      "jtitle": "Aquarion Evol",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVbelFXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "AquarionEvol",
+        "Aquarion Evo",
+        "Aquarion",
+        "Aquarion 2",
+        "Acquarion Evol",
+        "Aquarion Evoll",
+        "Akwarion Evol",
+        "Aquarion Evolve",
+        "Aquarion Evl"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "working.W1_S5": {
+      "slug": "working.W1_S5",
+      "title": "Working!!! 3",
+      "jtitle": "Wagnaria!! 3",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCVYEjZRRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Working 3",
+        "Wagnaria 3",
+        "Working!!!",
+        "Working!! 3",
+        "Working season 3",
+        "Working 3rd season",
+        "Working3",
+        "Wagnaria3",
+        "Workin 3"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "wagamama-high-spec.t4RLe": {
+      "slug": "wagamama-high-spec.t4RLe",
+      "title": "Wagamama High Spec",
+      "jtitle": "Wagamama High Spec",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVQfFZRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Wagamama HighSpec",
+        "Wagamama High-Spec",
+        "Wagamama",
+        "Wagamama Hi Spec",
+        "Wagamama High Spek",
+        "Wagamamahighspec",
+        "Wagamama High Specc",
+        "Wagamama Hig Spec",
+        "Wagamama High Spec anime"
+      ],
+      "updatedAt": "2026-12-06T09:58:00.455Z"
+    },
+    "yuuki-yuuna-wa-yuusha-de-aru.vgrQz": {
+      "slug": "yuuki-yuuna-wa-yuusha-de-aru.vgrQz",
+      "title": "Yuuki Yuuna wa Yuusha de Aru",
+      "jtitle": "Yuki Yuna is a Hero",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVefVBTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Yuki Yuna wa Yusha de Aru",
+        "YuYuYu",
+        "Yuki Yuna",
+        "Yuuki Yuuna",
+        "Yuki Yuna è un eroe",
+        "Yuuki Yuuna wa Yuusha dearu",
+        "Yuki Yuna is a heroe",
+        "Yuki Yuna wa Yusha",
+        "Iuki Iuna is a hero"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "zankyou-no-terror.o4Ebn": {
+      "slug": "zankyou-no-terror.o4Ebn",
+      "title": "Zankyou no Terror",
+      "jtitle": "Terror in Resonance",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERdeVFTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Zankyo no Terror",
+        "Terrore in risonanza",
+        "Zankyou no Teror",
+        "Terror in Resonans",
+        "Zankyo no Teror",
+        "Zankyouno Terror",
+        "ZnT",
+        "Terror in resonace"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "zetsuen-no-tempest.SnoWD": {
+      "slug": "zetsuen-no-tempest.SnoWD",
+      "title": "Zetsuen no Tempest",
+      "jtitle": "Blast of Tempest",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZbfVVdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Zetsuen no Tempesta",
+        "Zetsuen no Tenpest",
+        "Zetsuenno Tempest",
+        "Blast of Tempst",
+        "Zetsuen no tempeste",
+        "Zetsuen",
+        "ZnT Tempest",
+        "Setsuen no Tempest"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "qualidea-code.5iYCV": {
+      "slug": "qualidea-code.5iYCV",
+      "title": "Qualidea Code",
+      "jtitle": "Qualidea Code",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZdVdXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Qualidea",
+        "QualideaKode",
+        "Qualidea Coad",
+        "Qualidea Codo",
+        "QualideaCode",
+        "Kualidea Code",
+        "Qualidea Cdoe",
+        "Qualida Code",
+        "Qualidea Cod"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "fune-wo-amu.cppHO": {
+      "slug": "fune-wo-amu.cppHO",
+      "title": "Fune wo Amu",
+      "jtitle": "The Great Passage",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpYe1dQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Fune o Amu",
+        "Funewo Amu",
+        "Il grande passaggio",
+        "Fune wo Amuu",
+        "The Great Pasage",
+        "Fune wo am",
+        "Fune o Amuu",
+        "Great Passage"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "classicaloid.6gY7d": {
+      "slug": "classicaloid.6gY7d",
+      "title": "ClassicaLoid",
+      "jtitle": "ClassicaLoid",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbfldUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Classica Loid",
+        "Klasikaloid",
+        "Clasicaloid",
+        "ClassicaLoido",
+        "Classikaloid",
+        "ClassicaLoids",
+        "Classicalloid"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "comet-lucifer.HmqmN": {
+      "slug": "comet-lucifer.HmqmN",
+      "title": "Comet Lucifer",
+      "jtitle": "Comet Lucifer",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVffFRVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "CometLucifer",
+        "Comet Lucifero",
+        "Comet Lusifer",
+        "Komet Lucifer",
+        "Comet Lucfer",
+        "Cometa Lucifer",
+        "Comet Lucifar",
+        "Comet Lucifre",
+        "Commet Lucifer"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "concrete-revolutio-choujin-gensou.wWVw0": {
+      "slug": "concrete-revolutio-choujin-gensou.wWVw0",
+      "title": "Concrete Revolutio: Choujin Gensou",
+      "jtitle": "Concrete Revolutio",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVffFFXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Concrete Revolutio Choujin Gensou",
+        "Concrete Revolutio Chojin Genso",
+        "Concrete Revolution",
+        "Concreto Revolutio",
+        "Concrete Revolutio Chojin Gensou",
+        "Concrete Revolutio Choujin Genso",
+        "Concrete Revoltuio",
+        "Concrete Revolutio 1"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "concrete-revolutio-choujin-gensou-2.xQwfF": {
+      "slug": "concrete-revolutio-choujin-gensou-2.xQwfF",
+      "title": "Concrete Revolutio: Choujin Gensou 2",
+      "jtitle": "Concrete Revolutio: Choujin Gensou - The Last Song",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVQe11UBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Concrete Revolutio 2",
+        "Concrete Revolutio The Last Song",
+        "Concrete Revolutio Choujin Gensou 2",
+        "Concrete Revolutio Chojin Genso 2",
+        "Concrete Revolutio 2nd Season",
+        "Concrete Revolutio seconda stagione",
+        "Concrete Revolution 2",
+        "Concrete Revolutio: The Last Song",
+        "Concrete Revolutio Choujin Gensou - The Last Song",
+        "Concrete Revoltuio 2"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "cross-ange-tenshi-to-ryuu-no-rondo.tqFSj": {
+      "slug": "cross-ange-tenshi-to-ryuu-no-rondo.tqFSj",
+      "title": "Cross Ange: Tenshi to Ryuu no Rondo",
+      "jtitle": "Cross Ange: Rondo of Angel and Dragon",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERfeFRdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Cross Ange",
+        "Cross Ange Rondo of Angel and Dragon",
+        "Cross Ange Tenshi to Ryu no Rondo",
+        "Cross Ange Tenshi to Ryuu no Rondo",
+        "Cros Ange",
+        "Cross Anje",
+        "Cross Ange Tenshi to Ryuu",
+        "Cross Ange Rondo",
+        "CrossAnge"
+      ],
+      "updatedAt": "2026-12-06T09:58:10.071Z"
+    },
+    "crystal-blaze.pjEbh": {
+      "slug": "crystal-blaze.pjEbh",
+      "title": "Crystal Blaze",
+      "jtitle": "Glass Maiden",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBYfFBdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Cristal Blaze",
+        "Crystal Blaise",
+        "CrystalBlaze",
+        "GlassMaiden",
+        "Glas Maiden",
+        "Crystal Blase",
+        "Cristal Blaise",
+        "Crystal Blaze anime"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "fairies-albums.71rpK": {
+      "slug": "fairies-albums.71rpK",
+      "title": "Fairies Albums",
+      "jtitle": "Bai Yao Pu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVYPxUvRxFcVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "BaiYaoPu",
+        "Fairies Album",
+        "Fairy Albums",
+        "Fairy Album",
+        "Bai Yao",
+        "Baiyao Pu",
+        "FairiesAlbums",
+        "Manual of Hundred Demons"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "d-frag.vpe8t": {
+      "slug": "d-frag.vpe8t",
+      "title": "D-Frag!",
+      "jtitle": "D-Frag!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdaeVVTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "D-Frag",
+        "D Frag",
+        "DFrag",
+        "D-Frags",
+        "D Frag!",
+        "D-Frag anime",
+        "D-Freg",
+        "D Freg",
+        "Di Frag",
+        "D-Farg"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "dagashi-kashi.X66qi": {
+      "slug": "dagashi-kashi.X66qi",
+      "title": "Dagashi Kashi",
+      "jtitle": "Dagashi Kashi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtce11SBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "DagashiKashi",
+        "Dagashi Cashi",
+        "Dagasci Kashi",
+        "Dagashi Kasci",
+        "Dagasi Kashi",
+        "Dagashi",
+        "Dagashi Kashi anime",
+        "Dagashi Kasi"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "daitoshokan-no-hitsujikai.FEUvs": {
+      "slug": "daitoshokan-no-hitsujikai.FEUvs",
+      "title": "Daitoshokan no Hitsujikai",
+      "jtitle": "A Good Librarian Like a Good Shepherd",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZeeV1VBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Daitoshokan",
+        "Daitosokan no Hitsujikai",
+        "Daitoshokan no Hitsugikai",
+        "Good Librarian Like a Good Shepherd",
+        "Daitoshokan no Hitsuji",
+        "DaitoshokannoHitsujikai",
+        "Dai Toshokan no Hitsujikai",
+        "Daitoshokan anime"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "mahou-sensou.v6dQB": {
+      "slug": "mahou-sensou.v6dQB",
+      "title": "Mahou Sensou",
+      "jtitle": "Magical Warfare",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdRfFVXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Maho Senso",
+        "Mahou Senso",
+        "Maho Sensou",
+        "MahouSensou",
+        "MagicalWarfare",
+        "Magical Warfer",
+        "Mahou Sensou anime",
+        "Mahou Sensou sub ita"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "masou-gakuen-hxh.8B7aG": {
+      "slug": "masou-gakuen-hxh.8B7aG",
+      "title": "Masou Gakuen HxH",
+      "jtitle": "Hybrid x Heart Magias Academy Ataraxia",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZf1NWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Masou Gakuen",
+        "Maso Gakuen HxH",
+        "Masou Gakuen H x H",
+        "Hybrid x Heart",
+        "Hybrid Heart",
+        "MasouGakuen HxH",
+        "Masou Gakuen HxH anime",
+        "Maso Gakuen"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "mayo-chiki.BDFMwE": {
+      "slug": "mayo-chiki.BDFMwE",
+      "title": "Mayo Chiki!",
+      "jtitle": "Mayo Chiki!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDAtCygTLE9CXlU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Mayo Chiki",
+        "MayoChiki",
+        "Maio Chiki",
+        "Mayo Ciki",
+        "Mayo Chicki",
+        "Mayo Chiki anime",
+        "Mayo Chiky",
+        "Mayo Chik"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "mirai-nikki.8vM99": {
+      "slug": "mirai-nikki.8vM99",
+      "title": "Mirai Nikki",
+      "jtitle": "The Future Diary",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFceFBVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Future Diary",
+        "Mirai Niki",
+        "MiraiNikki",
+        "Mirai Nikki ita",
+        "Mirai Nikki sub ita",
+        "Mira Nikki",
+        "Mirai Nikky",
+        "FutureDiary"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
+    },
+    "mob-psycho-100.5dTgyE": {
+      "slug": "mob-psycho-100.5dTgyE",
+      "title": "Mob Psycho 100",
+      "jtitle": "Mob Psycho 100",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEcNGQIdRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Mob Psycho",
+        "MobPsycho100",
+        "Mob Psico 100",
+        "Mob Saiko 100",
+        "Mob Psycho Hyaku",
+        "Mob Psycho ita",
+        "Mob Psycho 100 ita",
+        "Mob",
+        "MobPsycho"
+      ],
+      "updatedAt": "2026-12-06T09:58:21.670Z"
     }
   },
   "customAnime": [],
