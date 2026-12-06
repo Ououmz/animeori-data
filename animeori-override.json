@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 57,
-  "updatedAt": "2026-12-06T12:06:54.131Z",
+  "version": 58,
+  "updatedAt": "2026-12-06T12:07:02.259Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-06T12:06:54.131Z",
+    "settings": "2026-12-06T12:07:02.259Z",
     "hero": "2026-12-06T11:51:08.108Z",
     "home": "2026-12-06T11:51:08.108Z",
     "calendar": "2026-12-06T11:51:08.108Z"
@@ -6670,6 +6670,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796558822261-cphpx",
+      "timestamp": "2026-12-06T12:07:02.259Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni banner e stato sito"
+    },
     {
       "id": "1796558814134-pu3cf",
       "timestamp": "2026-12-06T12:06:54.131Z",
