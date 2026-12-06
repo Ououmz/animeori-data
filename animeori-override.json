@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 45,
-  "updatedAt": "2026-12-06T10:01:10.049Z",
+  "version": 46,
+  "updatedAt": "2026-12-06T10:03:28.449Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -4681,6 +4681,212 @@
         "Orange serie"
       ],
       "updatedAt": "2026-12-06T10:01:08.750Z"
+    },
+    "one-room.6WppN": {
+      "slug": "one-room.6WppN",
+      "title": "One Room",
+      "jtitle": "One Room",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaelJTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "oneroom",
+        "one rom",
+        "wan rum",
+        "one room anime",
+        "1 room",
+        "one-room",
+        "one roon",
+        "one rumm",
+        "onerooom"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "kobayashi-san-chi-no-maid-dragon.XUrLF": {
+      "slug": "kobayashi-san-chi-no-maid-dragon.XUrLF",
+      "title": "Miss Kobayashi's Dragon Maid",
+      "jtitle": "Kobayashi-san Chi no Maid Dragon",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCo8PykiRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "miss kobayashi dragon maid",
+        "kobayashi san chi no maid dragon",
+        "maid dragon",
+        "dragon maid",
+        "kobayashi maid dragon",
+        "kobaiashi dragon maid",
+        "kobayashi dragon maid",
+        "kobayashi san maid dragon",
+        "cobayashi dragon maid",
+        "kobayashi-san",
+        "maidragon"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "masamune-kun-no-revenge.LK6lm": {
+      "slug": "masamune-kun-no-revenge.LK6lm",
+      "title": "Masamune-kun no Revenge",
+      "jtitle": "Masamune-kun's Revenge",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaelVdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "masamune kun no revenge",
+        "masamune kun revenge",
+        "masamune revenge",
+        "masamune no revenge",
+        "masamune",
+        "masamunekun",
+        "masamune kun",
+        "masamune-kun",
+        "masamune kun no reveng",
+        "masamune reveng"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "kuzu-no-honkai.RCyef": {
+      "slug": "kuzu-no-honkai.RCyef",
+      "title": "Kuzu no Honkai",
+      "jtitle": "Scum's Wish",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpadFZTBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "scums wish",
+        "scum wish",
+        "kuzu no honkai anime",
+        "kuzu no honcai",
+        "kuzunohonkai",
+        "cuzu no honkai",
+        "kuzu no onkai",
+        "scum's whish",
+        "kuzu"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "kono-subarashii-sekai-ni-shukufuku-wo-2.YDxWp": {
+      "slug": "kono-subarashii-sekai-ni-shukufuku-wo-2.YDxWp",
+      "title": "Kono Subarashii Sekai ni Shukufuku wo! 2",
+      "jtitle": "KonoSuba: God's Blessing on This Wonderful World! 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCstNTIURxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "konosuba 2",
+        "konosuba stagione 2",
+        "kono subarashii sekai ni shukufuku wo 2",
+        "konosuba s2",
+        "konosuba season 2",
+        "konosuba2",
+        "kono suba 2",
+        "konosuba god's blessing 2",
+        "kono subarashii 2",
+        "konosuba due",
+        "conosuba 2"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "fuuka.-xl2E": {
+      "slug": "fuuka.-xl2E",
+      "title": "Fuuka",
+      "jtitle": "Fuuka",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpadVFdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "fuka",
+        "fuuka anime",
+        "fuca",
+        "fuuca",
+        "fuukka",
+        "fukka",
+        "fuuka manga",
+        "fuuka suzuka",
+        "fuuka-chan"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "seiren.vitgKE": {
+      "slug": "seiren.vitgKE",
+      "title": "Seiren",
+      "jtitle": "Seiren",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpaeVJVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "seiren anime",
+        "siren",
+        "seirein",
+        "seiren amagami",
+        "seirn",
+        "seirenn",
+        "seiren-chan",
+        "seireen",
+        "seiren 2017"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "akiba-s-trip-the-animation.DPQEz": {
+      "slug": "akiba-s-trip-the-animation.DPQEz",
+      "title": "Akiba's Trip The Animation",
+      "jtitle": "Akiba's Trip The Animation",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpafF1RBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "akiba's trip",
+        "akibas trip",
+        "akiba trip",
+        "akibastrip",
+        "akiba's trip anime",
+        "akibas trip the animation",
+        "achiba's trip",
+        "akiba strip",
+        "akibas strip"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "gabriel-dropout.jv0YS": {
+      "slug": "gabriel-dropout.jv0YS",
+      "title": "Gabriel DropOut",
+      "jtitle": "Gabriel DropOut",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbeFxUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "gabriel drop out",
+        "gabriell dropout",
+        "gabriel",
+        "gabriel dropout anime",
+        "gabrieldopout",
+        "gabriel drop-out",
+        "gabrile dropout",
+        "gaburiru dropout",
+        "gabriel dopout",
+        "gab dropout"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "3-gatsu-no-lion.inbfS": {
+      "slug": "3-gatsu-no-lion.inbfS",
+      "title": "3-gatsu no Lion",
+      "jtitle": "March comes in like a lion",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBsHLwM3RwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "3 gatsu no lion",
+        "sangatsu no lion",
+        "3gatsu no lion",
+        "san gatsu no lion",
+        "march comes in like a lion anime",
+        "3 gatsu",
+        "sangatsu",
+        "march comes like a lion",
+        "3-gatsu"
+      ],
+      "updatedAt": "2026-12-06T10:03:28.249Z"
     }
   },
   "customAnime": [],
