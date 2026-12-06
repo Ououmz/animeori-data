@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 46,
-  "updatedAt": "2026-12-06T10:03:28.449Z",
+  "version": 47,
+  "updatedAt": "2026-12-06T10:05:47.248Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -4887,6 +4887,225 @@
         "3-gatsu"
       ],
       "updatedAt": "2026-12-06T10:03:28.249Z"
+    },
+    "dragon-ball-super.qu9Y82": {
+      "slug": "dragon-ball-super.qu9Y82",
+      "title": "Dragon Ball Super",
+      "jtitle": "Dragon Ball Super",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVde1VSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "DBS",
+        "Dragonball Super",
+        "Dragon Ball S",
+        "Dragonbal Super",
+        "Dragon Ball Supper",
+        "Doragon Boru Super",
+        "Dragon Ball Super ita",
+        "Dragonball",
+        "Drangon Ball Super",
+        "Dragon Ball Supre",
+        "DBS ita"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "fullmetal-alchemist-brotherhood.4vGGQ": {
+      "slug": "fullmetal-alchemist-brotherhood.4vGGQ",
+      "title": "Fullmetal Alchemist: Brotherhood (ITA)",
+      "jtitle": "Fullmetal Alchemist: Brotherhood (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEYfCiI1RwtCVw.jpg",
+      "type": "TV",
+      "isDub": true,
+      "aliases": [
+        "FMAB",
+        "FMA Brotherhood",
+        "Fullmetal Alchemist Brotherhood",
+        "Full Metal Alchemist Brotherhood",
+        "Fullmetal Alchemist 2",
+        "Hagane no Renkinjutsushi",
+        "Fullmetal Alchemist Brotherood",
+        "Fullmetal Alchemist Broterhood",
+        "Fullmetal Alchemist ita",
+        "FMA B",
+        "Fulmetal Alchemist Brotherhood"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "rewrite-2.BcnXk": {
+      "slug": "rewrite-2.BcnXk",
+      "title": "Rewrite 2",
+      "jtitle": "Rewrite: Moon and Terra",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpadFZURwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Rewrite Moon and Terra",
+        "Rewrite Season 2",
+        "Rewrite 2nd Season",
+        "Rewrite seconda stagione",
+        "Rewrite Terra",
+        "Rewrite Moon",
+        "Riraito 2",
+        "Rewite 2",
+        "Rewrite2",
+        "Rewrite 2 ita",
+        "Re-write 2"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "kill-la-kill.non7B": {
+      "slug": "kill-la-kill.non7B",
+      "title": "Kill la Kill",
+      "jtitle": "Kill la Kill",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVceFRQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "KLK",
+        "KilllaKill",
+        "Kil la Kil",
+        "Kill la Kil",
+        "Kil la Kill",
+        "Kill la Kill ita",
+        "Kiru ra Kiru",
+        "Kill a Kill",
+        "Kill la Killl",
+        "Killla Kill",
+        "Kill la Kll"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "koutetsujou-no-kabaneri.PGsQz": {
+      "slug": "koutetsujou-no-kabaneri.PGsQz",
+      "title": "Koutetsujou no Kabaneri",
+      "jtitle": "Kabaneri of the Iron Fortress",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVee1BTRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kabaneri",
+        "Kotetsujo no Kabaneri",
+        "Koutetsujo no Kabaneri",
+        "Kabaneri della fortezza di ferro",
+        "Koutetsujou no Kabaneri ita",
+        "Kabaneri of the Iron Fortres",
+        "Kotetsujou no Kabaneri",
+        "Kabaneri Iron Fortress",
+        "Kabanery",
+        "Kabaneri sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "gate.o1Dhg": {
+      "slug": "gate.o1Dhg",
+      "title": "Gate",
+      "jtitle": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVff1dWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Gate Jieitai Kanochi nite Kaku Tatakaeri",
+        "Gate Thus the JSDF Fought There",
+        "Gate JSDF",
+        "Gate ita",
+        "Gate stagione 1",
+        "Geito",
+        "Geta",
+        "Gate Jieitai",
+        "Gate 1",
+        "Gate anime",
+        "Gate sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "gate-2.3wHXK": {
+      "slug": "gate-2.3wHXK",
+      "title": "Gate 2",
+      "jtitle": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri 2nd Season",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVefl1WRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Gate 2nd Season",
+        "Gate Season 2",
+        "Gate seconda stagione",
+        "Gate Jieitai 2",
+        "Gate Thus the JSDF Fought There 2",
+        "Gate 2 ita",
+        "Gate2",
+        "Gate JSDF 2",
+        "Gate 2nd",
+        "Gate stag 2",
+        "Gate Parte 2"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "elfen-lied.QPNHK": {
+      "slug": "elfen-lied.QPNHK",
+      "title": "Elfen Lied",
+      "jtitle": "Elfen Lied",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCM5Ay0vRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Elfenlied",
+        "Elfen Lead",
+        "Elfen Leid",
+        "Elfen Lied ita",
+        "Elfen Lid",
+        "Erufen Rito",
+        "Elven Lied",
+        "Elfen Lie",
+        "Elfen Lieds",
+        "Elfen Led",
+        "Elfen Liid"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "freezing.tXvBx": {
+      "slug": "freezing.tXvBx",
+      "title": "Freezing",
+      "jtitle": "Freezing",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBReFZRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Freezing ita",
+        "Frizing",
+        "Freezin",
+        "Freezzing",
+        "Freezing stagione 1",
+        "Freezing 1",
+        "Frizin",
+        "Freezyng",
+        "Freezing anime",
+        "Frezing",
+        "Freezing sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
+    },
+    "freezing-vibration.XFIwx": {
+      "slug": "freezing-vibration.XFIwx",
+      "title": "Freezing Vibration",
+      "jtitle": "Freezing Vibration",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERRfFxRBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Freezing 2",
+        "Freezing Season 2",
+        "Freezing 2nd Season",
+        "Freezing seconda stagione",
+        "Freezing Vibration ita",
+        "Frizing Vibration",
+        "Freezing Vibrations",
+        "Freezing Vibretion",
+        "FreezingVibration",
+        "Frezing Vibration",
+        "Freezing stag 2"
+      ],
+      "updatedAt": "2026-12-06T10:05:46.949Z"
     }
   },
   "customAnime": [],
