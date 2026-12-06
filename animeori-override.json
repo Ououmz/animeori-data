@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 61,
-  "updatedAt": "2026-12-06T12:28:11.269Z",
+  "version": 62,
+  "updatedAt": "2026-12-06T12:40:21.304Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -5512,6 +5512,189 @@
         "Chihayafuru 2 italiana"
       ],
       "updatedAt": "2026-12-06T12:08:25.982Z"
+    },
+    "i m dating a dark summoner": {
+      "key": "i m dating a dark summoner",
+      "title": "I'm Dating a Dark Summoner",
+      "jtitle": "Dark Summoner to Dekiteiru",
+      "aliases": [
+        "Im Dating a Dark Summoner",
+        "Dark Summoner Dating",
+        "Im Dating Dark Summoner",
+        "Dark Summoner",
+        "Dark Summoner to Dekiteiru anime",
+        "Sto uscendo con una dark summoner",
+        "DarkSummoner",
+        "Dark Sumoner",
+        "Dark Summoner to Dekiteiru sub ita",
+        "I am dating a dark summoner"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "yu gi oh card game the chronicles": {
+      "key": "yu gi oh card game the chronicles",
+      "title": "Yu-Gi-Oh! Card Game: The Chronicles",
+      "jtitle": "Yu-Gi-Oh! Card Game: The Chronicles",
+      "aliases": [
+        "Yu-Gi-Oh Card Game Chronicles",
+        "Yugioh Card Game The Chronicles",
+        "Yugi Oh Chronicles",
+        "Yu Gi Oh Chronicles",
+        "Yughioh Card Game",
+        "Yugioh Cronache",
+        "Yu Gi Oh The Chronicles",
+        "Yugioh Card Game",
+        "Yugioh chronicles",
+        "Yugiho Card Game",
+        "Yu-Gi-Oh Chronicles"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "a will eternal": {
+      "key": "a will eternal",
+      "title": "A Will Eternal",
+      "jtitle": "Yi Nian Yong Heng: Wanjie Ji",
+      "aliases": [
+        "Yi Nian Yong Heng",
+        "A Will Eternal anime",
+        "A Will Eternal sub ita",
+        "AWillEternal",
+        "A Will Eternel",
+        "A Wil Eternal",
+        "Yi Nian Yong Heng Wanjie Ji",
+        "Will Eternal",
+        "Awill eternal",
+        "A Will Eternal donghua",
+        "Yi Nian Yong Heng ita"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "sekai ichi hatsukoi": {
+      "key": "sekai ichi hatsukoi",
+      "title": "Sekai-ichi Hatsukoi",
+      "jtitle": "Sekai Ichi Hatsukoi - World's Greatest First Love",
+      "aliases": [
+        "Sekai Ichi Hatsukoi",
+        "Worlds Greatest First Love",
+        "Sekaiichi Hatsukoi",
+        "Sekai Ichi",
+        "Sekai Ichi Hatsukoi sub ita",
+        "World Greatest First Love",
+        "Sekai ichi hatsukoi anime",
+        "Sekaiichi",
+        "Sekaiichihatsukoi",
+        "Sekai Ichi Hatsukoi stagione"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "no": {
+      "key": "no",
+      "title": "No.",
+      "jtitle": "No.6",
+      "aliases": [
+        "No 6",
+        "No sei",
+        "No six",
+        "No 6 anime",
+        "No 6 sub ita",
+        "No6",
+        "No numero sei",
+        "No6 anime",
+        "No-6",
+        "No 6 serie"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "hybrid child": {
+      "key": "hybrid child",
+      "title": "Hybrid Child",
+      "jtitle": "Hybrid Child",
+      "aliases": [
+        "HybridChild",
+        "Hibrid Child",
+        "Hybrid Child anime",
+        "Hybrid Child ita",
+        "Hybrid Child sub ita",
+        "Hybrid Child OAV",
+        "Ibrid Child",
+        "Hybrid Child serie",
+        "Hybrid Child sub",
+        "Hybrid Child episodio"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "haikyuu": {
+      "key": "haikyuu",
+      "title": "Haikyuu",
+      "jtitle": "Haikyu",
+      "aliases": [
+        "Haikyuu!!",
+        "Haiku",
+        "Haikyu anime",
+        "Haikyuu sub ita",
+        "Haikyuu ita",
+        "Haikyuu!! serie",
+        "Haikyuu volley",
+        "Haikyuu pallavolo",
+        "Haikyuu ep",
+        "Haikyuu tutti gli episodi"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "nichijou": {
+      "key": "nichijou",
+      "title": "Nichijou",
+      "jtitle": "Nichijou - My Ordinary Life",
+      "aliases": [
+        "Nichijou My Ordinary Life",
+        "Nichijo",
+        "Nichijou anime",
+        "Nichijou sub ita",
+        "Nichijou ita",
+        "Nichijou serie",
+        "Nichijou puntate",
+        "Nichijo anime",
+        "Nichijou completo",
+        "Nichijou sub",
+        "Nichijou my ordinary life ita"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "xxxholic": {
+      "key": "xxxholic",
+      "title": "xxxHOLiC",
+      "jtitle": "xxxHOLiC",
+      "aliases": [
+        "xxx Holic",
+        "xxxholic anime",
+        "xxxholic sub ita",
+        "xxxholic serie",
+        "xxx holic anime",
+        "xxxholic ita",
+        "xxxholic episodio",
+        "xxxholic clamp",
+        "xxxholic sub",
+        "xxxholic ep"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
+    },
+    "xxxholic kei": {
+      "key": "xxxholic kei",
+      "title": "xxxHOLiC Kei",
+      "jtitle": "xxxHOLiC Kei",
+      "aliases": [
+        "xxx Holic Kei",
+        "xxxholic kei anime",
+        "xxxholic kei sub ita",
+        "xxxholic 2",
+        "xxxholic kei seconda stagione",
+        "xxxholic kei ita",
+        "xxxholic kei serie",
+        "xxxholic kei episodio",
+        "xxxholic kei sub",
+        "xxxholic 2 serie"
+      ],
+      "updatedAt": "2026-12-06T12:40:21.304Z"
     }
   },
   "searchIndex": {},
