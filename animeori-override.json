@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 184,
-  "updatedAt": "2026-12-06T10:29:16.854Z",
+  "version": 186,
+  "updatedAt": "2026-12-06T10:30:34.727Z",
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
     "siteTitle": "AnimeOri",
@@ -33601,6 +33601,421 @@
         "Shobitch puntata speciale"
       ],
       "updatedAt": "2026-12-06T10:29:16.833Z"
+    },
+    "uq-holder-mahou-sensei-negima-2-ova._RcNgAE": {
+      "slug": "uq-holder-mahou-sensei-negima-2-ova._RcNgAE",
+      "title": "UQ Holder!: Mahou Sensei Negima! 2 OVA",
+      "jtitle": "UQ Holder!: Mahou Sensei Negima! 2 OVA",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpdelNTBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "UQ Holder OVA",
+        "Mahou Sensei Negima 2 OVA",
+        "UQ Holder Negima",
+        "UQ Holder 2",
+        "Uqholder",
+        "Negima 2",
+        "Uq holder mahou sensei negima",
+        "Uq holder maho sensei",
+        "Uq holder ova sub ita"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "karakai-jouzu-no-takagi-san-ova.TCsjF": {
+      "slug": "karakai-jouzu-no-takagi-san-ova.TCsjF",
+      "title": "Karakai Jouzu no Takagi-san OVA",
+      "jtitle": "Teasing Master Takagi-san OVA",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtbeVJSBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "Takagi san OVA",
+        "Karakai jozu no takagi san",
+        "Takagi san ova sub ita",
+        "Takagisan ova",
+        "Karakai jouzu ova",
+        "Takagi san special",
+        "Teasing master takagi ova",
+        "Takagi-san ova"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "magicala-star-kanon-100.w-g_p": {
+      "slug": "magicala-star-kanon-100.w-g_p",
+      "title": "Magical☆Star Kanon 100%",
+      "jtitle": "Magical Star Kanon 100%!",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVcf1ZRBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "Magical Star Kanon 100%",
+        "Magical Star Kanon",
+        "Magical Star Kanon 100",
+        "Magical star kanon cento percento",
+        "Magicalstar kanon",
+        "Magical star kanon sub ita",
+        "Magical star kanon ova",
+        "Magical star kanoncento",
+        "Magicalstar kanon 100"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "aki-sora-yume-no-naka.x7c5A": {
+      "slug": "aki-sora-yume-no-naka.x7c5A",
+      "title": "Aki-Sora: Yume no Naka",
+      "jtitle": "Aki-Sora: Yume no Naka",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBaeVNVBU9YQFU.jpg",
+      "type": "OVA",
+      "isDub": false,
+      "aliases": [
+        "Aki-Sora Yume no Naka",
+        "Aki Sora Yume no Naka",
+        "Aki Sora",
+        "Aki Sora ova",
+        "Aki-Sora",
+        "Akisora",
+        "Akisora yume no naka",
+        "Aki sora dream",
+        "Aki sora sub ita",
+        "Akisora ova sub"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "the-rising-of-the-shield-hero.QXCpy": {
+      "slug": "the-rising-of-the-shield-hero.QXCpy",
+      "title": "The Rising of the Shield Hero",
+      "jtitle": "Tate no Yuusha no Nariagari",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsNdVAGXgIBBlYGeVxeXVV5E150UlNaB1BUVA54CEcdCyg.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Shield Hero",
+        "Rising of the shield hero",
+        "Tate no yuusha",
+        "Shield hero sub ita",
+        "Rising of shield hero",
+        "Tatenoyuusha",
+        "Shield hero anime",
+        "La scalata dell'eroe dello scudo"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "grisaia-phantom-trigger-the-animation.OZYG0F": {
+      "slug": "grisaia-phantom-trigger-the-animation.OZYG0F",
+      "title": "Grisaia: Phantom Trigger The Animation",
+      "jtitle": "Grisaia: Phantom Trigger The Animation",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtddFxdBU9YQFU.jpg",
+      "type": "Movie",
+      "isDub": false,
+      "aliases": [
+        "Grisaia Phantom Trigger",
+        "Grisaia Phantom Trigger The Animation",
+        "Phantom Trigger",
+        "Grisaia phantom trigger anime",
+        "Grisaia phantom trigger sub ita",
+        "Grisaya phantom trigger",
+        "Phantom trigger animation",
+        "Grisaia trigger",
+        "Grisaia phantom trigger ova",
+        "Phantom trigger the animation"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "manaria-friends.c1MsMB": {
+      "slug": "manaria-friends.c1MsMB",
+      "title": "Manaria Friends",
+      "jtitle": "Mysteria Friends",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtcfFxdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Manaria friends sub ita",
+        "Mysteria friends anime",
+        "Manaria friends anime",
+        "Manariafriends",
+        "Mysteriafriends",
+        "Manaria friends ova",
+        "Manaria friends ep",
+        "Mysteria friends sub"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "the-promised-neverland.8l9D-": {
+      "slug": "the-promised-neverland.8l9D-",
+      "title": "The Promised Neverland",
+      "jtitle": "Yakusoku no Neverland",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtfdFFXBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Promised Neverland",
+        "The promised neverland sub ita",
+        "Yakusoku no neverland sub ita",
+        "Promised neverland anime",
+        "The promised neverland ita",
+        "Neverland anime",
+        "Promised neverland ep",
+        "Yakusoku no neverland ita"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "3d-kanojo-real-girl-2.D-sxg": {
+      "slug": "3d-kanojo-real-girl-2.D-sxg",
+      "title": "3D Kanojo: Real Girl 2",
+      "jtitle": "Real Girl 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtef1RdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "3D Kanojo Real Girl 2",
+        "3D Kanojo 2",
+        "3D Kanojo season 2",
+        "3d kanojo real girl season 2",
+        "Real girl stagione 2",
+        "3d kanojo 2 sub ita",
+        "Real girl 2 sub ita",
+        "3d kanojo seconda stagione",
+        "3d kanojo real girl 2 anime"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "boogiepop-wa-warawanai-2019.rhbXi": {
+      "slug": "boogiepop-wa-warawanai-2019.rhbXi",
+      "title": "Boogiepop and Others",
+      "jtitle": "Boogiepop wa Warawanai (2019)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAABLz0NRwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Boogiepop wa Warawanai 2019",
+        "Boogiepop 2019",
+        "Boogiepop and others sub ita",
+        "Boogiepop wa warawanai",
+        "Boogiepop and others anime",
+        "Boogiepop 2019 sub ita",
+        "Boogiepop serie 2019",
+        "Boogiepop and others 2019",
+        "Boogiepop warawanai"
+      ],
+      "updatedAt": "2026-12-06T10:30:30.043Z"
+    },
+    "kaguya-sama-wa-kokurasetai.mGS6w": {
+      "slug": "kaguya-sama-wa-kokurasetai.mGS6w",
+      "title": "Kaguya-sama wa Kokurasetai",
+      "jtitle": "Kaguya-sama: Love is War",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtadFFQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Kaguya sama",
+        "Love is War",
+        "Kaguya sama love is war",
+        "Kaguya sama wa kokurasetai",
+        "Kaguya love is war",
+        "Kaguya sama eng",
+        "Kaguyasama",
+        "Kaguia sama",
+        "Kaguya sama ita",
+        "Kaguya love war",
+        "Caguia sama",
+        "Kaguya sama anime"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "revisions.MdmoCE": {
+      "slug": "revisions.MdmoCE",
+      "title": "Revisions",
+      "jtitle": "Revisions",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBwRfFVWUVIHHQIBCFweFQgKABN-D0oDEVU.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "aliases": [
+        "Revision",
+        "Revisions anime",
+        "Revisions ita",
+        "Revisions sub ita",
+        "Revisons",
+        "Revisioins",
+        "Revisions netflix",
+        "Revisions serie",
+        "Revisions ep",
+        "Revisions sub",
+        "Revisions ita hd"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "fukigen-na-mononokean-tsuzuki.xgwnY": {
+      "slug": "fukigen-na-mononokean-tsuzuki.xgwnY",
+      "title": "Fukigen na Mononokean Tsuzuki",
+      "jtitle": "The Morose Mononokean 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtce1NWBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Fukigen na Mononokean",
+        "The Morose Mononokean",
+        "Fukigen na Mononokean 2",
+        "Mononokean 2",
+        "Morose Mononokean 2",
+        "Fukigen mononokean 2",
+        "Fukigen na mononokean seconda stagione",
+        "Mononokean tsuzuki",
+        "The morose mononokean stagione 2",
+        "Fugigen mononokean",
+        "Fukigen na mononokean s2"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "dororo.PYj4S": {
+      "slug": "dororo.PYj4S",
+      "title": "Dororo",
+      "jtitle": "Dororo",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIwJ1E3RwtCVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Dororo anime",
+        "Dororo ita",
+        "Dororo sub ita",
+        "Dororo 2019",
+        "Dororo serie",
+        "Dororo sub",
+        "Dororo ep",
+        "Dororo streaming",
+        "Dororo ita hd",
+        "Dororo streaming ita",
+        "Dororo subita"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "piano-no-mori-tv-2.IQj7G": {
+      "slug": "piano-no-mori-tv-2.IQj7G",
+      "title": "Piano no Mori 2",
+      "jtitle": "Forest of Piano 2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtafFJSBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Piano no mori 2 stagione",
+        "Piano no mori stagione 2",
+        "Forest of piano seconda stagione",
+        "Piano no mori 2 sub ita",
+        "Piano no mori 2 ita",
+        "Piano no mori 2 ep",
+        "Piano no mori netflix",
+        "Pianonimori 2",
+        "Piano no mori s2",
+        "Piano no mori 2 subs"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "the-quintessential-quintuplets.6-CSX": {
+      "slug": "the-quintessential-quintuplets.6-CSX",
+      "title": "The Quintessential Quintuplets",
+      "jtitle": "5-toubun no Hanayome",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtcelJdBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Quintessential Quintuplets",
+        "Gotoubun no hanayome",
+        "5toubun",
+        "Le cinque gemelle",
+        "The quintessential quintuplets ita",
+        "The quintessential quintuplets sub ita",
+        "Quintuplets anime",
+        "5-toubun no hanayome ita",
+        "Gotoubun anime",
+        "Quintessential quintuplets serie"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "domestic-na-kanojo-a.2GC-f": {
+      "slug": "domestic-na-kanojo-a.2GC-f",
+      "title": "Domestic na Kanojo",
+      "jtitle": "Domestic Girlfriend",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtce1JUBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "DomeKano",
+        "Domestic na kanojo ita",
+        "Domestic girlfriend ita",
+        "Domekano anime",
+        "Domestic girlfriend sub ita",
+        "Domestic na kanojo sub",
+        "Domestic girlfriend netflix",
+        "Domekano sub",
+        "Domestic na kanojo sub ita",
+        "Domestic girlfriend ep"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "honoo-no-mirage.vE3zn": {
+      "slug": "honoo-no-mirage.vE3zn",
+      "title": "Honoo no Mirage",
+      "jtitle": "Mirage of Blaze",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBbe1RQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Honoo no mirage ita",
+        "Mirage of blaze ita",
+        "Honoo no mirage sub ita",
+        "Honoo no mirage anime",
+        "Mirage of blaze anime",
+        "Honoo no mirage sub",
+        "Mirage of blaze sub",
+        "Hono no mirage",
+        "Honoo no mirage serie",
+        "Honoo no mirage ep"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "mahou-shoujo-tokushusen-asuka.FODYU": {
+      "slug": "mahou-shoujo-tokushusen-asuka.FODYU",
+      "title": "Magical Girl Spec-Ops Asuka",
+      "jtitle": "Mahou Shoujo Tokushusen Asuka",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtfe1RQBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "Magical Girl Asuka",
+        "Spec-Ops Asuka",
+        "Mahou shoujo asuka",
+        "Magical girl spec ops asuka ita",
+        "Mahou shoujo tokushusen asuka ita",
+        "Mahou shoujo asuka sub ita",
+        "Magical girl asuka sub",
+        "Mahou shoujo tokushusen asuka sub",
+        "Asuka anime",
+        "Mahou shoujo spec ops"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
+    },
+    "bang-dream-2.u9_HJ": {
+      "slug": "bang-dream-2.u9_HJ",
+      "title": "BanG Dream! 2",
+      "jtitle": "BanG Dream! 2nd Season",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtRfFZVBU9YQFU.jpg",
+      "type": "TV",
+      "isDub": false,
+      "aliases": [
+        "BanG Dream 2",
+        "BanG Dream 2nd Season",
+        "Bang Dream stagione 2",
+        "Bang Dream 2 ita",
+        "Bang Dream 2 sub ita",
+        "Bangdream 2",
+        "Bang dream s2",
+        "Bang dream 2 ep",
+        "Bang dream 2 anime",
+        "Bang dream seconda stagione",
+        "Bangdream stagione 2",
+        "BanG Dream 2 sub"
+      ],
+      "updatedAt": "2026-12-06T10:30:34.698Z"
     }
   },
   "customAnime": [],
