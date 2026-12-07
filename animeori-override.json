@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 267,
-  "updatedAt": "2026-12-07T10:25:52.148Z",
+  "version": 270,
+  "updatedAt": "2026-12-07T10:27:18.083Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -51976,6 +51976,528 @@
         "Wistoria Wand and Suord"
       ],
       "updatedAt": "2026-12-07T10:25:52.148Z"
+    },
+    "charisma": {
+      "key": "charisma",
+      "title": "Charisma",
+      "jtitle": "Charisma",
+      "aliases": [
+        "Carisma",
+        "Karisma",
+        "Karisuma",
+        "Charisma anime",
+        "Serie Charisma",
+        "Karizma",
+        "Cariisma",
+        "Charisma ita",
+        "Charisma sub",
+        "Karisuma anime"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "wound bandage": {
+      "key": "wound bandage",
+      "title": "Wound & Bandage",
+      "jtitle": "Kizuguchi to Houtai",
+      "aliases": [
+        "Wound and Bandage",
+        "Kizuguchi to Hotai",
+        "Kizuguchi",
+        "Bandage anime",
+        "Wound Bandage anime",
+        "Kizuguchi to Houtai anime",
+        "Kizuguchi anime",
+        "Wound e Bandage",
+        "Kizugucchi to Houtai"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "red riding hood a detective story": {
+      "key": "red riding hood a detective story",
+      "title": "Red Riding Hood: A Detective Story",
+      "jtitle": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "aliases": [
+        "Red Riding Hood",
+        "Akazukin Tabi no Tochuu de Shitai to Deau",
+        "Akazukin Detective",
+        "Red Riding Hood Detective",
+        "Akazukin e i cadaveri",
+        "Akazukin anime",
+        "Red Riding Hood A Detective Story",
+        "Akazukin Tabi",
+        "Akazukin Shitai",
+        "Cappuccetto Rosso Detective",
+        "Akazukin no tabi"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "around 40 kenja no isekai seikatsu nikki": {
+      "key": "around 40 kenja no isekai seikatsu nikki",
+      "title": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "jtitle": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "aliases": [
+        "Around 40 Kenja",
+        "Kenja no Isekai",
+        "Around 40 Kenja no Isekai",
+        "Isekai Seikatsu Nikki",
+        "Around Forty Kenja",
+        "Around 40",
+        "Around 40 Kenja anime",
+        "Kenja Isekai Seikatsu",
+        "Around 40 Kenja no Isekai Seikatsu",
+        "Around40 Kenja",
+        "Kenja no Isekai Seikatsu"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "the kept man of the princess knight": {
+      "key": "the kept man of the princess knight",
+      "title": "The Kept Man of the Princess Knight",
+      "jtitle": "Himekishi-sama no Himo",
+      "aliases": [
+        "Himekishi sama no Himo",
+        "The Kept Man",
+        "Princess Knight Kept Man",
+        "Himekishi Himo",
+        "Himekishi sama",
+        "Himekishi",
+        "The Kept Man Princess Knight",
+        "Himekishi Himo anime",
+        "Himekishi-sama no Himo anime",
+        "Princess Knight anime"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "arcanadea": {
+      "key": "arcanadea",
+      "title": "Arcanadea",
+      "jtitle": "Arcanadea",
+      "aliases": [
+        "Arcana dea",
+        "Arcanadea anime",
+        "Arkanadea",
+        "Arcanadea ita",
+        "Arcanadea sub",
+        "Arcanadea serie",
+        "Arcanadea watch",
+        "Arcanadea episodes",
+        "Arkanadea anime",
+        "Arcanadea streaming"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "bless": {
+      "key": "bless",
+      "title": "Bless",
+      "jtitle": "Bless",
+      "aliases": [
+        "Bless anime",
+        "Bless manga",
+        "Bless serie",
+        "Bless ita",
+        "Bless sub",
+        "Bles",
+        "Bless streaming",
+        "Bless ep",
+        "Bless anime ita",
+        "Bless series"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "the eternal fool s words of wisdom": {
+      "key": "the eternal fool s words of wisdom",
+      "title": "The Eternal Fool's Words of Wisdom",
+      "jtitle": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "aliases": [
+        "Yuukyuu no Gusha Asley no Kenja no Susume",
+        "Gusha Asley",
+        "Kenja no Susume",
+        "Asley no Kenja no Susume",
+        "The Eternal Fool",
+        "Eternal Fool Asley",
+        "Yuukyuu no Gusha",
+        "Yuukyuu no Gusha Asley",
+        "Gusha Asley anime",
+        "Eternal Fool anime",
+        "Kenja no Susume anime"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "spirit circle": {
+      "key": "spirit circle",
+      "title": "Spirit Circle",
+      "jtitle": "Spirit Circle",
+      "aliases": [
+        "Spirit Circle anime",
+        "Spirit Circle ita",
+        "Spirit Circle sub",
+        "Spirit Circle serie",
+        "SpiritCircle",
+        "Spirit Cicle",
+        "Spirit Circle streaming",
+        "Spirit Circle episodi",
+        "Spirit Circle manga",
+        "Spirit Circle tv"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "the tale of the scholar official matsurika": {
+      "key": "the tale of the scholar official matsurika",
+      "title": "The Tale of the Scholar-Official Matsurika",
+      "jtitle": "Matsurika Kanriden",
+      "aliases": [
+        "Matsurika",
+        "The Tale of the Scholar Official",
+        "Scholar Official Matsurika",
+        "Matsurika Kanriden anime",
+        "Matsurika anime",
+        "Matsurika Kanriden ita",
+        "Matsurika Kanriden sub",
+        "Matsurika storia",
+        "Matsurika official"
+      ],
+      "updatedAt": "2026-12-07T10:27:07.180Z"
+    },
+    "the reincarnated elf left on a journey to master his magic and with his extra lifespan became a living legend": {
+      "key": "the reincarnated elf left on a journey to master his magic and with his extra lifespan became a living legend",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "jtitle": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "aliases": [
+        "Majutsu wo Kiwamete Tabi ni Deta",
+        "Tensei Elf",
+        "The Reincarnated Elf",
+        "Elf Master Magic Journey",
+        "Tensei Erufu",
+        "Ikeru Densetsu to Naru",
+        "Moteamashita Jumyou",
+        "Tensei Elf Master Magic",
+        "Reincarnated Elf Living Legend",
+        "Elf Journey Master Magic"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "zombie no afureta sekai de ore dake ga osowarenai": {
+      "key": "zombie no afureta sekai de ore dake ga osowarenai",
+      "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "jtitle": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "aliases": [
+        "Zombie no Afureta",
+        "Ore dake ga Osowarenai",
+        "Zombie Afureta",
+        "Zombi no Afureta Sekai",
+        "Non mi attaccano gli zombie",
+        "Zombie Ore dake",
+        "Zombie world ore dake",
+        "Zombi afureta sekai",
+        "Ore dake zombie",
+        "Zombie sekai osowarenai"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "shin oishinbo": {
+      "key": "shin oishinbo",
+      "title": "Shin Oishinbo",
+      "jtitle": "Shin Oishinbo",
+      "aliases": [
+        "Oishinbo Shin",
+        "Nuovo Oishinbo",
+        "Oishinbo",
+        "Scin Oishinbo",
+        "Shin Oiscinbo",
+        "Oishinbo New",
+        "Shin Oishimbo",
+        "Oiscinbo",
+        "Serie Shin Oishinbo"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "enjoy new life with my daughter": {
+      "key": "enjoy new life with my daughter",
+      "title": "Enjoy New Life with My Daughter",
+      "jtitle": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
+      "aliases": [
+        "Boukensha License wo Hakudatsu",
+        "Ossan Manamusume",
+        "Nonbiri Jinsei wo Ouka suru",
+        "Enjoy New Life Daughter",
+        "Manamusume ga Dekita",
+        "Boukensha Ossan Daughter",
+        "Ossan Manamusume Anime",
+        "Enjoy New Life Ossan",
+        "Nonbiri Jinsei"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "aoharu once more": {
+      "key": "aoharu once more",
+      "title": "Aoharu Once More",
+      "jtitle": "Aoharu Once More",
+      "aliases": [
+        "Aoharu OnceMore",
+        "Aoharu Once Mor",
+        "Aoharu One More",
+        "Aoharu Once More Anime",
+        "Aoharu",
+        "Aoharu Once",
+        "Ao haru once more",
+        "Aoharu Once More Ita",
+        "Aoharu Once More Sub"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "dengeki daisy": {
+      "key": "dengeki daisy",
+      "title": "Dengeki Daisy",
+      "jtitle": "Dengeki Daisy",
+      "aliases": [
+        "Dengeki Deisi",
+        "Dengeki Deisy",
+        "Dengechi Daisy",
+        "Dengeki Desi",
+        "Daisy Dengeki",
+        "Dengeki Daisy Manga",
+        "Dengeki Daisy Anime",
+        "Dengeki Daysy",
+        "Dengeki Dayzy"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "my sword saint master is too cute to live with": {
+      "key": "my sword saint master is too cute to live with",
+      "title": "My Sword Saint Master Is Too Cute to Live With",
+      "jtitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+      "aliases": [
+        "My Sword Saint Master",
+        "Kensei no Onna Shishou",
+        "Sword Saint Master Cute",
+        "Doukyo Shiteiru Kensei",
+        "My Sword Saint Master Cute",
+        "Kensei Onna Shishou",
+        "Sword Saint Master Anime",
+        "My Sword Saint Master Live With",
+        "Kensei no Shishou",
+        "Sword Saint Master Kawaisugite"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "gacha girls corps": {
+      "key": "gacha girls corps",
+      "title": "Gacha Girls Corps",
+      "jtitle": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "aliases": [
+        "Gacha wo Mawashite",
+        "Saikyou no Bishoujo Gundan",
+        "Gacha Girls",
+        "Gacha Bishoujo Gundan",
+        "Gacha Corps",
+        "Gacha Mawashite Nakama",
+        "Gacha Girls Corp",
+        "Gacha Girls Corps Anime",
+        "Gacha Bishoujo"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "reincarnation in the game world dankatsu game addict plays encouragement for job hunting in dungeons from a new game": {
+      "key": "reincarnation in the game world dankatsu game addict plays encouragement for job hunting in dungeons from a new game",
+      "title": "Reincarnation in the Game World Dankatsu: Game Addict Plays \"Encouragement for Job Hunting in Dungeons\" from a \"New Game\"",
+      "jtitle": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru",
+      "aliases": [
+        "Game Sekai Tensei Dankatsu",
+        "Dankatsu",
+        "Dungeon Shuukatsu no Susume",
+        "Gamer Dungeon Shuukatsu",
+        "Reincarnation in Game World Dankatsu",
+        "Dankatsu Game Addict",
+        "Dungeon Shuukatsu",
+        "Game Sekai Tensei",
+        "Dankatsu Anime",
+        "Dungeon Shuukatsu Susume"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "giant ojosama": {
+      "key": "giant ojosama",
+      "title": "Giant Ojosama",
+      "jtitle": "Giant Ojousama",
+      "aliases": [
+        "Giant Ojosama Anime",
+        "Giant Ojosama Ita",
+        "Ojosama Giant",
+        "Giant Ojosama Sub",
+        "Giant Oiosama",
+        "Giant Ojosama Series",
+        "Giant Ojosamma",
+        "Giant Ojossama"
+      ],
+      "updatedAt": "2026-12-07T10:27:12.527Z"
+    },
+    "historie": {
+      "key": "historie",
+      "title": "Historie",
+      "jtitle": "Historie",
+      "aliases": [
+        "Storia",
+        "Istory",
+        "Historie manga",
+        "Istorye",
+        "Historie anime",
+        "Historie serie",
+        "Hystorie",
+        "Storìe",
+        "Historie ita"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "bride of the barrier master": {
+      "key": "bride of the barrier master",
+      "title": "Bride of the Barrier Master",
+      "jtitle": "Kekkaishi no Ichirinka",
+      "aliases": [
+        "La sposa del maestro della barriera",
+        "Kekkaishi no Ichirin ka",
+        "Bride of Barrier Master",
+        "Kekkaishi Ichirinka",
+        "Sposa del maestro della barriera",
+        "Bride of the Barier Master",
+        "Kekkaishi no Icirinka",
+        "Kekkaishi no Ichirinkah"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "isshiki san wants to know about love": {
+      "key": "isshiki san wants to know about love",
+      "title": "Isshiki-san Wants to Know About Love.",
+      "jtitle": "Isshiki-san wa Koi wo Shiritai.",
+      "aliases": [
+        "Isshiki-san Wants to Know About Love",
+        "Isshiki-san wa Koi wo Shiritai",
+        "Isshiki san vuole conoscere l'amore",
+        "Isshiki san Koi wo Shiritai",
+        "Isshiki san wants to know love",
+        "Isshiki san wa Koi wo Siritai",
+        "Isiki san wa koi wo shiritai",
+        "Isshiki san vuole sapere dell'amore",
+        "Isshikisan wa koi wo shiritai",
+        "Isshiki san love"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "murcielago": {
+      "key": "murcielago",
+      "title": "Murciélago",
+      "jtitle": "Murciélago",
+      "aliases": [
+        "Murcielago",
+        "Murcielago anime",
+        "Murcielago manga",
+        "Murciellago",
+        "Murcelago",
+        "Murcielagho",
+        "Murcielago serie",
+        "Murcièlaago",
+        "Murciélago anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "the final boss prince is somehow obsessed with the chubby villainess reincarnated me": {
+      "key": "the final boss prince is somehow obsessed with the chubby villainess reincarnated me",
+      "title": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "jtitle": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+      "aliases": [
+        "The Final-Boss Prince",
+        "Odebu Akujo ni Tensei shitara",
+        "Il principe boss finale",
+        "The Final Boss Prince",
+        "Odebu Akujo ni Tensei",
+        "Final Boss Prince obsessed chubby villainess",
+        "Odebu Akujo",
+        "Odebu Akujo ni Tensei shitara Nazeka",
+        "Final Boss Prince"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "magical buffs the support caster is stronger than he realized": {
+      "key": "magical buffs the support caster is stronger than he realized",
+      "title": "Magical Buffs: The Support Caster Is Stronger Than He Realized",
+      "jtitle": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "aliases": [
+        "Magical Buffs",
+        "Zatsuyou Fuyo Jutsushi",
+        "Il caster di supporto è più forte",
+        "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou",
+        "Magical Buffs anime",
+        "Zatsuyou Fuyo Jutsushi ga",
+        "Magical Buffs support caster",
+        "Zatsuyo Fuyo Jutsushi",
+        "Il caster di supporto",
+        "Magical Buffs support"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "inherit the winds": {
+      "key": "inherit the winds",
+      "title": "Inherit the Winds",
+      "jtitle": "Kaze wo Tsugumono",
+      "aliases": [
+        "Ereditare i venti",
+        "Kaze wo Tsugu mono",
+        "Inherit the Wind",
+        "Kaze wo Tsugumono anime",
+        "Kaze o Tsugumono",
+        "Eredi dei venti",
+        "Inherit the winds anime",
+        "Kaze wo Tsugumono ita"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "sss class revival hunter": {
+      "key": "sss class revival hunter",
+      "title": "SSS-Class Revival Hunter",
+      "jtitle": "Shishite Ikiru SSS-kyuu Hunter",
+      "aliases": [
+        "Revival Hunter SSS Class",
+        "Shishite Ikiru SSS kyuu Hunter",
+        "SSS Class Hunter",
+        "Shishite Ikiru SSS",
+        "SSS Class Revival",
+        "Revival Hunter SSS",
+        "Shishite Ikiru SSS kyu Hunter",
+        "SSS-Class Revival Hunter anime"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "mercedes and the waning moon the dungeoneering feats of a discarded vampire aristocrat": {
+      "key": "mercedes and the waning moon the dungeoneering feats of a discarded vampire aristocrat",
+      "title": "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+      "jtitle": "Kaketa Tsuki no Mercedes",
+      "aliases": [
+        "Mercedes and the Waning Moon",
+        "Mercedes waning moon",
+        "Kaketa Tsuki no Meru-sedesu",
+        "Mercedes and Waning Moon",
+        "Kaketa Tsuki no Mercedes anime",
+        "Mercedes vampire aristocrat",
+        "Kaketa Tsuki no Mercedès",
+        "Dungeoneering feats of a discarded vampire",
+        "Mercedes waning moon anime"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
+    },
+    "the fledgling demon lord s starter shop": {
+      "key": "the fledgling demon lord s starter shop",
+      "title": "The Fledgling Demon Lord's Starter Shop",
+      "jtitle": "Sudachi no Maoujou",
+      "aliases": [
+        "Il negozio del giovane signore dei demoni",
+        "Sudachi no Maou jo",
+        "Fledgling Demon Lord Starter Shop",
+        "Sudachi no Maoujou anime",
+        "Demon Lord starter shop",
+        "Sudachi no Maoujou ita",
+        "Sudaci no Maoujou",
+        "Sudachi no Maou-jou"
+      ],
+      "updatedAt": "2026-12-07T10:27:18.083Z"
     }
   },
   "searchIndex": {},
@@ -52018,6 +52540,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639238115-7tm79",
+      "timestamp": "2026-12-07T10:27:18.083Z",
+      "section": "anime",
+      "summary": "Indicizzate 1882 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639142095-u4xzu",
       "timestamp": "2026-12-07T10:25:42.069Z",
@@ -52311,12 +52839,6 @@
       "timestamp": "2026-12-07T10:06:13.870Z",
       "section": "anime",
       "summary": "Indicizzate 838 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637955837-paegp",
-      "timestamp": "2026-12-07T10:05:55.830Z",
-      "section": "anime",
-      "summary": "Indicizzate 808 serie uniche con alias ed errori AI"
     }
   ]
 }
