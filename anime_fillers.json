@@ -45,6 +45,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "air gear",
+    "mal_id": 857,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "akame ga kill",
     "mal_id": 22199,
     "fillerEpisodes": [
@@ -1794,6 +1799,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "frame arms girl",
+    "mal_id": 34427,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "free",
     "mal_id": 18507,
     "fillerEpisodes": []
@@ -1919,6 +1929,21 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "haikyuu",
+    "mal_id": 20583,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "haikyuu 2",
+    "mal_id": 28891,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "haikyuu 3",
+    "mal_id": 32935,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "he does a body good",
     "mal_id": 65325,
     "fillerEpisodes": []
@@ -1971,6 +1996,11 @@
   {
     "normalizedTitle": "hunter x hunter 2011",
     "mal_id": 11061,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hybrid child",
+    "mal_id": 11135,
     "fillerEpisodes": []
   },
   {
@@ -2252,6 +2282,11 @@
   {
     "normalizedTitle": "mob psycho 100",
     "mal_id": 32182,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "monster musume no iru nichijou",
+    "mal_id": 30307,
     "fillerEpisodes": []
   },
   {
@@ -2582,6 +2617,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "nichijou",
+    "mal_id": 10165,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "nisekoi",
     "mal_id": 18897,
     "fillerEpisodes": []
@@ -2589,6 +2629,11 @@
   {
     "normalizedTitle": "nisekoi 2",
     "mal_id": 27787,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "no 6",
+    "mal_id": 10161,
     "fillerEpisodes": []
   },
   {
@@ -2882,6 +2927,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "saiunkoku monogatari",
+    "mal_id": 957,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "saiunkoku monogatari 2",
+    "mal_id": 1914,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "sakamoto desu ga",
     "mal_id": 32542,
     "fillerEpisodes": []
@@ -2894,6 +2949,11 @@
   {
     "normalizedTitle": "sakurada reset",
     "mal_id": 34102,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "sakurako san no ashimoto ni wa shitai ga umatteiru",
+    "mal_id": 30187,
     "fillerEpisodes": []
   },
   {
@@ -2914,6 +2974,11 @@
   {
     "normalizedTitle": "sekai ichi hatsukoi",
     "mal_id": 9926,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "sekai ichi hatsukoi 2",
+    "mal_id": 11123,
     "fillerEpisodes": []
   },
   {
@@ -3129,6 +3194,16 @@
   {
     "normalizedTitle": "working 3",
     "mal_id": 25879,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "xxxholic",
+    "mal_id": 861,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "xxxholic kei",
+    "mal_id": 3091,
     "fillerEpisodes": []
   },
   {
