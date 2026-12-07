@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 278,
-  "updatedAt": "2026-12-07T10:30:18.701Z",
+  "version": 281,
+  "updatedAt": "2026-12-07T10:30:56.371Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -54943,6 +54943,487 @@
         "Isekai Shikkaku serie"
       ],
       "updatedAt": "2026-12-07T10:30:18.701Z"
+    },
+    "the banished former hero lives as he pleases": {
+      "key": "the banished former hero lives as he pleases",
+      "title": "The Banished Former Hero Lives as He Pleases",
+      "jtitle": "Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita",
+      "aliases": [
+        "Dekisokonai",
+        "The Banished Former Hero",
+        "Exiled Hero Lives as He Pleases",
+        "Dekisokonai to Yobareta Motoeiyuu",
+        "Hero esiliato",
+        "Banished Former Hero",
+        "Dekisokona",
+        "The Banished FormerHero",
+        "L'eroe esiliato",
+        "Dekisokonay",
+        "Motoeiyuu"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "windy tales": {
+      "key": "windy tales",
+      "title": "Windy Tales",
+      "jtitle": "Fuujin Monogatari",
+      "aliases": [
+        "Fugin Monogatari",
+        "WindyTales",
+        "Storie di vento",
+        "Fugin Monogatary",
+        "Fuujin Monogatary",
+        "Windy Story",
+        "Windy Tale",
+        "Fuujin Tales"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "sky of iriya summer of ufo": {
+      "key": "sky of iriya summer of ufo",
+      "title": "Sky of Iriya, Summer of UFO",
+      "jtitle": "Iriya no Sora, UFO no Natsu",
+      "aliases": [
+        "Iriya no Sora",
+        "Sky of Iriya",
+        "UFO no Natsu",
+        "Iriya no Sora UFO no Natsu",
+        "Sky of Iriya Summer of UFO",
+        "Iriya no Sora UFO",
+        "Cielo di Iriya",
+        "Iriya no Sora UFO Summer",
+        "Iria no Sora",
+        "Iriya no Sura"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "jing king of bandits": {
+      "key": "jing king of bandits",
+      "title": "Jing: King of Bandits",
+      "jtitle": "Ou Dorobou Jing",
+      "aliases": [
+        "Jing King of Bandits",
+        "Jing",
+        "King of Bandits",
+        "Jing il re dei banditi",
+        "Ou Dorobo Jing",
+        "Jing Bandits",
+        "Jing King",
+        "King of Bandit Jing",
+        "Jing re dei ladri"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "viral hit": {
+      "key": "viral hit",
+      "title": "Viral Hit",
+      "jtitle": "Kenka Dokugaku",
+      "aliases": [
+        "ViralHit",
+        "Kenka Dokugaku Anime",
+        "How to Fight",
+        "Kenka Dogukaku",
+        "Viral Hit Anime",
+        "Kenka Docugaku",
+        "Viral Hitt",
+        "Combattimento virale"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "shadowverse flame arc hen": {
+      "key": "shadowverse flame arc hen",
+      "title": "Shadowverse Flame: Arc-hen",
+      "jtitle": "Shadowverse Flame: Arc-hen",
+      "aliases": [
+        "Shadowverse Flame",
+        "Shadowverse Flame Arc-hen",
+        "Shadowverse Flame Arc Hen",
+        "Shadowverse Arc Hen",
+        "Shadowverse Flame Archen",
+        "Shadowverse Anime",
+        "Shadowverse Flame Serie",
+        "Shadowverse Flame Arken",
+        "Shadowverse Flame Arc"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "memories ita": {
+      "key": "memories ita",
+      "title": "Memories (ITA)",
+      "jtitle": "Memories (ITA)",
+      "aliases": [
+        "Memories",
+        "Memories Anime",
+        "Memories Movie",
+        "Memories Otomo",
+        "Memories Katsuhiro Otomo",
+        "Memories ITA",
+        "Memories Film",
+        "Memories 1995",
+        "Memoriess"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "battle athletess daiundoukai": {
+      "key": "battle athletess daiundoukai",
+      "title": "Battle Athletess Daiundoukai",
+      "jtitle": "Battle Athletes Victory",
+      "aliases": [
+        "Battle Athletes",
+        "Daiundoukai",
+        "Battle Athletes Daiundoukai",
+        "Battle Athletess",
+        "Battle Athletes Daiundokai",
+        "Battle Athletes OVA",
+        "Battle Athletes Anime",
+        "Daiundokai"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "jester the adventurer": {
+      "key": "jester the adventurer",
+      "title": "Jester the Adventurer",
+      "jtitle": "Gokudou-kun Manyuuki",
+      "aliases": [
+        "Gokudo-kun Manyuki",
+        "Gokudou kun Manyuuki",
+        "Jester Adventurer",
+        "Gokudo kun Manyuki",
+        "Jester the Adventure",
+        "Gokudo Manyuki",
+        "Jester Anime",
+        "Gokudou"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "starry sky": {
+      "key": "starry sky",
+      "title": "Starry☆Sky",
+      "jtitle": "Starry☆Sky",
+      "aliases": [
+        "Starry Sky",
+        "StarrySky",
+        "Starry Sky Anime",
+        "Starry Sky Zodiac",
+        "Stary Sky",
+        "Starry Skai",
+        "Starry Sky Series",
+        "Starry Sky 12",
+        "Starry Sky OAV",
+        "StarrySky Anime"
+      ],
+      "updatedAt": "2026-12-07T10:30:47.001Z"
+    },
+    "the girl who leapt through space": {
+      "key": "the girl who leapt through space",
+      "title": "The Girl Who Leapt Through Space",
+      "jtitle": "Sora wo Kakeru Shoujo",
+      "aliases": [
+        "Sorakake",
+        "Sora o Kakeru Shojo",
+        "Sora wo Kakaru Shojo",
+        "La ragazza che salta nello spazio",
+        "Girl who leapt through space",
+        "Sora wo Kakeru Shōjo",
+        "Sorao Kakeru Shoujo",
+        "Sorakake anime"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "diamond daydreams": {
+      "key": "diamond daydreams",
+      "title": "Diamond Daydreams",
+      "jtitle": "Kita e.: Diamond Dust Drops",
+      "aliases": [
+        "Kita e Diamond Dust Drops",
+        "Kita e",
+        "Diamond Day Dreams",
+        "Diamond Days Dreams",
+        "Kita e Diamond Dust",
+        "Kita e. Diamond Dust Drops",
+        "Diamon Daydreams",
+        "Daimond Daydreams",
+        "Kita e anime"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "the cafe terrace and its goddesses": {
+      "key": "the cafe terrace and its goddesses",
+      "title": "The Café Terrace and Its Goddesses",
+      "jtitle": "Megami no Café Terrace",
+      "aliases": [
+        "The Cafe Terrace and its Goddesses",
+        "Megami no Cafe Terrace",
+        "Megami no Cafe",
+        "Goddess Cafe Terrace",
+        "Megami no Cafe Terrace e le dee",
+        "Il caffe delle dee",
+        "Megami no Kafe",
+        "Megami no Cafe Terrace anime",
+        "Cafe Terrace and Goddesses"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "2 5 dimensional seduction": {
+      "key": "2 5 dimensional seduction",
+      "title": "2.5 Dimensional Seduction",
+      "jtitle": "2.5-jigen no Ririsa",
+      "aliases": [
+        "2.5 Jigen no Ririsa",
+        "2.5 Dimensional Seduction anime",
+        "2.5 Jigen no Lilysa",
+        "2.5 Jigen no Ririsaa",
+        "2.5次元の誘惑",
+        "2.5 Dimensional Seduction sub",
+        "Due punti cinque dimensional seduction",
+        "2.5 D Seduction"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "days with my stepsister": {
+      "key": "days with my stepsister",
+      "title": "Days with My Stepsister",
+      "jtitle": "Gimai Seikatsu",
+      "aliases": [
+        "Vita con la sorellastra",
+        "Days with my step sister",
+        "Gimai Seikatsu anime",
+        "Gimai Seikatsu sub",
+        "Days with my step-sister",
+        "Vita con mia sorellastra",
+        "Gimais eikatsu",
+        "Gimay Seikatsu"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "the magical girl and the evil lieutenant used to be archenemies": {
+      "key": "the magical girl and the evil lieutenant used to be archenemies",
+      "title": "The Magical Girl and the Evil Lieutenant Used to Be Archenemies",
+      "jtitle": "Katsute Mahou Shoujo to Aku wa Tekitai shiteita.",
+      "aliases": [
+        "The Magical Girl and the Evil Lieutenant",
+        "Katsute Mahou Shoujo to Aku wa Tekitai shiteita",
+        "Katsute Mahou Shoujo",
+        "Magical Girl and Evil Lieutenant",
+        "Katsute Maho Shojo",
+        "Katsute Mahou Shoujo to Aku wa",
+        "La ragazza magica e il luogotenente malvagio",
+        "Katsute Mahou Shoujo to Aku",
+        "Katsute Mahou",
+        "Katsute Maho"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "kinnikuman perfect origin arc": {
+      "key": "kinnikuman perfect origin arc",
+      "title": "Kinnikuman Perfect Origin Arc",
+      "jtitle": "Kinnikuman: Kanpeki Chоujin Shiso-hen",
+      "aliases": [
+        "Kinnikuman Kanpeki Choujin Shiso-hen",
+        "Kinnikuman Perfect Origin",
+        "Kinnikuman Kanpeki Choujin",
+        "Kinnikuman Perfect Origin Arc anime",
+        "Kinnikuman nuovo",
+        "Kinnikuman Kanpeki Chojin Shiso-hen",
+        "Kinnikuman Perfect Origin Arc sub",
+        "Kinnikuman perfect",
+        "Kinnikuman Kanpeki"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "love is indivisible by twins": {
+      "key": "love is indivisible by twins",
+      "title": "Love Is Indivisible by Twins",
+      "jtitle": "Koi wa Futago de Warikirenai",
+      "aliases": [
+        "L'amore non si divide tra gemelle",
+        "Koi wa Futago",
+        "Koi wa Futago de Warikirenai anime",
+        "Koi wa Futago de",
+        "Love is indivisible by twin",
+        "Koiwa Futago de Warikirenai",
+        "Amore tra gemelle",
+        "Koi wa Futago de Warikireni"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "mayonaka punch": {
+      "key": "mayonaka punch",
+      "title": "Mayonaka Punch",
+      "jtitle": "MAYONAKA PUNCH",
+      "aliases": [
+        "Mayonaka Panci",
+        "Mayonaka Panch",
+        "Mayonaka Punch anime",
+        "Mayonaka Punch sub",
+        "Mayonaka Punch ita",
+        "Mayonaka Panche",
+        "Mayonaka Punch serie",
+        "Mayonaka Punch streaming"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "bamboo blade": {
+      "key": "bamboo blade",
+      "title": "Bamboo Blade",
+      "jtitle": "Bamboo Blade",
+      "aliases": [
+        "Bambu Blade",
+        "Bambo Blade",
+        "Bamboo Blede",
+        "Bamboo Blade anime",
+        "Bambù Blade",
+        "Bamboo Blade serie",
+        "Bamboo Blade ita",
+        "Bamboo Blade sub",
+        "Bamboo Blade streaming"
+      ],
+      "updatedAt": "2026-12-07T10:30:52.406Z"
+    },
+    "the empire of corpses": {
+      "key": "the empire of corpses",
+      "title": "The Empire of Corpses",
+      "jtitle": "Shisha no Teikoku",
+      "aliases": [
+        "L'impero dei cadaveri",
+        "The Empire of Corpse",
+        "Empire of Corpses",
+        "Shishanoteikoku",
+        "Impero dei cadaveri",
+        "Shisha no Teikoku anime",
+        "Corpse Empire",
+        "The Empire of Corpes"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "gun frontier": {
+      "key": "gun frontier",
+      "title": "Gun Frontier",
+      "jtitle": "Gun Frontier",
+      "aliases": [
+        "Gan Frontier",
+        "GunFrontier",
+        "Gun Frontera",
+        "Gun Fruntier",
+        "Gan Fronteer",
+        "Leiji Matsumoto Gun Frontier",
+        "GunFrontier anime"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "desert punk": {
+      "key": "desert punk",
+      "title": "Desert Punk",
+      "jtitle": "Sunabouzu",
+      "aliases": [
+        "Suna bouzu",
+        "DesertPunk",
+        "Sunabozo",
+        "Sunabozu anime",
+        "Desert Punc",
+        "Il demone del deserto",
+        "Sunabouzu anime"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "terra e": {
+      "key": "terra e",
+      "title": "Terra e...",
+      "jtitle": "Toward the Terra",
+      "aliases": [
+        "Terra e",
+        "Terra e anime",
+        "Terra e... anime",
+        "Verso la terra",
+        "Terra e movie",
+        "Terra e serie",
+        "Terra e 1980",
+        "Terra e 2007"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "blood the last vampire": {
+      "key": "blood the last vampire",
+      "title": "Blood: The Last Vampire",
+      "jtitle": "Blood: The Last Vampire",
+      "aliases": [
+        "Blood The Last Vampire",
+        "Blood",
+        "Blood Last Vampire",
+        "Blood the last vampair",
+        "Blood the last vampyre",
+        "Blood film",
+        "Blood anime",
+        "Blood the last vampire movie"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "white snake": {
+      "key": "white snake",
+      "title": "White Snake",
+      "jtitle": "Bai She: Yuan Qi",
+      "aliases": [
+        "Bai She Yuan Qi",
+        "White Snake film",
+        "White Snake movie",
+        "Bian She",
+        "White Snake anime",
+        "Il serpente bianco",
+        "White Snake 2019"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "ride back": {
+      "key": "ride back",
+      "title": "Ride Back",
+      "jtitle": "RideBack",
+      "aliases": [
+        "Ride Back anime",
+        "Ridebak",
+        "Ride back serie",
+        "Ride back motocicletta",
+        "Ride Back anime 2009"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "kiddy grade": {
+      "key": "kiddy grade",
+      "title": "Kiddy Grade",
+      "jtitle": "Kiddy Grade",
+      "aliases": [
+        "Kiddy Grade anime",
+        "KiddyGrade",
+        "Kiddy Greid",
+        "Kiddy Grede",
+        "Kiddy Grade serie",
+        "Kiddy Grade sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "kiddy girl and": {
+      "key": "kiddy girl and",
+      "title": "Kiddy GiRL-AND",
+      "jtitle": "Kiddy Girl-AND",
+      "aliases": [
+        "Kiddy Girl AND",
+        "Kiddy GirlAnd",
+        "Kiddy Girl And anime",
+        "Kiddy Girl-AND serie"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "best student council": {
+      "key": "best student council",
+      "title": "Best Student Council",
+      "jtitle": "Gokujou Seitokai",
+      "aliases": [
+        "Gokujo Seitokai",
+        "Best Student Council anime",
+        "Gokujou Seitokai anime",
+        "Best student council serie",
+        "Gokujou seitokai sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:30:56.371Z"
     }
   },
   "searchIndex": {},
@@ -54985,6 +55466,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639456396-5l1y0",
+      "timestamp": "2026-12-07T10:30:56.371Z",
+      "section": "anime",
+      "summary": "Indicizzate 2766 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639418719-w8eon",
       "timestamp": "2026-12-07T10:30:18.701Z",
@@ -55278,12 +55765,6 @@
       "timestamp": "2026-12-07T10:07:12.880Z",
       "section": "anime",
       "summary": "Indicizzate 902 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638008614-553tu",
-      "timestamp": "2026-12-07T10:06:48.607Z",
-      "section": "anime",
-      "summary": "Indicizzate 872 serie uniche con alias ed errori AI"
     }
   ]
 }
