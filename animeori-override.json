@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 283,
-  "updatedAt": "2026-12-07T10:31:12.315Z",
+  "version": 285,
+  "updatedAt": "2026-12-07T10:32:47.394Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -55765,6 +55765,377 @@
         "Neet kunoichi episodi"
       ],
       "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "bokurano": {
+      "key": "bokurano",
+      "title": "Bokurano",
+      "jtitle": "Bokura no",
+      "aliases": [
+        "Bokurano anime",
+        "Bokuranno",
+        "Bokirano",
+        "Bokura no anime",
+        "Bocura no",
+        "Bokurano manga",
+        "Bokurano serie",
+        "Bokurano sub ita",
+        "Bokurano italia"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "yakitate japan": {
+      "key": "yakitate japan",
+      "title": "Yakitate!! Japan",
+      "jtitle": "Yakitate!! Japan",
+      "aliases": [
+        "Yakitate Japan",
+        "Yakitate Japan anime",
+        "Yakitate giapan",
+        "Iakitate japan",
+        "Yakitate japan ita",
+        "Iachitate japan",
+        "Yakitate japan sub",
+        "Yakitate japan serie",
+        "Yakitate!!",
+        "Panico a tavola",
+        "Yakitate japan streaming"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "wish upon the pleiades": {
+      "key": "wish upon the pleiades",
+      "title": "Wish Upon the Pleiades",
+      "jtitle": "Houkago no Pleiades",
+      "aliases": [
+        "Wish upon the pleiades anime",
+        "Wish upon the pleiades sub ita",
+        "Pleiades anime",
+        "Houkago no pleiades ita",
+        "Wish upon the pleiades serie",
+        "Wish upon the pleiades streaming",
+        "Uish upon the pleiades",
+        "Houcago no pleiades",
+        "Wish upon the pleiades italia"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "why does nobody remember me in this world": {
+      "key": "why does nobody remember me in this world",
+      "title": "Why Does Nobody Remember Me in This World?",
+      "jtitle": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
+      "aliases": [
+        "Why Does Nobody Remember Me",
+        "Naze Boku no Sekai wo",
+        "Why does nobody remember me anime",
+        "Why does nobody remember me sub",
+        "Naze boku no sekai",
+        "Why does nobody remember me ita",
+        "Naze boku no sekai anime",
+        "Why does nobody remember me serie",
+        "Why does nobody remember me streaming",
+        "Naze boku no sekai wo daremo",
+        "Why does nobody remember me italia"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "dahlia in bloom crafting a fresh start with magical tools": {
+      "key": "dahlia in bloom crafting a fresh start with magical tools",
+      "title": "Dahlia in Bloom: Crafting a Fresh Start with Magical Tools",
+      "jtitle": "Madougushi Dahliya wa Utsumukanai",
+      "aliases": [
+        "Dahlia in Bloom",
+        "Dahlia in bloom anime",
+        "Dahlia in bloom sub ita",
+        "Madougushi dahliya",
+        "Dahlia in bloom streaming",
+        "Dahlia in bloom serie",
+        "Dahlia in bloom ita",
+        "Dalia in bloom",
+        "Madogushi dahliya",
+        "Dahlia in bloom italia"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "zenshu": {
+      "key": "zenshu",
+      "title": "ZENSHU",
+      "jtitle": "Zenshuu.",
+      "aliases": [
+        "Zenshuu",
+        "Zenshu anime",
+        "Zenshu sub ita",
+        "Zenshu serie",
+        "Zenshu streaming",
+        "Zenshuu anime",
+        "Zenshuu sub",
+        "Zenshu ita",
+        "Zenshuu ita",
+        "Zenshu italia"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "code geass roze of the recapture": {
+      "key": "code geass roze of the recapture",
+      "title": "Code Geass: Rozé of the Recapture",
+      "jtitle": "Code Geass: Dakkan no Rozé",
+      "aliases": [
+        "Code Geass Roze",
+        "Dakkan no Roze",
+        "Code Geass Roze of the Recapture",
+        "Code geass roze anime",
+        "Code geass roze sub ita",
+        "Code geass roze serie",
+        "Dakkan no roze anime",
+        "Code geass roze streaming",
+        "Code geass roze ita",
+        "Code geass dakkan no roze",
+        "Code geass roze italia"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "wcdonald s": {
+      "key": "wcdonald s",
+      "title": "WcDonald's",
+      "jtitle": "WcDonald's",
+      "aliases": [
+        "Wcdonalds",
+        "Wcdonald",
+        "Wcdonalds anime",
+        "Wcdonalds serie",
+        "Wcdonalds sub ita",
+        "Wcdonalds streaming",
+        "Wc donald",
+        "Wcdonalds ita",
+        "Wcdonalds italia",
+        "Wcdonalds serie anime"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "plus sized elf": {
+      "key": "plus sized elf",
+      "title": "Plus-Sized Elf",
+      "jtitle": "Elf-san wa Yaserarenai.",
+      "aliases": [
+        "Elf-san wa Yaserarenai",
+        "Plus sized elf anime",
+        "Plus sized elf sub ita",
+        "Elf san wa yaserarenai",
+        "Plus sized elf serie",
+        "Plus sized elf streaming",
+        "Plus sized elf ita",
+        "Elf san wa yaserarenai anime",
+        "Plus sized elf italia",
+        "Plus sized elf manga"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "alice gear aegis doki actress darake no mermaid grand prix": {
+      "key": "alice gear aegis doki actress darake no mermaid grand prix",
+      "title": "Alice Gear Aegis: Doki! Actress Darake no Mermaid Grand Prix♥",
+      "jtitle": "Alice Gear Aegis: Doki! Actress Darake no Mermaid Grand Prix♥",
+      "aliases": [
+        "Alice Gear Aegis Doki",
+        "Alice gear aegis mermaid grand prix",
+        "Alice gear aegis doki anime",
+        "Alice gear aegis doki sub",
+        "Alice gear aegis doki ita",
+        "Alice gear aegis serie",
+        "Alice gear aegis streaming",
+        "Alice gear aegis mermaid",
+        "Alice gear aegis doki italia",
+        "Alice gear aegis anime",
+        "Alice gear aegis doki sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:32:42.657Z"
+    },
+    "atri my dear moments": {
+      "key": "atri my dear moments",
+      "title": "ATRI -My Dear Moments",
+      "jtitle": "ATRI: My Dear Moments",
+      "aliases": [
+        "ATRI My Dear Moments",
+        "Atri anime",
+        "Atri My Dear",
+        "Atri MyDearMoments",
+        "Atri",
+        "Atri mia dear moments",
+        "Atry",
+        "Atri my dear moment",
+        "Atri My Dear Moments anime",
+        "Atri anime ita",
+        "Atri serie"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "delico s nursery": {
+      "key": "delico s nursery",
+      "title": "Delico's Nursery",
+      "jtitle": "Delico's Nursery",
+      "aliases": [
+        "Delicos Nursery",
+        "Delico nursery",
+        "Delicosnursery",
+        "Deliko s nursery",
+        "Delico s nurseri",
+        "Delicos nurseri",
+        "Delico nursery anime",
+        "Delico",
+        "Delicos",
+        "Delico s",
+        "Delico s nursery anime"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "redline": {
+      "key": "redline",
+      "title": "Redline",
+      "jtitle": "Redline",
+      "aliases": [
+        "Red line",
+        "Redline anime",
+        "Red lain",
+        "Red line anime",
+        "Redline film",
+        "Redline ita",
+        "Redlain",
+        "Redlin",
+        "Red line film",
+        "Red line ita",
+        "Red line movie"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "maquia when the promised flower blooms": {
+      "key": "maquia when the promised flower blooms",
+      "title": "Maquia: When the Promised Flower Blooms",
+      "jtitle": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
+      "aliases": [
+        "Maquia",
+        "Maquia film",
+        "Sayonara no Asa",
+        "Sayonara no Asa ni",
+        "Maquia when the promised flower",
+        "Maquia anime",
+        "Maquia when the promised flower blooms",
+        "Makia",
+        "Maquia ita",
+        "Maquia movie",
+        "Maquia quando il fiore",
+        "Maquia promised flower"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "dragon raja the blazing dawn": {
+      "key": "dragon raja the blazing dawn",
+      "title": "Dragon Raja -The Blazing Dawn",
+      "jtitle": "Long Zu",
+      "aliases": [
+        "Dragon Raja",
+        "Dragon Raja anime",
+        "Dragon Raja The Blazing Dawn",
+        "Dragon Raja ita",
+        "Dragon Radia",
+        "Dragon Raia",
+        "Dragon Raja blazing dawn",
+        "Dragon Raja serie",
+        "Dragon Raga",
+        "Dragon Raja donghua",
+        "Dragon Raja ep"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "pseudo harem": {
+      "key": "pseudo harem",
+      "title": "Pseudo Harem",
+      "jtitle": "Giji Harem",
+      "aliases": [
+        "PseudoHarem",
+        "Gijiharem",
+        "Pseudo harem anime",
+        "Pseudo harem ita",
+        "Pseudo arem",
+        "Pseudo harem serie",
+        "Pseudo harem sub",
+        "Pseudo harem ep",
+        "Pseudo harem 1",
+        "Pseudo harem episodio"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "makeine too many losing heroines": {
+      "key": "makeine too many losing heroines",
+      "title": "Makeine: Too Many Losing Heroines",
+      "jtitle": "Make Heroine ga Oosugiru",
+      "aliases": [
+        "Makeine",
+        "Too Many Losing Heroines",
+        "Makeine anime",
+        "Makeine ita",
+        "Makeine too many losing",
+        "Makeine ep",
+        "Make ine",
+        "Makeine serie",
+        "Makeine sub",
+        "Makeine eng",
+        "Makeine 1"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "narenare cheer for you": {
+      "key": "narenare cheer for you",
+      "title": "Narenare -Cheer for you",
+      "jtitle": "Na Nare Hana Nare",
+      "aliases": [
+        "Narenare",
+        "Narenare Cheer for you",
+        "Narenare anime",
+        "Narenare ita",
+        "Narenare serie",
+        "Narenare sub",
+        "Narenare cheer",
+        "Na nare hana",
+        "Narenare ep",
+        "Narenare episode",
+        "Narenare 1"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "i parry everything": {
+      "key": "i parry everything",
+      "title": "I Parry Everything",
+      "jtitle": "Ore wa Subete wo \"Parry\" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",
+      "aliases": [
+        "Ore wa Subete wo Parry suru",
+        "I Parry Everything anime",
+        "I Parry Everything ita",
+        "I Parry Everything serie",
+        "I parry",
+        "I parry everything ep",
+        "I parry everything sub",
+        "I parry everyting",
+        "I pari everything",
+        "I parry anime",
+        "I parry everything 1"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "twilight out of focus": {
+      "key": "twilight out of focus",
+      "title": "Twilight Out of Focus",
+      "jtitle": "Tasogare Out Focus",
+      "aliases": [
+        "Twilight Out of Focus anime",
+        "Twilight Out of Focus ita",
+        "Twilight out of focus serie",
+        "Twilight out focus",
+        "Twilight out of focus ep",
+        "Twilight out of focus sub",
+        "Tasogare out of focus",
+        "Twilight out of foccus",
+        "Twilight out of focus 1",
+        "Twilight out of focus manga"
+      ],
+      "updatedAt": "2026-12-07T10:32:47.394Z"
     }
   },
   "searchIndex": {},
