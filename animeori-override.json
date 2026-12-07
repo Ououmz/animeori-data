@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 88,
-  "updatedAt": "2026-12-07T09:57:14.243Z",
+  "version": 91,
+  "updatedAt": "2026-12-07T09:57:34.303Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -9581,6 +9581,529 @@
         "Anime Gataris ita sub"
       ],
       "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "wake up girls": {
+      "key": "wake up girls",
+      "title": "Wake Up, Girls",
+      "jtitle": "Wake Up, Girls",
+      "aliases": [
+        "Wake Up Girls",
+        "WUG",
+        "Wake Up Girls anime",
+        "WakeUp Girls",
+        "Wake Up Girl",
+        "Ueic ap girls",
+        "Wakeupgirls",
+        "Wake Up Girls serie",
+        "Wake Up Girls italia",
+        "Wug anime",
+        "Wake App Girls"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "blend s": {
+      "key": "blend s",
+      "title": "Blend S",
+      "jtitle": "BLEND-S",
+      "aliases": [
+        "Blends",
+        "Blend S anime",
+        "Blend Esse",
+        "Blend S italia",
+        "Blends anime",
+        "Blend S sub ita",
+        "Blend S ita",
+        "Blend S serie",
+        "Blend Ess",
+        "Bland S"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "boku no kanojo ga majimesugiru sho bitch na ken": {
+      "key": "boku no kanojo ga majimesugiru sho bitch na ken",
+      "title": "Boku no Kanojo ga Majimesugiru Sho-bitch na Ken",
+      "jtitle": "My Girlfriend is Shobitch",
+      "aliases": [
+        "Shobitch",
+        "Sho-bitch na Ken",
+        "Boku no Kanojo ga Majimesugiru",
+        "Shobitch anime",
+        "Boku no Kanojo ga Majimesugiru Sho bitch",
+        "Sio bittc",
+        "My girlfriend is sho bitch",
+        "Boku no kanojo sho bitch",
+        "Shobitch ita",
+        "Boku no Kanojo ga"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "urahara": {
+      "key": "urahara",
+      "title": "Urahara",
+      "jtitle": "URAHARA",
+      "aliases": [
+        "Ura hara",
+        "Urahara anime",
+        "Uraara",
+        "Urahara italia",
+        "Urahara sub ita",
+        "Urahara serie",
+        "Urahara ita",
+        "Urahara tokyo",
+        "Urahara harajuku",
+        "Urahara anime ita",
+        "Urahara sub"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "uq holder mahou sensei negima": {
+      "key": "uq holder mahou sensei negima",
+      "title": "UQ Holder! Mahou Sensei Negima",
+      "jtitle": "UQ Holder",
+      "aliases": [
+        "UQ Holder Mahou Sensei Negima",
+        "UQ Holder Negima",
+        "Mahou Sensei Negima 2",
+        "UQ Holder anime",
+        "UQ Holder italia",
+        "UQ Holder ita",
+        "Negima UQ Holder",
+        "Uqholder",
+        "UQ Holder sub ita",
+        "UQ Holder serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "two car": {
+      "key": "two car",
+      "title": "Two Car",
+      "jtitle": "TWOCAR",
+      "aliases": [
+        "Two Car anime",
+        "Two Car italia",
+        "Two Car racing",
+        "Two Car sub ita",
+        "Two Car ita",
+        "TwoCar anime",
+        "Two Car serie",
+        "Tu car",
+        "Two Car racing anime",
+        "Two car anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "dies irae": {
+      "key": "dies irae",
+      "title": "Dies Irae",
+      "jtitle": "Day of Wrath",
+      "aliases": [
+        "Dies Irae anime",
+        "Dies Irae italia",
+        "Dies Irae sub ita",
+        "Dies Irae ita",
+        "Dies Irae serie",
+        "Dies ire",
+        "Dies Irae visual novel anime",
+        "Dies Irae sub",
+        "Dies Irae ita sub",
+        "Dies Irae ep"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "dynamic chord": {
+      "key": "dynamic chord",
+      "title": "Dynamic Chord",
+      "jtitle": "DYNAMIC CHORD",
+      "aliases": [
+        "Dynamic Chord anime",
+        "Dynamic Chord italia",
+        "Dynamic Cord",
+        "Dynamic Chord sub ita",
+        "Dynamic Chord ita",
+        "Dynamic Chord serie",
+        "Dynamic Chord band",
+        "Dynamic Chord music",
+        "Dynamic Chord sub",
+        "Dinamic Chord",
+        "Dynamic Chord anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "tsukipro": {
+      "key": "tsukipro",
+      "title": "Tsukipro",
+      "jtitle": "Tsukipro",
+      "aliases": [
+        "Tsukipro the Animation",
+        "Tsukipro anime",
+        "Tsukipro italia",
+        "Tsukipro sub ita",
+        "Tsukipro ita",
+        "Tsukipro serie",
+        "Tsukipro sub",
+        "Tsuki pro",
+        "Tsukipro anime ita",
+        "Tsukipro animation",
+        "Tsukipro idol"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "houseki no kuni": {
+      "key": "houseki no kuni",
+      "title": "Houseki no Kuni",
+      "jtitle": "Land of the Lustrous",
+      "aliases": [
+        "Houseki no Kuni anime",
+        "Houseki no Kuni italia",
+        "Houseki no Kuni sub ita",
+        "Houseki no Kuni ita",
+        "Houseki no Kuni serie",
+        "Land of the Lustrous anime",
+        "Housekinokuni",
+        "Houseki no Kuni sub",
+        "Houseki no Kuni 3d",
+        "Houseki no Kuni anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:21.579Z"
+    },
+    "hoozuki no reitetsu": {
+      "key": "hoozuki no reitetsu",
+      "title": "Hoozuki no Reitetsu",
+      "jtitle": "Hozuki's Coolheadedness",
+      "aliases": [
+        "Hozuki no Reitetsu",
+        "Hozuki coolheadedness",
+        "Hozuki no Retetsu",
+        "Hozuki reitetsu",
+        "Hoozuki no reitetsu anime",
+        "Hozukino reitetsu",
+        "Hoozuki no reitesu"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "imouto sae ireba ii": {
+      "key": "imouto sae ireba ii",
+      "title": "Imouto sae Ireba Ii.",
+      "jtitle": "A Sister's All You Need",
+      "aliases": [
+        "Imouto sae Ireba Ii",
+        "Imouto sae ireba i",
+        "Imouto sae irebaii",
+        "Imoto sae ireba ii",
+        "Imouto sa ireba ii",
+        "Sisters all you need",
+        "Imouto sae ireba",
+        "A sisters all you need",
+        "Imouto sae ireba ii anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "infini t force": {
+      "key": "infini t force",
+      "title": "Infini-T Force",
+      "jtitle": "Infini-T Force",
+      "aliases": [
+        "Infini T Force",
+        "InfiniT Force",
+        "Infiniti Force",
+        "Infini force",
+        "Infini t-force",
+        "Infini TForce",
+        "InfiniTForce",
+        "Infini t force anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "inuyashiki": {
+      "key": "inuyashiki",
+      "title": "Inuyashiki",
+      "jtitle": "Inuyashiki: Last Hero",
+      "aliases": [
+        "Inuyashiki Last Hero",
+        "Inuiashiki",
+        "Inuyashiki the last hero",
+        "Inuyashiki anime",
+        "Inuyashiki lastiro",
+        "Inuyashiki hero",
+        "Inuyashiki lasto hero",
+        "Inuyashiki l ast hero"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "the idolm ster": {
+      "key": "the idolm ster",
+      "title": "The iDOLM@STER",
+      "jtitle": "THE IDOLM@STER",
+      "aliases": [
+        "Idolmaster",
+        "The idolmaster",
+        "Idolm ster",
+        "Idolm@ster",
+        "Idol master",
+        "The idol master",
+        "Idolmaster anime",
+        "Idol master anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "itsudatte bokura no koi wa 10 cm datta": {
+      "key": "itsudatte bokura no koi wa 10 cm datta",
+      "title": "Itsudatte Bokura no Koi wa 10 cm Datta.",
+      "jtitle": "Our love has always been 10 centimeters apart.",
+      "aliases": [
+        "Itsudatte Bokura no Koi wa 10 cm Datta",
+        "Our love has always been 10 centimeters apart",
+        "Itsudatte bokura no koi wa 10cm",
+        "Koi wa 10 cm datta",
+        "Itsudatte bokura no koi",
+        "Itsudatte bokura no koi wa",
+        "Itsudatte bokura",
+        "Itsudatte bokura koi 10cm",
+        "Itsudatte bokura no koi wa 10 cm",
+        "Our love has always been"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "taishou mebiusline chicchai san": {
+      "key": "taishou mebiusline chicchai san",
+      "title": "Taishou Mebiusline: Chicchai-san",
+      "jtitle": "Taishou Mebiusline: Chicchai-san",
+      "aliases": [
+        "Taishou Mebiusline Chicchai san",
+        "Taishou mebiusline",
+        "Chicchai-san",
+        "Taisho mebiusline chicchai san",
+        "Taishou mebiusline chicchaisan",
+        "Taishou mebius line chicchai san",
+        "Taisho mebius line",
+        "Taishou mebiusline anime",
+        "Chicchai san"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "juuni taisen": {
+      "key": "juuni taisen",
+      "title": "Juuni Taisen",
+      "jtitle": "Juni Taisen: Zodiac War",
+      "aliases": [
+        "Juni Taisen",
+        "Zodiac War",
+        "Juuni taisen zodiac war",
+        "Juni taisen zodiac war",
+        "Juuni taisen anime",
+        "Juni taisen anime",
+        "Junitaisen",
+        "Juunitaisen",
+        "Juni taisen zodiac"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "food wars the third plate": {
+      "key": "food wars the third plate",
+      "title": "Food Wars! The Third Plate",
+      "jtitle": "Shokugeki no Souma: San no Sara",
+      "aliases": [
+        "Shokugeki no Souma San no Sara",
+        "Food Wars 3",
+        "Shokugeki no Soma 3",
+        "Food wars third plate",
+        "Shokugeki no souma 3 stagione",
+        "Food wars 3 stagione",
+        "Food wars third plate anime",
+        "Shokugeki no souma third plate"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "just because": {
+      "key": "just because",
+      "title": "Just Because",
+      "jtitle": "Just Because",
+      "aliases": [
+        "Just Because anime",
+        "Just because serie",
+        "Just becouse",
+        "Just be cause",
+        "Justbecause",
+        "Just because anime sub",
+        "Just because sub",
+        "Just because sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.929Z"
+    },
+    "kino no tabi the beautiful world": {
+      "key": "kino no tabi the beautiful world",
+      "title": "Kino no Tabi: The Beautiful World",
+      "jtitle": "Kino no Tabi: The Beautiful World - The Animated Series",
+      "aliases": [
+        "Kino no Tabi",
+        "Kino's Journey",
+        "Kino no Travi",
+        "Kino no Tabbi",
+        "Kino The Beautiful World",
+        "Kino no Tabi anime",
+        "Kino viaggio",
+        "Chino no tabi",
+        "Kino no tabbi the beautiful world",
+        "Kino no tabbi anime",
+        "Kino no tabi sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "konohana kitan": {
+      "key": "konohana kitan",
+      "title": "Konohana Kitan",
+      "jtitle": "Konohana Kitan",
+      "aliases": [
+        "Konohana Kidan",
+        "Konohana Kittan",
+        "Konohana Kytan",
+        "Conohana Kitan",
+        "Konohana Kitan anime",
+        "Konohana Kitan sub",
+        "Konohana Kitan ita",
+        "KonohanaKitan",
+        "Konahana Kitan",
+        "Konohana Kidan anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "children of the whales": {
+      "key": "children of the whales",
+      "title": "Children of the Whales",
+      "jtitle": "Kujira no Kora wa Sajou ni Utau",
+      "aliases": [
+        "Kujira no Kora",
+        "Children of the whales anime",
+        "I figli delle balene",
+        "Kujira no Kora anime",
+        "Kujira no Kora wa Sajou ni Utau anime",
+        "Children of the whals",
+        "Kujira no Kora wa Sajo ni Utau",
+        "Kujira no Cora",
+        "Children of the whales sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "shoujo shuumatsu ryokou": {
+      "key": "shoujo shuumatsu ryokou",
+      "title": "Shoujo Shuumatsu Ryokou",
+      "jtitle": "Girls' Last Tour",
+      "aliases": [
+        "Girls Last Tour",
+        "Shoujo Shumatsu Ryokou",
+        "Shojo Shumatsu Rioko",
+        "Girls Last Tour anime",
+        "Shoujo Shuumatsu Ryoko",
+        "Sciojo Sciumatsu Riocò",
+        "Shoujo Shuumatsu",
+        "Girls Last Tour sub ita",
+        "Shojo Shuumatsu Ryokou"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "sengoku night blood": {
+      "key": "sengoku night blood",
+      "title": "Sengoku Night Blood",
+      "jtitle": "Sengoku Night Blood",
+      "aliases": [
+        "Sengoku Night Blood anime",
+        "Sengoku Naito Buraddo",
+        "Sengoku Night Blod",
+        "Sengoku Night Blood sub",
+        "Sengoku Night Blood ita",
+        "Sengoku NightBloood",
+        "Sengoku Naitoburaddo",
+        "Sengoku Naitoblood",
+        "Sengoku Nigth Blood",
+        "Sengoku Night Bludo"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "recovery of an mmo junkie": {
+      "key": "recovery of an mmo junkie",
+      "title": "Recovery of an MMO Junkie",
+      "jtitle": "Net-juu no Susume",
+      "aliases": [
+        "Netjuu no Susume",
+        "Recovery of an MMO Junkie anime",
+        "Net juu no Susume",
+        "Netju no Susume",
+        "Recovery of MMO Junkie",
+        "Net-ju no Susume",
+        "Net ju no susume",
+        "Recovery of an mmo junk",
+        "Netjuu no Susume anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "ousama game": {
+      "key": "ousama game",
+      "title": "Ousama Game",
+      "jtitle": "King's Game",
+      "aliases": [
+        "Kings Game",
+        "Ousama Game The Animation",
+        "Ousama Game anime",
+        "Ousama Game sub ita",
+        "Ousama Game ita",
+        "Ousama Geim",
+        "Usama Game",
+        "Ousama Gme"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "osomatsu san": {
+      "key": "osomatsu san",
+      "title": "Osomatsu-san",
+      "jtitle": "Mr. Osomatsu",
+      "aliases": [
+        "Osomatsu San",
+        "Osomatsu",
+        "Osomatsusan",
+        "Osomatsu san anime",
+        "Osomatsu-san sub ita",
+        "Osomatsu san sub",
+        "Osomatsu-san ita",
+        "Osomatsu san 2015",
+        "Osomatsu-san serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "pingu in the city": {
+      "key": "pingu in the city",
+      "title": "Pingu in the City",
+      "jtitle": "Pingu in the City",
+      "aliases": [
+        "Pingu in the City anime",
+        "Pingu in the City ita",
+        "Pingu city",
+        "Pingu in the Citty",
+        "Pingu in the City sub ita",
+        "Pingu in the Citi",
+        "Pingu in the City serie",
+        "Pingu in the City sub",
+        "Pingu in the City Pingu",
+        "Pingu in the city 2017"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "neo angelique abyss": {
+      "key": "neo angelique abyss",
+      "title": "Neo Angelique Abyss",
+      "jtitle": "Neo Angelique Abyss",
+      "aliases": [
+        "Neo Angelique Abyss anime",
+        "Neo Angelique Abyss sub ita",
+        "Neo Angelique",
+        "Neo Angelique Abyss ita",
+        "Neo Angelic Abyss",
+        "Neo Angelique Abys",
+        "Neo Angelique Abyss serie",
+        "Neo Angelique Abyss sub",
+        "Neo Angelique Abiss",
+        "NeoAngelique Abyss"
+      ],
+      "updatedAt": "2026-12-07T09:57:34.303Z"
     }
   },
   "searchIndex": {},
@@ -9623,6 +10146,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637454306-2tu8n",
+      "timestamp": "2026-12-07T09:57:34.303Z",
+      "section": "anime",
+      "summary": "Indicizzate 451 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637434248-yv1jp",
       "timestamp": "2026-12-07T09:57:14.243Z",
