@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 240,
-  "updatedAt": "2026-12-07T10:20:25.901Z",
+  "version": 243,
+  "updatedAt": "2026-12-07T10:21:15.674Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -45957,6 +45957,527 @@
         "Hoshizora Kiseki film"
       ],
       "updatedAt": "2026-12-07T10:20:25.901Z"
+    },
+    "shake chan": {
+      "key": "shake chan",
+      "title": "Shake-chan",
+      "jtitle": "Shake-chan",
+      "aliases": [
+        "Shakechan",
+        "Sceic cian",
+        "Sheik chan",
+        "Shake chan anime",
+        "Sceicchan",
+        "Shake chan serie",
+        "Shake-chan ita",
+        "Shakechan anime",
+        "Seic chan"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "usaru san": {
+      "key": "usaru san",
+      "title": "Usaru-san",
+      "jtitle": "Usaru-san",
+      "aliases": [
+        "Usarusan",
+        "Usaru san",
+        "U saru san",
+        "Usarusan anime",
+        "Usarusann",
+        "Usaru san ita",
+        "Usaru-san serie",
+        "Usaru san sub",
+        "Usarusun",
+        "Usaru san fan"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "getter robo go": {
+      "key": "getter robo go",
+      "title": "Getter Robo Go",
+      "jtitle": "Getter Robo Go",
+      "aliases": [
+        "GetterRoboGo",
+        "Ghetter Robo Go",
+        "Getter Robo",
+        "Ghetter Robo",
+        "Getter Robo Go ita",
+        "Getter Robogo",
+        "Getta Robo Go",
+        "Getter Robo Go serie",
+        "Ghetter robogo"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "shingu secret of the stellar wars": {
+      "key": "shingu secret of the stellar wars",
+      "title": "Shingu: Secret of the Stellar Wars",
+      "jtitle": "Gakuen Senki Muryou",
+      "aliases": [
+        "Shingu",
+        "Shingu Secret of the Stellar Wars",
+        "Shingu anime",
+        "Scingu",
+        "Shingu secret of stellar wars",
+        "Gakuen Senki Muryo",
+        "Shingu the stellar wars",
+        "Shingu Muryou",
+        "Scingu secret of the stellar wars"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "eien no filena": {
+      "key": "eien no filena",
+      "title": "Eien no Filena",
+      "jtitle": "Eien no Filena",
+      "aliases": [
+        "Eien no Filenna",
+        "Eien no Fillena",
+        "Filena",
+        "Eien no Filena anime",
+        "Eien no Filena ita",
+        "Eieno Filena",
+        "Eienno Filena",
+        "Eien no filena sub",
+        "Eien no filena serie"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "eiyuu gaiden mozaicka": {
+      "key": "eiyuu gaiden mozaicka",
+      "title": "Eiyuu Gaiden Mozaicka",
+      "jtitle": "Eiyuu Gaiden Mozaicka",
+      "aliases": [
+        "Eiyu Gaiden Mozaicka",
+        "Eiyuu Gaiden Mosaicka",
+        "Mozaicka",
+        "Eiyuu Gaiden Mozaika",
+        "Eiyuu gaiden mozaicca",
+        "Eiyuu gaiden mosaica",
+        "Eiyu gaiden mozaicka anime",
+        "Eiyuu gaiden",
+        "Eiyuu gaiden mosaicka ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "choushin hime dangaizer": {
+      "key": "choushin hime dangaizer",
+      "title": "Choushin Hime Dangaizer",
+      "jtitle": "Dangaizer",
+      "aliases": [
+        "Chousin Hime Dangaizer",
+        "Choushin Hime Dangaissa",
+        "Choushin Hime",
+        "Choshin Hime Dangaizer",
+        "Chousin Hime Dangaissa",
+        "Choushin Hime Dangaizer anime",
+        "Dangaizer anime",
+        "Choushin hime dangaizer ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "capricorn": {
+      "key": "capricorn",
+      "title": "Capricorn",
+      "jtitle": "Capricorn",
+      "aliases": [
+        "Capricorno",
+        "Capricorn anime",
+        "Capricon",
+        "Capricorn ova",
+        "Capricorn serie",
+        "Capricorn ita",
+        "Capricorno anime",
+        "Capricon anime",
+        "Capricornu"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "saving soldier cashman": {
+      "key": "saving soldier cashman",
+      "title": "Saving Soldier Cashman",
+      "jtitle": "Chokin Senshi Cashman",
+      "aliases": [
+        "Chokin Senshi Kashman",
+        "Saving Soldier Kashman",
+        "Soldier Cashman",
+        "Chokin Senshi",
+        "Saving soldier cashman anime",
+        "Cashman",
+        "Chokin senshi cashman ita",
+        "Saving soldier cashman sub"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "blue comet spt layzner": {
+      "key": "blue comet spt layzner",
+      "title": "Blue Comet SPT Layzner",
+      "jtitle": "Aoki Ryuusei SPT Layzner",
+      "aliases": [
+        "Layzner",
+        "Aoki Ryusei SPT Layzner",
+        "Blue Comet Layzner",
+        "SPT Layzner",
+        "Aoki Ryuusei Layzner",
+        "Blue comet spt leisner",
+        "Blue comet spt laizner",
+        "Layzner anime"
+      ],
+      "updatedAt": "2026-12-07T10:21:05.106Z"
+    },
+    "high speed jessie": {
+      "key": "high speed jessie",
+      "title": "High Speed Jessie",
+      "jtitle": "Hi-Speed Jecy",
+      "aliases": [
+        "Highspeed Jessie",
+        "High Speed Jecy",
+        "Haispid Jessi",
+        "High Speed Jesie",
+        "Hi Speed Jecy",
+        "High Speed Jessie anime",
+        "HighSpeedJessie",
+        "High Speed Jecy anime",
+        "Jessi High Speed"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "kenya boy": {
+      "key": "kenya boy",
+      "title": "Kenya Boy",
+      "jtitle": "Shounen Kenya",
+      "aliases": [
+        "Shonen Kenya",
+        "Kenia Boy",
+        "Ragazzo Kenya",
+        "Kenya Boi",
+        "Sounen Kenya",
+        "Kenya Boy anime",
+        "Kenja Boy",
+        "Kenya Boj",
+        "ShonenKenia"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "bio armor ryger": {
+      "key": "bio armor ryger",
+      "title": "Bio Armor Ryger",
+      "jtitle": "Juushin Liger",
+      "aliases": [
+        "Jushin Liger",
+        "Bio Armour Ryger",
+        "Bio Armor Raiger",
+        "Ryger anime",
+        "Juushin Raiga",
+        "Bio Armor Liger",
+        "Bio Armor Ryger italiano",
+        "BioArmorRyger",
+        "Liger anime",
+        "Ryger anime ITA"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "panzer world galient": {
+      "key": "panzer world galient",
+      "title": "Panzer World Galient",
+      "jtitle": "Kikou Kai Galient",
+      "aliases": [
+        "Panzer World Gallient",
+        "Panser World Galient",
+        "Galient",
+        "Panzer World Galiant",
+        "PanzerWorldGalient",
+        "Kikoukai Galient",
+        "Galient anime",
+        "Panzer World Galient ita",
+        "Panzer Galient"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "giant gorg": {
+      "key": "giant gorg",
+      "title": "Giant Gorg",
+      "jtitle": "Giant Gorg",
+      "aliases": [
+        "Gaiant Gorg",
+        "Jiant Gorg",
+        "Giant Gork",
+        "Giant Gorg anime",
+        "Gorg anime",
+        "GiantGorg",
+        "Giangorg",
+        "Gorg italiano",
+        "Giant Gorg serie"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "god mazinger": {
+      "key": "god mazinger",
+      "title": "God Mazinger",
+      "jtitle": "God Mazinger",
+      "aliases": [
+        "God Masinger",
+        "God Mazzinger",
+        "God Mazinger anime",
+        "Mazinger God",
+        "God Masingher",
+        "GodMazinger",
+        "Godd Mazinger",
+        "God Mazinger serie",
+        "God Mazinger ita",
+        "God Mazinger originale"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "acrobunch": {
+      "key": "acrobunch",
+      "title": "Acrobunch",
+      "jtitle": "Makyou Densetsu Acrobunch",
+      "aliases": [
+        "Akrobunch",
+        "Makyo Densetsu Acrobunch",
+        "Acro bunch",
+        "Akro bunch",
+        "Acrobunch anime",
+        "Makyou Densetsu",
+        "Acrobanch",
+        "Acrobunch ITA",
+        "Akrobanch",
+        "Acrobunch serie"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "ninja robots": {
+      "key": "ninja robots",
+      "title": "Ninja Robots",
+      "jtitle": "Ninja Senshi Tobikage",
+      "aliases": [
+        "Ninja Robot",
+        "Ninja Senshi",
+        "Tobikage",
+        "Ninjia Robots",
+        "Ninja Robots anime",
+        "Ninja Tobikage",
+        "Ninja Robots ITA",
+        "NinjaRobots",
+        "Ninja Senshi Tobikage ITA",
+        "Ninja Robots serie"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "soul hunter": {
+      "key": "soul hunter",
+      "title": "Soul Hunter",
+      "jtitle": "Senkaiden Houshin Engi",
+      "aliases": [
+        "Hoshin Engi",
+        "Soul Hunter anime",
+        "Senkaiden Hoshin Engi",
+        "SoulHunter",
+        "Houshin Engi",
+        "Soul Hunter serie",
+        "Soul Hunter ITA",
+        "Soul Hunter sub",
+        "Soul Hunter storia",
+        "Senkaiden"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "beast fighter the apocalypse": {
+      "key": "beast fighter the apocalypse",
+      "title": "Beast Fighter: The Apocalypse",
+      "jtitle": "Majuu Sensen: The Apocalypse",
+      "aliases": [
+        "Beast Fighter The Apocalypse",
+        "Majuu Sensen The Apocalypse",
+        "Majuu Sensen",
+        "Beast Fighter Apocalypse",
+        "Beast Fighter",
+        "Beast Fighter anime",
+        "Majuu Sensen Apocalypse",
+        "Beast Fighter The Apocalypse ITA",
+        "Maju Sensen",
+        "BeastFighter",
+        "Majuu Sensen serie",
+        "Beast Fighter serie"
+      ],
+      "updatedAt": "2026-12-07T10:21:10.240Z"
+    },
+    "saikyou robot daiouja": {
+      "key": "saikyou robot daiouja",
+      "title": "Saikyou Robot Daiouja",
+      "jtitle": "Saikyou Robot Daiouja",
+      "aliases": [
+        "Daiouja",
+        "Saikio Robot Daiouja",
+        "Saikyou Robot Daioja",
+        "Saikio Robot Daioja",
+        "Robot Daiouja",
+        "Saikyo Robot Daiouja",
+        "Saikyo Robot Daioja",
+        "Sai Kyou Robot Daiouja",
+        "SaikyouRobotDaiouja",
+        "Daiouja Robot"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "blue gale xabungle": {
+      "key": "blue gale xabungle",
+      "title": "Blue Gale Xabungle",
+      "jtitle": "Sentou Mecha Xabungle",
+      "aliases": [
+        "Xabungle",
+        "Blue Gale Sabungle",
+        "Sentou Mecha Sabungle",
+        "Sabungle",
+        "Zabungle",
+        "Blue Gale Zabungle",
+        "Sentou Mecha Zabungle",
+        "Xabangle",
+        "Blue Gale Xabangle",
+        "Xabungle Anime"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "brave command dagwon": {
+      "key": "brave command dagwon",
+      "title": "Brave Command Dagwon",
+      "jtitle": "Yuusha Shirei Dagwon",
+      "aliases": [
+        "Dagwon",
+        "Brave Command Dagwon Anime",
+        "Bravo Command Dagwon",
+        "Dagwon Brave Command",
+        "Yuusha Shirai Dagwon",
+        "Daggwon",
+        "Dagwon Brave",
+        "Dagwon anime",
+        "Brave Command Dagwan"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "deviant s apartment complex": {
+      "key": "deviant s apartment complex",
+      "title": "Deviant's Apartment Complex",
+      "jtitle": "Ingoku Danchi",
+      "aliases": [
+        "Deviants Apartment Complex",
+        "Deviant Apartment Complex",
+        "IngokuDanchi",
+        "Complesso di appartamenti Deviant",
+        "Deviant s Apartment",
+        "Appartamenti Deviant",
+        "Deviant Complex",
+        "Ingoku Danchi Anime",
+        "Deviants Apartment"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "shishunki bishoujo gattai robo z mind": {
+      "key": "shishunki bishoujo gattai robo z mind",
+      "title": "Shishunki Bishoujo Gattai Robo Z-Mind",
+      "jtitle": "Shishunki Bishoujo Gattai Robo Z-Mind",
+      "aliases": [
+        "Z-Mind",
+        "Shishunki Bishoujo Gattai Robo ZMind",
+        "Shishunki Bishoujo Z Mind",
+        "Bishoujo Gattai Robo Z Mind",
+        "Z Mind Anime",
+        "Z-Mind Robo",
+        "Shishunki Gattai Robo",
+        "ZMind",
+        "Shishunki Bishojo Gattai Robo Z-Mind",
+        "Z Mind"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "special powered armor troop dorvack": {
+      "key": "special powered armor troop dorvack",
+      "title": "Special Powered Armor Troop Dorvack",
+      "jtitle": "Tokusou Kihei Dorvack",
+      "aliases": [
+        "Dorvack",
+        "Tokusou Kihei Dorvak",
+        "Special Powered Armor Dorvack",
+        "Dorvak",
+        "Dorvack Anime",
+        "Special Powered Armor Troop Dorvak",
+        "Tokuso Kihei Dorvack",
+        "Dorvack Troop",
+        "Special Powered Troop Dorvack"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "psychoarmor govarian": {
+      "key": "psychoarmor govarian",
+      "title": "Psychoarmor Govarian",
+      "jtitle": "Psychoarmor Govarian",
+      "aliases": [
+        "Govarian",
+        "Psycho Armor Govarian",
+        "Saiko Armor Govarian",
+        "Saikoarmor Govarian",
+        "Psychoarmor Govarian Anime",
+        "Govarian Anime",
+        "Psycho Armatura Govarian",
+        "Psycoarmor Govarian",
+        "Psychoarmor Govarion",
+        "Govarian Robot"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "kyomu senshi miroku": {
+      "key": "kyomu senshi miroku",
+      "title": "Kyomu Senshi Miroku",
+      "jtitle": "Kyomu Senshi Miroku",
+      "aliases": [
+        "Miroku",
+        "Kiomu Senshi Miroku",
+        "Kyomu Senshi",
+        "Miroku Anime",
+        "Kyomu Senshi Miroko",
+        "Senshi Miroku",
+        "Kyomu Senshi Miroku OVA",
+        "Kyomu Senshi Miroku anime",
+        "Kyomusenshi Miroku"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "ultraviolet code 044": {
+      "key": "ultraviolet code 044",
+      "title": "Ultraviolet: Code 044",
+      "jtitle": "Ultraviolet: Code 044",
+      "aliases": [
+        "Ultraviolet Code 044",
+        "Code 044",
+        "Ultraviolet 044",
+        "Ultraviolet Code044",
+        "Ultraviolet Code Zero 44",
+        "Ultra Violet Code 044",
+        "Ultraviolet Code 44",
+        "Ultraviolet Anime",
+        "Code 044 Anime",
+        "Ultravioleta Code 044"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "kishin corps": {
+      "key": "kishin corps",
+      "title": "Kishin Corps",
+      "jtitle": "Kishin Heidan",
+      "aliases": [
+        "Kishin Corps Anime",
+        "Kishin Heidan Anime",
+        "Kishin Corpos",
+        "Kishin Corps OVA",
+        "Kishin Corps 1993",
+        "Heidan Kishin",
+        "Kishin Heidan OVA",
+        "Kishin Corp",
+        "Kishin Corp Anime"
+      ],
+      "updatedAt": "2026-12-07T10:21:15.674Z"
     }
   },
   "searchIndex": {},
@@ -45999,6 +46520,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638875697-pli5r",
+      "timestamp": "2026-12-07T10:21:15.674Z",
+      "section": "anime",
+      "summary": "Indicizzate 1611 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638825917-e7hfk",
       "timestamp": "2026-12-07T10:20:25.901Z",
@@ -46292,12 +46819,6 @@
       "timestamp": "2026-12-07T10:00:58.362Z",
       "section": "anime",
       "summary": "Indicizzate 841 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637636136-gfquo",
-      "timestamp": "2026-12-07T10:00:36.127Z",
-      "section": "anime",
-      "summary": "Indicizzate 811 serie uniche con alias ed errori AI"
     }
   ]
 }
