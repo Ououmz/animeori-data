@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 155,
-  "updatedAt": "2026-12-07T10:07:34.930Z",
+  "version": 158,
+  "updatedAt": "2026-12-07T10:07:56.860Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -26006,6 +26006,560 @@
         "K-On Live House S1"
       ],
       "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "k on keikaku": {
+      "key": "k on keikaku",
+      "title": "K-On!!: Keikaku",
+      "jtitle": "K-On!!: Keikaku",
+      "aliases": [
+        "K-On Keikaku",
+        "Keion Keikaku",
+        "K-On!",
+        "Keion",
+        "KOn Keikaku",
+        "K On Keicaku",
+        "Keion Cheichaku",
+        "K-On! Progetto",
+        "K On Keikacu",
+        "Keion Progetto",
+        "K-On Keikaku anime"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "the idolm ster movie kagayaki no mukougawa e": {
+      "key": "the idolm ster movie kagayaki no mukougawa e",
+      "title": "The iDOLM@STER Movie: Kagayaki no Mukougawa e",
+      "jtitle": "THE IDOLM@STER MOVIE: BEYOND THE BRILLIANT FUTURE",
+      "aliases": [
+        "The Idolm@ster Movie",
+        "Idolmaster Movie",
+        "Beyond the Brilliant Future",
+        "Idolmster Kagayaki",
+        "The Idolmaster Kagayaki no Mukougawa e",
+        "Idolmaster il film",
+        "The Idolmaster Movie Ita",
+        "Idolmaster Beyond the Brilliant Future",
+        "Idolmster movie",
+        "Idol master movie",
+        "The Idolmaster Kagayaki",
+        "The Idolmaster Film"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "kokoro connect michi random": {
+      "key": "kokoro connect michi random",
+      "title": "Kokoro Connect: Michi Random",
+      "jtitle": "Kokoro Connect",
+      "aliases": [
+        "Kokoro Connect Michi Random",
+        "Kokoro Conect",
+        "Cocoro Connect",
+        "Kokoro Connect Michirandom",
+        "Kokoro Connect OAV",
+        "Kokoro Connect serie",
+        "Kokoro Konnect",
+        "Cocoro Conect",
+        "Kokoro Connect speciali",
+        "Kokoro Connect ita",
+        "Kokoro Connect riassunto"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "komatta jiisan": {
+      "key": "komatta jiisan",
+      "title": "Komatta Jiisan",
+      "jtitle": "Komatta Jiisan",
+      "aliases": [
+        "Comatta Jiisan",
+        "Komata Jiisan",
+        "Komatta Jisan",
+        "Il nonno in difficoltà",
+        "Komatta Giisan",
+        "Komatta Ji-san",
+        "Komata Jisan",
+        "Komatta Jiisan anime",
+        "Komatta Jiisan serie",
+        "Komatta Gi-san",
+        "Komatta Gisan"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "antidote": {
+      "key": "antidote",
+      "title": "Antidote",
+      "jtitle": "Jie Yao",
+      "aliases": [
+        "Jieyao",
+        "Antidoto",
+        "Antidote anime",
+        "Antidote donghua",
+        "Jie Yao anime",
+        "Antidote serie",
+        "Jie Yao serie",
+        "Jie Yao sub",
+        "Antidote sub ita",
+        "Antidote sub"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "dawn of the world": {
+      "key": "dawn of the world",
+      "title": "Dawn of the World",
+      "jtitle": "Mo Ri Shu Guang",
+      "aliases": [
+        "Mori Shuguang",
+        "Mori Shu Guang",
+        "Dawn of the World anime",
+        "Alba del mondo",
+        "Mo Ri Shu Guang donghua",
+        "Dawn of the World sub",
+        "Dawn of the World serie",
+        "Mori Shuguang anime",
+        "Mo Ri Shu Guang sub",
+        "Dawn of the World sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "the hidden dungeon only i can enter": {
+      "key": "the hidden dungeon only i can enter",
+      "title": "The Hidden Dungeon Only I Can Enter",
+      "jtitle": "Ore dake Haireru Kakushi Dungeon",
+      "aliases": [
+        "Hidden Dungeon",
+        "Ore dake Haireru",
+        "Dungeon segreto",
+        "Il dungeon segreto",
+        "Ore dake",
+        "The Hidden Dungeon",
+        "Ore dake Haireru Kakushi",
+        "Dungeon segreto anime",
+        "Hidden Dungeon anime",
+        "Ore dake anime"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "munou na nana": {
+      "key": "munou na nana",
+      "title": "Munou na Nana",
+      "jtitle": "Talentless Nana",
+      "aliases": [
+        "Muno na Nana",
+        "Munou na Nana anime",
+        "Talentless Nana anime",
+        "Nana senza talento",
+        "Munou na Nana sub",
+        "Talentless Nana sub ita",
+        "Muno na Nana anime",
+        "Munouna Nana",
+        "Munou na Nana serie",
+        "Talentless Nana serie"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "yashahime princess half demon": {
+      "key": "yashahime princess half demon",
+      "title": "Yashahime: Princess Half-Demon",
+      "jtitle": "Hanyou no Yashahime: Sengoku Otogizoushi",
+      "aliases": [
+        "Yashahime",
+        "Princess Half-Demon",
+        "Hanyou no Yashahime",
+        "Yashahime Princess Half-Demon",
+        "Yashahime anime",
+        "Yashahime Principessa mezzo demone",
+        "Hanyou no Yashahime anime",
+        "Yashahime serie",
+        "Yashahime sub",
+        "Yashahime ita",
+        "Yashahime Sengoku Otogizoushi",
+        "Yashahime seguito Inuyasha"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "green green": {
+      "key": "green green",
+      "title": "Green Green",
+      "jtitle": "Green Green",
+      "aliases": [
+        "Gurin Gurin",
+        "Green Green anime",
+        "Green Green serie",
+        "Gren Gren",
+        "Grin Grin",
+        "Green Green sub",
+        "Green Green ita",
+        "Green Green episoadi",
+        "Green Green serie anime",
+        "Green Green 2003",
+        "Green Green serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:07:46.022Z"
+    },
+    "million doll": {
+      "key": "million doll",
+      "title": "Million Doll",
+      "jtitle": "Million Doll",
+      "aliases": [
+        "Milion Dol",
+        "Million Dol",
+        "Milion Doll",
+        "Miliòn Dol",
+        "MillionDoll",
+        "Million Doll anime",
+        "Miliondol",
+        "Milyon Doll",
+        "Million Dol anime",
+        "Miliondool"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "mononoke": {
+      "key": "mononoke",
+      "title": "Mononoke",
+      "jtitle": "Mononoke",
+      "aliases": [
+        "Mononoche",
+        "Mononoke anime",
+        "Mononoke serie",
+        "Mononoke 2007",
+        "Mononoke serie tv",
+        "Mononoke italia",
+        "Mononoke subs",
+        "Mononoche anime",
+        "Mononoke sub ita",
+        "Mononoke hd",
+        "Mononoke serie completa"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "deltora quest": {
+      "key": "deltora quest",
+      "title": "Deltora Quest",
+      "jtitle": "Deltora Quest",
+      "aliases": [
+        "Deltoraquest",
+        "Deltora",
+        "Deltora Kuest",
+        "Deltora Quest Italia",
+        "Deltora Quest Ita",
+        "Deltora Quest anime",
+        "Deltora quest serie",
+        "Deltora Qest",
+        "Deltora quest cartone",
+        "Deltora quest italiano",
+        "Deltora quest sub"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "le portrait de petit cossette": {
+      "key": "le portrait de petit cossette",
+      "title": "Le Portrait de Petit Cossette",
+      "jtitle": "Cossette no Shouzou",
+      "aliases": [
+        "Le Portrait de Petit Cosette",
+        "Cossette no Shozo",
+        "Petit Cossette",
+        "Le Portait de Petit Cossette",
+        "Cosette no Shouzou",
+        "Cossette no Shouzo",
+        "Le portrait de petit cossette anime",
+        "Cossette anime",
+        "Le portre de petit cossette",
+        "Cosset no shouzo"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "flame of recca": {
+      "key": "flame of recca",
+      "title": "Flame of Recca",
+      "jtitle": "Rekka no Honoo",
+      "aliases": [
+        "Flame of Reca",
+        "Flame of Recca anime",
+        "Recca no Honoo",
+        "Flame of Recca sub ita",
+        "Flame of Recca ita",
+        "Rekka no Hono",
+        "Flame of Reka",
+        "Flame of Recca serie",
+        "Flameofrecca",
+        "Flame of Recca completo"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "world s end harem": {
+      "key": "world s end harem",
+      "title": "World's End Harem",
+      "jtitle": "Shuumatsu no Harem",
+      "aliases": [
+        "Worlds End Harem",
+        "World s End Harem",
+        "Shumatsu no Harem",
+        "World End Harem",
+        "Worlds End Harem anime",
+        "Shumatsu no Harem anime",
+        "World s End Harem sub",
+        "World's End Harem sub ita",
+        "World send harem",
+        "Worlds End Harem ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "armed librarians the book of bantorra": {
+      "key": "armed librarians the book of bantorra",
+      "title": "Armed Librarians: The Book of Bantorra",
+      "jtitle": "Tatakau Shisho: The Book of Bantorra",
+      "aliases": [
+        "Armed Librarians The Book of Bantorra",
+        "Tatakau Shisho",
+        "Book of Bantorra",
+        "Armed Librarians",
+        "Tatakau Shisho The Book of Bantorra",
+        "Armed Librarians Bantorra",
+        "Book of Bantora",
+        "Armed Librarian",
+        "Armed Librarians anime",
+        "Tatakau shisho anime",
+        "Armed librarians the book of bantora",
+        "Tatakau sisho"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "keroro": {
+      "key": "keroro",
+      "title": "Keroro",
+      "jtitle": "Keroro Gunsou",
+      "aliases": [
+        "Keroro Gunso",
+        "Sgt Frog",
+        "Keroro serie",
+        "Keroro anime",
+        "Keroro italia",
+        "Keroro ita",
+        "Keroro gunsou anime",
+        "Keroro serie tv",
+        "Keroro gungso",
+        "Keroro anime italiano"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "witch hunter robin": {
+      "key": "witch hunter robin",
+      "title": "Witch Hunter Robin",
+      "jtitle": "Witch Hunter Robin",
+      "aliases": [
+        "Witch Hunter Robbin",
+        "Witch Hunter Robin anime",
+        "Witch Hunter Robin sub",
+        "Witch Hunter Robin ita",
+        "Wich Hunter Robin",
+        "Witch Hunter Robin serie",
+        "Witch hunter robyn",
+        "Witch hunter robin sub ita",
+        "Witchunter robin",
+        "Witch hunter robin completa",
+        "Witch hunter robin hd"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "hitohira": {
+      "key": "hitohira",
+      "title": "Hitohira",
+      "jtitle": "Hitohira",
+      "aliases": [
+        "Hitohira anime",
+        "Hitohira serie",
+        "Hitohira sub",
+        "Hitohira sub ita",
+        "Hitohira ita",
+        "Hitohira complet",
+        "Hitohira anime sub",
+        "Hitohira 2007",
+        "Hitohira streaming",
+        "Hitohira serie tv",
+        "Hitohira sub ita hd"
+      ],
+      "updatedAt": "2026-12-07T10:07:51.641Z"
+    },
+    "now and then here and there": {
+      "key": "now and then here and there",
+      "title": "Now and Then, Here and There",
+      "jtitle": "Ima, Soko ni Iru Boku",
+      "aliases": [
+        "Now and Then Here and There",
+        "Ima Soko ni Iru Boku",
+        "Imasokoniiruboku",
+        "Ima Soko ni Iru Bok",
+        "Now and then here there",
+        "Now and then",
+        "Ima soko",
+        "Boku no anime",
+        "Now and then here and there ita",
+        "Ima soko ni iru boku anime",
+        "Imasoko"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "neuro supernatural detective": {
+      "key": "neuro supernatural detective",
+      "title": "Neuro: Supernatural Detective",
+      "jtitle": "Majin Tantei Nougami Neuro",
+      "aliases": [
+        "Neuro Supernatural Detective",
+        "Neuro detective",
+        "Majin Tantei",
+        "Nougami Neuro",
+        "Neuro supernatural",
+        "Majin Tantei Nugami Neuro",
+        "Neuro detective anime",
+        "Neuro supernatural detetive",
+        "Majintantei",
+        "Neuro investigatore sovrannaturale"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "kampfer fur die liebe": {
+      "key": "kampfer fur die liebe",
+      "title": "Kampfer: Fur die Liebe",
+      "jtitle": "Kämpfer für die Liebe",
+      "aliases": [
+        "Kampfer Fur die Liebe",
+        "Kaempfer fur die Liebe",
+        "Kampfer",
+        "Kaempfer",
+        "Kampfer anime",
+        "Kampfer fur die liebe ita",
+        "Kampfer liebe",
+        "Kaempfer liebe",
+        "Kampfer per l'amore",
+        "Kampfer für die Liebe",
+        "Kampfer fur die libe"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "the titan s bride": {
+      "key": "the titan s bride",
+      "title": "The Titan's Bride",
+      "jtitle": "Kyojinzoku no Hanayome",
+      "aliases": [
+        "The Titans Bride",
+        "Titan Bride",
+        "Kyojinzoku no Hanayome anime",
+        "La sposa del titano",
+        "The titan bride anime",
+        "Kyojinzoku",
+        "Kyojinzoku no Hanayome ita",
+        "Titan's Bride",
+        "Kyojinzokunohanayome"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "those years i opened a zoo": {
+      "key": "those years i opened a zoo",
+      "title": "Those Years I Opened a Zoo",
+      "jtitle": "Wo Kai Dongwuyuan Naxie Nian",
+      "aliases": [
+        "Opened a zoo",
+        "Those years opened a zoo",
+        "Wokaidongwuyuan",
+        "Those years i opened a zo",
+        "Zoo anime",
+        "Those years i opened a zoo chinese",
+        "Wo kai dongwuyuan",
+        "Those years opened zoo",
+        "Those years"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "the day i became a god": {
+      "key": "the day i became a god",
+      "title": "The Day I Became a God",
+      "jtitle": "Kamisama ni Natta Hi",
+      "aliases": [
+        "Kamisamaninattahi",
+        "The day I became god",
+        "Kamisama ni Natta",
+        "Day I became a god",
+        "Kamisama ni natta hi anime",
+        "Il giorno in cui divenni dio",
+        "Kamisama",
+        "Kamisama ni nata hi",
+        "The day i became a god ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "king s raid ishi wo tsugumono tachi": {
+      "key": "king s raid ishi wo tsugumono tachi",
+      "title": "King's Raid: Ishi wo Tsugumono-tachi",
+      "jtitle": "King's Raid: Ishi wo Tsugumono-tachi",
+      "aliases": [
+        "King's Raid Ishi wo Tsugumono-tachi",
+        "King's Raid",
+        "Kings Raid",
+        "King's Raid anime",
+        "Ishi wo Tsugumono-tachi",
+        "Kingsraid",
+        "King raid",
+        "King's Raid ishi wo tsugumono",
+        "Kings raid anime ita",
+        "King raid ishi wo",
+        "King's Raid saga"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "letter bee light and blue night fantasy": {
+      "key": "letter bee light and blue night fantasy",
+      "title": "Letter Bee: Light and Blue Night Fantasy",
+      "jtitle": "Tegamibachi: Hikari to Ao no Gensou Yawa",
+      "aliases": [
+        "Letter Bee Light and Blue Night Fantasy",
+        "Tegamibachi",
+        "Letter Bee",
+        "Tegamibachi Hikari to Ao no Gensou Yawa",
+        "Letter bee light and blue",
+        "Tegamibachi light and blue",
+        "Tegamibachi anime",
+        "Letter bee fantasy",
+        "Letter bee light and blue night",
+        "Tegamibachi serie",
+        "Letter bee ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "li shi": {
+      "key": "li shi",
+      "title": "Li Shi",
+      "jtitle": "Huangli Shi",
+      "aliases": [
+        "Huang Li Shi",
+        "Li shi anime",
+        "Huang lishi",
+        "Li shi cineserie",
+        "Li shi donghua",
+        "Li shi serie",
+        "Huanglishi",
+        "Li shi anime ita",
+        "Li shi serie animata"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "japan sinks 2020": {
+      "key": "japan sinks 2020",
+      "title": "Japan Sinks: 2020",
+      "jtitle": "Nihon Chinbotsu 2020",
+      "aliases": [
+        "Japan Sinks 2020",
+        "Japan Sinks",
+        "Nihon Chinbotsu",
+        "Japan sinks anime",
+        "Japan sinks 2020 anime",
+        "Japan sinks 2020 netflix",
+        "Giappone affonda 2020",
+        "Nihon chinbotsu anime",
+        "Japan sinks 20",
+        "Japan sinks 2020 ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:56.860Z"
     }
   },
   "searchIndex": {},
@@ -26048,6 +26602,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638076871-kk9sj",
+      "timestamp": "2026-12-07T10:07:56.860Z",
+      "section": "anime",
+      "summary": "Indicizzate 964 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638054939-tg07m",
       "timestamp": "2026-12-07T10:07:34.930Z",
@@ -26339,12 +26899,6 @@
     {
       "id": "1796499619460-mtnnn",
       "timestamp": "2026-12-05T19:40:19.460Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796499589798-z6zex",
-      "timestamp": "2026-12-05T19:39:49.798Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
