@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 76,
-  "updatedAt": "2026-12-07T09:55:42.846Z",
+  "version": 79,
+  "updatedAt": "2026-12-07T09:56:01.755Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -7285,6 +7285,542 @@
         "GT anime"
       ],
       "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "brave 10": {
+      "key": "brave 10",
+      "title": "Brave 10",
+      "jtitle": "Brave 10",
+      "aliases": [
+        "Brave Ten",
+        "Brave10",
+        "Brave dieci",
+        "Brave dieci anime",
+        "Brave ten anime",
+        "Breve 10",
+        "Brave tein",
+        "Brave ten serie",
+        "Brave dieci sub ita",
+        "Brave10 serie anime",
+        "Brave ten ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "akatsuki no yona": {
+      "key": "akatsuki no yona",
+      "title": "Akatsuki no Yona",
+      "jtitle": "Yona of the Dawn",
+      "aliases": [
+        "Yona la principessa scarlatta",
+        "Akatsuki no Yona anime",
+        "Akatsuki no Yona sub ita",
+        "Yona principessa scarlatta",
+        "Akatsuki no Iona",
+        "Yona of the Don",
+        "Akatsuki no Yona serie",
+        "Alba di Yona",
+        "Yona alba",
+        "Akatsuki no Jona"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "inu to hasami wa tsukaiyou": {
+      "key": "inu to hasami wa tsukaiyou",
+      "title": "Inu to Hasami wa Tsukaiyou",
+      "jtitle": "Dog & Scissors",
+      "aliases": [
+        "Dog and Scissors",
+        "Inu to Hasami",
+        "Inu to Hasami wa tsukaiyo",
+        "Inu to Hasami anime",
+        "Dog and Scissor",
+        "Inu to Hasami sub ita",
+        "Inu to Hasami wa tsukaiyou ita",
+        "Inu to Hasami anime ita",
+        "Inu to Hasami serie",
+        "Cane e forbici"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "inu x boku ss": {
+      "key": "inu x boku ss",
+      "title": "Inu x Boku SS",
+      "jtitle": "Inu X Boku Secret Service",
+      "aliases": [
+        "Inu x Boku",
+        "Inu x Boku SS anime",
+        "Inu x Boku sub ita",
+        "Inu x Boku SS ita",
+        "Inu per Boku SS",
+        "Inu x Boku SS serie",
+        "Inu x Boku Secret Service anime",
+        "Inu x Boku SS streaming",
+        "Inu x Boku SS italiano",
+        "Inu x Boku Secret Service ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "itsuka tenma no kuro usagi": {
+      "key": "itsuka tenma no kuro usagi",
+      "title": "Itsuka Tenma no Kuro Usagi",
+      "jtitle": "A Dark Rabbit has Seven Lives",
+      "aliases": [
+        "Itsuka Tenma",
+        "Itsuka Tenma no Kuro Usagi anime",
+        "Itsuka Tenma no Kuro Usagi sub ita",
+        "Itsuka Tenma anime",
+        "Kuro Usagi anime",
+        "Itsuka Tenma no Kuro Usagi ita",
+        "Itsuka Tenma no Kuro Usagi serie",
+        "Dark Rabbit Seven Lives",
+        "Itsuka Tenma no Kuro Usagi streaming",
+        "Itsuka Tenma no Kuro Usagi italiano"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "etotama": {
+      "key": "etotama",
+      "title": "Etotama",
+      "jtitle": "Etotama",
+      "aliases": [
+        "Etotama anime",
+        "Etotama sub ita",
+        "Eto tama",
+        "Etotama ita",
+        "Etotama serie",
+        "Eto tama anime",
+        "Etotama streaming",
+        "Etotama serie completa",
+        "Etotama italiano",
+        "Etotama sub ita completo",
+        "Etotama anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "zutto mae kara suki deshita kokuhaku jikkou iinkai": {
+      "key": "zutto mae kara suki deshita kokuhaku jikkou iinkai",
+      "title": "Zutto Mae kara Suki deshita.: Kokuhaku Jikkou Iinkai",
+      "jtitle": "I've Always Liked You",
+      "aliases": [
+        "Zutto Mae kara Suki deshita",
+        "Kokuhaku Jikkou Iinkai movie",
+        "Zutto Mae kara Suki deshita anime",
+        "I've Always Liked You movie",
+        "Zutto Mae kara Suki deshita ita",
+        "Kokuhaku Jikkou Iinkai",
+        "Zutto Mae kara Suki deshita sub ita",
+        "Zutto Mae kara Suki deshita film",
+        "Kokuhaku Jikkou Iinkai film",
+        "Zutto Mae kara Suki deshita anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "suki ni naru sono shunkan wo kokuhaku jikkou iinkai": {
+      "key": "suki ni naru sono shunkan wo kokuhaku jikkou iinkai",
+      "title": "Suki ni Naru Sono Shunkan wo.: Kokuhaku Jikkou Iinkai",
+      "jtitle": "The Moment You Fall in Love",
+      "aliases": [
+        "Suki ni Naru Sono Shunkan wo",
+        "Kokuhaku Jikkou Iinkai movie",
+        "Suki ni Naru Sono Shunkan wo anime",
+        "Moment You Fall in Love",
+        "Suki ni Naru Sono Shunkan wo ita",
+        "Suki ni Naru Sono Shunkan wo film",
+        "Suki ni Naru Sono Shunkan wo sub ita",
+        "Kokuhaku Jikkou Iinkai film",
+        "Suki ni Naru Sono Shunkan wo anime ita",
+        "The Moment You Fall in Love ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "zetman": {
+      "key": "zetman",
+      "title": "Zetman",
+      "jtitle": "Zetman",
+      "aliases": [
+        "Zetman anime",
+        "Zetman sub ita",
+        "Zetman serie",
+        "Zetman ita",
+        "Zetman streaming",
+        "Zetman serie completa",
+        "Zetman anime ita",
+        "Zetman sub",
+        "Zet man",
+        "Zetman completo",
+        "Zetman ita sub"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "tokyo ravens": {
+      "key": "tokyo ravens",
+      "title": "Tokyo Ravens",
+      "jtitle": "Tokyo Ravens",
+      "aliases": [
+        "Tokyo Ravens anime",
+        "Tokyo Ravens sub ita",
+        "Tokyo Ravens ita",
+        "Tokyo Ravens serie",
+        "Tokyo Ravens streaming",
+        "Tokyo Ravens sub",
+        "Tokyo Revens",
+        "Tokyo Ravens anime ita",
+        "Tokyo Ravens completa",
+        "Tokyo Ravens sub ita completo",
+        "Tokyo Ravens italiano"
+      ],
+      "updatedAt": "2026-12-07T09:55:50.380Z"
+    },
+    "sore ga seiyuu": {
+      "key": "sore ga seiyuu",
+      "title": "Sore ga Seiyuu",
+      "jtitle": "Seiyu's Life",
+      "aliases": [
+        "Sorega Seiyu",
+        "Sore ga Seyuu",
+        "Sorega Seiyuu",
+        "Seiyu Life",
+        "Sore ga Seiyu",
+        "Seiyuu Life",
+        "Soregaseiyuu",
+        "Sore ga Seiyuu anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "gin no guardian": {
+      "key": "gin no guardian",
+      "title": "Gin no Guardian",
+      "jtitle": "The Silver Guardian",
+      "aliases": [
+        "Gin no Gardian",
+        "Ginnoguardian",
+        "Silver Guardian",
+        "Gin no Guardiano",
+        "Il guardiano d'argento",
+        "Ghin no Guardian",
+        "Gin no Guardian anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "kyoukai no rinne": {
+      "key": "kyoukai no rinne",
+      "title": "Kyoukai no Rinne",
+      "jtitle": "Rin-ne",
+      "aliases": [
+        "Kyokai no Rinne",
+        "Kyoukai no Rine",
+        "Kyoikai no Rinne",
+        "Rinne",
+        "Kyukai no Rinne",
+        "Confini di Rinne",
+        "KyoukainoRinne",
+        "Kyoukai no Rinne anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "danganronpa": {
+      "key": "danganronpa",
+      "title": "Danganronpa",
+      "jtitle": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei",
+      "aliases": [
+        "Dangan Ronpa",
+        "Danganropa",
+        "Dangan Ronpan",
+        "Danganrompa",
+        "Danganronpa anime",
+        "Danganronpa kibou",
+        "Danganronpa academy",
+        "Dangan ronpa serie",
+        "Danganronpa ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "yuuki yuuna wa yuusha de aru washio sumi no shou": {
+      "key": "yuuki yuuna wa yuusha de aru washio sumi no shou",
+      "title": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou",
+      "jtitle": "Yuki Yuna is a Hero: The Washio Sumi Chapter",
+      "aliases": [
+        "Yuuki Yuuna wa Yuusha de Aru",
+        "Yuki Yuna is a Hero",
+        "Washio Sumi no Shou",
+        "Yuuki Yuuna Washio Sumi",
+        "Yuki Yuna Washio Sumi",
+        "Yuuki Yuna wa Yusha de Aru",
+        "Washio Sumi Chapter",
+        "Yuuki Yuuna Washio Sumi no Sho",
+        "YuukiYuunawaYuushadeAru",
+        "Yuuki Yuuna anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "show by rock": {
+      "key": "show by rock",
+      "title": "Show By Rock",
+      "jtitle": "Show By Rock",
+      "aliases": [
+        "ShowByRock",
+        "Show Bi Rock",
+        "Show By Rok",
+        "ShowByRock anime",
+        "Show By Rock series",
+        "Show By Rock ita",
+        "Show By Rock sub",
+        "Show By Rock musica"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "dream festival": {
+      "key": "dream festival",
+      "title": "Dream Festival",
+      "jtitle": "Dream Festival",
+      "aliases": [
+        "Dream Fes",
+        "DreamFestival",
+        "Dream Fest",
+        "Dream Fes anime",
+        "Dream Festival serie",
+        "Drim Festival",
+        "Dream Festivall",
+        "Dream Festival ita",
+        "Dream Festival sub"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "luck logic": {
+      "key": "luck logic",
+      "title": "Luck & Logic",
+      "jtitle": "Luck & Logic",
+      "aliases": [
+        "Luck and Logic",
+        "Luck Logic",
+        "LuckandLogic",
+        "Luck Logic anime",
+        "Lak and Logic",
+        "Luck e Logic",
+        "Luck n Logic",
+        "Luck Logic serie",
+        "Luck Logic ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "jigoku shoujo": {
+      "key": "jigoku shoujo",
+      "title": "Jigoku Shoujo",
+      "jtitle": "Hell Girl",
+      "aliases": [
+        "Jigoku Shojo",
+        "Jigoku Shoyo",
+        "Jigoku Shoujo anime",
+        "Jigokushoujo",
+        "Ragazza dell'inferno",
+        "Jigoku Shoujo sub",
+        "Jigoku Shoujo ita",
+        "Jigoku Shoyo Hell Girl"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "urawa no usagi chan": {
+      "key": "urawa no usagi chan",
+      "title": "Urawa no Usagi-chan",
+      "jtitle": "Urawa no Usagi-chan",
+      "aliases": [
+        "Urawa no Usagi chan",
+        "UrawanoUsagichan",
+        "Urawa Usagi chan",
+        "Urawa no Usagichan",
+        "Urawa no Usagi",
+        "Urawa no Usagi-chan anime",
+        "Urawa no Usagi chan ita",
+        "Urawa no Usagi chan sub",
+        "Urawa no Usagi chan serie"
+      ],
+      "updatedAt": "2026-12-07T09:55:55.627Z"
+    },
+    "owarimonogatari": {
+      "key": "owarimonogatari",
+      "title": "Owarimonogatari",
+      "jtitle": "Owarimonogatari",
+      "aliases": [
+        "Owari Monogatari",
+        "Owarimono gatari",
+        "Owarimonogatary",
+        "Owarimonogattari",
+        "Owari monogatary",
+        "Owarimonogatari eng",
+        "Monogatari serie",
+        "Owarimonogatar",
+        "Owarimono"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "cuticle tantei inaba": {
+      "key": "cuticle tantei inaba",
+      "title": "Cuticle Tantei Inaba",
+      "jtitle": "Cuticle Detective Inaba",
+      "aliases": [
+        "Cuticle Tantei",
+        "Inaba detective",
+        "Cuticle tante inaba",
+        "Cuticle tantei inaba sub",
+        "Kuticle tantei inaba",
+        "Cuticle tantei inabba",
+        "Cuticle inaba",
+        "Cuticle tantei inaba anime",
+        "Detective inaba",
+        "Cuticle tantei inaba ita"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "neon genesis evangelion": {
+      "key": "neon genesis evangelion",
+      "title": "Neon Genesis Evangelion",
+      "jtitle": "Neon Genesis Evangelion",
+      "aliases": [
+        "Evangelion",
+        "NGE",
+        "Neon Genesis",
+        "Eva",
+        "Neon genesis evanghelion",
+        "Neon genesis evangellion",
+        "Neongenesisevangelion",
+        "Neon genesis evanjelion",
+        "Evanghelion",
+        "Neon genesis evangelion ita",
+        "Evangelion serie"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "kanokon": {
+      "key": "kanokon",
+      "title": "Kanokon",
+      "jtitle": "Kanokon: The Girl Who Cried Fox",
+      "aliases": [
+        "Kanokon The Girl Who Cried Fox",
+        "Kanokon girl who cried fox",
+        "Kanokonn",
+        "Kano kon",
+        "Kanocon",
+        "Kanokono",
+        "Kanokon anime",
+        "Kanokon sub",
+        "Kanokon ita",
+        "Kanokon series",
+        "Kano kon girl"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "kara no kyoukai 1 vista dall alto": {
+      "key": "kara no kyoukai 1 vista dall alto",
+      "title": "Kara no Kyoukai 1: Vista dall’Alto",
+      "jtitle": "the Garden of sinners Chapter 1: Overlooking View",
+      "aliases": [
+        "Kara no Kyoukai 1",
+        "Vista dall alto",
+        "Overlooking View",
+        "The Garden of Sinners 1",
+        "Kara no kyoukai vista dall alto",
+        "Kara no kyokai 1",
+        "Kara no kyoukay 1",
+        "Garden of sinners vista dall alto",
+        "Kara no kyoukai film 1",
+        "Kara no kyoukai uno",
+        "Kara no kyoukai vista dallalto"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "kara no kyoukai 2 indagine per omicidio": {
+      "key": "kara no kyoukai 2 indagine per omicidio",
+      "title": "Kara no Kyoukai 2: Indagine per Omicidio",
+      "jtitle": "the Garden of sinners Chapter 2: Murder Speculation Part A",
+      "aliases": [
+        "Kara no Kyoukai 2",
+        "Indagine per omicidio",
+        "Murder Speculation Part A",
+        "The Garden of Sinners 2",
+        "Kara no kyoukai indagine per omicidio",
+        "Kara no kyokai 2",
+        "Kara no kyoukai indagine",
+        "Kara no kyoukai film 2",
+        "Garden of sinners 2",
+        "Kara no kyoukay 2",
+        "Kara no kyoukai 2 omicidio"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "kara no kyoukai 3 sensazione residua di dolore": {
+      "key": "kara no kyoukai 3 sensazione residua di dolore",
+      "title": "Kara no Kyoukai 3: Sensazione residua di dolore",
+      "jtitle": "the Garden of sinners Chapter 3: Remaining Sense of Pain",
+      "aliases": [
+        "Kara no Kyoukai 3",
+        "Sensazione residua di dolore",
+        "Remaining Sense of Pain",
+        "The Garden of Sinners 3",
+        "Kara no kyoukai sensazione di dolore",
+        "Kara no kyokai 3",
+        "Kara no kyoukai 3 dolore",
+        "Kara no kyoukai film 3",
+        "Garden of sinners 3",
+        "Kara no kyoukai sensazione residua",
+        "Kara no kyoukay 3"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "kara no kyoukai 4 il santuario vuoto": {
+      "key": "kara no kyoukai 4 il santuario vuoto",
+      "title": "Kara no Kyoukai 4: Il santuario vuoto",
+      "jtitle": "the Garden of sinners Chapter 4: The Hollow Shrine",
+      "aliases": [
+        "Kara no Kyoukai 4",
+        "Il santuario vuoto",
+        "The Hollow Shrine",
+        "The Garden of Sinners 4",
+        "Kara no kyoukai santuario vuoto",
+        "Kara no kyokai 4",
+        "Kara no kyoukai 4 vuoto",
+        "Kara no kyoukai film 4",
+        "Garden of sinners 4",
+        "Kara no kyoukai il santuario",
+        "Kara no kyoukay 4"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "kara no kyoukai 5 spirale di paradosso": {
+      "key": "kara no kyoukai 5 spirale di paradosso",
+      "title": "Kara no Kyoukai 5: Spirale di paradosso",
+      "jtitle": "the Garden of sinners Chapter 5: Paradox Paradigm",
+      "aliases": [
+        "Kara no Kyoukai 5",
+        "Spirale di paradosso",
+        "Paradox Paradigm",
+        "The Garden of Sinners 5",
+        "Kara no kyoukai spirale paradosso",
+        "Kara no kyokai 5",
+        "Kara no kyoukai 5 paradosso",
+        "Kara no kyoukai film 5",
+        "Garden of sinners 5",
+        "Kara no kyoukai spirale",
+        "Kara no kyoukay 5"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
+    },
+    "kara no kyoukai 6 registrazione dell oblio": {
+      "key": "kara no kyoukai 6 registrazione dell oblio",
+      "title": "Kara no Kyoukai 6: Registrazione dell'oblio",
+      "jtitle": "the Garden of sinners Chapter 6: Oblivion Recording",
+      "aliases": [
+        "Kara no Kyoukai 6",
+        "Registrazione dell oblio",
+        "Oblivion Recording",
+        "The Garden of Sinners 6",
+        "Kara no kyoukai registrazione oblio",
+        "Kara no kyokai 6",
+        "Kara no kyoukai 6 oblio",
+        "Kara no kyoukai film 6",
+        "Garden of sinners 6",
+        "Kara no kyoukai registrazione",
+        "Kara no kyoukay 6"
+      ],
+      "updatedAt": "2026-12-07T09:56:01.755Z"
     }
   },
   "searchIndex": {},
@@ -7327,6 +7863,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637361759-vt46m",
+      "timestamp": "2026-12-07T09:56:01.755Z",
+      "section": "anime",
+      "summary": "Indicizzate 331 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637342849-10gjg",
       "timestamp": "2026-12-07T09:55:42.846Z",
