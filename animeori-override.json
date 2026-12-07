@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 262,
+  "version": 263,
   "updatedAt": "2026-12-07T10:24:17.249Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
@@ -50371,6 +50371,369 @@
         "Akira film completo"
       ],
       "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "chao": {
+      "key": "chao",
+      "title": "ChaO",
+      "jtitle": "ChaO",
+      "aliases": [
+        "Ciao",
+        "Chao anime",
+        "Cao",
+        "Chao serie",
+        "Ciaoo",
+        "Chao streaming",
+        "Chao sub ita",
+        "Chao ita",
+        "Cio",
+        "Chao anime italia"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "la maschera di vetro il grande sogno di maya": {
+      "key": "la maschera di vetro il grande sogno di maya",
+      "title": "La Maschera di Vetro - Il grande sogno di Maya",
+      "jtitle": "Glass no Kamen",
+      "aliases": [
+        "La maschera di vetro",
+        "Il grande sogno di maya",
+        "Maschera di vetro",
+        "Grande sogno di maya",
+        "Glass no kamen ita",
+        "Maskera di vetro",
+        "Il grande sogno di maia",
+        "La mashera di vetro",
+        "Glassnokamen",
+        "La maschera di vetro anime",
+        "Sogno di maya"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "il grande sogno di maya": {
+      "key": "il grande sogno di maya",
+      "title": "Il Grande Sogno di Maya",
+      "jtitle": "Glass no Kamen",
+      "aliases": [
+        "Grande sogno di maya",
+        "Maschera di vetro",
+        "Il grande sogno di maia",
+        "Grande sogno di maia",
+        "Glass no kamen anime",
+        "La maschera di vetro",
+        "Glassnokamen",
+        "Sogno di maya",
+        "Grande sogno maya",
+        "Il grande sogno di maya ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "charger girl ju den chan": {
+      "key": "charger girl ju den chan",
+      "title": "Charger Girl Ju-den Chan",
+      "jtitle": "Fight Ippatsu! Juuden-chan",
+      "aliases": [
+        "Charger girl juden chan",
+        "Juden chan",
+        "Fight ippatsu juuden chan",
+        "Charger girl",
+        "Judenchan",
+        "Chargergirl judenchan",
+        "Charger girl ju den chan",
+        "Juden chan anime",
+        "Charger girl ippatsu",
+        "Juden chan ita",
+        "Charga girl"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "petopeto san": {
+      "key": "petopeto san",
+      "title": "PetoPeto-san",
+      "jtitle": "PetoPeto-san",
+      "aliases": [
+        "Petopeto san",
+        "Petopeto san anime",
+        "Petopeto san sub",
+        "Petopetosani",
+        "Peto peto san",
+        "Petopeto-san ita",
+        "Petopeto san streaming",
+        "Petopetosan",
+        "Peto peto",
+        "Petopeto-san anime",
+        "Petopeto san serie"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "popotan": {
+      "key": "popotan",
+      "title": "Popotan",
+      "jtitle": "Popotan",
+      "aliases": [
+        "Popotan anime",
+        "Popotan ita",
+        "Popotan streaming",
+        "Popotan sub",
+        "Popotan serie",
+        "Popotan sub ita",
+        "Popotan italia",
+        "Popotan fan",
+        "Popotan tv",
+        "Popotan anime ita",
+        "Popotan online"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "my beautiful girl mari": {
+      "key": "my beautiful girl mari",
+      "title": "My Beautiful Girl Mari",
+      "jtitle": "Mari Iyagi",
+      "aliases": [
+        "Beautiful girl mari",
+        "Mari anime",
+        "My beautiful girl mari ita",
+        "Mari iyagi anime",
+        "My beautiful girl mary",
+        "Beautiful girl mari ita",
+        "Mybeautifulgirlmari",
+        "Mari iyagi sub ita",
+        "Mari iyagi streaming",
+        "My beautiful girl mari film"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "aki no kanade": {
+      "key": "aki no kanade",
+      "title": "Aki no Kanade",
+      "jtitle": "Aki no Kanade",
+      "aliases": [
+        "Akinokanade",
+        "Aki no kanade anime",
+        "Aki no kanade ita",
+        "Aki no kanade sub",
+        "Aki no kanade streaming",
+        "Aki no kanade film",
+        "Akinokanade anime",
+        "Aki no kanade sub ita",
+        "Aki no kanade italia",
+        "Aki no kanade short",
+        "Aki no kanade serie"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "bananya at home party": {
+      "key": "bananya at home party",
+      "title": "Bananya: At-Home Party",
+      "jtitle": "Bananya: At-Home Party",
+      "aliases": [
+        "Bananya at home party",
+        "Bananya",
+        "Bananya at home",
+        "Bananya party",
+        "Bananya home party",
+        "Bananya at home party ita",
+        "Bananya anime",
+        "Bananya at home party sub",
+        "Bananyaathomeparty",
+        "Bananya serie",
+        "Bananya at home party streaming",
+        "Bananya ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "luca": {
+      "key": "luca",
+      "title": "Luca",
+      "jtitle": "LUCA",
+      "aliases": [
+        "Luca anime",
+        "Luca ita",
+        "Luca serie",
+        "Luca sub",
+        "Luca italia",
+        "Luca anime italia",
+        "Luca sub ita",
+        "Luca anime sub",
+        "Luca streaming",
+        "Luca anime streaming"
+      ],
+      "updatedAt": "2026-12-07T10:24:10.006Z"
+    },
+    "sentenced to be a hero": {
+      "key": "sentenced to be a hero",
+      "title": "Sentenced to Be a Hero",
+      "jtitle": "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+      "aliases": [
+        "Yuusha kei ni Shosu",
+        "Choubatsu Yuusha",
+        "Sentenced to Be a Hero anime",
+        "Sentensd to be a hero",
+        "Yusha kei ni shosu",
+        "Sentenced to be a hero ita",
+        "Sentenced to be hero",
+        "Cioubatsu Yusha",
+        "Sentenced to b a hero",
+        "Yuusha-kei"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "neo heroic fantasia arion": {
+      "key": "neo heroic fantasia arion",
+      "title": "Neo Heroic Fantasia Arion",
+      "jtitle": "Arion",
+      "aliases": [
+        "Arion anime",
+        "Neo Heroic Arion",
+        "Arion film",
+        "NeoEroic Fantasia Arion",
+        "Arion movie",
+        "Neo Heroik Fantasia Arion",
+        "Neo Heroic Fantasia",
+        "Arion 1986",
+        "Arion ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "dance in the vampire bund": {
+      "key": "dance in the vampire bund",
+      "title": "Dance in the Vampire Bund",
+      "jtitle": "Dance in the Vampire Bund",
+      "aliases": [
+        "Vampire Bund",
+        "Dance in the VampireBund",
+        "Danz in the vampire bund",
+        "Vampire Bund anime",
+        "Dence in the vampire bund",
+        "Dance in the vampire bund ita",
+        "Vampir Bund",
+        "Dance in the vampire bond",
+        "Dence in vampire bund",
+        "Vampire bund sub"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "star wars visions presents the ninth jedi": {
+      "key": "star wars visions presents the ninth jedi",
+      "title": "Star Wars: Visions Presents - The Ninth Jedi",
+      "jtitle": "Star Wars: Visions - Kyuuninme no Jedi",
+      "aliases": [
+        "Star Wars Visions The Ninth Jedi",
+        "The Ninth Jedi",
+        "Star Wars Visions Ninth Jedi",
+        "Nono Jedi",
+        "Star Wars Ninth Jedi",
+        "Star Wars Visions 9 Jedi",
+        "Star Wars Visions The 9th Jedi",
+        "Ninth Jedi anime",
+        "Star Wars Vision Ninth Jedi",
+        "Nono Jedi Star Wars",
+        "The Ninth Jedi ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "girls und panzer das finale": {
+      "key": "girls und panzer das finale",
+      "title": "Girls und Panzer das Finale",
+      "jtitle": "Girls & Panzer: Saishuushou",
+      "aliases": [
+        "Girls und Panzer Finale",
+        "GuP das Finale",
+        "Girls und Panzer Saishuushou",
+        "Girls und Panzer Final",
+        "Girls und Panzar das Finale",
+        "Girls und Panzer das Final",
+        "Girls and Panzer das Finale",
+        "Gils und Panzer das Finale",
+        "Girls und panzer finale ita",
+        "GuP Finale"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "babil junior": {
+      "key": "babil junior",
+      "title": "Babil Junior",
+      "jtitle": "Babel Nisei",
+      "aliases": [
+        "Babil II",
+        "Babil 2",
+        "Babil Nisei",
+        "Babil Junior anime",
+        "Babil Giunior",
+        "Babil Junir",
+        "Babel Junior",
+        "Babil Junior 70",
+        "Babil junior serie"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "le avventure della dolce kati": {
+      "key": "le avventure della dolce kati",
+      "title": "Le avventure della dolce Kati",
+      "jtitle": "Makiba no Shoujo Katri",
+      "aliases": [
+        "Dolce Kati",
+        "Kati",
+        "Le avventure di Kati",
+        "Dolce Katri",
+        "Katri anime",
+        "Le avventure della dolce Katy",
+        "Dolce Kati anime",
+        "Dolce Kati serie",
+        "Makiba no Shojo Katri"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "superauto mach": {
+      "key": "superauto mach",
+      "title": "Superauto Mach",
+      "jtitle": "Mach GoGoGo",
+      "aliases": [
+        "Speed Racer",
+        "Super auto mach",
+        "Superauto Mach 5",
+        "Mach GoGo",
+        "Superauto Mach anime",
+        "Superauto Mak",
+        "Mach Go Go Go",
+        "Super auto mach 5",
+        "Superauto mach ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "harmagedon": {
+      "key": "harmagedon",
+      "title": "Harmagedon",
+      "jtitle": "Genma Taisen",
+      "aliases": [
+        "Harmageddon",
+        "Harmagedon anime",
+        "Harmageddon film",
+        "Genma Taisen anime",
+        "Armagedon",
+        "Harmagedon 1983",
+        "Genma Taisen 1983",
+        "Harmagedon movie",
+        "Armageddon anime"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
+    },
+    "neo tokyo": {
+      "key": "neo tokyo",
+      "title": "Neo Tokyo",
+      "jtitle": "Manie-Manie: Meikyuu Monogatari",
+      "aliases": [
+        "Manie Manie",
+        "Meikyuu Monogatari",
+        "Neo Tokyo anime",
+        "Neo Tokyo film",
+        "Manie Manie Meikyuu Monogatari",
+        "Neo Tokio",
+        "Neo Tokyo 1987",
+        "Manie-Manie",
+        "Neo Tokyo movie",
+        "Neo Tokyo sub"
+      ],
+      "updatedAt": "2026-12-07T10:24:15.382Z"
     }
   },
   "searchIndex": {},
