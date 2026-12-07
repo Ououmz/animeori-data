@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 124,
-  "updatedAt": "2026-12-07T10:02:13.692Z",
+  "version": 125,
+  "updatedAt": "2026-12-07T10:02:24.980Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -18168,6 +18168,546 @@
         "Katsute Kami datta Kemono tachi e serie"
       ],
       "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "kishuku gakkou no juliet": {
+      "key": "kishuku gakkou no juliet",
+      "title": "Kishuku Gakkou no Juliet",
+      "jtitle": "Boarding School Juliet",
+      "aliases": [
+        "Juliet in Boarding School",
+        "Kishukugakkou no Juliet",
+        "Kishuko Gakko Juliet",
+        "Kishuku Gakkou Juliet",
+        "Boarding School Giuliett",
+        "Kishuku Gakko no Giuliet",
+        "Juliet anime",
+        "Kishuku no Juliet",
+        "Boarding School Giuliet"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "himote house": {
+      "key": "himote house",
+      "title": "Himote House",
+      "jtitle": "HIMOTE HOUSE: A share house of super psychic girls",
+      "aliases": [
+        "Himote Hausu",
+        "HimoteHouse",
+        "Imote House",
+        "Himotte House",
+        "Himote Hauze",
+        "Himote Huse",
+        "Himote House anime",
+        "Himote Housse",
+        "Himote Haus",
+        "Imote Hausu"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "yakusoku no nanaya matsuri": {
+      "key": "yakusoku no nanaya matsuri",
+      "title": "Yakusoku no Nanaya Matsuri",
+      "jtitle": "Starlight Promises",
+      "aliases": [
+        "Yakusoku Nanaya Matsuri",
+        "Yakusoku no Nanaya",
+        "Yakusoku no Nanaya Matsu",
+        "Nanaya Matsuri",
+        "Starlight Promise",
+        "Iakusoku no Nanaya Matsuri",
+        "Yakusoku no Nanaya Mazuri",
+        "Yakusoku Nanaya",
+        "Yacusoku no Nanaya Matsuri"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "flavors of youth": {
+      "key": "flavors of youth",
+      "title": "Flavors of Youth",
+      "jtitle": "Shikioriori",
+      "aliases": [
+        "Flavour of Youth",
+        "Flavor of Youth",
+        "Flavors of Yout",
+        "Shiki Oriori",
+        "Flavors of Youth anime",
+        "Flavours of Youth",
+        "Shikioriori anime",
+        "Flavors of Youths",
+        "Shikioriri"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "digimon adventure": {
+      "key": "digimon adventure",
+      "title": "Digimon Adventure",
+      "jtitle": "Digimon Adventure",
+      "aliases": [
+        "Digimon",
+        "Digimon Adv",
+        "Digimon Advanture",
+        "Digimon Avventura",
+        "Digimon 1999",
+        "Digimon Adventures",
+        "Digimon Advernture",
+        "Digimon Advenchure",
+        "Digimon prima serie",
+        "Digimon Adventure anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "fate prototype": {
+      "key": "fate prototype",
+      "title": "Fate/Prototype",
+      "jtitle": "Fate/Prototype",
+      "aliases": [
+        "Fate Prototype",
+        "Fate Prototipo",
+        "Fate Prototip",
+        "Fate Prototipe",
+        "Fate Prototype anime",
+        "Fete Prototype",
+        "Fate Prototyp",
+        "Fate/Prototipo",
+        "Fate Prototype OAV",
+        "Fate Prototype OVA"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "lost song": {
+      "key": "lost song",
+      "title": "Lost Song",
+      "jtitle": "Lost Song",
+      "aliases": [
+        "Lost Song anime",
+        "Lost Sone",
+        "Lost Song Netflix",
+        "Los Song",
+        "Lost Song serie",
+        "Lost Song songs",
+        "Lost Song netflix anime",
+        "LostSone",
+        "Lost Son",
+        "LostSong"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "switch": {
+      "key": "switch",
+      "title": "Switch",
+      "jtitle": "Switch",
+      "aliases": [
+        "Switch anime",
+        "Switch OVA",
+        "Switch OAV",
+        "Switch manga",
+        "Switch serie",
+        "Switch 2008",
+        "Switch anime ita",
+        "Switch sub ita",
+        "Switch serie tv",
+        "Switc"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "gakkougurashi": {
+      "key": "gakkougurashi",
+      "title": "Gakkougurashi",
+      "jtitle": "School-Live",
+      "aliases": [
+        "School Live",
+        "Gakkou Gurashi",
+        "Gakou Gurashi",
+        "Gakkougurasi",
+        "Gakkou Gurasci",
+        "School Live anime",
+        "Gakkougurashi anime",
+        "SchoolLife",
+        "Gakkougurashi ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "double decker doug kirill": {
+      "key": "double decker doug kirill",
+      "title": "Double Decker! Doug & Kirill",
+      "jtitle": "Double Decker! Doug & Kirill",
+      "aliases": [
+        "Double Decker",
+        "Doug and Kirill",
+        "Double Decker Doug Kirill",
+        "Double Decker Doug and Kirill",
+        "Double Decker anime",
+        "Double Decher",
+        "Double Deker",
+        "Doug e Kirill",
+        "Double Decker ITA",
+        "Double Decker sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:11.553Z"
+    },
+    "wangan midnight": {
+      "key": "wangan midnight",
+      "title": "Wangan Midnight",
+      "jtitle": "Wangan Midnight",
+      "aliases": [
+        "Wangan Mido",
+        "Wangan Midnait",
+        "Wangan Midnite",
+        "Wangan Middnight",
+        "Wangan Mid night",
+        "Wangaan Midnight",
+        "Wangan Midnaitto",
+        "Wangan Midnight Anime",
+        "Vangan Midnight"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "mo dao zu shi": {
+      "key": "mo dao zu shi",
+      "title": "Mo Dao Zu Shi",
+      "jtitle": "The Founder of Diabolism",
+      "aliases": [
+        "Modaozushi",
+        "Mo Dao Zu Shi ITA",
+        "Mo Dao Tsu Shi",
+        "Mo Dao Ju Shi",
+        "Mo Dao Zu Shi Anime",
+        "Founder of Diabolism",
+        "Mao Dao Zu Shi",
+        "MoDaoJuShi"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "kill me baby": {
+      "key": "kill me baby",
+      "title": "Kill Me Baby",
+      "jtitle": "Kill Me Baby",
+      "aliases": [
+        "Killmi Baby",
+        "Kilme Baby",
+        "Kill Me Bebi",
+        "Kirume Baby",
+        "Killmebaby",
+        "Kill Mi Baby",
+        "Kill Me Beibi",
+        "Kill Me Beby",
+        "Kiru Me Baby",
+        "Kill Me Baby Anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "hyperventilation": {
+      "key": "hyperventilation",
+      "title": "Hyperventilation",
+      "jtitle": "Hyperventilation",
+      "aliases": [
+        "Hyper ventilation",
+        "Iperventilazione",
+        "Hyperventilashon",
+        "Hiperventilation",
+        "Hyperventilazion",
+        "Hiperventilashon",
+        "Hyperventilashan",
+        "Hyperventilation anime",
+        "Hyperventil",
+        "Hperventilation"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "flcl alternative": {
+      "key": "flcl alternative",
+      "title": "FLCL Alternative",
+      "jtitle": "FLCL Alternative",
+      "aliases": [
+        "FLCL Alternative ITA",
+        "Fooly Cooly Alternative",
+        "FLCL 3",
+        "FLCL Alternative Anime",
+        "Furi Kuri Alternative",
+        "FLCL Alternativ",
+        "FLCL Alter",
+        "FLCLAlternative",
+        "FLCL Alternative sub",
+        "FLCL 3 Alternative"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "seishun buta yarou wa bunny girl senpai no yume wo minai": {
+      "key": "seishun buta yarou wa bunny girl senpai no yume wo minai",
+      "title": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+      "jtitle": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "aliases": [
+        "Bunny Girl Senpai",
+        "Seishun Buta Yarou",
+        "Seishun Buta",
+        "Bunny Girl",
+        "Rascal Bunny Girl Senpai",
+        "Seishun Buta Yarou no Yume",
+        "Seishun Butayarou",
+        "Bunny Girl Senpai ITA",
+        "Seishun Buta Yarou Bunny Girl",
+        "Rascal Does Not Dream"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "tsurune kazemai koukou kyuudoubu": {
+      "key": "tsurune kazemai koukou kyuudoubu",
+      "title": "Tsurune: Kazemai Koukou Kyuudoubu",
+      "jtitle": "Tsurune: Kazemai Koukou Kyuudoubu",
+      "aliases": [
+        "Tsurune",
+        "Tsurune Kazemai Koukou Kyuudoubu",
+        "Tsurune Kazemai",
+        "Tsurune Anime",
+        "Tsurune Kyuudoubu",
+        "Tsurune ITA",
+        "Tsurune Kazemai High School",
+        "Tsurune Archery",
+        "Tsurune Kazemai Koko Kyudobu",
+        "Tsurune Kyudobu",
+        "Tsurune Kazemai Kodo"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "rerided tokigoe no derrida": {
+      "key": "rerided tokigoe no derrida",
+      "title": "RErideD: Tokigoe no Derrida",
+      "jtitle": "RErideD: Derrida, who leaps through time",
+      "aliases": [
+        "RErideD",
+        "RErideD Derrida",
+        "RErideD Tokigoe no Derrida",
+        "Derrida who leaps through time",
+        "RErideD ITA",
+        "RErideD Anime",
+        "RErideD Tokigoe",
+        "Derrida Anime",
+        "RE rideD",
+        "RErideD Tokigoe Derrida"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "dakaretai otoko 1 i ni odosarete imasu": {
+      "key": "dakaretai otoko 1 i ni odosarete imasu",
+      "title": "Dakaretai Otoko 1-i ni Odosarete Imasu.",
+      "jtitle": "DAKAICHI -I'm being harassed by the sexiest man of the year",
+      "aliases": [
+        "Dakaretai Otoko",
+        "DAKAICHI",
+        "Dakaretai Otoko 1-i ni Odosarete Imasu",
+        "Dakaretai Otoko ITA",
+        "Dakaichi anime",
+        "Dakaretai Otoko 1i",
+        "Dakaretai Otoko Odosarete Imasu",
+        "Dakaretai Otoko 1 i",
+        "Dakaretai Otoko Sexiest man",
+        "Dakaretai",
+        "Dakaichi I am being harassed"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "zombieland saga": {
+      "key": "zombieland saga",
+      "title": "Zombieland Saga",
+      "jtitle": "Zombie Land Saga",
+      "aliases": [
+        "Zombieland",
+        "Zombiland Saga",
+        "Zombieland Saga ITA",
+        "Zombieland Saga Anime",
+        "Zombie Land Saga ITA",
+        "Zombie Saga",
+        "Zombieland Sanga",
+        "Zombie Land",
+        "Zombiland"
+      ],
+      "updatedAt": "2026-12-07T10:02:17.624Z"
+    },
+    "tonari no kyuuketsuki san": {
+      "key": "tonari no kyuuketsuki san",
+      "title": "Tonari no Kyuuketsuki-san",
+      "jtitle": "Ms. vampire who lives in my neighborhood.",
+      "aliases": [
+        "Ms vampire who lives in my neighborhood",
+        "Tonari no Kyuketsuki san",
+        "La mia vicina vampira",
+        "Tonari no Kyuuketsukisan",
+        "Tonari no Kiuketsuki san",
+        "Ms vampire",
+        "Tonari no kyuuketsuki",
+        "Tonari no chiuketsuki san",
+        "Tonarino Kyuuketsukisan",
+        "Mia vicina vampira",
+        "Tonari no Kyuketsuki"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "gakuen basara": {
+      "key": "gakuen basara",
+      "title": "Gakuen Basara",
+      "jtitle": "Gakuen Basara: Samurai High School",
+      "aliases": [
+        "Gakuen Basara Samurai High School",
+        "Gakuen Bassara",
+        "Gakuenbasara",
+        "Samurai High School",
+        "Gacuen Basara",
+        "Gakuen Basra",
+        "Basara scuola",
+        "Gakuen basara anime",
+        "Gakuen basara sub ita",
+        "Gaku en basara",
+        "Gakuenbasara anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "beelzebub jou no okinimesu mama": {
+      "key": "beelzebub jou no okinimesu mama",
+      "title": "Beelzebub-jou no Okinimesu mama.",
+      "jtitle": "As Miss Beelzebub Likes.",
+      "aliases": [
+        "As Miss Beelzebub Likes",
+        "Beelzebub jou no Okinimesu mama",
+        "Beelzebub jou",
+        "Beelzebub okinimesu mama",
+        "Beelzebub jo no okinimesu mama",
+        "Beelzebub jo okinimesumama",
+        "Belzebub jou no okinimesu mama",
+        "Beelzebub gio no okinimesu mama",
+        "Beelzebub jō no okinimesu mama",
+        "Miss Beelzebub",
+        "Beelzebub-jou",
+        "Beelzebub no okinimesu mama"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "kaze ga tsuyoku fuiteiru": {
+      "key": "kaze ga tsuyoku fuiteiru",
+      "title": "Kaze ga Tsuyoku Fuiteiru",
+      "jtitle": "Run with the Wind",
+      "aliases": [
+        "Kaze ga tsuyoku fuite iru",
+        "Kaze ga tsuyoku fuiteru",
+        "Kaze ga tsuyoku",
+        "Kaze ga tsuyoku fuiteiru anime",
+        "Kaze ga tsuyoku fuite iru sub ita",
+        "Corri col vento",
+        "Kase ga tsuyoku fuiteiru",
+        "Kaze ga tsuyokufuiteiru",
+        "Run with the wind anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "karakuri circus": {
+      "key": "karakuri circus",
+      "title": "Karakuri Circus",
+      "jtitle": "Le Cirque de Karakuri",
+      "aliases": [
+        "Karakuri cirkus",
+        "Karakuri circus anime",
+        "Karakuri circus sub ita",
+        "Karakuri circo",
+        "Carakuri Circus",
+        "Karakuri-circus",
+        "Karakuri circus italiano",
+        "Karakuricircus",
+        "Circo di karakuri",
+        "Karakuri siracus"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "akanesasu shoujo": {
+      "key": "akanesasu shoujo",
+      "title": "Akanesasu Shoujo",
+      "jtitle": "The Girl in Twilight",
+      "aliases": [
+        "Akanesasu Shojo",
+        "Akanesasu Shoujo anime",
+        "Akanesasu shoujo sub ita",
+        "Akanesasu shojo anime",
+        "La ragazza nel crepuscolo",
+        "Akanesasu shoujou",
+        "Akanesasu sciojo",
+        "Akanesasu shoujo ita",
+        "Akanesasu shoujo serie",
+        "Akanesasu shoujo watch"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "bakumatsu": {
+      "key": "bakumatsu",
+      "title": "Bakumatsu",
+      "jtitle": "Bakumatsu",
+      "aliases": [
+        "Bakumatsu anime",
+        "Bakumatsu sub ita",
+        "Bakumatsu crisis",
+        "Bakumatsu serie",
+        "Bakumatsu ita",
+        "Bakumatsu watch",
+        "Bakumatsu episodio",
+        "Bakumatsu anime serie",
+        "Bakumatsu tv",
+        "Bakumatsu saga",
+        "Bakumatsu storia"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "kitsune no koe": {
+      "key": "kitsune no koe",
+      "title": "Kitsune no Koe",
+      "jtitle": "Voice of Fox",
+      "aliases": [
+        "Kitsune no Koy",
+        "Kitsune no koe anime",
+        "Kitsune no koe sub ita",
+        "Kitsune no koe ita",
+        "Kitsune no koe watch",
+        "Kitsuneno koe",
+        "Kitsune no koi",
+        "Voce della volpe",
+        "Kitsune no koe serie",
+        "Kitsune no koe ep"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "merc storia mukiryoku no shounen to bin no naka no shoujo": {
+      "key": "merc storia mukiryoku no shounen to bin no naka no shoujo",
+      "title": "Merc Storia: Mukiryoku no Shounen to Bin no Naka no Shoujo",
+      "jtitle": "Merc StoriA: The Apathetic Boy and the Girl in a Bottle",
+      "aliases": [
+        "Merc Storia",
+        "Merc StoriA The Apathetic Boy",
+        "Merc Storia anime",
+        "Merc Storia sub ita",
+        "Merc storia mukiryoku",
+        "Merc storia bin no naka no shoujo",
+        "Merc storia serie",
+        "Merc storia ita",
+        "Merc storiA anime ita",
+        "Merc storia watch",
+        "Merc storia episodio"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "jingai san no yome": {
+      "key": "jingai san no yome",
+      "title": "Jingai-san no Yome",
+      "jtitle": "Jingai-san no Yome",
+      "aliases": [
+        "Jingai san no Yome",
+        "Jingai san no yome anime",
+        "Jingaisan no yome",
+        "Jingai san no yome sub ita",
+        "Jingai san no yome ita",
+        "Jingai san no yome watch",
+        "Jingai-san no yome anime",
+        "Jingaisan no yome ita",
+        "Jingaisan no yome sub ita",
+        "Jingai san no yome serie",
+        "Jingai san no yome ep"
+      ],
+      "updatedAt": "2026-12-07T10:02:24.980Z"
     }
   },
   "searchIndex": {},
@@ -18210,6 +18750,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637744988-bdour",
+      "timestamp": "2026-12-07T10:02:24.980Z",
+      "section": "anime",
+      "summary": "Indicizzate 918 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637733698-t6bhl",
       "timestamp": "2026-12-07T10:02:13.692Z",
