@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 323,
-  "updatedAt": "2026-12-07T10:46:44.775Z",
+  "version": 326,
+  "updatedAt": "2026-12-07T10:47:08.267Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -62377,6 +62377,547 @@
         "Eren il mancino"
       ],
       "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "the food diary of miss maid": {
+      "key": "the food diary of miss maid",
+      "title": "The Food Diary of Miss Maid",
+      "jtitle": "Maid-san wa Taberu dake",
+      "aliases": [
+        "Maid san wa Taberu dake",
+        "Il diario alimentare della maid",
+        "The Food Diary Miss Maid",
+        "Maid san taberu dake",
+        "Maid-san Taberu dake",
+        "Food Diary Maid",
+        "Maid san da mangiare",
+        "Diario maid",
+        "Maidsan wa Taberu dake"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "killed again mr detective": {
+      "key": "killed again mr detective",
+      "title": "Killed Again, Mr. Detective.",
+      "jtitle": "Mata Korosarete Shimatta no desu ne, Tantei-sama",
+      "aliases": [
+        "Killed Again Mr Detective",
+        "Mata Korosarete Shimatta no desu ne Tantei-sama",
+        "Killed Again Mr Detective.",
+        "Mata Korosarete Shimatta",
+        "Killed Again Detective",
+        "Killed Again Mister Detective",
+        "Killed Again Mr. Detective",
+        "Killed Again mr detettive",
+        "Killed Again sig detective",
+        "Killed Again detective mr"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "living life to the fullest in a tiny one tatami mat sized room": {
+      "key": "living life to the fullest in a tiny one tatami mat sized room",
+      "title": "Living Life to the Fullest in a Tiny One-Tatami-Mat-Sized Room",
+      "jtitle": "Ichijouma Mankitsugurashi",
+      "aliases": [
+        "Living Life in a Tiny Room",
+        "Ichijouma Mankitsu",
+        "Living life one tatami",
+        "Vivere in una stanza tatami",
+        "Ichijouma",
+        "Vita in una stuoia",
+        "Ichijouma Mankitsugurashi anime",
+        "Tiny tatami room anime",
+        "Living life to the fullest"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "kirio fanclub": {
+      "key": "kirio fanclub",
+      "title": "Kirio Fanclub",
+      "jtitle": "Kirio Fanclub",
+      "aliases": [
+        "Kirio Fan Club",
+        "Fanclub di Kirio",
+        "Fan club di Kirio",
+        "Kirio",
+        "Kiriofanclub",
+        "Fanclub Kirio",
+        "Serie Kirio",
+        "Kirio club",
+        "Kiriofan"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "pardon the intrusion i m home": {
+      "key": "pardon the intrusion i m home",
+      "title": "Pardon the Intrusion, I'm Home",
+      "jtitle": "Tadaima, Ojamasaremasu",
+      "aliases": [
+        "Pardon the Intrusion I'm Home",
+        "Tadaima Ojamasaremasu",
+        "Pardon the Intrusion Im Home",
+        "Tadaima Ojamasaremasu anime",
+        "Pardon the intrusion",
+        "Scusa il disturbo sono a casa",
+        "Tadaima Ojamasare",
+        "Tadaima Ojamasaremasu sub ita",
+        "Ojamasaremasu"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "the drops of god": {
+      "key": "the drops of god",
+      "title": "The Drops of God",
+      "jtitle": "Kami no Shizuku",
+      "aliases": [
+        "Drops of God",
+        "Gocce di Dio",
+        "Kami no Shizuku anime",
+        "The Drops of God anime",
+        "Le gocce di Dio",
+        "Gocce di dio anime",
+        "Kami no Shizuku sub",
+        "Kami no Shizuku ita"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "my ribdiculous reincarnation": {
+      "key": "my ribdiculous reincarnation",
+      "title": "My Ribdiculous Reincarnation",
+      "jtitle": "Megami \"Isekai Tensei Nani ni Naritai desu ka\" Ore \"Yuusha no Rokkotsu de\"",
+      "aliases": [
+        "Megami Isekai Tensei",
+        "My Ribdiculous Reincarnation anime",
+        "Ribdiculous Reincarnation",
+        "My Ribdiculous",
+        "Isekai Tensei Nani ni Naritai desu ka",
+        "Reincarnazione costole",
+        "Megami Isekai",
+        "My Ribdiculous Reincarnation manga",
+        "Megami Isekai Tensei anime",
+        "My Ribdiculous Reincarnation sub"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "strange love": {
+      "key": "strange love",
+      "title": "Strange Love",
+      "jtitle": "Hen",
+      "aliases": [
+        "Strange Love anime",
+        "Hen anime",
+        "Strange Love Hiroya Oku",
+        "Strange Love Oku",
+        "Strange Love manga",
+        "Strange Love sub",
+        "Strange Love ita",
+        "Hen manga",
+        "Strange love serie"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "hurricane polymar holy blood": {
+      "key": "hurricane polymar holy blood",
+      "title": "Hurricane Polymar: Holy Blood",
+      "jtitle": "Shin Hurricane Polymar",
+      "aliases": [
+        "Hurricane Polymar Holy Blood",
+        "Hurricane Polymar",
+        "Polymar Holy Blood",
+        "Hurricane Polymar Holy Blood anime",
+        "Hurricane Polymar Holy Blood sub",
+        "Hurricane Polymar Holy Blood ita",
+        "Shin Hurricane Polymar anime",
+        "Polymar",
+        "Hurricane Polymar Shin",
+        "Holy Blood Polymar"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "combattler": {
+      "key": "combattler",
+      "title": "Combattler",
+      "jtitle": "Chou Denji Robo Combattler",
+      "aliases": [
+        "Chou Denji Robo Combattler V",
+        "Combattler V",
+        "Combattler V anime",
+        "Combattler V ita",
+        "Combattler V sub",
+        "Combattler V robot",
+        "Combattler robot",
+        "Robo Combattler",
+        "Chou Denji Combattler V"
+      ],
+      "updatedAt": "2026-12-07T10:46:55.602Z"
+    },
+    "daltanious": {
+      "key": "daltanious",
+      "title": "Daltanious",
+      "jtitle": "Mirai Robo Daltanias",
+      "aliases": [
+        "Daltanius",
+        "Daltanios",
+        "Daltanion",
+        "Robot Daltanious",
+        "Daltanias",
+        "Daltanius Robot",
+        "Daltanious Anime",
+        "Daltanious serie",
+        "Daltanias anime",
+        "Robot del futuro Daltanious"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "akai hayate": {
+      "key": "akai hayate",
+      "title": "Akai Hayate",
+      "jtitle": "Akai Hayate",
+      "aliases": [
+        "Akai Haiaite",
+        "Akai Hayate anime",
+        "Akai Haiate",
+        "Akai hayate serie",
+        "Akai Hayate ita",
+        "Akai haia te",
+        "Akaihayate",
+        "Akai hayate sub",
+        "Akai Haiaite anime",
+        "Akai hayate streaming"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "ambassador magma": {
+      "key": "ambassador magma",
+      "title": "Ambassador Magma",
+      "jtitle": "Magma Taishi",
+      "aliases": [
+        "Ambassador Magma anime",
+        "Magmataishi",
+        "Ambasciatore Magma",
+        "Magma ambassador",
+        "Ambassator Magma",
+        "Ambassador Magma serie",
+        "Magma Taishi anime",
+        "Ambasciatore magma anime"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "the abashiri family": {
+      "key": "the abashiri family",
+      "title": "The Abashiri Family",
+      "jtitle": "Abashiri Ikka",
+      "aliases": [
+        "The Abashiri Family anime",
+        "Abashiri Icca",
+        "The Abashiri family serie",
+        "Abashiri famiglia",
+        "Abashiri family",
+        "Abashiri Ikka anime",
+        "Abashiri Ica",
+        "The Abashiri Family sub",
+        "Abashiri Icca anime"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "gallery fake": {
+      "key": "gallery fake",
+      "title": "Gallery Fake",
+      "jtitle": "Gallery Fake",
+      "aliases": [
+        "Galery Fake",
+        "Gallery Fake anime",
+        "Gallerifake",
+        "Gallery Fake serie",
+        "Galleri fake",
+        "Gallery Fake ita",
+        "Gallery Fake sub",
+        "Galarry Fake",
+        "Gallery Fake streaming",
+        "Galleriy Fake"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "ellcia": {
+      "key": "ellcia",
+      "title": "Ellcia",
+      "jtitle": "Gensou Jotan Ellcia",
+      "aliases": [
+        "Ellcia anime",
+        "Elcia",
+        "Gensou Jotan Elcia",
+        "Ellcia serie",
+        "Elsia",
+        "Gensou Jotan Ellcia anime",
+        "Ellcia ita",
+        "Ellcia sub",
+        "Ellsia"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "gdleen": {
+      "key": "gdleen",
+      "title": "Gdleen",
+      "jtitle": "Gdleen",
+      "aliases": [
+        "Gdleen anime",
+        "Gdleen serie",
+        "Gdleen ita",
+        "Gdleen sub",
+        "Gdlen",
+        "Gdleen streaming",
+        "Gdleen oav",
+        "Gdleene",
+        "Gdleen film",
+        "Gdleen complete"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "release that witch": {
+      "key": "release that witch",
+      "title": "Release that Witch",
+      "jtitle": "Fangkai Nage Nuwu",
+      "aliases": [
+        "Release that Witch anime",
+        "Release that Witch serie",
+        "Release that Witch sub",
+        "Rilascio della strega",
+        "Release that witch ita",
+        "Fangkai Nage Nuwu anime",
+        "Release that witch streaming",
+        "Releasethatwitch",
+        "Release that witch donghua"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "hugtto pretty cure": {
+      "key": "hugtto pretty cure",
+      "title": "Hugtto! Pretty Cure",
+      "jtitle": "Hug tto! Precure",
+      "aliases": [
+        "Hugtto Precure",
+        "Hugtto Pretty Cure anime",
+        "Hugtto Precure anime",
+        "Hugtto Pretty Cure serie",
+        "Hugtto Precure ita",
+        "Hugtto Precure sub",
+        "Hugtto Pretty Cure sub",
+        "Hugtto Precure streaming",
+        "Hugtto pretty cure"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "healin good pretty cure il film nella citta dei sogni entusiasticamente gogo la grande trasformazione": {
+      "key": "healin good pretty cure il film nella citta dei sogni entusiasticamente gogo la grande trasformazione",
+      "title": "Healin’ Good Pretty Cure – Il film Nella città dei sogni, entusiasticamente! GoGo! La grande trasformazione",
+      "jtitle": "Healin' Good♡Precure Movie: Yume no Machi de Kyun! Tto GoGo! Daihenshin",
+      "aliases": [
+        "Healin Good Precure Movie",
+        "Healin Good Pretty Cure Movie",
+        "Healin Good Film",
+        "Healin Good Precure Nella città dei sogni",
+        "Healin Good GoGo",
+        "Healin Good Movie",
+        "Healin Good Movie ita",
+        "Healin Good Precure Film",
+        "Healin Good movie 2021",
+        "Healin Good Precure grande trasformazione"
+      ],
+      "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "tropical rouge pretty cure il film la principessa delle nevi e l anello dei miracoli": {
+      "key": "tropical rouge pretty cure il film la principessa delle nevi e l anello dei miracoli",
+      "title": "Tropical-Rouge! Pretty Cure – Il film: La principessa delle nevi e l’anello dei miracoli",
+      "jtitle": "Tropical-Rouge! Precure Movie: Yuki no Princess to Kiseki no Yubiwa",
+      "aliases": [
+        "Tropical Rouge Pretty Cure film",
+        "Pretty Cure film principessa delle nevi",
+        "Tropical Rouge Precure",
+        "Precure Yuki no Princess",
+        "Principessa delle nevi e anello dei miracoli",
+        "Tropical Rouge Pretty Cure movie",
+        "Tropical rouge precure la principessa delle nevi",
+        "Pretty Cure anello dei miracoli",
+        "Tropical-Rouge Pretty Cure il film",
+        "Tropical rouge precure film",
+        "Principessa delle nevi pretty cure"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "la fortuna di nikuko": {
+      "key": "la fortuna di nikuko",
+      "title": "La fortuna di Nikuko",
+      "jtitle": "Gyokou no Nikuko-chan",
+      "aliases": [
+        "Fortuna di Nikuko",
+        "Nikuko chan",
+        "Gyokou no Nikuko chan",
+        "La fortuna di Nicuko",
+        "Film Nikuko",
+        "La fortuna di Nikuko-chan",
+        "Nikukochan",
+        "Storia di Nikuko",
+        "La fortuna di nikuko anime",
+        "Nikuko",
+        "Gyokou no Nikuko",
+        "Nikuko chan film"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "la voce delle stelle": {
+      "key": "la voce delle stelle",
+      "title": "La Voce Delle Stelle",
+      "jtitle": "Hoshi no Koe",
+      "aliases": [
+        "Voce delle stelle",
+        "La voce delle stelle Makoto Shinkai",
+        "Voices of a Distant Star",
+        "Hoshi no Koy",
+        "La voce delle stelle film",
+        "La voce delle stelle anime",
+        "Voce delle stelle shinkai",
+        "Hoshino koe",
+        "Le voci delle stelle",
+        "Voce di stelle",
+        "Anime la voce delle stelle"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "marulk chan no nichijou": {
+      "key": "marulk chan no nichijou",
+      "title": "Marulk-chan no Nichijou",
+      "jtitle": "Marulk's Daily Life",
+      "aliases": [
+        "Marulk chan",
+        "Marulks Daily Life",
+        "Marulk Daily Life",
+        "Marulk-chan no Nichijo",
+        "Marulk chan nichijou",
+        "Made in Abyss Marulk",
+        "Marulk no Nichijou",
+        "Vita di Marulk",
+        "Marulk chan daily life",
+        "Marulk chan vita quotidiana",
+        "Marulk-chan",
+        "Nichijou di Marulk"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "la corazzata spaziale yamato": {
+      "key": "la corazzata spaziale yamato",
+      "title": "La corazzata spaziale Yamato",
+      "jtitle": "Uchuu Senkan Yamato",
+      "aliases": [
+        "Corazzata Spaziale Yamato",
+        "Yamato anime",
+        "La corazzata Yamato",
+        "Corazzata Yamato",
+        "Star Blazers",
+        "Space Battleship Yamato",
+        "Corazzata spaziale Jamato",
+        "Yamato classica",
+        "La corazzata spaziale yamato serie",
+        "Uchu senkan yamato",
+        "Corazzata spaziale"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "corazzata spaziale yamato": {
+      "key": "corazzata spaziale yamato",
+      "title": "Corazzata Spaziale Yamato",
+      "jtitle": "Uchuu Senkan Yamato",
+      "aliases": [
+        "La corazzata spaziale Yamato",
+        "Corazzata Yamato",
+        "Space Battleship Yamato",
+        "Star Blazers",
+        "Yamato classica",
+        "Corazzata spaziale jamato",
+        "Corazzata spaziale yamato anime",
+        "Uchu senkan yamato",
+        "Corazzata spaziale serie",
+        "Yamato corazzata",
+        "Corazzata yamato originale"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "evangelion 30th anniversary": {
+      "key": "evangelion 30th anniversary",
+      "title": "Evangelion 30th Anniversary",
+      "jtitle": "Evangelion: Housou 30-shuunen Kinen Tokubetsu Kougyou",
+      "aliases": [
+        "Evangelion 30 anni",
+        "Eva 30th anniversary",
+        "Evangelion anniversary",
+        "Evangelion speciale 30 anni",
+        "30th anniversary evangelion",
+        "Evangelion 30 anniversario",
+        "Evangelion housou 30 shuunen",
+        "Eva 30 anniversario",
+        "Evangelion event",
+        "Evangelion 30 anni speciale",
+        "Anniversario evangelion",
+        "Eva anniversario 30"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "star blazers space battleship yamato 2199": {
+      "key": "star blazers space battleship yamato 2199",
+      "title": "Star Blazers: Space Battleship Yamato 2199",
+      "jtitle": "Uchuu Senkan Yamato 2199",
+      "aliases": [
+        "Yamato 2199",
+        "Space Battleship Yamato 2199",
+        "Star Blazers 2199",
+        "Corazzata spaziale yamato 2199",
+        "Yamato remake 2199",
+        "Star Blazers space battleship",
+        "Yamato 2199 serie",
+        "Uchu senkan yamato 2199",
+        "Corazzata yamato 2199",
+        "Yamato 2199 remake",
+        "2199 Yamato"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "space battleship yamato 2199 odyssey of the celestial ark": {
+      "key": "space battleship yamato 2199 odyssey of the celestial ark",
+      "title": "Space Battleship Yamato 2199: Odyssey of the Celestial Ark",
+      "jtitle": "Uchuu Senkan Yamato 2199: Hoshimeguru Hakobune",
+      "aliases": [
+        "Yamato 2199 Odyssey",
+        "Odyssey of the Celestial Ark",
+        "Yamato 2199 film",
+        "Hoshimeguru Hakobune",
+        "Space Battleship Yamato 2199 film",
+        "Corazzata spaziale yamato odyssey",
+        "Yamato film celestial ark",
+        "Yamato odyssey of celestial ark",
+        "Celestial Ark Yamato",
+        "Yamato 2199 hoshimeguru",
+        "Film yamato 2199",
+        "Odyssey of celestial ark yamato"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
+    },
+    "star blazers space battleship yamato 2202": {
+      "key": "star blazers space battleship yamato 2202",
+      "title": "Star Blazers: Space Battleship Yamato 2202",
+      "jtitle": "Uchuu Senkan Yamato 2202: Ai no Senshi-tachi",
+      "aliases": [
+        "Yamato 2202",
+        "Space Battleship Yamato 2202",
+        "Star Blazers 2202",
+        "Uchuu Senkan Yamato 2202",
+        "Yamato Ai no Senshi tachi",
+        "Corazzata spaziale yamato 2202",
+        "Yamato 2202 serie",
+        "Uchu senkan yamato 2202",
+        "Yamato 2202 warriors of love",
+        "Corazzata yamato 2202",
+        "Yamato sequel 2202",
+        "Star Blazers 2202 Yamato"
+      ],
+      "updatedAt": "2026-12-07T10:47:08.267Z"
     }
   },
   "searchIndex": {},
@@ -62419,6 +62960,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796640428303-4ukuq",
+      "timestamp": "2026-12-07T10:47:08.267Z",
+      "section": "anime",
+      "summary": "Indicizzate 3183 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796640404793-v56ir",
       "timestamp": "2026-12-07T10:46:44.775Z",
@@ -62712,12 +63259,6 @@
       "timestamp": "2026-12-07T10:13:42.558Z",
       "section": "anime",
       "summary": "Indicizzate 1293 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638413966-7ymlr",
-      "timestamp": "2026-12-07T10:13:33.952Z",
-      "section": "anime",
-      "summary": "Indicizzate 1772 serie uniche con alias ed errori AI"
     }
   ]
 }
