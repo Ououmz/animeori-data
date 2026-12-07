@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 338,
-  "updatedAt": "2026-12-07T18:11:45.481Z",
+  "version": 339,
+  "updatedAt": "2026-12-07T19:04:07.704Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -173,9 +173,11 @@
         "blak clover 2 ita",
         "black clovr 2 ita",
         "black clver 2 ita",
-        "blackclover 2 ita"
+        "blackclover 2 ita",
+        "bc",
+        "black clovr"
       ],
-      "updatedAt": "2026-12-06T02:09:13.063Z"
+      "updatedAt": "2026-12-07T19:04:07.704Z"
     },
     "overgeared": {
       "key": "overgeared",
@@ -64084,6 +64086,12 @@
   },
   "changelog": [
     {
+      "id": "1796670247729-js8vs",
+      "timestamp": "2026-12-07T19:04:07.704Z",
+      "section": "anime",
+      "summary": "Aggiornati 24 alias per la serie \"Black Clover\""
+    },
+    {
       "id": "1796667105523-wit7a",
       "timestamp": "2026-12-07T18:11:45.481Z",
       "section": "anime",
@@ -64376,12 +64384,6 @@
       "timestamp": "2026-12-07T10:15:26.519Z",
       "section": "anime",
       "summary": "Indicizzate 1355 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638506563-af52a",
-      "timestamp": "2026-12-07T10:15:06.543Z",
-      "section": "anime",
-      "summary": "Indicizzate 1325 serie uniche con alias ed errori AI"
     }
   ]
 }
