@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 310,
-  "updatedAt": "2026-12-07T10:41:03.117Z",
+  "version": 312,
+  "updatedAt": "2026-12-07T10:41:17.639Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -60076,6 +60076,342 @@
         "Ganbare Chrome streaming"
       ],
       "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "flower and asura": {
+      "key": "flower and asura",
+      "title": "Flower and Asura",
+      "jtitle": "Hana wa Saku, Shura no Gotoku",
+      "aliases": [
+        "Hana wa Saku Shura no Gotoku",
+        "Hana wa Saku",
+        "Shura no Gotoku",
+        "Hana wa Saku Shura",
+        "Flower and Asura anime",
+        "Hana wasaku Shura no Gotoku",
+        "Flower and Asura ita"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "an adventurer s daily grind at age 29": {
+      "key": "an adventurer s daily grind at age 29",
+      "title": "An Adventurer's Daily Grind at Age 29",
+      "jtitle": "29-sai Dokushin Chuuken Boukensha no Nichijou",
+      "aliases": [
+        "29 sai Dokushin Chuuken Boukensha",
+        "Adventurer at 29",
+        "29-sai Dokushin",
+        "Ventinove anni avventuriero",
+        "29 sai avventuriero",
+        "An Adventurers Daily Grind",
+        "29sai Dokushin Chuuken",
+        "Avventuriero 29 anni",
+        "29 sai Dokushin Chuuken Boukensha no Nichijou",
+        "An Adventurers Daily Grind at Age 29"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "the villainess is adored by the prince of the neighbor kingdom": {
+      "key": "the villainess is adored by the prince of the neighbor kingdom",
+      "title": "The Villainess Is Adored by the Prince of the Neighbor Kingdom",
+      "jtitle": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru",
+      "aliases": [
+        "The Villainess Is Adored by the Prince",
+        "Akuyaku Reijou wa Ringoku no Outaishi",
+        "Villainess adored by prince",
+        "Akuyaku Reijou",
+        "Akuyaku Reijo",
+        "Akuyaku Reijo wa Ringoku",
+        "The Villainess is Adored",
+        "Villainess Prince Neighbor Kingdom",
+        "Akuyaku Reijou Ringoku",
+        "Villainess Adored by Prince Neighbor"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "harmony of mille feuille": {
+      "key": "harmony of mille feuille",
+      "title": "Harmony of Mille-Feuille",
+      "jtitle": "Utagoe wa Mille-Feuille",
+      "aliases": [
+        "Utagoe wa Mille Feuille",
+        "Mille-Feuille anime",
+        "Utagoe Mille-Feuille",
+        "Harmony of MilleFeuille",
+        "Utagoe Mille Feuille",
+        "Uta goe wa Mille Feuille",
+        "Mille-Feuille",
+        "Utagoe wa Millefeuille"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "guilty hole": {
+      "key": "guilty hole",
+      "title": "Guilty Hole",
+      "jtitle": "Guilty Hole",
+      "aliases": [
+        "Gilty Hole",
+        "GuiltyHole",
+        "GiltyHole",
+        "Guilty Hole anime",
+        "Gilty Hole anime",
+        "Guilty Hole sub",
+        "Gilty Hole sub",
+        "GuiltyHole ita",
+        "GiltyHole ita"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "inuki kanako zekkyou collection gakkou ga kowai": {
+      "key": "inuki kanako zekkyou collection gakkou ga kowai",
+      "title": "Inuki Kanako Zekkyou Collection: Gakkou ga Kowai",
+      "jtitle": "Inuki Kanako Zekkyou Collection: Gakkou ga Kowai",
+      "aliases": [
+        "Inuki Kanako Zekkyou Collection",
+        "Gakkou ga Kowai",
+        "Inuki Kanako Gakkou ga Kowai",
+        "Zekkyou Collection",
+        "Inuki Kanako Zekkyou",
+        "Gakkou ga Kowai anime",
+        "Inuki Kanako Gakkou",
+        "Inuki Kanako collection",
+        "Inuki Kanako Zekkyou Collection Gakkou ga Kowai",
+        "Inuki Kanako Zekyo Collection",
+        "Inuki Kanako Zekkyo Collection"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "so you re raising a warrior": {
+      "key": "so you re raising a warrior",
+      "title": "So You're Raising a Warrior",
+      "jtitle": "Cengjing You Yongshi",
+      "aliases": [
+        "So You Are Raising a Warrior",
+        "Raising a Warrior",
+        "Cengjing You Yongshi anime",
+        "So Youre Raising a Warrior",
+        "Cengjing You Yongshi sub",
+        "So You're Raising a Warrior ita",
+        "Cengjing You Yongshi ita",
+        "So You Are Raising a Warrior anime",
+        "Raising a warrior anime"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "planetarian snow globe": {
+      "key": "planetarian snow globe",
+      "title": "Planetarian: Snow Globe",
+      "jtitle": "Planetarian: Snow Globe",
+      "aliases": [
+        "Planetarian Snow Globe",
+        "Planetarian Snowglobe",
+        "Planetarian Snow Globe anime",
+        "Planetarian Snow Globe ova",
+        "Planetarian Snow Globe ita",
+        "Planetarian",
+        "Snow Globe anime",
+        "Planetarian Snow Globe sub",
+        "Planetarian Snow Globe movie",
+        "Planetarian Snowglobe anime"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "mistress kanan is devilishly easy": {
+      "key": "mistress kanan is devilishly easy",
+      "title": "Mistress Kanan is Devilishly Easy",
+      "jtitle": "Kanan-sama wa Akumade Choroi",
+      "aliases": [
+        "Kanan-sama",
+        "Kanan sama wa Akumade Choroi",
+        "Kanan sama",
+        "Kanan Sama is Devilishly Easy",
+        "Mistress Kanan",
+        "Kanan-sama wa Akumade Choroi anime",
+        "Kanan-sama wa Akumade Choroi ita",
+        "Kanan-sama is Devilishly Easy",
+        "Kanan sama Akumade Choroi"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "the casebook of arne": {
+      "key": "the casebook of arne",
+      "title": "The Casebook of Arne",
+      "jtitle": "Arne no Jikenbo",
+      "aliases": [
+        "The Casebook of Arne anime",
+        "Arne no Jikenbo anime",
+        "Arne Jikenbo",
+        "The Casebook of Arne ita",
+        "Casebook of Arne",
+        "Arne no Jikenbo ita",
+        "The Casebook of Arne sub",
+        "Arne no Jikenbo sub",
+        "Arne no Jikenbo anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:41:11.311Z"
+    },
+    "dead account": {
+      "key": "dead account",
+      "title": "Dead Account",
+      "jtitle": "Dead Account",
+      "aliases": [
+        "Ded Account",
+        "DeadAcount",
+        "Dead Accont",
+        "Dead Acc",
+        "Daid Acount",
+        "Dead Account Anime",
+        "Dead Account ita",
+        "DeadAccount",
+        "Dead Acount"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "jack of all trades party of none": {
+      "key": "jack of all trades party of none",
+      "title": "Jack-of-All-Trades, Party of None",
+      "jtitle": "Yuusha Party wo Oidasareta Kiyoubinbou",
+      "aliases": [
+        "Jack of All Trades Party of None",
+        "Jack of all trades",
+        "Party of None",
+        "Jak of all trades",
+        "Jack of All trades party of non",
+        "Kiyoubinbou",
+        "Yuusha Party",
+        "Jack of All Trades Anime",
+        "Jack of All trades party",
+        "Jack of all trades party of none ita"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "tune in to the midnight heart": {
+      "key": "tune in to the midnight heart",
+      "title": "Tune In to the Midnight Heart",
+      "jtitle": "Mayonaka Heart Tune",
+      "aliases": [
+        "Midnight Heart Tune",
+        "Tune in to midnight heart",
+        "Mayonaka Heart",
+        "Tune in to the midnait heart",
+        "Tune in to the midnight hart",
+        "Maionaka Heart Tune",
+        "Midnight Heart",
+        "Tune in to the midnight heart anime"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "the demon king s daughter is too kind": {
+      "key": "the demon king s daughter is too kind",
+      "title": "The Demon King's Daughter Is Too Kind",
+      "jtitle": "Maou no Musume wa Yasashisugiru",
+      "aliases": [
+        "Demon Kings Daughter Is Too Kind",
+        "Maou no Musume",
+        "Demon King Daughter Kind",
+        "Demon Kings Daughter",
+        "The demon kings daughter",
+        "Demon King Daughter Too Kind",
+        "The demon kings daughter is to kind"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "easygoing territory defense by the optimistic lord": {
+      "key": "easygoing territory defense by the optimistic lord",
+      "title": "Easygoing Territory Defense by the Optimistic Lord",
+      "jtitle": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
+      "aliases": [
+        "Okiraku Ryoushu no Tanoshii Ryouchi Bouei",
+        "Okiraku Ryoushu",
+        "Easygoing Territory Defense",
+        "Optimistic Lord Territory Defense",
+        "Okiraku Ryoushu no Tanoshii",
+        "Easygoing territory defence",
+        "Easygoing territory defense lord",
+        "Okiraku Ryoushu Anime",
+        "Territory Defense Optimistic Lord"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "high school kimengumi": {
+      "key": "high school kimengumi",
+      "title": "High School! Kimengumi",
+      "jtitle": "High School! Kimengumi",
+      "aliases": [
+        "Kimengumi",
+        "High School Kimengumi",
+        "Highschool Kimengumi",
+        "Haischool Kimengumi",
+        "Kimengumi Anime",
+        "High School Kimengumi ita",
+        "Kimengumi series",
+        "Highschool Kimengumi anime",
+        "High school chimengumi"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "champignon witch": {
+      "key": "champignon witch",
+      "title": "Champignon Witch",
+      "jtitle": "Champignon no Majo",
+      "aliases": [
+        "Champignon",
+        "Champinion Witch",
+        "Cianpignon Witch",
+        "Champignon no Majo Anime",
+        "Champignon Witch anime",
+        "Sciampignon Witch",
+        "Champignon witch ita",
+        "Majo Champignon"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "does it count if you lose your innocence to an android": {
+      "key": "does it count if you lose your innocence to an android",
+      "title": "Does it Count if You Lose Your Innocence to an Android?",
+      "jtitle": "Android wa Keiken Ninzuu ni Hairimasu ka??",
+      "aliases": [
+        "Android wa Keiken Ninzuu",
+        "Does it count if you lose your innocence",
+        "Android innocence anime",
+        "Android keiken ninzuu",
+        "Does it count if you lose innocence",
+        "Android innocence",
+        "Android wa keiken",
+        "Does it count android"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "scum of the brave": {
+      "key": "scum of the brave",
+      "title": "Scum of the Brave",
+      "jtitle": "Yuusha no Kuzu",
+      "aliases": [
+        "Yuusha no Kuzu anime",
+        "Scum of the brave anime",
+        "Yuusha no kuzu ita",
+        "Scum of brave",
+        "Yuusha no kuz",
+        "Scum of the braive",
+        "Scum of the brave manga",
+        "Kuzu anime"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
+    },
+    "kunon the sorcerer can see": {
+      "key": "kunon the sorcerer can see",
+      "title": "Kunon the Sorcerer Can See",
+      "jtitle": "Majutsushi Kunon wa Mieteiru",
+      "aliases": [
+        "Kunon the sorcerer",
+        "Majutsushi Kunon",
+        "Kunon wa mieteiru",
+        "Kunon sorcerer",
+        "Kunon the sorcerer can see anime",
+        "Kunon can see",
+        "Majutsushi kunon wa mieteiru anime",
+        "Kunon sorcerer see"
+      ],
+      "updatedAt": "2026-12-07T10:41:17.639Z"
     }
   },
   "searchIndex": {},
