@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 236,
-  "updatedAt": "2026-12-07T10:20:04.116Z",
+  "version": 237,
+  "updatedAt": "2026-12-07T10:20:04.170Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -44345,6 +44345,544 @@
         "Yoru no Kuni storie"
       ],
       "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "classic stars": {
+      "key": "classic stars",
+      "title": "Classic★Stars",
+      "jtitle": "Classic★Stars",
+      "aliases": [
+        "Classic Stars",
+        "ClassicStars",
+        "Classic Star",
+        "ClassicStar",
+        "Clasic Stars",
+        "Klasik Stars",
+        "Classic Stella",
+        "Classic Star anime",
+        "ClassicStars anime",
+        "Classic Star serie",
+        "Classic Stars sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "princess session orchestra": {
+      "key": "princess session orchestra",
+      "title": "Princess-Session Orchestra",
+      "jtitle": "Princession Orchestra",
+      "aliases": [
+        "Princess Session Orchestra",
+        "PrincessSession Orchestra",
+        "Princession",
+        "Princess Session",
+        "PrincessionOrchestra",
+        "Princession Orcestra",
+        "Princession Orchesstra",
+        "Princess Session anime",
+        "Princession Orchestra sub ita",
+        "Princess Session Orchestra ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "mono": {
+      "key": "mono",
+      "title": "Mono",
+      "jtitle": "Mono",
+      "aliases": [
+        "Mono anime",
+        "Mono serie",
+        "Mono sub ita",
+        "Mono ita",
+        "Mono anime italia",
+        "Mono full series",
+        "Anime Mono",
+        "Mono episodio",
+        "Mono serie tv",
+        "Mono 2024"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "my status as an assassin obviously exceeds the hero s": {
+      "key": "my status as an assassin obviously exceeds the hero s",
+      "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+      "jtitle": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+      "aliases": [
+        "My Status as an Assassin",
+        "Ansatsusha de Aru Ore no Status",
+        "My Status as an Assassin Exceeds the Hero",
+        "My Status as an Assassin Obviously Exceeds",
+        "My Status as an Assasin",
+        "My Status as an Asassin",
+        "My Status as an Assassin Hero",
+        "My Status Assassin",
+        "Ansatsusha",
+        "My Status as an Assassin sub ita",
+        "My Status as an Assassin ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "chronoir episode 0": {
+      "key": "chronoir episode 0",
+      "title": "ChroNoiR Episode.0",
+      "jtitle": "ChroNoiR Episode.0",
+      "aliases": [
+        "ChroNoiR Episode 0",
+        "ChroNoiR Episode0",
+        "ChroNoiR",
+        "Chrono Noir",
+        "Chrono Noir Episode 0",
+        "Chronoir Episode Zero",
+        "Chrono Noir Episode Zero",
+        "Chro Noir",
+        "ChroNoiR anime",
+        "ChroNoiR sub ita",
+        "ChroNoiR ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "magilumiere magical girls inc": {
+      "key": "magilumiere magical girls inc",
+      "title": "Magilumiere Magical Girls Inc.",
+      "jtitle": "Kabushikigaisha Magi-Lumière",
+      "aliases": [
+        "Magilumiere",
+        "Magilumiere Magical Girls Inc",
+        "Kabushikigaisha Magi-Lumiere",
+        "Magi Lumiere",
+        "Magilumiere Magical Girls",
+        "Magilumiere inc",
+        "Magilumiere anime",
+        "Magilumier",
+        "Magi Lumiere Magical Girls",
+        "Magilumiere sub ita",
+        "Magilumiere ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "the colors within": {
+      "key": "the colors within",
+      "title": "The Colors Within",
+      "jtitle": "Kimi no Iro",
+      "aliases": [
+        "Kimi no Iro anime",
+        "The Colors Within movie",
+        "Colors Within",
+        "Kimi no Iro sub ita",
+        "The Colors Within sub ita",
+        "Kimi no Iro ita",
+        "Il colore dei sogni",
+        "Kimi no Iro film"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "shoshimin how to become ordinary": {
+      "key": "shoshimin how to become ordinary",
+      "title": "Shoshimin: How to Become Ordinary",
+      "jtitle": "Shoushimin Series",
+      "aliases": [
+        "Shoshimin",
+        "Shoshimin How to Become Ordinary",
+        "Shoshimin anime",
+        "Shoushimin",
+        "Shoshimin how to become",
+        "Shoshimin sub ita",
+        "Shoshimin serie",
+        "Shoshimin ordinary",
+        "Shoshimin ita",
+        "Shoushimin anime"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "lazarus": {
+      "key": "lazarus",
+      "title": "Lazarus",
+      "jtitle": "Lazarus",
+      "aliases": [
+        "Lazarus anime",
+        "Lazarus serie",
+        "Lazarus sub ita",
+        "Lazarus ita",
+        "Lazarus anime 2024",
+        "Lazarus mappa",
+        "Lazarus shinichiro watanabe",
+        "Lazarus completo",
+        "Lazarus serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "mobile suit gundam gquuuuuux": {
+      "key": "mobile suit gundam gquuuuuux",
+      "title": "Mobile Suit Gundam GQuuuuuuX",
+      "jtitle": "Kidou Senshi Gundam: GQuuuuuuX",
+      "aliases": [
+        "Gundam GQuuuuuuX",
+        "Kidou Senshi Gundam GQuuuuuuX",
+        "GQuuuuuuX",
+        "Gundam GQuuuuuuX anime",
+        "Mobile Suit Gundam GQuuuuuuX sub ita",
+        "Gundam GQuuuuuuX ita",
+        "Mobile Suit Gundam GQuuuuuuX serie",
+        "Gundam GQuuuuuuX 2024"
+      ],
+      "updatedAt": "2026-12-07T10:19:54.307Z"
+    },
+    "moonrise": {
+      "key": "moonrise",
+      "title": "Moonrise",
+      "jtitle": "Moonrise",
+      "aliases": [
+        "Moon rise",
+        "Munrise",
+        "Monrise",
+        "Moon rayse",
+        "Moonrise anime",
+        "Moonrise serie",
+        "Mun rais",
+        "Moon-rise",
+        "Moon rise anime"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "totto chan the little girl at the window": {
+      "key": "totto chan the little girl at the window",
+      "title": "Totto-chan, the Little Girl at the Window",
+      "jtitle": "Madogiwa no Totto-chan",
+      "aliases": [
+        "Totto-chan",
+        "Totto chan",
+        "Tottochan",
+        "La bambina alla finestra",
+        "Totto chan the little girl",
+        "Totto chan little girl window",
+        "Totochan",
+        "Totto cian",
+        "Totto-chan la bambina alla finestra",
+        "Totto chan window"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "makina san s a love bot": {
+      "key": "makina san s a love bot",
+      "title": "Makina-san's a Love Bot?",
+      "jtitle": "Kakushite! Makina-san",
+      "aliases": [
+        "Makina-san's a Love Bot",
+        "Kakushite Makina-san",
+        "Makina san love bot",
+        "Makina-san love bot",
+        "Makina san s a love bot",
+        "Makinasan",
+        "Makina san lovebot",
+        "Makina san is a love bot",
+        "Makina san love bot anime"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "black torch": {
+      "key": "black torch",
+      "title": "Black Torch",
+      "jtitle": "Black Torch",
+      "aliases": [
+        "Blak Torch",
+        "BlackTorc",
+        "Black Torcia",
+        "Blac Torch",
+        "Black torch manga",
+        "Black torch anime",
+        "Black torch serie",
+        "Black Torchi",
+        "Black toorch"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "mobile suit gundam seed freedom": {
+      "key": "mobile suit gundam seed freedom",
+      "title": "Mobile Suit Gundam SEED Freedom",
+      "jtitle": "Kidou Senshi Gundam SEED Freedom",
+      "aliases": [
+        "Gundam SEED Freedom",
+        "Mobile Suit Gundam SEED",
+        "Seed Freedom",
+        "Gundam Freedom",
+        "Gundam Seed Freedom film",
+        "Gundam Sid Freedom",
+        "Gundam Seed Fridon",
+        "Gundam Seed Freedom movie"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "sadamitsu the destroyer": {
+      "key": "sadamitsu the destroyer",
+      "title": "Sadamitsu the Destroyer",
+      "jtitle": "Hakaima Sadamitsu",
+      "aliases": [
+        "Sadamitsu",
+        "Hakaima",
+        "Sadamitsu il distruttore",
+        "Sadamitzu the destroyer",
+        "Sadamitsu the destroier",
+        "Sadamitsu the distroyer",
+        "Sadamitsu anime",
+        "Sadamitsu the destroyer serie"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "the darwin incident": {
+      "key": "the darwin incident",
+      "title": "The Darwin Incident",
+      "jtitle": "Darwin Jihen",
+      "aliases": [
+        "Darwin Incident",
+        "L'incidente di Darwin",
+        "Darwin Jihen anime",
+        "Darwin incident manga",
+        "Darvin Incident",
+        "The Darvin Incident",
+        "Darwin Incident serie",
+        "Darwin Incidenti"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "may i ask for one final thing": {
+      "key": "may i ask for one final thing",
+      "title": "May I Ask for One Final Thing?",
+      "jtitle": "Saigo ni Hitotsu dake Onegai shitemo Yoroshii deshou ka",
+      "aliases": [
+        "May I Ask for One Final Thing",
+        "Saigo ni Hitotsu dake",
+        "May I Ask One Final Thing",
+        "One Final Thing",
+        "Saigo ni Hitotsu",
+        "May i ask one final thing anime"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "food for the soul": {
+      "key": "food for the soul",
+      "title": "Food for the Soul",
+      "jtitle": "Hibi wa Sugiredo Meshi Umashi",
+      "aliases": [
+        "Food for soul",
+        "Cibo per l'anima",
+        "Food for the soul anime",
+        "Hibi wa Sugiredo",
+        "Meshi Umashi",
+        "Food for the soul manga",
+        "Food for the soul serie",
+        "Food for da soul"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "trapezium": {
+      "key": "trapezium",
+      "title": "Trapezium",
+      "jtitle": "Trapezium",
+      "aliases": [
+        "Trapezium anime",
+        "Trapezium film",
+        "Trapezium movie",
+        "Trapezio",
+        "Trapezium movie anime",
+        "Trapezium 2024",
+        "Trapezium sub",
+        "Trapezium trailer",
+        "Trapezium streaming"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.743Z"
+    },
+    "sk8 the infinity extra part": {
+      "key": "sk8 the infinity extra part",
+      "title": "SK8 the Infinity: Extra Part",
+      "jtitle": "SK∞ OVA: Extra Part",
+      "aliases": [
+        "sk8 the infinity",
+        "skate the infinity",
+        "sk8 infinity",
+        "sk8 extra part",
+        "sk8 ova",
+        "skate infinity",
+        "sk8theinfinity",
+        "skate the infinity extra",
+        "sk8 serie",
+        "skate the infinity ova",
+        "sk8 i infinity"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "vigilante boku no hero academia illegals": {
+      "key": "vigilante boku no hero academia illegals",
+      "title": "Vigilante: Boku no Hero Academia Illegals",
+      "jtitle": "My Hero Academia: Vigilantes",
+      "aliases": [
+        "boku no hero academia vigilantes",
+        "my hero academia vigilantes",
+        "vigilante mha",
+        "mha illegals",
+        "vigilante boku no hero",
+        "boku no hero vigilantes",
+        "vigilanti mha",
+        "illegals my hero academia",
+        "vigilante boku no hero academia",
+        "my hero academia vigilante",
+        "boku no hero illegals",
+        "vigilantes mha"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "hiwou war chronicles": {
+      "key": "hiwou war chronicles",
+      "title": "Hiwou War Chronicles",
+      "jtitle": "Karakuri Kiden: Hiwou Senki",
+      "aliases": [
+        "karakuri kiden hiwou senki",
+        "hiwou senki",
+        "karakuri kiden",
+        "hiwou war",
+        "hiwou chronicles",
+        "hiuo war chronicles",
+        "hiwu war chronicles",
+        "hiwou war cronicles",
+        "karakuri hiwou",
+        "hiwou war serie",
+        "hiwou war anime",
+        "hiwuo senki"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "my dress up darling": {
+      "key": "my dress up darling",
+      "title": "My Dress-Up Darling",
+      "jtitle": "Sono Bisque Doll wa Koi wo Suru",
+      "aliases": [
+        "sono bisque doll",
+        "bisque doll",
+        "my dressup darling",
+        "mydressupdarling",
+        "bisque doll wa koi wo suru",
+        "my dress up darling anime",
+        "dress up darling",
+        "ma dress up darling",
+        "bisque doll anime",
+        "sono bisque doll wa koi",
+        "my dress up darlin"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "cool devices": {
+      "key": "cool devices",
+      "title": "Cool Devices",
+      "jtitle": "Cool Devices",
+      "aliases": [
+        "cool devices anime",
+        "cooldvices",
+        "cool device",
+        "cool devises",
+        "col devices",
+        "cooldevices",
+        "cool devices ita",
+        "cool devices serie",
+        "cool devics",
+        "cool devices sub",
+        "cool devices hentai",
+        "cool devises anime"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "apocalypse bringer mynoghra world conquest starts with the civilization of ruin": {
+      "key": "apocalypse bringer mynoghra world conquest starts with the civilization of ruin",
+      "title": "Apocalypse Bringer Mynoghra: World Conquest Starts with the Civilization of Ruin",
+      "jtitle": "Isekai Mokushiroku Mynoghra: Hametsu no Bunmei de Hajimeru Sekai Seifuku",
+      "aliases": [
+        "apocalypse bringer mynoghra",
+        "mynoghra",
+        "isekai mokushiroku mynoghra",
+        "mynoghra world conquest",
+        "apocalipse bringer mynoghra",
+        "mynoghra anime",
+        "world conquest starts with civilization of ruin",
+        "mynoghra civilization of ruin",
+        "apocalypse bringer",
+        "mynoghra conquest",
+        "isekai mynoghra",
+        "apocalypse bringer minoghra"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "the fragrant flower blooms with dignity": {
+      "key": "the fragrant flower blooms with dignity",
+      "title": "The Fragrant Flower Blooms With Dignity",
+      "jtitle": "Kaoru Hana wa Rin to Saku",
+      "aliases": [
+        "kaoru hana",
+        "fragrant flower blooms with dignity",
+        "the fragrant flower",
+        "kaoru hana anime",
+        "kaoru hana wa rin to saku anime",
+        "fragrant flower blooms",
+        "kaoru hana wa rinto saku",
+        "kaoru flower",
+        "kaoru hana rin to saku",
+        "fragrant flower with dignity",
+        "kaoru hana wa rin to saku manga"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "mom i m sorry": {
+      "key": "mom i m sorry",
+      "title": "Mom, I'm Sorry",
+      "jtitle": "Xiehou Ta de Shaonu Shidai",
+      "aliases": [
+        "mom im sorry",
+        "mom i am sorry",
+        "mom i'm sorry anime",
+        "mom im sorry anime",
+        "mom i m sorry manhua",
+        "mom i'm sorry donghua",
+        "mom im sorry webtoon",
+        "xiehou ta de shaonu",
+        "momi m sorry",
+        "mom i'm sorry serie",
+        "mom im sorry sub"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "xyrin empire": {
+      "key": "xyrin empire",
+      "title": "Xyrin Empire",
+      "jtitle": "Xiling Jiyuan",
+      "aliases": [
+        "xyrin",
+        "xyrin empire anime",
+        "xiling jiyuan anime",
+        "xyrin empire donghua",
+        "xirin empire",
+        "xyrin empire series",
+        "xyrin empire sub",
+        "xiling jiyuan serie",
+        "xirin",
+        "xyrin empire trailer",
+        "xyrin empire online"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "future folktales": {
+      "key": "future folktales",
+      "title": "Future Folktales",
+      "jtitle": "Asatir 2: Mirai no Mukashi Banashi",
+      "aliases": [
+        "asatir 2",
+        "mirai no mukashi banashi",
+        "future folktales anime",
+        "asatir mirai no mukashi banashi",
+        "future folk tales",
+        "asatir",
+        "future folktales season 2",
+        "future folktales serie",
+        "asatir 2 anime",
+        "future folktales ita",
+        "asatir future folktales",
+        "mirai no mukashi"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.170Z"
     }
   },
   "searchIndex": {},
@@ -44387,6 +44925,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638804188-15ydp",
+      "timestamp": "2026-12-07T10:20:04.170Z",
+      "section": "anime",
+      "summary": "Indicizzate 1548 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638804150-q8lsb",
       "timestamp": "2026-12-07T10:20:04.116Z",
@@ -44680,12 +45224,6 @@
       "timestamp": "2026-12-07T09:59:50.704Z",
       "section": "anime",
       "summary": "Indicizzate 751 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637571579-trjo3",
-      "timestamp": "2026-12-07T09:59:31.574Z",
-      "section": "anime",
-      "summary": "Indicizzate 721 serie uniche con alias ed errori AI"
     }
   ]
 }
