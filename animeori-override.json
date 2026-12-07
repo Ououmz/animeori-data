@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 220,
-  "updatedAt": "2026-12-07T10:18:12.682Z",
+  "version": 223,
+  "updatedAt": "2026-12-07T10:18:34.106Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -40957,6 +40957,533 @@
         "Tasokare hotel storie"
       ],
       "updatedAt": "2026-12-07T10:18:12.682Z"
+    },
+    "akudama drive": {
+      "key": "akudama drive",
+      "title": "Akudama Drive",
+      "jtitle": "Akudama Drive",
+      "aliases": [
+        "AkudamaDrai",
+        "Acudama Drive",
+        "Akudamadraiv",
+        "Akudama",
+        "AkudamaDriva",
+        "Accudama Drive",
+        "Akudama Drayv",
+        "AkudamaDraive",
+        "Akuda ma Drive"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "ore wo suki nano wa omae dake ka yo oretachi no game set": {
+      "key": "ore wo suki nano wa omae dake ka yo oretachi no game set",
+      "title": "Ore wo Suki nano wa Omae dake ka yo: Oretachi no Game Set",
+      "jtitle": "Ore wo Suki nano wa Omae dake ka yo: Oretachi no Game Set",
+      "aliases": [
+        "Oresuki Oretachi no Game Set",
+        "Oresuki Game Set",
+        "Oresuki",
+        "Ore wo Suki",
+        "Oretachi no Game Set",
+        "Oresuchi no Game Set",
+        "Ore wo Suki nano wa Omae dake",
+        "Oresuki OVA",
+        "Oresuki Special",
+        "Oresuki OAD",
+        "Oresuki Oretachi no Gameset"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "back arrow": {
+      "key": "back arrow",
+      "title": "Back Arrow",
+      "jtitle": "Back Arrow",
+      "aliases": [
+        "BackAro",
+        "Back Aro",
+        "Bak Arrow",
+        "Bak Aro",
+        "Back Arro",
+        "BackArrow",
+        "Back Arrow Anime",
+        "Back Arow",
+        "Back Arrow TV"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "the slime diaries": {
+      "key": "the slime diaries",
+      "title": "The Slime Diaries",
+      "jtitle": "Tensura Nikki: Tensei shitara Slime Datta Ken",
+      "aliases": [
+        "Tensura Nikki",
+        "Slime Diaries",
+        "Tensura Nikki Tensei shitara Slime",
+        "Tensura Slime Diaries",
+        "The Slaym Diaries",
+        "Tensura Nikki Slime",
+        "Slime Nikki",
+        "Diari dello Slime",
+        "Tensei shitara Slime Diaries",
+        "Tensura Diaries"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "tatoeba last dungeon mae no mura no shounen ga joban no machi de kurasu youna monogatari": {
+      "key": "tatoeba last dungeon mae no mura no shounen ga joban no machi de kurasu youna monogatari",
+      "title": "Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu Youna Monogatari",
+      "jtitle": "Suppose a Kid from the Last Dungeon Boonies moved to a starter town?",
+      "aliases": [
+        "Tatoeba Last Dungeon",
+        "Lasdan",
+        "Suppose a Kid from the Last Dungeon",
+        "Tatoeba",
+        "Last Dungeon Boonies",
+        "Tatoeba Last Dungeon Boonies",
+        "Lasdan Anime",
+        "Tatoeba Last Dangan",
+        "Tatoeba Last Dangeon",
+        "Last Dungeon Shounen",
+        "Tatoeba Last Dungeon Anime"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "idoly pride": {
+      "key": "idoly pride",
+      "title": "Idoly Pride",
+      "jtitle": "Idoly Pride",
+      "aliases": [
+        "Aidoli Praid",
+        "Idoli Pride",
+        "IdolyPraid",
+        "IdoliPraid",
+        "Idol Pride",
+        "Idoly Praide",
+        "Idoly Pride Anime",
+        "IdolyPuraido",
+        "Idoly Pride TV",
+        "Aidoli Pride"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "86 eighty six": {
+      "key": "86 eighty six",
+      "title": "86: Eighty Six",
+      "jtitle": "86",
+      "aliases": [
+        "Eighty Six",
+        "Eighty Six Anime",
+        "EightySix",
+        "86 Anime",
+        "Eighty-Six",
+        "86 86",
+        "Eighty Six Part 1",
+        "Eighty Six Part 2",
+        "Eighty Six Season",
+        "Eighty Six ITA"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "ikebukuro west gate park": {
+      "key": "ikebukuro west gate park",
+      "title": "Ikebukuro West Gate Park",
+      "jtitle": "Ikebukuro West Gate Park",
+      "aliases": [
+        "IWGP",
+        "Ikebukuro West Gate",
+        "Ikebukuro West Park",
+        "Ikebukuro",
+        "Ikebukuro West Gate Park Anime",
+        "Ike-bukuro West Gate Park",
+        "Ikebukuro West Gate Park ITA",
+        "Ikebukuro WGP",
+        "Ike Bukuro West Gate Park"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "umayon": {
+      "key": "umayon",
+      "title": "Umayon",
+      "jtitle": "Umayon",
+      "aliases": [
+        "Uma Yon",
+        "Uma Musume Umayon",
+        "Umayon Anime",
+        "Uma Yon Anime",
+        "Umayon Shorts",
+        "Umayon Short",
+        "Umayon Spin-off",
+        "Umayon ITA",
+        "Umayon Serie",
+        "Umayon Sub"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "it s my life": {
+      "key": "it s my life",
+      "title": "It's My Life",
+      "jtitle": "It's My Life",
+      "aliases": [
+        "Its My Life",
+        "ItsMyLife",
+        "It s My Life",
+        "It My Life",
+        "Its My Life Anime",
+        "ItsMyLife Manga Anime",
+        "It s My Life Anime",
+        "It Is My Life",
+        "Its My Life ITA",
+        "It's My Life Serie"
+      ],
+      "updatedAt": "2026-12-07T10:18:23.945Z"
+    },
+    "sousei no aquarion evol": {
+      "key": "sousei no aquarion evol",
+      "title": "Sousei no Aquarion Evol",
+      "jtitle": "Genesis of Aquarion",
+      "aliases": [
+        "Aquarion Evol",
+        "Aquarion",
+        "Sousei no Aquarion",
+        "Acquarion Evol",
+        "AquarionEvol",
+        "Sousei no AquarionEvol",
+        "Aquarion Evolution",
+        "Genesis of Acquarion",
+        "Sousei no Akuarion",
+        "AquarionEvol anime"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "magia record mahou shoujo madoka magica gaiden tv 2 kakusei zenya": {
+      "key": "magia record mahou shoujo madoka magica gaiden tv 2 kakusei zenya",
+      "title": "Magia Record: Mahou Shoujo Madoka★Magica Gaiden (TV) 2 - Kakusei Zenya",
+      "jtitle": "Magia Record: Puella Magi Madoka Magica Side Story Season 2 - The Eve of Awakening",
+      "aliases": [
+        "Magia Record Season 2",
+        "Magia Record Kakusei Zenya",
+        "Madoka Magica Side Story 2",
+        "Magia Record 2",
+        "Magia Record Gaiden 2",
+        "Magia Record The Eve of Awakening",
+        "Magia Record Seconda Stagione",
+        "MagiaRecord",
+        "Madoka Magica Gaiden 2",
+        "Magia Record TV 2"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "bofuri i don t want to get hurt so i ll max out my defense": {
+      "key": "bofuri i don t want to get hurt so i ll max out my defense",
+      "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+      "jtitle": "Itai no wa Iya nanode Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
+      "aliases": [
+        "Bofuri",
+        "Itai no wa Iya nanode",
+        "Bofuri I don't want to get hurt",
+        "Bofuri max out my defense",
+        "Bofuri anime",
+        "Bofuri Ita",
+        "Bofury",
+        "Bofuri stagione",
+        "Max out my defense",
+        "Itai no wa Iya nanode Bougyoryoku",
+        "Bofuri subs"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "bang dream garupa pico": {
+      "key": "bang dream garupa pico",
+      "title": "BanG Dream! Garupa☆Pico: Oomori",
+      "jtitle": "BanG Dream! Garupa☆Pico: Oomori",
+      "aliases": [
+        "BanG Dream Garupa Pico",
+        "Garupa Pico",
+        "Bang Dream Pico",
+        "BangDream",
+        "GarupaPico",
+        "Bang Dream Oomori",
+        "Bandream",
+        "Garupa Pico Oomori",
+        "Bang Dream shorts",
+        "Bang Dream chibi"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "tide line blue": {
+      "key": "tide line blue",
+      "title": "Tide-Line Blue",
+      "jtitle": "Tide-Line Blue",
+      "aliases": [
+        "Tide Line Blue",
+        "Tideline Blue",
+        "TideLineBlue",
+        "Tide Line Blu",
+        "TidelinBlue",
+        "TideLine Blu",
+        "Tide Line Blue anime",
+        "TideLineBlue series",
+        "Tidelin blue"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "medarot": {
+      "key": "medarot",
+      "title": "Medarot",
+      "jtitle": "Medabots",
+      "aliases": [
+        "Medarot anime",
+        "Medabot",
+        "Medarot ITA",
+        "Medabots Italia",
+        "Medarot series",
+        "Medabots anime",
+        "Medarot serie",
+        "Medabots serie",
+        "Medarott"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "re cutey honey": {
+      "key": "re cutey honey",
+      "title": "Re: Cutey Honey",
+      "jtitle": "Re: Cutey Honey",
+      "aliases": [
+        "Re Cutey Honey",
+        "Re Cutie Honey",
+        "Cutey Honey Re",
+        "Cutie Honey",
+        "ReCutey Honey",
+        "Cutey Honey anime",
+        "CuteyHoney",
+        "Cutey Honey OAV",
+        "Cutie Honey Re",
+        "ReCutieHoney"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "princess tutu magica ballerina": {
+      "key": "princess tutu magica ballerina",
+      "title": "Princess Tutu - Magica ballerina",
+      "jtitle": "Princess Tutu",
+      "aliases": [
+        "Princess Tutu Magica Ballerina",
+        "Principessa Tutu",
+        "Princess Tutu anime",
+        "Princess Tutu ITA",
+        "Princess Tutu serie",
+        "Tutu anime",
+        "PrincessTutu",
+        "Magica ballerina anime",
+        "PrincessTutu ITA"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "yui ragazza virtuale": {
+      "key": "yui ragazza virtuale",
+      "title": "Yui - Ragazza virtuale",
+      "jtitle": "Corrector Yui",
+      "aliases": [
+        "Yui Ragazza Virtuale",
+        "Yui Virtual Girl",
+        "Yui anime",
+        "Corrector Yui ITA",
+        "Yui Ragazza Virtuale anime",
+        "Yui serie",
+        "CorrectorYui",
+        "Yui virtuale",
+        "Yui ragazza virtuale serie"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "code e": {
+      "key": "code e",
+      "title": "Code-E",
+      "jtitle": "Code-E",
+      "aliases": [
+        "Code E",
+        "CodeE",
+        "Code E anime",
+        "Code E serie",
+        "CodeE anime",
+        "Code-E serie",
+        "Code E ITA",
+        "Code-E ITA",
+        "CodeE ITA"
+      ],
+      "updatedAt": "2026-12-07T10:18:28.621Z"
+    },
+    "mission e": {
+      "key": "mission e",
+      "title": "Mission-E",
+      "jtitle": "Mission-E",
+      "aliases": [
+        "Mission E",
+        "MissionE",
+        "Mision E",
+        "Misione",
+        "Missione anime",
+        "Mishion E",
+        "Missioni E",
+        "Missione serie"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "nobunaga concerto": {
+      "key": "nobunaga concerto",
+      "title": "Nobunaga Concerto",
+      "jtitle": "Nobunaga Concerto",
+      "aliases": [
+        "Nobunaga Koushikyoku",
+        "Nobunaga Concero",
+        "Nobunaga Concierto",
+        "Nobunaga Kontserto",
+        "Nobunaga Koncerto",
+        "Nobunaga Konserto",
+        "Nobunaga Concertho",
+        "Nobunaga conc",
+        "Nobunaga c"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "saki achiga hen episode of side a": {
+      "key": "saki achiga hen episode of side a",
+      "title": "Saki Achiga-hen: Episode of Side-A",
+      "jtitle": "Saki Episode of Side A",
+      "aliases": [
+        "Saki Achiga-hen",
+        "Saki Achiga Hen",
+        "Saki Side A",
+        "Saki Side A Achiga",
+        "Saki Achiga Side A",
+        "Saki Achigahen",
+        "Saki Achiga",
+        "Saki Achiga Hen episode",
+        "Saki Achi-ga-hen",
+        "Saki aciga hen"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "dream team": {
+      "key": "dream team",
+      "title": "Dream Team",
+      "jtitle": "Whistle",
+      "aliases": [
+        "Dream Team anime",
+        "Whistle anime",
+        "Dream Team Whistle",
+        "Drim Tim",
+        "Dream Team Whistle anime",
+        "Whistle football",
+        "Dream team calcio",
+        "Whistle calcio",
+        "Drem team"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "youma": {
+      "key": "youma",
+      "title": "Youma",
+      "jtitle": "Blood Reign: Curse of the Yoma",
+      "aliases": [
+        "Blood Reign Curse of the Yoma",
+        "Yoma",
+        "Blood Reign",
+        "Curse of the Yoma",
+        "Iuma",
+        "Yuma",
+        "Youma anime",
+        "Blood Reign Yoma",
+        "Youma blood reign",
+        "Yuma anime"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "honey and clover": {
+      "key": "honey and clover",
+      "title": "Honey and Clover",
+      "jtitle": "Hachimitsu to Clover",
+      "aliases": [
+        "HachiKuro",
+        "Honey Clover",
+        "Honey e Clover",
+        "Hachimitsu to Kuroba",
+        "Hachikuro anime",
+        "Honey and Clover anime",
+        "Hachimitso to clover",
+        "Honey clover anime",
+        "Hachimitsu clover"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "senyuu": {
+      "key": "senyuu",
+      "title": "Senyuu.",
+      "jtitle": "Senyuu.",
+      "aliases": [
+        "Senyuu",
+        "Senyu",
+        "Senyuu anime",
+        "Senyu anime",
+        "Senyuu dot",
+        "Sen yu",
+        "Senyiu",
+        "Senyuu serie",
+        "Seniu",
+        "Senyuu punto"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "vampire princess miyu": {
+      "key": "vampire princess miyu",
+      "title": "Vampire Princess Miyu",
+      "jtitle": "Kyuuketsuhime Miyu",
+      "aliases": [
+        "Miyu Vampire Princess",
+        "Vampire Princess",
+        "Kyuuketsuhime",
+        "Vampire Miyu",
+        "Vampire Pincress Miyu",
+        "Kyuuketsuhime Miu",
+        "Vampire princess miu",
+        "Miyu vampira",
+        "Vampire princess anime"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "wedding peach i tanti segreti di un cuore innamorato": {
+      "key": "wedding peach i tanti segreti di un cuore innamorato",
+      "title": "Wedding Peach - I tanti segreti di un cuore innamorato",
+      "jtitle": "Ai Tenshi Densetsu Wedding Peach",
+      "aliases": [
+        "Wedding Peach",
+        "Wedding Peach OAV",
+        "Wedding Peach segreti",
+        "Wedding Peach Italia",
+        "Wedding Pich",
+        "Ai Tenshi Densetsu",
+        "Wedding peach hearts",
+        "Wedding peach amore",
+        "Weding Peach"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
+    },
+    "majo no tabitabi": {
+      "key": "majo no tabitabi",
+      "title": "Majo no Tabitabi",
+      "jtitle": "The Journey of Elaina",
+      "aliases": [
+        "Journey of Elaina",
+        "Majo no Tabitabi anime",
+        "Elaina anime",
+        "Majo no Tabitabi Elaina",
+        "Majo no Tabitabi viaggio",
+        "Majo no Tabitabi The Journey of Elaina",
+        "Majo no Tabitabi sub",
+        "Majo no tabitabi eng",
+        "Majo no tabitabi it"
+      ],
+      "updatedAt": "2026-12-07T10:18:34.106Z"
     }
   },
   "searchIndex": {},
@@ -40999,6 +41526,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638714122-xa30y",
+      "timestamp": "2026-12-07T10:18:34.106Z",
+      "section": "anime",
+      "summary": "Indicizzate 2116 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638692705-29lmv",
       "timestamp": "2026-12-07T10:18:12.682Z",
@@ -41292,12 +41825,6 @@
       "timestamp": "2026-12-07T09:58:29.482Z",
       "section": "anime",
       "summary": "Indicizzate 598 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637506873-i5ash",
-      "timestamp": "2026-12-07T09:58:26.869Z",
-      "section": "anime",
-      "summary": "Indicizzate 487 serie uniche con alias ed errori AI"
     }
   ]
 }
