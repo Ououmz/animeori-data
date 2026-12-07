@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 329,
-  "updatedAt": "2026-12-07T12:07:53.659Z",
+  "version": 330,
+  "updatedAt": "2026-12-07T12:09:57.437Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -61311,6 +61311,193 @@
         "Healin Good Precure grande trasformazione"
       ],
       "updatedAt": "2026-12-07T10:47:02.233Z"
+    },
+    "saijaku muhai no bahamut": {
+      "key": "saijaku muhai no bahamut",
+      "title": "Saijaku Muhai no Bahamut",
+      "jtitle": "Undefeated Bahamut",
+      "aliases": [
+        "Saijaku Bahamut",
+        "Bahamut anime",
+        "Saijaku muhai bahamut",
+        "Sajaku muhai no bahamut",
+        "Saiaku muhai no bahamut",
+        "Saijaku muhai no bahamuth",
+        "Saijaku muhai no bahamuto",
+        "Undefeated Bahamut anime",
+        "Saijaku muhainobahamut",
+        "Saijaku no bahamut",
+        "Bahamut undefeated"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "sakurasou no pet na kanojo": {
+      "key": "sakurasou no pet na kanojo",
+      "title": "Sakurasou no Pet na Kanojo",
+      "jtitle": "The Pet Girl of Sakurasou",
+      "aliases": [
+        "Sakurasou",
+        "Sakuraso no pet na kanojo",
+        "Sakurasou no petto na kanojo",
+        "Sakura sou no pet na kanojo",
+        "Sakuraso pet girl",
+        "Sakurasou no pet na kanojo ita",
+        "Sakurasou anime",
+        "Sakurasou no petto",
+        "Sakurasuo no pet na kanojo",
+        "Pet na kanojo",
+        "Sakurasou no pet nakanojo"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "shuumatsu no izetta": {
+      "key": "shuumatsu no izetta",
+      "title": "Shuumatsu no Izetta",
+      "jtitle": "Izetta: The Last Witch",
+      "aliases": [
+        "Izetta The Last Witch",
+        "Izetta",
+        "Shumatsu no izetta",
+        "Shuumatsu no izeta",
+        "Izetta last witch",
+        "Sumatsu no izetta",
+        "Shuumatsu no izetta anime",
+        "Izetta the last witch anime",
+        "Shuumatsu no izetta ita",
+        "Izetta la strega",
+        "Shumatsu no izeta",
+        "Izetta l'ultima strega"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "zero no tsukaima": {
+      "key": "zero no tsukaima",
+      "title": "Zero no Tsukaima",
+      "jtitle": "The Familiar of Zero",
+      "aliases": [
+        "Zero no tsukaima anime",
+        "Zero no tsukaima ita",
+        "Zero no tsukaima sub",
+        "Familiar of zero",
+        "Zero no tsukaima serie",
+        "Zero no zukaima",
+        "Zero no tsukaimaa",
+        "Zero no tsukaime",
+        "Zero notsukaima",
+        "Zero no tsukaima ita sub"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "ore monogatari": {
+      "key": "ore monogatari",
+      "title": "Ore Monogatari",
+      "jtitle": "My Love Story",
+      "aliases": [
+        "Ore monogatari anime",
+        "Ore monogatari ita",
+        "Oremonogatari",
+        "Ore monogatari sub",
+        "Ore monogatari serie",
+        "Ore mongatari",
+        "Ore monogatari my love story",
+        "Oremonogatari anime",
+        "Ore monogatari romance",
+        "Ore monogatari ita sub"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "arakawa under the bridge": {
+      "key": "arakawa under the bridge",
+      "title": "Arakawa Under the Bridge",
+      "jtitle": "Arakawa Under the Bridge",
+      "aliases": [
+        "Arakawa under bridge",
+        "Arakawa under the bridge anime",
+        "Arakawa under the bridge ita",
+        "Arakawa underthebridge",
+        "Arakawa and the bridge",
+        "Arakawa under the bridg",
+        "Arakawa under the bridge serie",
+        "Arakawa bridge anime",
+        "Arakawa under the bridge sub",
+        "Arakawa anime",
+        "Arakawa under the bridge ita sub"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "black cat": {
+      "key": "black cat",
+      "title": "Black Cat",
+      "jtitle": "Black Cat",
+      "aliases": [
+        "Black cat anime",
+        "Black cat serie",
+        "Black cat ita",
+        "Black cat sub",
+        "Blackkat",
+        "Black cat manga anime",
+        "Black cat episode",
+        "Black cat ita sub",
+        "Black cat streaming",
+        "Black cat anime series",
+        "Blackcat anime"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "seikaisuru kado": {
+      "key": "seikaisuru kado",
+      "title": "Seikaisuru Kado",
+      "jtitle": "KADO: The Right Answer",
+      "aliases": [
+        "KADO The Right Answer",
+        "Kado anime",
+        "Seikaisuru kado anime",
+        "Seikaisuru kado ita",
+        "Seikaisuru kado sub",
+        "Seikai suru kado",
+        "Seikaisuru kado ita sub",
+        "Seikaisuru kado streaming",
+        "Seikaisuru kado series",
+        "Seikaisuru kado sub ita"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "gosick": {
+      "key": "gosick",
+      "title": "Gosick",
+      "jtitle": "Gosick",
+      "aliases": [
+        "Gosick anime",
+        "Gosick serie",
+        "Gosick ita",
+        "Gosick sub",
+        "Gosick anime ita",
+        "Gosick anime sub",
+        "Gosik",
+        "Gossick",
+        "Gosick serie tv",
+        "Gosick ita sub",
+        "Gosick streaming"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
+    },
+    "hatsukoi monster": {
+      "key": "hatsukoi monster",
+      "title": "Hatsukoi Monster",
+      "jtitle": "First Love Monster",
+      "aliases": [
+        "Hatsukoi monster anime",
+        "Hatsukoi monster ita",
+        "Hatsukoi monster sub",
+        "Hatsukoi monster serie",
+        "Hatsukoi monster ita sub",
+        "Hatsukoi monster streaming",
+        "Hatsukoi monster anime series",
+        "Hatsukoi monster first love",
+        "Hatsukoi monster ep",
+        "Hatsukoi monster season"
+      ],
+      "updatedAt": "2026-12-07T12:09:57.437Z"
     }
   },
   "searchIndex": {},
