@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 148,
-  "updatedAt": "2026-12-07T10:06:40.895Z",
+  "version": 149,
+  "updatedAt": "2026-12-07T10:06:48.607Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -24428,6 +24428,369 @@
         "Saint seiya kotz"
       ],
       "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "d c iii da capo": {
+      "key": "d c iii da capo",
+      "title": "D.C.III: Da Capo",
+      "jtitle": "D.C.III: Da Capo",
+      "aliases": [
+        "Da Capo 3",
+        "D C 3",
+        "Dacapo 3",
+        "DC III",
+        "Da Capo III",
+        "Da Capo Three",
+        "Dacapo III",
+        "D.C. 3",
+        "D C III",
+        "DacapoThree"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "conan il ragazzo del futuro": {
+      "key": "conan il ragazzo del futuro",
+      "title": "Conan il ragazzo del futuro",
+      "jtitle": "Mirai Shounen Conan",
+      "aliases": [
+        "Conan",
+        "Conan futuro",
+        "Conan boy of the future",
+        "Mirai Shonen Conan",
+        "Conan il ragazzo futuro",
+        "Conan del futuro",
+        "Il ragazzo del futuro",
+        "Conan mirai",
+        "Conan shonen"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "e quasi magia johnny": {
+      "key": "e quasi magia johnny",
+      "title": "È quasi magia Johnny",
+      "jtitle": "Kimagure Orange☆Road",
+      "aliases": [
+        "Kimagure Orange Road",
+        "E quasi magia Johnny",
+        "E quasi magia Joni",
+        "Kimagure OrangeRoad",
+        "Johnny",
+        "Orange Road",
+        "Equasi magia Johnny",
+        "Kimagure",
+        "Johnny anime",
+        "E quasi magia Jony"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "e un po magia per terry e maggie": {
+      "key": "e un po magia per terry e maggie",
+      "title": "È un po' Magia per Terry e Maggie",
+      "jtitle": "Miracle☆Girls",
+      "aliases": [
+        "Miracle Girls",
+        "E un po magia per Terry e Maggie",
+        "Terry e Maggie",
+        "MiracleGirls",
+        "E un po magia Terry Maggie",
+        "Magia per Terry e Maggie",
+        "Miracle Girls anime",
+        "Terry e Maggie anime",
+        "Eunpomagia Terry Maggie",
+        "Miracle Garls"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "kiss me licia": {
+      "key": "kiss me licia",
+      "title": "Kiss Me, Licia",
+      "jtitle": "Aishite Knight",
+      "aliases": [
+        "Kiss me Licia",
+        "Kissme Licia",
+        "Licia",
+        "Kismi Licia",
+        "Kiss me Lisha",
+        "Aishite Naito",
+        "Kiss me Licia anime",
+        "Licia anime",
+        "KismiLicia"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "journal of the mysterious creatures": {
+      "key": "journal of the mysterious creatures",
+      "title": "Journal of the Mysterious Creatures",
+      "jtitle": "Yichang Shengwu Jianwenlu",
+      "aliases": [
+        "Mysterious Creatures",
+        "Journal of Mysterious Creatures",
+        "I-chang Shengwu",
+        "Mysterious Creatures anime",
+        "Yichang Shengwu",
+        "Jianwenlu",
+        "Journal of the Creatures",
+        "Mysterious Creature"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "ni no kuni": {
+      "key": "ni no kuni",
+      "title": "Ni no Kuni",
+      "jtitle": "Ni no Kuni",
+      "aliases": [
+        "Nino kuni",
+        "Ni nokuni",
+        "Ni no kuni anime",
+        "Ni no kuni film",
+        "Ni no kuni movie",
+        "Ninokuni",
+        "Ni no kuni ita",
+        "Ni no kuni il film",
+        "Ni no kuni Netflix"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "hakumei no tsubasa": {
+      "key": "hakumei no tsubasa",
+      "title": "Hakumei no Tsubasa",
+      "jtitle": "Pokemon: Twilight Wings",
+      "aliases": [
+        "Pokemon Twilight Wings",
+        "Twilight Wings",
+        "Pokemon ali del crepuscolo",
+        "Ali del crepuscolo",
+        "Hakumei no Tsubasa Pokemon",
+        "Hakumei notsubasa",
+        "Pokemon Hakumei no Tsubasa",
+        "Twilight Wings Pokemon",
+        "Hakumei tsubasa"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "koi to yobu ni wa kimochi warui": {
+      "key": "koi to yobu ni wa kimochi warui",
+      "title": "Koi to Yobu ni wa Kimochi Warui",
+      "jtitle": "It's Too Sick to Call this Love",
+      "aliases": [
+        "Koikimo",
+        "Its Too Sick to Call this Love",
+        "Koi to yobu",
+        "Koikimo anime",
+        "Koi to yobu ni wa",
+        "Koi to yobuni wa kimochi warui",
+        "Koikimo ita",
+        "Koi to yobu ni wa kimochiwarui",
+        "Koi to yobu kimochi warui"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "mobile suit gundam 00 the movie a wakening of the trailblazer": {
+      "key": "mobile suit gundam 00 the movie a wakening of the trailblazer",
+      "title": "Mobile Suit Gundam 00 The Movie: A Wakening of the Trailblazer",
+      "jtitle": "Mobile Suit Gundam 00 The Movie: A Wakening of the Trailblazer",
+      "aliases": [
+        "Gundam 00 movie",
+        "A Wakening of the Trailblazer",
+        "Gundam 00 The Movie",
+        "Gundam 00 risveglio del pioniere",
+        "Mobile Suit Gundam 00 Movie",
+        "Gundam 00 film",
+        "Awakening of the Trailblazer",
+        "Gundam 00 Trailblazer",
+        "Gundam 00 Awaking",
+        "Gundam 00 A Wakening"
+      ],
+      "updatedAt": "2026-12-07T10:06:41.686Z"
+    },
+    "fugou keiji balance unlimited": {
+      "key": "fugou keiji balance unlimited",
+      "title": "Fugou Keiji: Balance:Unlimited",
+      "jtitle": "The Millionaire Detective – Balance: UNLIMITED",
+      "aliases": [
+        "Fugou Keiji",
+        "The Millionaire Detective",
+        "Balance Unlimited",
+        "Fugo Keiji",
+        "BalanceUnlimited",
+        "Millionaire Detective",
+        "Fugokeiji Balance Unlimited",
+        "Fugou Keiji Balanceunlimited",
+        "Detective Millionaire",
+        "Fugokeiji",
+        "Balance Unlmited",
+        "Fugo Keiji Balance"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "great pretender": {
+      "key": "great pretender",
+      "title": "Great Pretender",
+      "jtitle": "Great Pretender",
+      "aliases": [
+        "GreatPretender",
+        "Gret Pretender",
+        "Great Pretendar",
+        "Great Predender",
+        "Grate Pretender",
+        "Great Prettender",
+        "Great Pretender anime",
+        "Greit Pretender",
+        "Great Preteander",
+        "Great Pretend",
+        "Great Pretendaru",
+        "Gread Pretender"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "shachibato president it s time for battle": {
+      "key": "shachibato president it s time for battle",
+      "title": "Shachibato! President, It's Time for Battle",
+      "jtitle": "Shachou, Battle no Jikan Desu",
+      "aliases": [
+        "Shachibato",
+        "Shachou Battle no Jikan Desu",
+        "President It's Time for Battle",
+        "Shachibato President",
+        "Shachibato Battle",
+        "Shacibato",
+        "Shachibatto",
+        "Shachibato President Its Time for Battle",
+        "Saciabato",
+        "Shachibato anime",
+        "Shachou Battle",
+        "Shachibato President It is Time for Battle"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "natsu no arashi": {
+      "key": "natsu no arashi",
+      "title": "Natsu no Arashi",
+      "jtitle": "Natsu no Arashi",
+      "aliases": [
+        "Natsunoarashi",
+        "Natsu no Arasci",
+        "Natsu no Arashy",
+        "Natu no Arashi",
+        "Natsu no Arashi anime",
+        "Natsuno Arashi",
+        "Natsu no Arashi Summer Storm",
+        "Natsu no Arashi Summer",
+        "Natsu no Araschi",
+        "Natsu no Arashii",
+        "Natsu noArashi"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "koutetsu sangokushi": {
+      "key": "koutetsu sangokushi",
+      "title": "Koutetsu Sangokushi",
+      "jtitle": "Koutetsu Sangokushi",
+      "aliases": [
+        "Kotetsu Sangokushi",
+        "Koutetsu Sangokusi",
+        "Koutetsu Sangokushi anime",
+        "Koutetsu Sangocushi",
+        "Koutetsu Sangokushy",
+        "Koutsue Sangokushi",
+        "Koutetsu Sangokush",
+        "Koutetzu Sangokushi",
+        "Koutetsu Sangokushi ITA",
+        "Koutetsu Sangokushi subs",
+        "Koutetsusangokushi"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "i m joybo": {
+      "key": "i m joybo",
+      "title": "I'm Joybo",
+      "jtitle": "Wo Shi Jiang Xiaobai",
+      "aliases": [
+        "Im Joybo",
+        "I am Joybo",
+        "Wo Shi JiangXiaobai",
+        "Joybo",
+        "Jiang Xiaobai",
+        "I m Joybo anime",
+        "Im Joybo anime",
+        "Wo Shi Jian Xiaobai",
+        "Wo Shi Jiang Xiaobai anime",
+        "Iam Joybo"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "non human": {
+      "key": "non human",
+      "title": "Non-human",
+      "jtitle": "Fei Ren Zai",
+      "aliases": [
+        "Nonhuman",
+        "Non Human anime",
+        "Non human",
+        "Non Human ITA",
+        "Non-human Feirenzai",
+        "Feirenzai",
+        "NonHuman anime",
+        "Non-human series",
+        "Nonuman"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "peter grill and the philosopher s time": {
+      "key": "peter grill and the philosopher s time",
+      "title": "Peter Grill and the Philosopher's Time",
+      "jtitle": "Peter Grill to Kenja no Jikan",
+      "aliases": [
+        "Peter Grill",
+        "Peter Grill and the Philosophers Time",
+        "Peter Grill Philosopher Time",
+        "Peter Grill anime",
+        "Peter Gril",
+        "Peter Grill and Philosopher's Time",
+        "Peter Grill ITA",
+        "Peter Grill sub",
+        "Peter Grill Kenja no Jikan",
+        "Peter Grill and the Philosopher Time",
+        "Peter Grill Philosophers Time"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "shadowverse": {
+      "key": "shadowverse",
+      "title": "Shadowverse",
+      "jtitle": "Shadowverse",
+      "aliases": [
+        "Shadow verse",
+        "Sadowverse",
+        "Shadowverse anime",
+        "Shadowvers",
+        "Shadow verse anime",
+        "Shadowverse ITA",
+        "Shadowverse serie",
+        "Shadovverse",
+        "Shadowverse subs",
+        "Shadowverse TV",
+        "Shadowverse film"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "xing chen bian": {
+      "key": "xing chen bian",
+      "title": "Xing Chen Bian",
+      "jtitle": "Xing Chen Bian",
+      "aliases": [
+        "Xingchenbian",
+        "Stellar Transformation",
+        "Xing Chen Bian anime",
+        "Xing Chen Bian ITA",
+        "Xing Chen Bian sub",
+        "Xing Chen Biyan",
+        "Xing Chen Bian Chinese",
+        "Xingchen Bian",
+        "Xing Chen Bian serie",
+        "Xing Chen Bian donghua",
+        "Xing Chen"
+      ],
+      "updatedAt": "2026-12-07T10:06:48.607Z"
     }
   },
   "searchIndex": {},
@@ -24470,6 +24833,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638008614-553tu",
+      "timestamp": "2026-12-07T10:06:48.607Z",
+      "section": "anime",
+      "summary": "Indicizzate 872 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638000903-zegq6",
       "timestamp": "2026-12-07T10:06:40.895Z",
@@ -24761,12 +25130,6 @@
     {
       "id": "1796497972676-3w8rw",
       "timestamp": "2026-12-05T19:12:52.676Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796497942691-s5la3",
-      "timestamp": "2026-12-05T19:12:22.691Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
