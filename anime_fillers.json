@@ -1033,6 +1033,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "beelzebub",
+    "mal_id": 9513,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "bem movie become human",
     "mal_id": 42129,
     "fillerEpisodes": []
@@ -2404,6 +2409,11 @@
   {
     "normalizedTitle": "deadman wonderland",
     "mal_id": 6880,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "dears",
+    "mal_id": 63,
     "fillerEpisodes": []
   },
   {
@@ -7554,6 +7564,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "macross delta",
+    "mal_id": 28013,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "macross f",
     "mal_id": 3572,
     "fillerEpisodes": []
@@ -10692,6 +10707,26 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "senki zesshou symphogear",
+    "mal_id": 11751,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "senki zesshou symphogear axz",
+    "mal_id": 32836,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "senki zesshou symphogear g",
+    "mal_id": 15793,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "senki zesshou symphogear gx",
+    "mal_id": 21573,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "senran kagura",
     "mal_id": 15119,
     "fillerEpisodes": []
@@ -10739,6 +10774,21 @@
   {
     "normalizedTitle": "shadowverse",
     "mal_id": 40506,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "shakugan no shana",
+    "mal_id": 355,
+    "fillerEpisodes": [
+      9,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "normalizedTitle": "shakugan no shana 2",
+    "mal_id": 2787,
     "fillerEpisodes": []
   },
   {
@@ -12479,6 +12529,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "tsukiuta the animation",
+    "mal_id": 33037,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "tsukuyomi moon phase",
     "mal_id": 343,
     "fillerEpisodes": []
@@ -12502,6 +12557,35 @@
     "normalizedTitle": "tsuritama",
     "mal_id": 12883,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "tutor hitman reborn",
+    "mal_id": 1604,
+    "fillerEpisodes": [
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188
+    ]
   },
   {
     "normalizedTitle": "twin angel break",
@@ -12646,6 +12730,26 @@
   {
     "normalizedTitle": "ushio to tora 2",
     "mal_id": 31098,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "uta no prince sama maji love 1000",
+    "mal_id": 10321,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "uta no prince sama maji love 2000",
+    "mal_id": 12711,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "uta no prince sama maji love legend star",
+    "mal_id": 31178,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "uta no prince sama maji love revolutions",
+    "mal_id": 21439,
     "fillerEpisodes": []
   },
   {
