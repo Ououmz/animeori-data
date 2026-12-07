@@ -448,6 +448,20 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "clannad",
+    "mal_id": 2167,
+    "fillerEpisodes": [
+      23
+    ]
+  },
+  {
+    "normalizedTitle": "clannad after story",
+    "mal_id": 4181,
+    "fillerEpisodes": [
+      23
+    ]
+  },
+  {
     "normalizedTitle": "classicaloid",
     "mal_id": 31157,
     "fillerEpisodes": []
@@ -478,6 +492,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "corpse party tortured souls",
+    "mal_id": 15037,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "cross ange tenshi to ryuu no rondo",
     "mal_id": 25731,
     "fillerEpisodes": []
@@ -503,6 +522,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "dakara boku wa h ga dekinai",
+    "mal_id": 12549,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "danmachi gaiden sword oratoria",
     "mal_id": 32887,
     "fillerEpisodes": []
@@ -510,6 +534,16 @@
   {
     "normalizedTitle": "dark machine the animation",
     "mal_id": 59415,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "date a live",
+    "mal_id": 15583,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "date a live 2",
+    "mal_id": 19163,
     "fillerEpisodes": []
   },
   {
@@ -1671,6 +1705,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "dragon crisis",
+    "mal_id": 9330,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "elfen lied",
     "mal_id": 226,
     "fillerEpisodes": []
@@ -1703,6 +1742,16 @@
   {
     "normalizedTitle": "flip flappers",
     "mal_id": 32979,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "free",
+    "mal_id": 18507,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "free eternal summer",
+    "mal_id": 22265,
     "fillerEpisodes": []
   },
   {
@@ -1813,6 +1862,11 @@
   {
     "normalizedTitle": "guilty crown",
     "mal_id": 10793,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hagure yuusha no aesthetica",
+    "mal_id": 13161,
     "fillerEpisodes": []
   },
   {
@@ -2032,6 +2086,21 @@
   {
     "normalizedTitle": "koutetsujou no kabaneri",
     "mal_id": 28623,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kuroko no basket",
+    "mal_id": 11771,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kuroko no basket 2",
+    "mal_id": 16894,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kuroko no basket 3",
+    "mal_id": 24415,
     "fillerEpisodes": []
   },
   {
@@ -2736,6 +2805,16 @@
   {
     "normalizedTitle": "room mate one room side m",
     "mal_id": 34393,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "saenai heroine no sodatekata",
+    "mal_id": 23277,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "saenai heroine no sodatekata 2",
+    "mal_id": 30727,
     "fillerEpisodes": []
   },
   {
