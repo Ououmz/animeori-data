@@ -818,6 +818,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "asu no yoichi",
+    "mal_id": 4999,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "asura cryin",
     "mal_id": 5342,
     "fillerEpisodes": []
@@ -4940,6 +4945,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "gegege no kitarou 2018",
+    "mal_id": 37140,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "gekidol",
     "mal_id": 32455,
     "fillerEpisodes": []
@@ -5057,6 +5067,11 @@
   {
     "normalizedTitle": "gintama shirogane no tamashii hen",
     "mal_id": 36838,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "gintama shirogane no tamashii hen 2",
+    "mal_id": 37491,
     "fillerEpisodes": []
   },
   {
@@ -5530,6 +5545,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "happy sugar life",
+    "mal_id": 37517,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "hare guu",
     "mal_id": 253,
     "fillerEpisodes": []
@@ -5542,6 +5562,11 @@
   {
     "normalizedTitle": "harmony",
     "mal_id": 28211,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "harukana receive",
+    "mal_id": 35983,
     "fillerEpisodes": []
   },
   {
@@ -6515,6 +6540,18 @@
     "normalizedTitle": "inuyashiki",
     "mal_id": 34542,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "irozuku sekai no ashita kara",
+    "mal_id": 37497,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "isekai izakaya koto aitheria no izakaya nobu",
+    "mal_id": 34420,
+    "fillerEpisodes": [
+      1
+    ]
   },
   {
     "normalizedTitle": "isekai quartet movie another world",
@@ -7647,6 +7684,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "layton mystery tanteisha katri no nazotoki file",
+    "mal_id": 37023,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "lazarus",
     "mal_id": 56038,
     "fillerEpisodes": []
@@ -7945,6 +7987,13 @@
     "normalizedTitle": "lupin iii prigioniero del passato",
     "mal_id": 40578,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "lupin iii ritorno alle origini",
+    "mal_id": 35857,
+    "fillerEpisodes": [
+      17
+    ]
   },
   {
     "normalizedTitle": "lupin iii the first",
@@ -9531,6 +9580,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "nobunaga no shinobi anegawa ishiyama hen",
+    "mal_id": 37126,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "nobunaga no shinobi ise kanegasaki hen",
     "mal_id": 34978,
     "fillerEpisodes": []
@@ -10230,6 +10284,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "planet with",
+    "mal_id": 37578,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "plastic memories",
     "mal_id": 27775,
     "fillerEpisodes": []
@@ -10487,6 +10546,11 @@
   {
     "normalizedTitle": "r 15",
     "mal_id": 10611,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "radiant",
+    "mal_id": 37202,
     "fillerEpisodes": []
   },
   {
@@ -11257,6 +11321,11 @@
   {
     "normalizedTitle": "senjou no valkyria special",
     "mal_id": 37908,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "senjuushi",
+    "mal_id": 37571,
     "fillerEpisodes": []
   },
   {
@@ -12122,6 +12191,11 @@
   {
     "normalizedTitle": "sword art online progressive movie hoshi naki yoru no aria",
     "mal_id": 42916,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "sword gai the animation",
+    "mal_id": 27783,
     "fillerEpisodes": []
   },
   {
@@ -13768,6 +13842,11 @@
   {
     "normalizedTitle": "xxxholic kei",
     "mal_id": 3091,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yagate kimi ni naru",
+    "mal_id": 37786,
     "fillerEpisodes": []
   },
   {
