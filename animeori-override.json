@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 74,
-  "updatedAt": "2026-12-07T09:55:29.153Z",
+  "version": 76,
+  "updatedAt": "2026-12-07T09:55:42.846Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -6771,6 +6771,520 @@
         "Nana anime ita"
       ],
       "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "isshuukan friends": {
+      "key": "isshuukan friends",
+      "title": "Isshuukan Friends.",
+      "jtitle": "One Week Friends",
+      "aliases": [
+        "Isshuukan Friends",
+        "Isukan Friends",
+        "Ishuukan Friends",
+        "Settimana da amici",
+        "OneWeekFriends",
+        "Iscukan Friends",
+        "Ishuukan Friend",
+        "Ischukan Friends",
+        "One Wick Friends",
+        "Ishu kan friends"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "noucome": {
+      "key": "noucome",
+      "title": "NouCome",
+      "jtitle": "Ore no Nounai Sentakushi ga, Gakuen Love Comedy wo Zenryoku de Jama Shiteiru",
+      "aliases": [
+        "Ore no Nounai Sentakushi",
+        "Nou Come",
+        "No Come",
+        "Ore no Nounai",
+        "NouCom",
+        "No come anime",
+        "Nukome",
+        "Naucome",
+        "Nou come sensei",
+        "La mia scelta mentale"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "himouto umaru chan": {
+      "key": "himouto umaru chan",
+      "title": "Himouto! Umaru-chan",
+      "jtitle": "Himouto! Umaru-chan",
+      "aliases": [
+        "Himouto Umaru chan",
+        "Umaru chan",
+        "Himouto Umaru",
+        "Umaruchan",
+        "Imouto Umaru",
+        "Umaru chan anime",
+        "Himouto umarucan",
+        "Umaru-chan",
+        "Umaru chan serie",
+        "Himuto Umaru",
+        "Umaruchan anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "drifters": {
+      "key": "drifters",
+      "title": "Drifters",
+      "jtitle": "Drifters",
+      "aliases": [
+        "Drifter",
+        "Drifters anime",
+        "Drifter anime",
+        "Drifters serie",
+        "Drifter serie",
+        "Driftrs",
+        "Drifthers",
+        "Drifterz",
+        "Drifters ita",
+        "Driftres"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "love live sunshine": {
+      "key": "love live sunshine",
+      "title": "Love Live! Sunshine",
+      "jtitle": "Love Live! Sunshine",
+      "aliases": [
+        "Love Live Sunshine",
+        "Love Live Sunshine anime",
+        "Love Live Sunshine serie",
+        "Love Live Sunshine ita",
+        "Love Live Sunshine sub",
+        "Sunshine anime",
+        "Lovelive sunshine",
+        "Love live sun shine",
+        "Love live sunscine",
+        "Lovelivesunshine"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "love live the school idol": {
+      "key": "love live the school idol",
+      "title": "Love Live! The School Idol",
+      "jtitle": "Love Live! The School Idol",
+      "aliases": [
+        "Love Live The School Idol",
+        "Love Live School Idol Project",
+        "Love Live School Idol",
+        "Love Live Project",
+        "Love Live",
+        "Love Live serie",
+        "Love Live ita",
+        "Love Live anime",
+        "Lovelive the school idol",
+        "Lovelive school idol",
+        "Love live scool idol"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "kubikiri cycle": {
+      "key": "kubikiri cycle",
+      "title": "Kubikiri Cycle",
+      "jtitle": "The Kubikiri Cycle",
+      "aliases": [
+        "Kubikiri Saikyou",
+        "Kubikiri saikuru",
+        "Cubikiri Cycle",
+        "Kubikiri Cicle",
+        "Kubikiri saikou",
+        "Kubikiri ciclo",
+        "Kubikiri series",
+        "Kubikiri nisioisin",
+        "Kubikiri Cycle anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "uragiri wa boku no namae wo shitteiru": {
+      "key": "uragiri wa boku no namae wo shitteiru",
+      "title": "Uragiri wa Boku no Namae wo Shitteiru",
+      "jtitle": "The Betrayal Knows My Name",
+      "aliases": [
+        "Uragiri",
+        "Uragiri anime",
+        "Uragiri wa boku no namae",
+        "Uragiri boku no namae",
+        "Betrayal knows my name",
+        "Uragiri wa boku",
+        "Uragiri no namae",
+        "Uragiri serie",
+        "Uragiri wa boku no namae woshitteiru"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "grimgar of fantasy and ash": {
+      "key": "grimgar of fantasy and ash",
+      "title": "Grimgar of Fantasy and Ash",
+      "jtitle": "Hai to Gensou no Grimgar",
+      "aliases": [
+        "Grimgar",
+        "Grimgar anime",
+        "Hai to gensou",
+        "Grimgar fantasy ash",
+        "Grimgar fantasy and ash",
+        "Grimgar ita",
+        "Grimgar sub",
+        "Grimgar series",
+        "Grimgar of fantasy"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "kono aozora ni yakusoku wo youkoso tsugumi ryou e": {
+      "key": "kono aozora ni yakusoku wo youkoso tsugumi ryou e",
+      "title": "Kono Aozora ni Yakusoku wo: Youkoso Tsugumi Ryou e",
+      "jtitle": "Kono Aozora ni Yakusoku wo: Youkoso Tsugumi Ryou e",
+      "aliases": [
+        "Kono Aozora ni Yakusoku wo",
+        "Youkoso Tsugumi Ryou e",
+        "Kono Aozora",
+        "Kono Aozora ni Yakusoku",
+        "Tsugumi Ryou e",
+        "Kono Aozora ni yakusoku wo youkoso",
+        "Kono Aozora ni",
+        "Kono Aozora serie",
+        "Kono Aozora anime",
+        "Kono Aozora no yakusoku"
+      ],
+      "updatedAt": "2026-12-07T09:55:32.255Z"
+    },
+    "kiznaiver": {
+      "key": "kiznaiver",
+      "title": "Kiznaiver",
+      "jtitle": "Kiznaiver",
+      "aliases": [
+        "Kizuna Iver",
+        "Kizna Iver",
+        "Kizniver",
+        "Kisnaiver",
+        "Kiznaiever",
+        "Kiznaiver anime",
+        "Kizna",
+        "Kiznaiver serie"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "kokoro connect": {
+      "key": "kokoro connect",
+      "title": "Kokoro Connect",
+      "jtitle": "Kokoro Connect",
+      "aliases": [
+        "Kokoro Konnect",
+        "Cocoro Connect",
+        "Kokoro Conect",
+        "Kokoroconnect",
+        "Kokoro Konekto",
+        "Kokoro Connet",
+        "Kokoro Conectt",
+        "Kokoro Connect anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "kyoukai no kanata": {
+      "key": "kyoukai no kanata",
+      "title": "Kyoukai no Kanata",
+      "jtitle": "Beyond the Boundary",
+      "aliases": [
+        "Kyokai no Kanata",
+        "Kyoukai no Kanata anime",
+        "Kyoikai no Kanata",
+        "Kyukai no Kanata",
+        "Beyond the Boundary anime",
+        "Kyoukai kanata",
+        "Kyokai no Kanata ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "to love ru": {
+      "key": "to love ru",
+      "title": "To Love-Ru",
+      "jtitle": "To LOVE Ru",
+      "aliases": [
+        "To Loveru",
+        "To Love Ru anime",
+        "Tolovru",
+        "To Love Ru ita",
+        "To Love Ru series",
+        "To Love Ru sub",
+        "To Love Ru manga"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "fate stay night": {
+      "key": "fate stay night",
+      "title": "Fate/Stay Night",
+      "jtitle": "Fate/stay night",
+      "aliases": [
+        "Fate Stay Night",
+        "Fatestaynight",
+        "Fate Stay Night anime",
+        "Fate Stay Night ita",
+        "Fate Stay Night sub",
+        "Fate stay",
+        "Fate Night",
+        "Fate Stay Night serie"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "fate zero": {
+      "key": "fate zero",
+      "title": "Fate/Zero",
+      "jtitle": "Fate/Zero",
+      "aliases": [
+        "Fate Zero",
+        "Fatezero",
+        "Fate Zero anime",
+        "Fate Zero ita",
+        "Fate Zero sub",
+        "Fate Zero serie",
+        "Fate Zero eng",
+        "Fate Zero completo"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "yowamushi pedal": {
+      "key": "yowamushi pedal",
+      "title": "Yowamushi Pedal",
+      "jtitle": "Yowamushi Pedal",
+      "aliases": [
+        "Yowamushi Pedaru",
+        "Yowamushi Pedal anime",
+        "Yowamushi Pedal ita",
+        "Yowamushi Pedal sub",
+        "Yowamushi Pedl",
+        "Yowamushipedal",
+        "Yowamushi Pedal serie",
+        "Yowamushi Pedal eng"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "the king s avatar": {
+      "key": "the king s avatar",
+      "title": "The King's Avatar",
+      "jtitle": "Quanzhi Gaoshou",
+      "aliases": [
+        "The Kings Avatar",
+        "King's Avatar",
+        "The King Avatar",
+        "Kings Avatar",
+        "Quanzhi Gaoshou anime",
+        "The Kings Avatar anime",
+        "The Kings Avatar ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "tsugumomo": {
+      "key": "tsugumomo",
+      "title": "Tsugumomo",
+      "jtitle": "Tsugumomo",
+      "aliases": [
+        "Tsugumomo anime",
+        "Tsugumomo ita",
+        "Tsugumomo sub",
+        "Tsugumomo serie",
+        "Tsugumomo completo",
+        "Tsugumo",
+        "Tsugumomo eng",
+        "Tsugumomo manga"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "death note": {
+      "key": "death note",
+      "title": "Death Note",
+      "jtitle": "Death Note",
+      "aliases": [
+        "Deathnote",
+        "Deat Note",
+        "Deth Note",
+        "Death Not",
+        "Death Note anime",
+        "Death Note ita",
+        "Death Note sub",
+        "Death Note serie",
+        "Death Note Netflix",
+        "Death Note completo"
+      ],
+      "updatedAt": "2026-12-07T09:55:37.299Z"
+    },
+    "the seven deadly sins": {
+      "key": "the seven deadly sins",
+      "title": "The Seven Deadly Sins",
+      "jtitle": "Nanatsu no Taizai",
+      "aliases": [
+        "Seven Deadly Sins",
+        "7 Deadly Sins",
+        "The Seven Dedli Sins",
+        "Sette Peccati Capitali",
+        "Nanatsu no Taizai ita",
+        "The Seven Deadly Sins anime",
+        "Nanatsu no Tazai",
+        "Sette peccati",
+        "Nanatsu no Taizay"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "12 sai chiccha na mune no tokimeki": {
+      "key": "12 sai chiccha na mune no tokimeki",
+      "title": "12-Sai. Chiccha na Mune no Tokimeki",
+      "jtitle": "12-sai.: Chicchana Mune no Tokimeki",
+      "aliases": [
+        "12-Sai",
+        "Dodici anni",
+        "12 sai chicchana mune",
+        "12 sai anime",
+        "Dodici anni anime",
+        "12 sai chiccha na mune",
+        "12 sai tokimeki",
+        "12 sai",
+        "Dodici anni chiccha na mune",
+        "12sai"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "oushitsu kyoushi heine": {
+      "key": "oushitsu kyoushi heine",
+      "title": "Oushitsu Kyoushi Heine",
+      "jtitle": "The Royal Tutor",
+      "aliases": [
+        "Oushitsu Kyoushi Haine",
+        "Oshitsu Kyoushi Heine",
+        "Royal Tutor anime",
+        "Il tutore reale",
+        "Oshitsu Kioshi Heine",
+        "Oushitsu Kyoshi Heine",
+        "The Royal Tutor ita",
+        "Oushitsu Kyoushi",
+        "Royal Tutor"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "mm": {
+      "key": "mm",
+      "title": "MM",
+      "jtitle": "MM",
+      "aliases": [
+        "MM anime",
+        "MM serie",
+        "Emme Emme",
+        "MM serie anime",
+        "M M",
+        "MM sub",
+        "MM ita",
+        "MM episodi",
+        "MM cartoon",
+        "MM fan"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "oreimo": {
+      "key": "oreimo",
+      "title": "Oreimo",
+      "jtitle": "Ore no Imouto ga Konnani Kawaii Wake ga Nai",
+      "aliases": [
+        "Ore no Imouto",
+        "Oreimo anime",
+        "Ore no Imouto ga Konnani Kawaii",
+        "Oreimo ita",
+        "Ore imouto",
+        "Oreino",
+        "Ore i mo",
+        "Oreimo serie",
+        "Ore no Imouto anime",
+        "Oreimo sub"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "rakudai kishi no cavalry": {
+      "key": "rakudai kishi no cavalry",
+      "title": "Rakudai Kishi no Cavalry",
+      "jtitle": "Chivalry of a Failed Knight",
+      "aliases": [
+        "Rakudai Kishi",
+        "Cavalry of a Failed Knight",
+        "Rakudai Kishi no Kavalry",
+        "Rakudai Kishi ita",
+        "Rakudai Kishi anime",
+        "Cavalry anime",
+        "Rakudai Kishi no Cavallery",
+        "Rakudai Kishi sub",
+        "Rakudai"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "bubuki buranki": {
+      "key": "bubuki buranki",
+      "title": "Bubuki Buranki",
+      "jtitle": "BBK/BRNK",
+      "aliases": [
+        "BBK BRNK",
+        "Bubuki Buranki anime",
+        "Bubuki Buranki ita",
+        "Bubuki Buranki sub",
+        "BBK BRNK anime",
+        "Bubuki Buranki serie",
+        "Bubuki Buranki episodi",
+        "Bubuki",
+        "Buranki",
+        "Bubuki Buranki sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "steins gate movie fuka ryouiki no deja vu": {
+      "key": "steins gate movie fuka ryouiki no deja vu",
+      "title": "Steins;Gate Movie: Fuka Ryouiki no Déjà vu",
+      "jtitle": "Steins;Gate: The Movie − Load Region of Déjà Vu",
+      "aliases": [
+        "Steins Gate Movie",
+        "Steins Gate Load Region of Deja Vu",
+        "Steins Gate Fuka Ryouiki",
+        "Steins Gate Dejavu",
+        "Steins Gate film",
+        "Steins Gate Movie ita",
+        "Steins Gate Movie sub",
+        "Steins Gate Movie Deja Vu",
+        "Steins Gate Deja Vu",
+        "Steins Gate Movie Load Region"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "dragon ball kai": {
+      "key": "dragon ball kai",
+      "title": "Dragon Ball Kai",
+      "jtitle": "Dragon Ball Z Kai",
+      "aliases": [
+        "DB Kai",
+        "Dragon Ball Kai ita",
+        "Dragon Ball Kai sub",
+        "Dragon Ball Kai anime",
+        "DBZ Kai",
+        "Dragon Bal Kai",
+        "Dragon Ball Kai episodi",
+        "Dragon Ball Kai serie",
+        "Dragon Ball Kai sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
+    },
+    "dragon ball gt": {
+      "key": "dragon ball gt",
+      "title": "Dragon Ball GT",
+      "jtitle": "Dragon Ball GT",
+      "aliases": [
+        "DBGT",
+        "Dragon Ball GT ita",
+        "Dragon Ball GT sub",
+        "Dragon Ball GT anime",
+        "Dragon Ball GT serie",
+        "Dragon Bal GT",
+        "Dragon Ball G T",
+        "Dragon Ball GT episodi",
+        "Dragon Ball GT sub ita",
+        "GT anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:42.846Z"
     }
   },
   "searchIndex": {},
@@ -6813,6 +7327,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637342849-10gjg",
+      "timestamp": "2026-12-07T09:55:42.846Z",
+      "section": "anime",
+      "summary": "Indicizzate 301 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637329155-nlj11",
       "timestamp": "2026-12-07T09:55:29.153Z",
