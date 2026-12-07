@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 303,
-  "updatedAt": "2026-12-07T10:39:43.395Z",
+  "version": 305,
+  "updatedAt": "2026-12-07T10:40:01.401Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -18,7 +18,134 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
-  "animeOverrides": {},
+  "animeOverrides": {
+    "one-piece-ita.d5nahE": {
+      "slug": "one-piece-ita.d5nahE",
+      "updatedAt": "2026-12-06T02:08:19.869Z",
+      "title": "One Piece (ITA)",
+      "jtitle": "One Piece (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBZcIwQMLE9CXlUJcQ.jpg",
+      "type": "TV",
+      "isDub": true,
+      "searchAliases": [
+        "one piece",
+        "One Piece ITA",
+        "One Piece Italiano",
+        "One Piece Doppiato",
+        "OnePiece",
+        "OnePiece ITA",
+        "OP",
+        "OP ITA",
+        "Wan Pisu",
+        "Wanpisu",
+        "Wan Pīsu",
+        "One Peace",
+        "OnePeace",
+        "One Peace ITA",
+        "One Pice",
+        "OnePice",
+        "One Pice ITA",
+        "One Pece",
+        "OnePece",
+        "One Peice",
+        "OnePeice",
+        "On Piece",
+        "OnPiece",
+        "One Pies",
+        "OnePies",
+        "One Pisce",
+        "Uan Pis",
+        "Uanpis",
+        "One Piece All arrembaggio",
+        "All arrembaggio",
+        "One Piece dub ita",
+        "One Piece audio ita"
+      ]
+    },
+    "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W": {
+      "slug": "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W",
+      "updatedAt": "2026-12-06T01:55:39.012Z",
+      "title": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "jtitle": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAUHe1UzRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "searchAliases": [
+        "atack on titan",
+        "Magic Repo Man",
+        "Magic Repoman",
+        "Majic Repo Man",
+        "Magic Repo Men",
+        "Magic Repo Man Dumped by My Party",
+        "Dumped by My Party",
+        "Cute Support Fairy",
+        "Magic Repo Man Cute Support Fairy",
+        "Magic Repo Man Ill Cash In",
+        "Kashita Maryoku",
+        "Kashita Marioku",
+        "Cashita Maryoku",
+        "Kashita Maryoku wa Revo Barai",
+        "Kashita Maryoku Revo Barai",
+        "Revo Barai",
+        "Rebo Barai",
+        "Revo Barai de Kyousei Choushuu",
+        "Kyousei Choushuu",
+        "Kyosei Choshu",
+        "Kyousei Choushu",
+        "Kyosei Choushuu",
+        "Kiose Choshu",
+        "Kyousei Choshuu",
+        "Kashita Maryoku wa Rebo Barai",
+        "Kashita Maryoku de Kyousei Choushuu",
+        "Kashita Maryoku wa Revo Barai de Kyosei Choshu",
+        "Magic Repo Man Become the Strongest",
+        "Magic Repo Man Ita",
+        "Kashita Maryoku Ita",
+        "Revo Barai Ita"
+      ]
+    },
+    "my-girlfriends-friend.JZBR4": {
+      "slug": "my-girlfriends-friend.JZBR4",
+      "updatedAt": "2026-12-06T01:58:03.678Z",
+      "title": "My Girlfriend's Friend",
+      "jtitle": "Kanojo no Tomodachi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgzDzdQRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "searchAliases": [
+        "test",
+        "My Girlfriends Friend",
+        "My Girlfriend Friend",
+        "My Girlfrend's Friend",
+        "My Girlfrends Friend",
+        "My Girlfriends Frend",
+        "My Girlfrend Frend",
+        "My Girlfreind's Friend",
+        "My Girlfriend's Freind",
+        "My Girlfrind's Friend",
+        "My Girlfriend's Frind",
+        "MyGirlfriendsFriend",
+        "Girlfriend's Friend",
+        "Girlfriends Friend",
+        "L'amica della mia ragazza",
+        "L amica della mia ragazza",
+        "Amica della mia ragazza",
+        "L'amica della mia ragaza",
+        "Kanojono Tomodachi",
+        "Kanojo Tomodachi",
+        "Kanojo no Tomodaci",
+        "Canogio no Tomodachi",
+        "Kanojo no Tomodaki",
+        "Kanojo no Tomodashi",
+        "Kanojo no Tomodach",
+        "Kanojo no Tomodacchi",
+        "Kanojyo no Tomodachi",
+        "Kanjo no Tomodachi",
+        "Kanojo no Tomdachi",
+        "Kanojo no Tomodchi"
+      ]
+    }
+  },
   "seriesAliases": {
     "black clover": {
       "key": "black clover",
@@ -14716,7 +14843,7 @@
         "Ken regenesys",
         "Ken la leggenda"
       ],
-      "updatedAt": "2026-12-07T09:59:04.419Z"
+      "updatedAt": "2026-12-07T09:56:53.457Z"
     },
     "free dive to the future": {
       "key": "free dive to the future",
@@ -22153,9 +22280,18 @@
         "Sailor Moon Cristall",
         "Sailor Moon Crystal Anime",
         "Sailor Moon Crystal Serie",
-        "Pretty Guardian Sailor Moon"
+        "Pretty Guardian Sailor Moon",
+        "Sailor Moon Cosmos film",
+        "Sailor Moon Cosmos ita",
+        "Sailor Moon Cosmos anime",
+        "Sailor Moon Cosmos parte 1",
+        "Sailor Moon Cosmos parte 2",
+        "Sailor Moon Cosmos sub",
+        "Sailor Moon Cosmos film serie",
+        "Sailor Moon Cosmos movie",
+        "Bishoujo Senshi Sailor Moon"
       ],
-      "updatedAt": "2026-12-07T10:05:01.497Z"
+      "updatedAt": "2026-12-07T10:34:52.790Z"
     },
     "petali di stelle per sailor moon": {
       "key": "petali di stelle per sailor moon",
@@ -30042,9 +30178,15 @@
         "Shadowverse Seven Shadows",
         "Shadowverse Flame Seven Shadows Hen",
         "Shadowverse Flame Seven Shadowshen",
-        "Shadowverse Flame 7 Shadows"
+        "Shadowverse Flame 7 Shadows",
+        "Shadowverse Flame Arc-hen",
+        "Shadowverse Flame Arc Hen",
+        "Shadowverse Arc Hen",
+        "Shadowverse Flame Archen",
+        "Shadowverse Flame Arken",
+        "Shadowverse Flame Arc"
       ],
-      "updatedAt": "2026-12-07T10:24:06.813Z"
+      "updatedAt": "2026-12-07T10:30:47.001Z"
     },
     "fire x fire": {
       "key": "fire x fire",
@@ -30665,7 +30807,7 @@
         "Saint seiya nuovi cavalieri",
         "Saint seiya kotz"
       ],
-      "updatedAt": "2026-12-07T10:11:36.925Z"
+      "updatedAt": "2026-12-07T10:06:40.895Z"
     },
     "handyman saitou in another world": {
       "key": "handyman saitou in another world",
@@ -33940,24 +34082,6 @@
         "Pumpkin Scissors ita",
         "Pumpkin Scissers",
         "Pumpkin Skissors"
-      ],
-      "updatedAt": "2026-12-07T10:13:13.185Z"
-    },
-    "grisaia phantom trigger the animation stargazer": {
-      "key": "grisaia phantom trigger the animation stargazer",
-      "title": "Grisaia: Phantom Trigger The Animation - Stargazer",
-      "jtitle": "Grisaia: Phantom Trigger The Animation - Stargazer",
-      "aliases": [
-        "Grisaia Phantom Trigger The Animation Stargazer",
-        "Grisaia Phantom Trigger Stargazer",
-        "Grisaia Stargazer",
-        "Phantom Trigger Stargazer",
-        "Grisaia Phantom Trigger",
-        "Grisaia Phantom Trigger Animation",
-        "Grisaia Phantom Trigger Stargaiser",
-        "Grisaia Star Gazer",
-        "Grisaia Stargazer anime",
-        "Grisaia Phantom Stargazer"
       ],
       "updatedAt": "2026-12-07T10:13:13.185Z"
     },
@@ -38406,7 +38530,7 @@
         "Knights of Sidonia star",
         "Knights of sidonia"
       ],
-      "updatedAt": "2026-12-07T10:16:34.621Z"
+      "updatedAt": "2026-12-07T10:11:22.117Z"
     },
     "fighter of the destiny": {
       "key": "fighter of the destiny",
@@ -39220,7 +39344,7 @@
         "Tonikawa Joshiko Hen",
         "Tonikakukawaii Joshikouhen"
       ],
-      "updatedAt": "2026-12-07T10:17:10.567Z"
+      "updatedAt": "2026-12-07T10:13:20.656Z"
     },
     "otherside picnic": {
       "key": "otherside picnic",
@@ -41184,7 +41308,7 @@
         "Nagatoro 2",
         "Dont Toy with Me Nagatoro"
       ],
-      "updatedAt": "2026-12-07T10:18:42.333Z"
+      "updatedAt": "2026-12-07T10:11:50.094Z"
     },
     "d4dj first mix": {
       "key": "d4dj first mix",
@@ -43325,7 +43449,7 @@
         "Sasaki e miyano sotsugyou hen",
         "Sasaki miyano graduating"
       ],
-      "updatedAt": "2026-12-07T10:19:52.922Z"
+      "updatedAt": "2026-12-07T10:15:14.963Z"
     },
     "shikkakumon no saikyou kenja": {
       "key": "shikkakumon no saikyou kenja",
@@ -46335,44 +46459,6 @@
       ],
       "updatedAt": "2026-12-07T10:21:34.287Z"
     },
-    "yes pretty cure 5 le pretty cure nel regno degli specchi": {
-      "key": "yes pretty cure 5 le pretty cure nel regno degli specchi",
-      "title": "Yes! Pretty Cure 5 - Le Pretty Cure nel Regno degli Specchi",
-      "jtitle": "Yes! Precure 5 Movie: Kagami no Kuni no Miracle Daibouken",
-      "aliases": [
-        "Yes Precure 5 Regno degli Specchi",
-        "Yes Pretty Cure 5 Movie Specchi",
-        "Yes Pretty Cure 5",
-        "Regno degli specchi movie",
-        "Yes Precure 5 Kagami no Kuni",
-        "Pretty cure nel regno degli specchi",
-        "Yes Pretty Cure 5 film specchi",
-        "Yes Precure 5 Mirror Kingdom",
-        "Yes Pretty Cure 5 specchi",
-        "Pretty cure 5 regno specchi",
-        "Yes pretty cure 5 movie"
-      ],
-      "updatedAt": "2026-12-07T10:21:34.287Z"
-    },
-    "yes pretty cure 5 gogo": {
-      "key": "yes pretty cure 5 gogo",
-      "title": "Yes! Pretty Cure 5 GoGo",
-      "jtitle": "Yes! Precure 5 GoGo",
-      "aliases": [
-        "Yes Precure 5 GoGo",
-        "Yes Pretty Cure 5 GoGo",
-        "Precure 5 GoGo",
-        "Yes Precure 5 Gogo anime",
-        "Yes Pretty Cure 5 Gogo ita",
-        "Yes Precure GoGo",
-        "Yes Pretty cure 5 go go",
-        "Pretty cure 5 gogo",
-        "Yes Precure 5 GoGo serie",
-        "Yes Precure 5 GoGo film",
-        "Yes Pretty cure gogo"
-      ],
-      "updatedAt": "2026-12-07T10:21:34.287Z"
-    },
     "goodbye don glees": {
       "key": "goodbye don glees",
       "title": "Goodbye, Don Glees",
@@ -48810,25 +48896,6 @@
       ],
       "updatedAt": "2026-12-07T10:23:56.838Z"
     },
-    "wonderful pretty cure movie dokidoki game no sekai de daibouken": {
-      "key": "wonderful pretty cure movie dokidoki game no sekai de daibouken",
-      "title": "Wonderful Pretty Cure! Movie: Dokidoki Game no Sekai de Daibouken",
-      "jtitle": "Wonderful Precure! Movie: Dokidoki Game no Sekai de Daibouken",
-      "aliases": [
-        "Wonderful Pretty Cure Movie",
-        "Wonderful Precure Movie",
-        "Dokidoki Game no Sekai",
-        "Wonderful Precure Dokidoki Game",
-        "Wonderful Pretty Cure Dokidoki",
-        "Wanpuri Movie",
-        "Wonderful Pretty Cure Game",
-        "Wonderfull Pretty Cure",
-        "Wonderful Precure Dai bouken",
-        "Pretty Cure Movie",
-        "Wonderful Precure Daibouken"
-      ],
-      "updatedAt": "2026-12-07T10:23:56.838Z"
-    },
     "though i am an inept villainess": {
       "key": "though i am an inept villainess",
       "title": "Though I Am an Inept Villainess",
@@ -49547,7 +49614,7 @@
         "The girl downstairs oav",
         "La ragazza del piano di sotto"
       ],
-      "updatedAt": "2026-12-07T10:24:17.249Z"
+      "updatedAt": "2026-12-07T10:22:07.297Z"
     },
     "am i actually the strongest": {
       "key": "am i actually the strongest",
@@ -52397,1698 +52464,6 @@
       ],
       "updatedAt": "2026-12-07T10:29:12.542Z"
     },
-    "mahou shoujo lyrical nanoha the movie 1st": {
-      "key": "mahou shoujo lyrical nanoha the movie 1st",
-      "title": "Mahou Shoujo Lyrical Nanoha: The Movie 1st",
-      "jtitle": "Magical Girl Lyrical Nanoha: The Movie 1st",
-      "aliases": [
-        "Magical Girl Lyrical Nanoha Movie",
-        "Nanoha Movie 1",
-        "Mahou Shojo Lyrical Nanoha",
-        "Nanoha primo film",
-        "Lyrical Nanoha Movie",
-        "Maho Sciojo Lyrical Nanoha",
-        "Magical Girl Nanoha",
-        "Nanoha movie primo",
-        "Nanoha prima serie film",
-        "Lyrical Nanoha movie 1",
-        "Majo Shojo Lyrical Nanoha",
-        "Mahou Shoujo Lyrical Nanoha",
-        "Magical Girl Lyrical Nanoha",
-        "Nanoha Movie 1st",
-        "Lyrical Nanoha",
-        "Mahou shojo nanoha",
-        "Nanoha film 1",
-        "Nanoha the movie",
-        "Nanoha movie one",
-        "Nanoa movie"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "mahou shoujo lyrical nanoha the movie 2nd a s": {
-      "key": "mahou shoujo lyrical nanoha the movie 2nd a s",
-      "title": "Mahou Shoujo Lyrical Nanoha: The Movie 2nd A's",
-      "jtitle": "Magical Girl Lyrical Nanoha: The Movie 2nd A's",
-      "aliases": [
-        "Nanoha Movie 2 As",
-        "Magical Girl Lyrical Nanoha A's Movie",
-        "Nanoha Movie Second As",
-        "Nanoha As Film",
-        "Mahou Shojo Lyrical Nanoha As",
-        "Nanoha movie 2",
-        "Nanoha A's film",
-        "Lyrical Nanoha A's movie",
-        "Nanoha seconda parte movie",
-        "Magical Girl Lyrical Nanoha As",
-        "Nanoha movie 2nd",
-        "Mahou Shoujo Lyrical Nanoha A's",
-        "Nanoha The Movie 2nd A's",
-        "Nanoha A's Movie",
-        "Nanoha 2nd As",
-        "Lyrical Nanoha As",
-        "Magical girl nanoha as",
-        "Nanoha second as",
-        "Nanoha a s movie",
-        "Nanoa as"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "infini t force movie gatchaman saraba tomo yo": {
-      "key": "infini t force movie gatchaman saraba tomo yo",
-      "title": "Infini-T Force Movie: Gatchaman - Saraba Tomo yo",
-      "jtitle": "Infini-T Force Movie: Gatchaman - Saraba Tomo yo",
-      "aliases": [
-        "Infini-T Force Gatchaman Movie",
-        "Gatchaman Saraba Tomo yo",
-        "Infini T Force film",
-        "Infini T Force Gatchaman",
-        "Infini T Force movie",
-        "InfiniT Force Gatchaman",
-        "Saraba Tomo yo",
-        "Gatchaman Infini T Force",
-        "Infiniti force movie",
-        "Infini T Force addio amico",
-        "Infini-T Force Movie",
-        "Infini-T Force Gatchaman",
-        "Infini T Force Movie Gatchaman",
-        "Infini-T Force Saraba Tomo yo",
-        "Gatchaman movie Infini-T Force",
-        "Infini-T Force film",
-        "Infini-T Force Saraba Tomo yo anime",
-        "Infini T Force saraba tomo yo"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "non non biyori movie vacation": {
-      "key": "non non biyori movie vacation",
-      "title": "Non Non Biyori Movie: Vacation",
-      "jtitle": "Non Non Biyori Movie: Vacation",
-      "aliases": [
-        "Non Non Biyori Vacation",
-        "Non Non Biyori film",
-        "Non Non Biyori Movie",
-        "Non Non Biyori film vacanze",
-        "Non Non Biyori Vacation movie",
-        "Nonon Biyori movie",
-        "Non Non Biyori film vacation",
-        "Nono Biyori movie",
-        "Non Non Biyori il film",
-        "Non Non Biyori vacanza",
-        "Non non biyori movie ita",
-        "Non Non Biyori",
-        "Non Non Biyori Vacation ITA",
-        "NonNonBiyori",
-        "Non Non Biyori Vacation sub ita",
-        "Non Non Biyori anime",
-        "Non Non Biyori vication"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "fate stay night movie heaven s feel ii lost butterfly": {
-      "key": "fate stay night movie heaven s feel ii lost butterfly",
-      "title": "Fate/Stay Night Movie: Heaven's Feel - II. Lost Butterfly",
-      "jtitle": "Fate/stay night: Heaven's Feel - II. Lost Butterfly",
-      "aliases": [
-        "Fate Heaven's Feel 2",
-        "Fate Stay Night Lost Butterfly",
-        "Heavens Feel 2",
-        "Fate Stay Night film 2",
-        "Lost Butterfly movie",
-        "Fate Stay Night Heaven's Feel II",
-        "Heaven's Feel 2 lost butterfly",
-        "Fate Heaven's feel parte 2",
-        "Fate Stay Night II",
-        "Fate stay night lost butterfly movie",
-        "Fate Heavens Feel 2",
-        "Fate Lost Butterfly",
-        "Fate Heaven's Feel II",
-        "Fate Lost Butterfly movie",
-        "Fate Hevens Feel",
-        "Fate Stay Night 2",
-        "Fate Lost Battefly",
-        "Fate Stay Night LostButterfly",
-        "Fate Lost Butterfly ita",
-        "Heaven's Feel 2",
-        "Fate movie 2"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "bubuki buranki hoshi no kyojin": {
-      "key": "bubuki buranki hoshi no kyojin",
-      "title": "Bubuki Buranki: Hoshi no Kyojin",
-      "jtitle": "BBK/BRNK: The Gentle Giants of the Galaxy",
-      "aliases": [
-        "BBK BRNK",
-        "Bubuki Buranki Hoshi no Kyojin",
-        "Bubuki Buranki 2",
-        "BBK BRNK the gentle giants",
-        "Bubuki Buranki seconda stagione",
-        "Bubuki Buranki serie 2",
-        "Bubuki Buranki Hoshi no Kiojin",
-        "Bubuki Buranki Hoshi no Kyojin ita",
-        "Bubuki Buranki 2 serie",
-        "Bubuki Buranki seconda parte",
-        "BBK BRNK hoshi no kyojin",
-        "Bubuki Buranki",
-        "Hoshi no Kyojin",
-        "Bubuki Buranki Hoshi no Kyogin",
-        "Bubuki Buranki Hoshi no Kyojien",
-        "Bubuki Buranki Hoshi no Kiojain",
-        "Bubuki Buranki Hoshi no Kyojin anime"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "fate kaleid liner prisma illya prisma phantasm": {
-      "key": "fate kaleid liner prisma illya prisma phantasm",
-      "title": "Fate/Kaleid Liner Prisma Illya: Prisma★Phantasm",
-      "jtitle": "Fate/kaleid liner Prisma☆Illya: Prisma☆Phantasm",
-      "aliases": [
-        "Prisma Phantasm",
-        "Fate Kaleid Prisma Phantasm",
-        "Fate Prisma Phantasm",
-        "Illya Prisma Phantasm",
-        "Prisma Illya Phantasm",
-        "Fate Kaleid Liner Prisma Phantasm",
-        "Prisma Illya movie",
-        "Fate Illya film",
-        "Fate Kaleid Prisma Phantasm film",
-        "Fate Prisma Illya Phantasm",
-        "Prisma Phantasm ita",
-        "Fate Kaleid Liner Prisma Illya Prisma Phantasm",
-        "Fate Kaleid Phantasm",
-        "Fate Kaleid Liner Prisma Illya",
-        "Prisma Illya Prisma Phantasm",
-        "Fate Kaleid Phantasm anime",
-        "Fate Kaleid Liner Prisma Illya Prisma Phantasm sub"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "hoshizora e kakaru hashi kakaru ka gakuensai ni koi no hashi": {
-      "key": "hoshizora e kakaru hashi kakaru ka gakuensai ni koi no hashi",
-      "title": "Hoshizora e Kakaru Hashi: Kakaru ka? Gakuensai ni Koi no Hashi",
-      "jtitle": "Hoshizora e Kakaru Hashi: Kakaru ka? Gakuensai ni Koi no Hashi",
-      "aliases": [
-        "Hoshizora e Kakaru Hashi OVA",
-        "Hoshizora e Kakaru Hashi special",
-        "Hoshizora e Kakaru Hashi Gakuensai",
-        "Hoshizora e Kakaru Hashi episode",
-        "Hoshizora e kakaru hashi film",
-        "Hoshizora e kakaru hashi extra",
-        "Hoshizora ova",
-        "Hoshizora e kakaru hashi speciale",
-        "Hoshizora e kakaru hashi oav",
-        "Hoshizora e kakaru hashi koi no hashi",
-        "Hoshizora no Hashi OVA",
-        "Hoshizora e Kakaru Hashi Kakaru ka",
-        "Hoshizora Gakuensai",
-        "Hoshizora e Kakaru",
-        "Hoshizora e Kakaru Hashi"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "the idolm ster movie kagayaki no mukougawa e": {
-      "key": "the idolm ster movie kagayaki no mukougawa e",
-      "title": "The iDOLM@STER Movie: Kagayaki no Mukougawa e",
-      "jtitle": "THE IDOLM@STER MOVIE: BEYOND THE BRILLIANT FUTURE",
-      "aliases": [
-        "The Idolm@ster Movie",
-        "Idolm@ster Movie",
-        "The Idolmaster Movie",
-        "Idolmaster film",
-        "The Idolm@ster Beyond the Brilliant Future",
-        "Idolm@ster Kagayaki no Mukougawa e",
-        "Idolm@ster film completo",
-        "The Idolmaster Movie Ita",
-        "Idolmaster movie sub",
-        "The Idolm@ster movie 1",
-        "The idolmaster kagayaki",
-        "Idolmaster Movie",
-        "Beyond the Brilliant Future",
-        "Idolmster Kagayaki",
-        "The Idolmaster Kagayaki no Mukougawa e",
-        "Idolmaster il film",
-        "Idolmaster Beyond the Brilliant Future",
-        "Idolmster movie",
-        "Idol master movie",
-        "The Idolmaster Film"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "kokoro connect michi random": {
-      "key": "kokoro connect michi random",
-      "title": "Kokoro Connect: Michi Random",
-      "jtitle": "Kokoro Connect",
-      "aliases": [
-        "Kokoro Connect Michi Random",
-        "Kokoro Connect OAV",
-        "Kokoro Connect speciale",
-        "Kokoro Connect film",
-        "Kokoro Connect Michi Random ep",
-        "Kokoro Connect final episodes",
-        "Kokoro Connect Michi Random ita",
-        "Kokoro Connect serie finale",
-        "Kokoro Connect Michi Random special",
-        "Kokoro Connect 2",
-        "Kokoro Connect michi random sub",
-        "Kokoro Conect",
-        "Cocoro Connect",
-        "Kokoro Connect Michirandom",
-        "Kokoro Connect serie",
-        "Kokoro Konnect",
-        "Cocoro Conect",
-        "Kokoro Connect speciali",
-        "Kokoro Connect ita",
-        "Kokoro Connect riassunto"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.525Z"
-    },
-    "monster strike": {
-      "key": "monster strike",
-      "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "aliases": [
-        "Monster Strike Mera Death",
-        "Monster Strike Meradeath",
-        "Mera Death",
-        "Meradeath",
-        "Shinigami to Boku no Ijou na Koi",
-        "Monster Strike Shinigami",
-        "Monster Straik Meradeath",
-        "Monster Strike Mera x Death",
-        "Mera x Death",
-        "Shinigami to Boku",
-        "Monster Strike ita"
-      ],
-      "updatedAt": "2026-12-06T02:17:12.476Z"
-    },
-    "ace of diamond": {
-      "key": "ace of diamond",
-      "title": "Ace of Diamond Act",
-      "jtitle": "Diamond no Ace: Act",
-      "aliases": [
-        "Diamond no Ace Act II 2 Part 2",
-        "Ace of Diamond Act 2",
-        "Diamond no Ace Act 2",
-        "Daiya no Ace Act II",
-        "Daiya no A Act 2",
-        "Ace of Diamond",
-        "Diamond no Ace",
-        "Daiya no Ace",
-        "Ace of Diamond Act II"
-      ],
-      "updatedAt": "2026-12-06T02:25:36.480Z"
-    },
-    "steins gate movie fuka ryouiki no deja vu": {
-      "key": "steins gate movie fuka ryouiki no deja vu",
-      "title": "Steins;Gate Movie: Fuka Ryouiki no Déjà vu",
-      "jtitle": "Steins;Gate: The Movie − Load Region of Déjà Vu",
-      "aliases": [
-        "Steins Gate Movie",
-        "Steins Gate Load Region of Deja Vu",
-        "Steins Gate Fuka Ryouiki",
-        "Steins Gate Dejavu",
-        "Steins Gate film",
-        "Steins Gate Movie ita",
-        "Steins Gate Movie sub",
-        "Steins Gate Movie Deja Vu",
-        "Steins Gate Deja Vu",
-        "Steins Gate Movie Load Region"
-      ],
-      "updatedAt": "2026-12-07T09:55:42.846Z"
-    },
-    "yuuki yuuna wa yuusha de aru washio sumi no shou": {
-      "key": "yuuki yuuna wa yuusha de aru washio sumi no shou",
-      "title": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou",
-      "jtitle": "Yuki Yuna is a Hero: The Washio Sumi Chapter",
-      "aliases": [
-        "Yuuki Yuuna wa Yuusha de Aru",
-        "Yuki Yuna is a Hero",
-        "Washio Sumi no Shou",
-        "Yuuki Yuuna Washio Sumi",
-        "Yuki Yuna Washio Sumi",
-        "Yuuki Yuna wa Yusha de Aru",
-        "Washio Sumi Chapter",
-        "Yuuki Yuuna Washio Sumi no Sho",
-        "YuukiYuunawaYuushadeAru",
-        "Yuuki Yuuna anime"
-      ],
-      "updatedAt": "2026-12-07T09:55:55.627Z"
-    },
-    "ken il guerriero": {
-      "key": "ken il guerriero",
-      "title": "Ken il guerriero: Le origini del mito Regenesis",
-      "jtitle": "Souten no Ken: Regenesis",
-      "aliases": [
-        "Ken il guerriero",
-        "Souten no Ken",
-        "Ken le origini del mito",
-        "Ken Regenesis",
-        "Ken il guerriero origini",
-        "Cen il guerriero",
-        "Souten no Ken Regenesis",
-        "Ken guerriero origini",
-        "Ken il guerriero le origini",
-        "Ken regenesys",
-        "Ken la leggenda"
-      ],
-      "updatedAt": "2026-12-07T09:56:53.457Z"
-    },
-    "shaman king": {
-      "key": "shaman king",
-      "title": "Shaman King: Flowers",
-      "jtitle": "Shaman King: Flowers",
-      "aliases": [
-        "Shaman King Flowers",
-        "shaman king flower",
-        "shaman king flours",
-        "shaman king flauers",
-        "shaman king fliwers",
-        "shaman king flowres",
-        "shaman king flowers anime",
-        "shaman king flowers serie",
-        "saman king flowers",
-        "shaman king flouers"
-      ],
-      "updatedAt": "2026-12-07T09:57:51.134Z"
-    },
-    "sailor moon crystal": {
-      "key": "sailor moon crystal",
-      "title": "Sailor Moon Crystal",
-      "jtitle": "Pretty Guardian Sailor Moon Crystal",
-      "aliases": [
-        "SailorMoon Crystal",
-        "Sailor Moon Crystal ITA",
-        "Sailor Moon Crystal Sub",
-        "Sailor Moon Cristal",
-        "Sailor Moon Cristall",
-        "Sailor Moon Crystal Anime",
-        "Sailor Moon Crystal Serie",
-        "Pretty Guardian Sailor Moon"
-      ],
-      "updatedAt": "2026-12-07T09:57:57.781Z"
-    },
-    "full metal panic": {
-      "key": "full metal panic",
-      "title": "Full Metal Panic! Invisible Victory",
-      "jtitle": "Full Metal Panic! Invisible Victory",
-      "aliases": [
-        "Full Metal Panic",
-        "FMP",
-        "Full Metal Panic Invisible Victory",
-        "Full Metal Panik",
-        "Full Metal Panic Invisible Victrory",
-        "Full Metal Panico",
-        "Ful Metal Panic",
-        "Full Metal Panich",
-        "FullMetalPanic",
-        "FMP Invisible Victory"
-      ],
-      "updatedAt": "2026-12-07T09:58:04.419Z"
-    },
-    "yuuki yuuna wa yuusha de aru yuusha no shou": {
-      "key": "yuuki yuuna wa yuusha de aru yuusha no shou",
-      "title": "Yuuki Yuuna wa Yuusha de Aru: Yuusha no Shou",
-      "jtitle": "Yuki Yuna is a Hero: The Hero Chapter",
-      "aliases": [
-        "Yuuki Yuuna wa Yuusha de Aru",
-        "Yuki Yuna is a Hero",
-        "Yuuki yuuna",
-        "Yuki yuna",
-        "Yuusha no shou",
-        "Yuuki yuuna serie",
-        "Yuuki yuuna anime",
-        "Yuki yuna is a hero anime",
-        "Yuuki yuuna wa yuusha",
-        "Yuuki yuna"
-      ],
-      "updatedAt": "2026-12-07T09:58:24.349Z"
-    },
-    "chuunibyou demo koi ga shitai lite": {
-      "key": "chuunibyou demo koi ga shitai lite",
-      "title": "Chuunibyou demo Koi ga Shitai! Lite",
-      "jtitle": "Love, Chunibyo & Other Delusions!: Chuni-Shorts",
-      "aliases": [
-        "Chuunibyou Lite",
-        "Love Chunibyo and Other Delusions Shorts",
-        "Cunibio demo koi ga shitai",
-        "Ciunibio",
-        "Chuunibyou demo koi ga shitai lite sub",
-        "Cuniubio lite",
-        "Love Chunibyo Shorts",
-        "Ciuunibio",
-        "Chuunibyo lite",
-        "Chunibyo demo koi ga shitai",
-        "Ciu nibyo",
-        "Chuunibyou Lite ITA"
-      ],
-      "updatedAt": "2026-12-07T09:58:38.806Z"
-    },
-    "steins gate 0": {
-      "key": "steins gate 0",
-      "title": "Steins;Gate 0",
-      "jtitle": "Steins;Gate 0",
-      "aliases": [
-        "Steins Gate 0",
-        "Steins Gate Zero",
-        "SteinsGate 0",
-        "Steins Gate 0 anime",
-        "Steins Gate 0 serie",
-        "Steins Gate Zero anime",
-        "Steins Gate Zero ita",
-        "Steins Gate 0 sub",
-        "Stains Gate 0",
-        "SteinsGateZero"
-      ],
-      "updatedAt": "2026-12-07T09:59:01.484Z"
-    },
-    "no game no life zero": {
-      "key": "no game no life zero",
-      "title": "No Game No Life: Zero",
-      "jtitle": "No Game No Life: Zero",
-      "aliases": [
-        "No Game No Life Zero",
-        "NGNL Zero",
-        "No Game No Life movie",
-        "No Game No Life 0",
-        "No Game No Life Zero anime",
-        "Nogame No Life Zero",
-        "No Game No Life Zero ita",
-        "No Game No Life Zero sub",
-        "NoGameNoLifeZero",
-        "No Game No Life Zero film",
-        "No Game No Life Zero movie ita"
-      ],
-      "updatedAt": "2026-12-07T09:59:26.042Z"
-    },
-    "nobunaga no shinobi anegawa ishiyama hen": {
-      "key": "nobunaga no shinobi anegawa ishiyama hen",
-      "title": "Nobunaga no Shinobi: Anegawa Ishiyama-hen",
-      "jtitle": "Ninja Girl & Samurai Master: Anegawa and Ishiyama Arc",
-      "aliases": [
-        "nobunaga no shinobi",
-        "ninja girl and samurai master",
-        "nobunaga no shinobi anegawa",
-        "anegawa ishiyama hen",
-        "nobunaga no shinobi ishiyama",
-        "nobunaga no shinoby",
-        "nobunaga shinobi anegawa",
-        "ninja girl samurai master",
-        "nobunaga no shinobe",
-        "nobunaga no shinobi arc anegawa"
-      ],
-      "updatedAt": "2026-12-07T09:59:50.704Z"
-    },
-    "the idolm ster sidem": {
-      "key": "the idolm ster sidem",
-      "title": "The iDOLM@STER SideM: Wake Atte Mini",
-      "jtitle": "THE IDOLM@STER SideM Wakeatte Mini",
-      "aliases": [
-        "the idolmaster sidem",
-        "idolm ster sidem",
-        "idolmaster sidem wakeatte mini",
-        "sidem mini",
-        "the idolmaster side m",
-        "idolmster sidem",
-        "the idolm@ster sidem",
-        "idolmaster sidem wakeatte",
-        "the idolmaster side m wakeatte mini",
-        "aidolmaster sidem",
-        "idolmaster side m"
-      ],
-      "updatedAt": "2026-12-07T10:02:33.511Z"
-    },
-    "trinity seven movie 1 eternity library to alchemic girl": {
-      "key": "trinity seven movie 1 eternity library to alchemic girl",
-      "title": "Trinity Seven Movie 1: Eternity Library to Alchemic Girl",
-      "jtitle": "Trinity Seven: Eternity Library & Alchemic Girl",
-      "aliases": [
-        "Trinity Seven Movie",
-        "Trinity Seven",
-        "Eternity Library to Alchemic Girl",
-        "Trinity Seven Alchemic Girl",
-        "Trinity Seven Movie 1",
-        "Trinity 7",
-        "Trinity Seven Eterniti Library",
-        "Triniti Seven Alchemic Girl",
-        "Trinity Seven Alchemi Girl",
-        "Trinity Seven Eternity",
-        "Trinity Seven Alchemy Girl",
-        "Trinity 7 Movie"
-      ],
-      "updatedAt": "2026-12-07T10:02:38.518Z"
-    },
-    "chuunibyou demo koi ga shitai depth of field ai to nikushimi gekijou": {
-      "key": "chuunibyou demo koi ga shitai depth of field ai to nikushimi gekijou",
-      "title": "Chuunibyou demo Koi ga Shitai! Depth of Field: Ai to Nikushimi Gekijou",
-      "jtitle": "Love, Chunibyo & Other Delusions! Depth of Field: Love and Hate Theater",
-      "aliases": [
-        "Chuunibyou Depth of Field",
-        "Chuunibyou Ai to Nikushimi Gekijou",
-        "Love Chunibyo Love and Hate Theater",
-        "Cunibio Depth of Field",
-        "Chuunibyo Depth of Field",
-        "Cunibyou Ai to Nikushimi",
-        "Chuunibyou Ai to Nikushimi",
-        "Chuunibyou Love and Hate Theater",
-        "Chuunibyou special",
-        "Cunibyo Depth of Field"
-      ],
-      "updatedAt": "2026-12-07T10:02:59.289Z"
-    },
-    "isuca gokuraku": {
-      "key": "isuca gokuraku",
-      "title": "Isuca: Gokuraku",
-      "jtitle": "Isuca: Gokuraku",
-      "aliases": [
-        "Isuca Gokuraku",
-        "Isuca Gokuraku OVA",
-        "Isuca Gokuraku ita",
-        "Isuca Gokuraku sub",
-        "Isuca OAD",
-        "Isuca Gokuraku episode",
-        "Isuka Gokuraku",
-        "Isuka Gokuraku OVA",
-        "Isuca Gokuraku special",
-        "Isuca Gokuraku 1"
-      ],
-      "updatedAt": "2026-12-07T10:02:59.289Z"
-    },
-    "shigatsu wa kimi no uso moments": {
-      "key": "shigatsu wa kimi no uso moments",
-      "title": "Shigatsu wa Kimi no Uso: Moments",
-      "jtitle": "Your Lie in April: Moments",
-      "aliases": [
-        "Shigatsu wa Kimi no Uso Moments",
-        "Your Lie in April Moments",
-        "Shigatsu Moments",
-        "Shigatsu wa Kimi no Uso OVA",
-        "Shigatsu wa Kimi no Uso OAD",
-        "Shigatsu wa Kimi no Uso moments ita",
-        "Shigatsu wa Kimi no Uso moments sub",
-        "Shigatsu wa Kimi no Uso Momenti",
-        "Shigatsu wa kimi no uso ova moments",
-        "Your lie in april moments ova"
-      ],
-      "updatedAt": "2026-12-07T10:02:59.289Z"
-    },
-    "dakara boku wa h ga dekinai mie sugi mizugi contest": {
-      "key": "dakara boku wa h ga dekinai mie sugi mizugi contest",
-      "title": "Dakara Boku wa, H ga Dekinai.: Mie Sugi! Mizugi Contest",
-      "jtitle": "So, I Can't Play H! Episode 13",
-      "aliases": [
-        "Dakara Boku wa H ga Dekinai",
-        "Dakara Boku wa H ga Dekinai OVA",
-        "Mie Sugi Mizugi Contest",
-        "Dakara Boku wa H ga Dekinai Mie Sugi Mizugi Contest",
-        "Dakara Boku wa H ga Dekinai 13",
-        "Dakara Boku wa H ga Dekinai ep 13",
-        "Dakara Boku wa H ga Dekinai ita",
-        "Dakara Boku wa H ga Dekinai sub",
-        "Mie Sugi Mizugi Contest OVA",
-        "Dakara Boku wa H ga Dekinai special"
-      ],
-      "updatedAt": "2026-12-07T10:02:59.289Z"
-    },
-    "steins gate kyoukaimenjou no missing link divide by zero": {
-      "key": "steins gate kyoukaimenjou no missing link divide by zero",
-      "title": "Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero",
-      "jtitle": "Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero",
-      "aliases": [
-        "Steins Gate",
-        "Steins Gate Missing Link",
-        "Steins Gate 23 Beta",
-        "Steins Gate Divide by Zero",
-        "Steins Gate Kyoukaimenjou",
-        "Steins Gate OVA",
-        "Steins Gate special",
-        "Steins Gate Missing Link anime",
-        "Steinsgate Missing Link",
-        "Steins Gate 23b",
-        "Steins Gate extra"
-      ],
-      "updatedAt": "2026-12-07T10:03:05.771Z"
-    },
-    "ano natsu de matteru bokutachi wa koukou saigo no natsu wo sugoshinagara ano natsu de matteiru": {
-      "key": "ano natsu de matteru bokutachi wa koukou saigo no natsu wo sugoshinagara ano natsu de matteiru",
-      "title": "Ano Natsu de Matteru: Bokutachi wa Koukou Saigo no Natsu wo Sugoshinagara, Ano Natsu de Matteiru.",
-      "jtitle": "Waiting in the Summer",
-      "aliases": [
-        "Ano Natsu de Matteru",
-        "Ano Natsu",
-        "Ano Natsu de Matteiru",
-        "Anonatsudemitteru",
-        "Waiting in the Summer OVA",
-        "Ano Natsu de Matteru Bokutachi",
-        "Anonatsu",
-        "Ano Natsu de Matere",
-        "Waiting in Summer",
-        "Ano Natsu de Matteiru OVA",
-        "Ano Natsu de Materu"
-      ],
-      "updatedAt": "2026-12-07T10:03:11.997Z"
-    },
-    "saint seiya knights of the zodiac": {
-      "key": "saint seiya knights of the zodiac",
-      "title": "Saint Seiya: Knights of the Zodiac - Battle for Sanctuary",
-      "jtitle": "Knights of the Zodiac: Saint Seiya - Battle for Sanctuary",
-      "aliases": [
-        "Saint Seiya Knights of the Zodiac",
-        "Knights of the Zodiac",
-        "Saint Seiya Netflix",
-        "Saint Seiya Battle for Sanctuary",
-        "Saint seiya knights of the zodiac ita",
-        "Saint seiya 3d",
-        "Knights of the zodiac saint seiya",
-        "Saint seiya reboot",
-        "Saint seiya knights of the zodiac streaming",
-        "Saint seiya nuovi cavalieri",
-        "Saint seiya kotz"
-      ],
-      "updatedAt": "2026-12-07T10:06:40.895Z"
-    },
-    "kampfer fur die liebe": {
-      "key": "kampfer fur die liebe",
-      "title": "Kampfer: Fur die Liebe",
-      "jtitle": "Kämpfer für die Liebe",
-      "aliases": [
-        "Kampfer Fur die Liebe",
-        "Kaempfer fur die Liebe",
-        "Kampfer",
-        "Kaempfer",
-        "Kampfer anime",
-        "Kampfer fur die liebe ita",
-        "Kampfer liebe",
-        "Kaempfer liebe",
-        "Kampfer per l'amore",
-        "Kampfer für die Liebe",
-        "Kampfer fur die libe"
-      ],
-      "updatedAt": "2026-12-07T10:07:56.860Z"
-    },
-    "letter bee light and blue night fantasy": {
-      "key": "letter bee light and blue night fantasy",
-      "title": "Letter Bee: Light and Blue Night Fantasy",
-      "jtitle": "Tegamibachi: Hikari to Ao no Gensou Yawa",
-      "aliases": [
-        "Letter Bee Light and Blue Night Fantasy",
-        "Tegamibachi",
-        "Letter Bee",
-        "Tegamibachi Hikari to Ao no Gensou Yawa",
-        "Letter bee light and blue",
-        "Tegamibachi light and blue",
-        "Tegamibachi anime",
-        "Letter bee fantasy",
-        "Letter bee light and blue night",
-        "Tegamibachi serie",
-        "Letter bee ita"
-      ],
-      "updatedAt": "2026-12-07T10:07:56.860Z"
-    },
-    "cardfight vanguard gaiden if": {
-      "key": "cardfight vanguard gaiden if",
-      "title": "Cardfight!! Vanguard Gaiden: If",
-      "jtitle": "Cardfight!! Vanguard Gaiden: If",
-      "aliases": [
-        "Cardfight Vanguard If",
-        "Cardfight Vanguard Gaiden",
-        "Vanguard If",
-        "Cardfayt Vanguard",
-        "Cardfight Vanguard",
-        "Vanguard Gaiden",
-        "Cardfight Vanguard If anime",
-        "Cardfight Vanguard If serie",
-        "Cardfayt Vanguard If",
-        "CardfightVanguard",
-        "Vanguard If Ita",
-        "Cardfight Vanguard If sub"
-      ],
-      "updatedAt": "2026-12-07T10:08:06.130Z"
-    },
-    "clannad mou hitotsu no sekai tomoyo hen": {
-      "key": "clannad mou hitotsu no sekai tomoyo hen",
-      "title": "Clannad: Mou Hitotsu no Sekai, Tomoyo-hen",
-      "jtitle": "Clannad: Another World, Tomoyo Chapter",
-      "aliases": [
-        "Clannad Tomoyo Chapter",
-        "Clannad Another World Tomoyo",
-        "Clannad Tomoyo Hen",
-        "Clannad Mou Hitotsu no Sekai",
-        "Clannad Tomoyo OAV",
-        "Clannad Tomoyo Special",
-        "Clannad Tomoyohen",
-        "Clannad Tomoyo capitolo",
-        "Clannad tomoyo",
-        "Clannad mou hitotsu no sekai tomoyohen",
-        "Clannad special tomoyo"
-      ],
-      "updatedAt": "2026-12-07T10:08:23.003Z"
-    },
-    "trinity seven movie 2 heavens library to crimson lord": {
-      "key": "trinity seven movie 2 heavens library to crimson lord",
-      "title": "Trinity Seven Movie 2: Heavens Library to Crimson Lord",
-      "jtitle": "Trinity Seven: Heavens Library & Crimson Lord",
-      "aliases": [
-        "Trinity Seven Movie 2",
-        "Trinity Seven Heavens Library to Crimson Lord",
-        "Trinity Seven Crimson Lord",
-        "Trinity Seven Movie 2 Heavens Library",
-        "Trinity Seven Heaven Library",
-        "Trinity 7 Movie 2",
-        "Trinity Seven Movie 2 Crimson Lord",
-        "Trinity Seven Heavens Library Crimson Lord",
-        "Triniti Seven Movie 2",
-        "Trinity Seven Movie due",
-        "Trinity Seven film 2"
-      ],
-      "updatedAt": "2026-12-07T10:09:02.073Z"
-    },
-    "cardfight vanguard overdress": {
-      "key": "cardfight vanguard overdress",
-      "title": "Cardfight!! Vanguard: overDress",
-      "jtitle": "Cardfight!! Vanguard: overDress",
-      "aliases": [
-        "Cardfight Vanguard overDress",
-        "Vanguard overDress",
-        "Cardfight Vanguard",
-        "Cardfight Vanguard overdres",
-        "Cardfight Vanguard over dres",
-        "Vanguard overdressed",
-        "Cardfight Vangard overDress",
-        "Cardfight Vanguard overDress ita",
-        "CardfightVanguardoverDress"
-      ],
-      "updatedAt": "2026-12-07T10:10:15.051Z"
-    },
-    "dakaretai otoko 1 i ni odosarete imasu movie spain hen": {
-      "key": "dakaretai otoko 1 i ni odosarete imasu movie spain hen",
-      "title": "Dakaretai Otoko 1-i ni Odosarete Imasu. Movie: Spain-hen",
-      "jtitle": "Dakaretai Otoko 1-i ni Odosarete Imasu. Movie: Spain-hen",
-      "aliases": [
-        "Dakaretai Otoko Movie",
-        "Dakaichi Spain Hen",
-        "Dakaichi Movie",
-        "Dakaretai Otoko Spagna",
-        "Dakaretai Otoko 1i ni Odosarete Imasu",
-        "Dakaritai Otoko",
-        "Dakaichi film",
-        "Dakaretai Otoko Spagna Movie",
-        "Dakaichi Spain",
-        "Dakaretai Otoko 1i",
-        "Dakaichi"
-      ],
-      "updatedAt": "2026-12-07T10:10:39.391Z"
-    },
-    "tonikaku kawaii sns": {
-      "key": "tonikaku kawaii sns",
-      "title": "Tonikaku Kawaii: SNS",
-      "jtitle": "TONIKAWA: Over the Moon For You",
-      "aliases": [
-        "Tonikaku Kawaii",
-        "Tonikawa",
-        "Tonikaku Kawaii SNS",
-        "Tonikaku Kawaii SNS anime",
-        "Tonikaku Kawaii OAV",
-        "Tonikaku Kawaii Special",
-        "Tonikawa SNS",
-        "Tonikaku Kawaii sub ita",
-        "Tonikaku Kawaii ita",
-        "Tonikaku Kawaii SNS ita"
-      ],
-      "updatedAt": "2026-12-07T10:10:39.391Z"
-    },
-    "knights of sidonia love woven in the stars": {
-      "key": "knights of sidonia love woven in the stars",
-      "title": "Knights of Sidonia: Love Woven in the Stars",
-      "jtitle": "Sidonia no Kishi: Ai Tsumugu Hoshi",
-      "aliases": [
-        "Knights of Sidonia Love Woven in the Stars",
-        "Sidonia no Kishi Ai Tsumugu Hoshi",
-        "Knights of Sidonia film",
-        "Sidonia no Kishi film",
-        "Knights of Sidonia Ai Tsumugu",
-        "Knights of Sidonia love stars",
-        "Sidonia no Kishi movie",
-        "Knights of Sidonia love woven",
-        "Knights of Sidonia star",
-        "Knights of sidonia"
-      ],
-      "updatedAt": "2026-12-07T10:11:22.117Z"
-    },
-    "sasaki to miyano koi ni kizuku mae no chotto shita hanashi": {
-      "key": "sasaki to miyano koi ni kizuku mae no chotto shita hanashi",
-      "title": "Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi.",
-      "jtitle": "Sasaki and Miyano: A Tiny Episode from Before He Realized His Feelings",
-      "aliases": [
-        "Sasaki to Miyano",
-        "Sasaki and Miyano",
-        "Sasaki to Miyano spin off",
-        "Sasaki to Miyano prequel",
-        "Sasaki e Miyano",
-        "Sasaki e Miyano storia",
-        "Sasaki to Miyano chotto shita",
-        "Sasaki to Miyano extra",
-        "Sasaki to Miyano koi ni kizuku",
-        "Sasaki to Miyano shita hanashi",
-        "Sasaki e miyano prequel",
-        "Sasaki to miyano episode"
-      ],
-      "updatedAt": "2026-12-07T10:11:36.925Z"
-    },
-    "cardfight vanguard will dress": {
-      "key": "cardfight vanguard will dress",
-      "title": "Cardfight!! Vanguard: will+Dress",
-      "jtitle": "Cardfight!! Vanguard: will+Dress",
-      "aliases": [
-        "Cardfight Vanguard will Dress",
-        "Cardfight Vanguard will+Dress",
-        "Cardfight Vanguard Dress",
-        "Vanguard will Dress",
-        "Cardfight Vanguard willdress",
-        "Cardfight Vanguard will dres",
-        "Cardfight Vanguard will dresse",
-        "Cardfight Vanguard nuova serie",
-        "Cardfight Vanguard serie",
-        "Cardfight Vangard will dress",
-        "Cardfight Vanguard will plus dress",
-        "Cardfight Vanguard willedress"
-      ],
-      "updatedAt": "2026-12-07T10:11:36.925Z"
-    },
-    "don t toy with me miss nagatoro 2nd attack": {
-      "key": "don t toy with me miss nagatoro 2nd attack",
-      "title": "Don't Toy with Me, Miss Nagatoro 2nd Attack",
-      "jtitle": "Ijiranaide, Nagatoro-san 2nd Attack",
-      "aliases": [
-        "Don't Toy with Me Miss Nagatoro",
-        "Ijiranaide Nagatoro-san",
-        "Nagatoro 2nd Attack",
-        "Nagatoro Second Attack",
-        "Don't Toy with Me Nagatoro",
-        "Nagatoro Anime",
-        "Ijiranaide Nagatoro",
-        "Non scherzare con me Nagatoro",
-        "Nagatoro-san",
-        "Nagatoro 2",
-        "Dont Toy with Me Nagatoro"
-      ],
-      "updatedAt": "2026-12-07T10:11:50.094Z"
-    },
-    "tonikaku kawaii seifuku": {
-      "key": "tonikaku kawaii seifuku",
-      "title": "Tonikaku Kawaii: Seifuku",
-      "jtitle": "TONIKAWA: Over the Moon for You - Uniform",
-      "aliases": [
-        "Tonikaku Kawaii Seifuku",
-        "Tonikawa Seifuku",
-        "Tonikawa OVA Seifuku",
-        "Tonikaku Kawaii Uniform",
-        "Tonikawa uniform",
-        "Tonikaku Kawaii OAV",
-        "Tonikaku Kawai Seifuku",
-        "Tonikaku Kawaii Seifuku ita",
-        "Tonikawa Seifuku ova",
-        "Tonikaku Kawaii uniform anime"
-      ],
-      "updatedAt": "2026-12-07T10:12:14.381Z"
-    },
-    "chuunibyou demo koi ga shitai movie take on me": {
-      "key": "chuunibyou demo koi ga shitai movie take on me",
-      "title": "Chuunibyou demo Koi ga Shitai! Movie: Take On Me",
-      "jtitle": "Chuunibyou demo Koi ga Shitai! Movie: Take On Me",
-      "aliases": [
-        "Chuunibyou Movie",
-        "Take On Me",
-        "Cunibyou",
-        "Ciunibio",
-        "Chuunibyo demo koi ga shitai",
-        "Chuunibyu",
-        "Cunibiu",
-        "Chuunibyou Take on me",
-        "Chuunibyou film",
-        "Cuni bio",
-        "Chuunibyou movie take on me"
-      ],
-      "updatedAt": "2026-12-07T10:12:22.530Z"
-    },
-    "mahou shoujo madoka magica movie 1 hajimari no monogatari": {
-      "key": "mahou shoujo madoka magica movie 1 hajimari no monogatari",
-      "title": "Mahou Shoujo Madoka★Magica Movie 1: Hajimari no Monogatari",
-      "jtitle": "Puella Magi Madoka Magica the Movie Part 1: Beginnings",
-      "aliases": [
-        "Madoka Magica Movie 1",
-        "Hajimari no Monogatari",
-        "Madoka Magica Beginnings",
-        "Madoka Film 1",
-        "Mahou Shoujo Madoka Magica Hajimari",
-        "Madoka Magica Primo Film",
-        "Madoka Movie 1",
-        "Madoka Magica 1",
-        "Madoka Magica Hajimari No Monogatari",
-        "Hajimari no Monogatari Movie",
-        "Puella Magi Madoka Magica Part 1"
-      ],
-      "updatedAt": "2026-12-07T10:12:44.079Z"
-    },
-    "mahou shoujo madoka magica movie 2 eien no monogatari": {
-      "key": "mahou shoujo madoka magica movie 2 eien no monogatari",
-      "title": "Mahou Shoujo Madoka★Magica Movie 2: Eien no Monogatari",
-      "jtitle": "Puella Magi Madoka Magica the Movie Part 2: Eternal",
-      "aliases": [
-        "Madoka Magica Movie 2",
-        "Eien no Monogatari",
-        "Madoka Magica Eternal",
-        "Madoka Film 2",
-        "Mahou Shoujo Madoka Magica Eien",
-        "Madoka Magica Secondo Film",
-        "Madoka Movie 2",
-        "Madoka Magica 2",
-        "Madoka Magica Eien No Monogatari",
-        "Eien no Monogatari Movie",
-        "Puella Magi Madoka Magica Part 2"
-      ],
-      "updatedAt": "2026-12-07T10:12:44.079Z"
-    },
-    "mahou shoujo madoka magica movie 3 hangyaku no monogatari": {
-      "key": "mahou shoujo madoka magica movie 3 hangyaku no monogatari",
-      "title": "Mahou Shoujo Madoka★Magica Movie 3: Hangyaku no Monogatari",
-      "jtitle": "Puella Magi Madoka Magica the Movie: Rebellion",
-      "aliases": [
-        "Madoka Magica Movie 3",
-        "Hangyaku no Monogatari",
-        "Madoka Magica Rebellion",
-        "Madoka Film 3",
-        "Mahou Shoujo Madoka Magica Hangyaku",
-        "Madoka Magica Terzo Film",
-        "Madoka Movie 3",
-        "Madoka Magica Rebellion Story",
-        "Madoka Magica Hangyaku No Monogatari",
-        "Hangyaku no Monogatari Movie",
-        "Puella Magi Madoka Magica Rebellion"
-      ],
-      "updatedAt": "2026-12-07T10:12:44.079Z"
-    },
-    "the idolm ster million live": {
-      "key": "the idolm ster million live",
-      "title": "The iDOLM@STER Million Live",
-      "jtitle": "The iDOLM@STER Million Live",
-      "aliases": [
-        "Idolmaster Million Live",
-        "Idolmster Million Live",
-        "Million Live",
-        "Idol master Million Live",
-        "The Idolmster",
-        "Idolmaster",
-        "Idol mster",
-        "Idolmaster Million",
-        "Million Live anime"
-      ],
-      "updatedAt": "2026-12-07T10:12:52.055Z"
-    },
-    "yami shibai 11": {
-      "key": "yami shibai 11",
-      "title": "Yami Shibai 11",
-      "jtitle": "Yamishibai: Japanese Ghost Stories 11",
-      "aliases": [
-        "Yami Shibai",
-        "Yamishibai",
-        "Japanese Ghost Stories",
-        "Yami Scibai",
-        "Yami Sibai",
-        "Yami Scibay",
-        "Yamishibai 11",
-        "Yamy Shibai",
-        "Yami Shybai",
-        "YamiScibai"
-      ],
-      "updatedAt": "2026-12-07T10:12:52.055Z"
-    },
-    "city hunter": {
-      "key": "city hunter",
-      "title": "City Hunter Movie: Tenshi no Namida",
-      "jtitle": "City Hunter The Movie: Angel Dust",
-      "aliases": [
-        "City Hunter",
-        "City Hunter Angel Dust",
-        "City Hunter Tenshi no Namida",
-        "City Hunter Movie",
-        "City Hunter nuovo film",
-        "City Hunter film",
-        "City Hunter 2023",
-        "City Hunter Angel Dust ita",
-        "City Hunter movie ita",
-        "City Hunter streaming",
-        "City Hunter anime",
-        "City Hunter Angel Dust sub"
-      ],
-      "updatedAt": "2026-12-07T10:12:50.553Z"
-    },
-    "tonikaku kawaii joshikou hen": {
-      "key": "tonikaku kawaii joshikou hen",
-      "title": "Tonikaku Kawaii: Joshikou-hen",
-      "jtitle": "TONIKAWA: Over The Moon For You - High School Days",
-      "aliases": [
-        "Tonikaku Kawaii High School Days",
-        "Tonikawa Joshikou Hen",
-        "Tonikaku Kawaii",
-        "Tonikawa",
-        "Tonikakukawai",
-        "Tonikaku Kavaii",
-        "Tonikawa High School",
-        "Tonikaku Kawai Joshikohen",
-        "Tonikawa Joshiko Hen",
-        "Over the Moon For You",
-        "Tonikakukawaii Joshikouhen"
-      ],
-      "updatedAt": "2026-12-07T10:13:20.656Z"
-    },
-    "azur lane queen s orders": {
-      "key": "azur lane queen s orders",
-      "title": "Azur Lane: Queen's Orders",
-      "jtitle": "Azur Lane: Queen's Orders",
-      "aliases": [
-        "Azur Lane Queen's Orders",
-        "Azur Lane Queens Orders",
-        "Queens Orders",
-        "Azur Lane Queen Orders",
-        "Azur Lane spin off",
-        "Azur Lane Queen s Orders",
-        "Azur Lane Queen",
-        "Azur Lane QueensOrder",
-        "Azur Lane Queen Order",
-        "Azur Lane Queen's Order",
-        "Azur Lane spin-off",
-        "Azur Lane Queen's Orders anime"
-      ],
-      "updatedAt": "2026-12-07T10:13:42.558Z"
-    },
-    "sasaki to miyano movie sotsugyou hen": {
-      "key": "sasaki to miyano movie sotsugyou hen",
-      "title": "Sasaki to Miyano Movie: Sotsugyou-hen",
-      "jtitle": "Sasaki and Miyano: Graduation",
-      "aliases": [
-        "Sasaki and Miyano",
-        "Sasaki to Miyano",
-        "Sasaki e Miyano",
-        "Sasaki e Miyano Graduation",
-        "Sasaki e Miyano Movie",
-        "Sasaki miyano film",
-        "Sasaki to miiano",
-        "Sasachi e miyano",
-        "Sasaki e miano",
-        "Sasaki e miyano sotsugyou hen",
-        "Sasaki miyano graduating"
-      ],
-      "updatedAt": "2026-12-07T10:15:14.963Z"
-    },
-    "inukami the movie tokumei reiteki sousakan karina shirou": {
-      "key": "inukami the movie tokumei reiteki sousakan karina shirou",
-      "title": "Inukami! The Movie: Tokumei Reiteki Sousakan Karina Shirou",
-      "jtitle": "Inukami",
-      "aliases": [
-        "Inukami movie",
-        "Inukami film",
-        "Inukami the movie",
-        "Inukami tokumei reiteki",
-        "Inukami karina shirou",
-        "Inukami sub ita",
-        "Inukami serie",
-        "Inukami anime",
-        "Inukami tokumei",
-        "Inugami"
-      ],
-      "updatedAt": "2026-12-07T10:15:14.963Z"
-    },
-    "love live nijigasaki gakuen school idol doukoukai next sky": {
-      "key": "love live nijigasaki gakuen school idol doukoukai next sky",
-      "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Next Sky",
-      "jtitle": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Next Sky",
-      "aliases": [
-        "Love Live Nijigasaki Next Sky",
-        "Nijigasaki Next Sky",
-        "Love Live Nijigasaki",
-        "Love Live Niji",
-        "Nijigasaki School Idol Club",
-        "Love Live Next Sky",
-        "Niji Gaku Next Sky",
-        "LoveLive Nijigasaki",
-        "Love Live Niji Sky",
-        "Nijigasaki Gakuen Next Sky"
-      ],
-      "updatedAt": "2026-12-07T10:15:20.111Z"
-    },
-    "the idolm ster shiny colors": {
-      "key": "the idolm ster shiny colors",
-      "title": "The iDOLM@STER Shiny Colors",
-      "jtitle": "The iDOLM@STER Shiny Colors",
-      "aliases": [
-        "Idolmster Shiny Colors",
-        "Shiny Colors",
-        "Idolmaster Shiny Colors",
-        "Shiny Colors anime",
-        "The Idolmaster Shiny Colors",
-        "Shiny Colors idol",
-        "Idol mster Shiny Colors",
-        "Shiny Colors sub",
-        "Shiny Colors ita"
-      ],
-      "updatedAt": "2026-12-07T10:15:20.111Z"
-    },
-    "arifureta shokugyou de sekai saikyou maboroshi no bouken to kiseki no kaigou": {
-      "key": "arifureta shokugyou de sekai saikyou maboroshi no bouken to kiseki no kaigou",
-      "title": "Arifureta Shokugyou de Sekai Saikyou: Maboroshi no Bouken to Kiseki no Kaigou",
-      "jtitle": "Arifureta: From Commonplace to World's Strongest",
-      "aliases": [
-        "Arifureta",
-        "Arifureta Shokugyou",
-        "Arifureta from commonplace",
-        "Arifureta anime",
-        "Arifureta serie",
-        "Arifureta stagione",
-        "Arifureta sub ita",
-        "Arifureta 1",
-        "Arifureta 2",
-        "Arifureta 3",
-        "Arifureta common place",
-        "Arifureta world's strongest"
-      ],
-      "updatedAt": "2026-12-07T10:15:26.519Z"
-    },
-    "yami shibai 12": {
-      "key": "yami shibai 12",
-      "title": "Yami Shibai 12",
-      "jtitle": "Yamishibai: Japanese Ghost Stories 12",
-      "aliases": [
-        "Yami Shibai",
-        "Yamishibai",
-        "Yami Sci-bai",
-        "Yami Scibai",
-        "Yami Shibai Japanese Ghost Stories",
-        "Yami Sci-bai 12",
-        "Jami Shibai",
-        "Yami Shybai",
-        "Yami Sci Bai",
-        "Yami Shibai Horror"
-      ],
-      "updatedAt": "2026-12-07T10:15:57.485Z"
-    },
-    "macross": {
-      "key": "macross",
-      "title": "Macross: Do You Remember Love?",
-      "jtitle": "Macross: Do You Remember Love?",
-      "aliases": [
-        "Macross",
-        "Do You Remember Love",
-        "Super Dimension Fortress Macross",
-        "Macross Do You Remember Love",
-        "Macross movie",
-        "Makross",
-        "Macross film"
-      ],
-      "updatedAt": "2026-12-07T10:16:56.334Z"
-    },
-    "cardfight vanguard divinez": {
-      "key": "cardfight vanguard divinez",
-      "title": "Cardfight!! Vanguard: Divinez",
-      "jtitle": "Cardfight!! Vanguard: Divinez",
-      "aliases": [
-        "Cardfight Vanguard Divinez",
-        "Vanguard Divinez",
-        "Cardfight Vanguard",
-        "Vanguard Divinez anime",
-        "CardfightVanguard Divinez",
-        "Cardfight Vanguard Dvinez",
-        "Cardfight Vanguard Divinezz",
-        "Cardfai Vanguard",
-        "Vanguard Divine",
-        "Cardfight Vanguard Divinez ita",
-        "Vanguard Divinez sub"
-      ],
-      "updatedAt": "2026-12-07T10:17:52.227Z"
-    },
-    "demon lord retry r": {
-      "key": "demon lord retry r",
-      "title": "Demon Lord, Retry! R",
-      "jtitle": "Maou-sama, Retry! R",
-      "aliases": [
-        "Demon Lord Retry R",
-        "Maou-sama Retry R",
-        "Maou-sama Retry",
-        "Demon Lord Retry",
-        "Demon Lord Retry R anime",
-        "Maousama Retry R",
-        "Demon Lord R",
-        "Maou sama Retry R",
-        "Demon lord retry r ita",
-        "Maou-sama Retry R anime",
-        "Demon Lord Retry R sub"
-      ],
-      "updatedAt": "2026-12-07T10:17:59.654Z"
-    },
-    "yami shibai 14": {
-      "key": "yami shibai 14",
-      "title": "Yami Shibai 14",
-      "jtitle": "Yamishibai: Japanese Ghost Stories 14",
-      "aliases": [
-        "Yami Shibai",
-        "Yamishibai",
-        "Yami Shibai Japanese Ghost Stories",
-        "Yami Shibai quattordici",
-        "Yami Scibai",
-        "Jami Shibai",
-        "Yamisibai",
-        "Yami Shibay",
-        "Yami Shibai serie",
-        "Storie di fantasmi giapponesi Yami Shibai"
-      ],
-      "updatedAt": "2026-12-07T10:18:12.682Z"
-    },
-    "ore wo suki nano wa omae dake ka yo oretachi no game set": {
-      "key": "ore wo suki nano wa omae dake ka yo oretachi no game set",
-      "title": "Ore wo Suki nano wa Omae dake ka yo: Oretachi no Game Set",
-      "jtitle": "Ore wo Suki nano wa Omae dake ka yo: Oretachi no Game Set",
-      "aliases": [
-        "Oresuki Oretachi no Game Set",
-        "Oresuki Game Set",
-        "Oresuki",
-        "Ore wo Suki",
-        "Oretachi no Game Set",
-        "Oresuchi no Game Set",
-        "Ore wo Suki nano wa Omae dake",
-        "Oresuki OVA",
-        "Oresuki Special",
-        "Oresuki OAD",
-        "Oresuki Oretachi no Gameset"
-      ],
-      "updatedAt": "2026-12-07T10:18:23.945Z"
-    },
-    "bang dream garupa pico": {
-      "key": "bang dream garupa pico",
-      "title": "BanG Dream! Garupa☆Pico: Oomori",
-      "jtitle": "BanG Dream! Garupa☆Pico: Oomori",
-      "aliases": [
-        "BanG Dream Garupa Pico",
-        "Garupa Pico",
-        "Bang Dream Pico",
-        "BangDream",
-        "GarupaPico",
-        "Bang Dream Oomori",
-        "Bandream",
-        "Garupa Pico Oomori",
-        "Bang Dream shorts",
-        "Bang Dream chibi"
-      ],
-      "updatedAt": "2026-12-07T10:18:28.621Z"
-    },
-    "miss kobayashi s dragon maid s": {
-      "key": "miss kobayashi s dragon maid s",
-      "title": "Miss Kobayashi's Dragon Maid S Short Animation Series",
-      "jtitle": "Kobayashi-san Chi no Maid Dragon S Short Animation Series",
-      "aliases": [
-        "Miss Kobayashi Dragon Maid S",
-        "Kobayashi-san Chi no Maid Dragon S",
-        "Dragon Maid S",
-        "Maid Dragon S",
-        "Kobayashi Dragon Maid",
-        "Miss Kobayashi S",
-        "Miss kobayasi dragon maid",
-        "Miss kobayashi dragom maid",
-        "Maid dragon s anime",
-        "Kobayashis dragon maid s",
-        "Miss kobayashi dragon maid short",
-        "Miss kobayasi dragon maid s"
-      ],
-      "updatedAt": "2026-12-07T10:19:52.922Z"
-    },
-    "berserk the golden age arc memorial edition": {
-      "key": "berserk the golden age arc memorial edition",
-      "title": "Berserk: The Golden Age Arc - Memorial Edition",
-      "jtitle": "Berserk: Ougon Jidai-hen - Memorial Edition",
-      "aliases": [
-        "Berserk Memorial Edition",
-        "Berserk Golden Age Memorial",
-        "Berserk Ougon Jidai-hen Memorial",
-        "Berserk L'epoca d'oro memorial",
-        "Berserk memorial",
-        "Berserk golden age memoriale",
-        "Berserk memorial edicion",
-        "Berserk saga golden age memorial",
-        "Berserk golden age arc",
-        "Berserk memoriale",
-        "Berserk edizone memorial"
-      ],
-      "updatedAt": "2026-12-07T10:20:12.486Z"
-    },
-    "fate kaleid liner prisma illya 2wei": {
-      "key": "fate kaleid liner prisma illya 2wei",
-      "title": "Fate/kaleid liner Prisma Illya 2wei Herz",
-      "jtitle": "Fate/kaleid liner Prisma☆Illya 2wei Herz",
-      "aliases": [
-        "Fate Kaleid Liner Prisma Illya 2wei",
-        "Prisma Illya 2wei",
-        "Fate Illya 2wei",
-        "Fate Kaleid 2wei",
-        "Fate Prisma Illya 2",
-        "Fate Kaleid Liner Prisma Illya",
-        "Prisma Illya 2 wei",
-        "Fate Kaleid Prisma 2wei",
-        "Fate Illya 2wei Herz",
-        "Fate Kaleid 2 wei",
-        "Prisma Illya due wei"
-      ],
-      "updatedAt": "2026-12-07T10:20:22.912Z"
-    },
-    "yami shibai 15": {
-      "key": "yami shibai 15",
-      "title": "Yami Shibai 15",
-      "jtitle": "Yamishibai: Japanese Ghost Stories 15",
-      "aliases": [
-        "Yami Shibai",
-        "Yamishibai",
-        "Yami Shibai 15 stagione",
-        "Yami Shibai serie",
-        "Yami Shibai ita",
-        "Yami Shibai sub",
-        "Yamishibai 15",
-        "Yami Scibai",
-        "Yami Sibai",
-        "Yami Shibai quindici"
-      ],
-      "updatedAt": "2026-12-07T10:20:25.901Z"
-    },
-    "the idolm ster cinderella girls": {
-      "key": "the idolm ster cinderella girls",
-      "title": "The IDOLM@STER Cinderella Girls U149",
-      "jtitle": "The IDOLM@STER Cinderella Girls: U149",
-      "aliases": [
-        "Idolmster U149",
-        "Cinderella Girls U149",
-        "The Idolmaster U149",
-        "Idolm@ster Cinderella Girls",
-        "U149 Anime",
-        "Idolmaster U149",
-        "The Idolmaster Cinderella U149",
-        "Cinderella Girls U149 Anime",
-        "Idolm aster U149"
-      ],
-      "updatedAt": "2026-12-07T10:21:04.923Z"
-    },
-    "the girl downstairs extra": {
-      "key": "the girl downstairs extra",
-      "title": "The Girl Downstairs Extra",
-      "jtitle": "Aishang Ta de Liyou Extra",
-      "aliases": [
-        "Girl Downstairs",
-        "The Girl Downstairs",
-        "Aishang Ta de Liyou",
-        "The girl downstares",
-        "Girl downstairs extra",
-        "The girl down stairs",
-        "Girl downstairs anime",
-        "The girl downstairs oav",
-        "La ragazza del piano di sotto"
-      ],
-      "updatedAt": "2026-12-07T10:22:07.297Z"
-    },
-    "princess principal crown handler movie 4 fabulous platypus": {
-      "key": "princess principal crown handler movie 4 fabulous platypus",
-      "title": "Princess Principal: Crown Handler Movie 4 - Fabulous Platypus",
-      "jtitle": "Princess Principal: Crown Handler Movie 4 - Fabulous Platypus",
-      "aliases": [
-        "Princess Principal Crown Handler",
-        "Princess Principal 4",
-        "Fabulous Platypus",
-        "Princess Principal Fabulous Platypus",
-        "Princess Principal Movie 4",
-        "Principe Principal",
-        "Princess Principal Croun Handler",
-        "PuriPuri Movie 4",
-        "Princess Principal Platypus",
-        "Princess Principal 4 Fabulous Platypus",
-        "Princess Principal movie four"
-      ],
-      "updatedAt": "2026-12-07T10:22:48.157Z"
-    },
-    "azur lane slow ahead": {
-      "key": "azur lane slow ahead",
-      "title": "Azur Lane: Slow Ahead",
-      "jtitle": "Azur Lane: Bisoku Zenshin! Ni",
-      "aliases": [
-        "Azur Lane Bisoku Zenshin",
-        "Bisoku Zenshin",
-        "Azur Lane Slow Ahead",
-        "Azur Lane Slow",
-        "Azurlane Slow Ahead",
-        "Azur Lane Bisoku",
-        "Azur Lane Slow Ahed",
-        "Azur Lane Slow Ahhead",
-        "Azur Lane SlowAhead",
-        "Azur Lane Bisoku Zenshin Ni"
-      ],
-      "updatedAt": "2026-12-07T10:22:48.157Z"
-    },
-    "mahou shoujo lyrical nanoha exceeds gun blaze vengeance": {
-      "key": "mahou shoujo lyrical nanoha exceeds gun blaze vengeance",
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
-      "jtitle": "Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
-      "aliases": [
-        "Mahou Shoujo Lyrical Nanoha Exceeds",
-        "Nanoha Exceeds",
-        "Gun Blaze Vengeance",
-        "Nanoha Gun Blaze Vengeance",
-        "Mahou Shojo Lyrical Nanoha",
-        "Nanoha Exceed",
-        "Mahou Scoujo Lyrical Nanoha",
-        "Mahou Shoujo Nanoha",
-        "Nanoha Gun Blaze",
-        "Mahou Shojo Nanoha Exceeds"
-      ],
-      "updatedAt": "2026-12-07T10:22:58.687Z"
-    },
-    "zombieland saga movie yumeginga paradise": {
-      "key": "zombieland saga movie yumeginga paradise",
-      "title": "Zombieland Saga Movie: Yumeginga Paradise",
-      "jtitle": "Zombieland Saga Movie: Yumeginga Paradise",
-      "aliases": [
-        "Zombieland Saga Movie",
-        "Yumeginga Paradise",
-        "Zombieland Saga Yumeginga Paradise",
-        "Zombieland Saga Film",
-        "Zombieland Saga Movie Yumeginga",
-        "Zombieland Saga Paradise",
-        "Zombieland Saga Yume Ginga",
-        "Zombie Land Saga Movie",
-        "Zombieland Saga Yumeginga",
-        "Zombieland Saga Paradise Movie",
-        "Zombieland Saga Paradise Film"
-      ],
-      "updatedAt": "2026-12-07T10:23:56.838Z"
-    },
-    "love live nijigasaki gakuen school idol doukoukai kanketsu hen": {
-      "key": "love live nijigasaki gakuen school idol doukoukai kanketsu hen",
-      "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen",
-      "jtitle": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen",
-      "aliases": [
-        "Love Live Nijigasaki Kanketsu Hen",
-        "Nijigasaki Kanketsu Hen",
-        "Love Live Nijigasaki Gakuen",
-        "Love Live Nijigasaki Doukoukai",
-        "Nijigasaki Movie",
-        "Nijigasaki Gakuen School Idol",
-        "Love Live Nijigasaki Movie",
-        "Nijigasaki School Idol",
-        "Nijigasaki Kanketsu",
-        "Love Live Nijigasaki",
-        "Love Live Nijigasaki School Idol"
-      ],
-      "updatedAt": "2026-12-07T10:23:56.838Z"
-    },
-    "chainsaw man": {
-      "key": "chainsaw man",
-      "title": "Chainsaw Man: The Compilation",
-      "jtitle": "Chainsaw Man",
-      "aliases": [
-        "Chainsawman",
-        "Chain saw man",
-        "Cainsaw man",
-        "Censomman",
-        "Censoman",
-        "Censaw man",
-        "L'uomo motosega",
-        "Uomo motosega",
-        "Chainsaw man anime",
-        "Chainsawman ita",
-        "Chinsaw man"
-      ],
-      "updatedAt": "2026-12-07T10:24:00.902Z"
-    },
-    "shadowverse flame seven shadows hen": {
-      "key": "shadowverse flame seven shadows hen",
-      "title": "Shadowverse Flame: Seven Shadows-hen",
-      "jtitle": "Shadowverse Flame: Seven Shadows-hen",
-      "aliases": [
-        "Shadowverse Flame",
-        "Shadowverse Flame Seven Shadows",
-        "Shadowverse Seven Shadows",
-        "Shadowverse Flame Seven Shadows Hen",
-        "Shadowverse Flame Seven Shadowshen",
-        "Shadowverse Fureimu",
-        "Shadowverse Flame 7 Shadows",
-        "Shadowverse Flame serie",
-        "Shadowverse Flame anime",
-        "Shadowverse Flame ita"
-      ],
-      "updatedAt": "2026-12-07T10:24:06.813Z"
-    },
-    "bananya at home party": {
-      "key": "bananya at home party",
-      "title": "Bananya: At-Home Party",
-      "jtitle": "Bananya: At-Home Party",
-      "aliases": [
-        "Bananya at home party",
-        "Bananya",
-        "Bananya at home",
-        "Bananya party",
-        "Bananya home party",
-        "Bananya at home party ita",
-        "Bananya anime",
-        "Bananya at home party sub",
-        "Bananyaathomeparty",
-        "Bananya serie",
-        "Bananya at home party streaming",
-        "Bananya ita"
-      ],
-      "updatedAt": "2026-12-07T10:24:10.006Z"
-    },
-    "star wars visions presents the ninth jedi": {
-      "key": "star wars visions presents the ninth jedi",
-      "title": "Star Wars: Visions Presents - The Ninth Jedi",
-      "jtitle": "Star Wars: Visions - Kyuuninme no Jedi",
-      "aliases": [
-        "Star Wars Visions The Ninth Jedi",
-        "The Ninth Jedi",
-        "Star Wars Visions Ninth Jedi",
-        "Nono Jedi",
-        "Star Wars Ninth Jedi",
-        "Star Wars Visions 9 Jedi",
-        "Star Wars Visions The 9th Jedi",
-        "Ninth Jedi anime",
-        "Star Wars Vision Ninth Jedi",
-        "Nono Jedi Star Wars",
-        "The Ninth Jedi ita"
-      ],
-      "updatedAt": "2026-12-07T10:24:15.382Z"
-    },
-    "girls und panzer das finale": {
-      "key": "girls und panzer das finale",
-      "title": "Girls und Panzer das Finale",
-      "jtitle": "Girls & Panzer: Saishuushou",
-      "aliases": [
-        "Girls und Panzer Finale",
-        "GuP das Finale",
-        "Girls und Panzer Saishuushou",
-        "Girls und Panzer Final",
-        "Girls und Panzar das Finale",
-        "Girls und Panzer das Final",
-        "Girls and Panzer das Finale",
-        "Gils und Panzer das Finale",
-        "Girls und panzer finale ita",
-        "GuP Finale"
-      ],
-      "updatedAt": "2026-12-07T10:24:15.382Z"
-    },
-    "the idolm ster 765 pro to iu monogatari": {
-      "key": "the idolm ster 765 pro to iu monogatari",
-      "title": "The iDOLM@STER: 765 Pro to Iu Monogatari",
-      "jtitle": "The iDOLM@STER: 765 Pro to Iu Monogatari",
-      "aliases": [
-        "The Idolm@ster",
-        "Idolm@ster",
-        "Idolmaster",
-        "The Idolmaster 765",
-        "Idolmaster 765 pro",
-        "Idolmaster monogatari",
-        "Idolmaster 765 pro to iu monogatari",
-        "Idol master",
-        "Idolmster",
-        "Idolmster 765",
-        "Idol master 765"
-      ],
-      "updatedAt": "2026-12-07T10:25:36.144Z"
-    },
-    "darker than black kuro no keiyakusha sakura no hana no mankai no shita": {
-      "key": "darker than black kuro no keiyakusha sakura no hana no mankai no shita",
-      "title": "Darker than Black: Kuro no Keiyakusha - Sakura no Hana no Mankai no Shita",
-      "jtitle": "Darker than Black Episode 26: Beneath the Fully Bloomed Cherry Blossoms",
-      "aliases": [
-        "Darker than Black",
-        "Darker than Black Sakura",
-        "Kuro no Keiyakusha",
-        "Darker than Black ova",
-        "Darker than Black episodio 26",
-        "Darker than Black sakura no hana",
-        "Darker than Black speciale",
-        "Sakura no hana no mankai no shita",
-        "Darter than black",
-        "Darker than black serie",
-        "Darker than black ita"
-      ],
-      "updatedAt": "2026-12-07T10:25:36.144Z"
-    },
-    "jujutsu kaisen": {
-      "key": "jujutsu kaisen",
-      "title": "Jujutsu Kaisen 3: The Culling Game",
-      "jtitle": "Jujutsu Kaisen 3: Shimetsu Kaiyuu - Zenpen",
-      "aliases": [
-        "Jujutsu Kaisen",
-        "JJK",
-        "Jujutsu Kaisen Culling Game",
-        "Jujutsu Kaisen 3",
-        "Jujutsu Kaise",
-        "Giujutsu Kaisen",
-        "Jujutsu Kaisen Shimetsu Kaiyuu",
-        "Jujutsu kaisen 3 the culling game",
-        "Giu giutsu kaisen",
-        "Jujutsu Kaisen ita",
-        "Jujutsukaisen"
-      ],
-      "updatedAt": "2026-12-07T10:25:41.627Z"
-    },
-    "delicious party pretty cure il film un sognante pranzo per bambini": {
-      "key": "delicious party pretty cure il film un sognante pranzo per bambini",
-      "title": "Delicious Party Pretty Cure – Il film: Un sognante ♡ pranzo per bambini",
-      "jtitle": "Delicious Party Precure Movie: Yume Miru Oko-sama Lunch",
-      "aliases": [
-        "Delicious Party Precure Movie",
-        "Delicious Party Pretty Cure Film",
-        "DeliPre Movie",
-        "Un sognante pranzo per bambini",
-        "Delicious Party Precure Yume Miru",
-        "Delicious Party Precure il film",
-        "DeliPre film",
-        "Delicious Party Pretty Cure pranzo per bambini",
-        "Delicious Party Precure film ita",
-        "Delicious Party Pretty Cure il film"
-      ],
-      "updatedAt": "2026-12-07T10:29:06.280Z"
-    },
-    "musaigen no phantom world limitless phantom world": {
-      "key": "musaigen no phantom world limitless phantom world",
-      "title": "Musaigen no Phantom World: Limitless Phantom World",
-      "jtitle": "Myriad Colors Phantom World: Limitless Phantom World",
-      "aliases": [
-        "Musaigen no Phantom World",
-        "Myriad Colors Phantom World",
-        "Musaigen no Phantom World Limitless",
-        "Limitless Phantom World",
-        "Musaigen Phantom World",
-        "Phantom World",
-        "Musaigen no Fandom World",
-        "Musaigen no Phantom World Ita",
-        "Musaigen no Phantom",
-        "Myriad Colors",
-        "Musaigen"
-      ],
-      "updatedAt": "2026-12-07T10:29:12.542Z"
-    },
     "yes pretty cure": {
       "key": "yes pretty cure",
       "title": "Yes! Pretty Cure",
@@ -54104,9 +52479,30 @@
         "Yes Prechure",
         "Pretty Cure",
         "Yes Precure ITA",
-        "Yes Pretty Cure Anime"
+        "Yes Pretty Cure Anime",
+        "Yes Precure 5 Regno degli Specchi",
+        "Yes Pretty Cure 5 Movie Specchi",
+        "Regno degli specchi movie",
+        "Yes Precure 5 Kagami no Kuni",
+        "Pretty cure nel regno degli specchi",
+        "Yes Pretty Cure 5 film specchi",
+        "Yes Precure 5 Mirror Kingdom",
+        "Yes Pretty Cure 5 specchi",
+        "Pretty cure 5 regno specchi",
+        "Yes pretty cure 5 movie",
+        "Yes Precure 5 GoGo",
+        "Yes Pretty Cure 5 GoGo",
+        "Precure 5 GoGo",
+        "Yes Precure 5 Gogo anime",
+        "Yes Pretty Cure 5 Gogo ita",
+        "Yes Precure GoGo",
+        "Yes Pretty cure 5 go go",
+        "Pretty cure 5 gogo",
+        "Yes Precure 5 GoGo serie",
+        "Yes Precure 5 GoGo film",
+        "Yes Pretty cure gogo"
       ],
-      "updatedAt": "2026-12-07T10:29:24.085Z"
+      "updatedAt": "2026-12-07T10:21:34.287Z"
     },
     "secret mission sennyuu sousakan wa zettai ni makenai": {
       "key": "secret mission sennyuu sousakan wa zettai ni makenai",
@@ -54702,9 +53098,20 @@
         "Pretty Cure 2024",
         "Wanfuri Pretty Cure",
         "Wonderful Prettycure",
-        "Wanpuri"
+        "Wanpuri",
+        "Wonderful Pretty Cure Movie",
+        "Wonderful Precure Movie",
+        "Dokidoki Game no Sekai",
+        "Wonderful Precure Dokidoki Game",
+        "Wonderful Pretty Cure Dokidoki",
+        "Wanpuri Movie",
+        "Wonderful Pretty Cure Game",
+        "Wonderfull Pretty Cure",
+        "Wonderful Precure Dai bouken",
+        "Pretty Cure Movie",
+        "Wonderful Precure Daibouken"
       ],
-      "updatedAt": "2026-12-07T10:30:18.701Z"
+      "updatedAt": "2026-12-07T10:23:56.838Z"
     },
     "chillin in another world with level 2 super cheat powers": {
       "key": "chillin in another world with level 2 super cheat powers",
@@ -54900,23 +53307,6 @@
         "Kenka Docugaku",
         "Viral Hitt",
         "Combattimento virale"
-      ],
-      "updatedAt": "2026-12-07T10:30:47.001Z"
-    },
-    "shadowverse flame arc hen": {
-      "key": "shadowverse flame arc hen",
-      "title": "Shadowverse Flame: Arc-hen",
-      "jtitle": "Shadowverse Flame: Arc-hen",
-      "aliases": [
-        "Shadowverse Flame",
-        "Shadowverse Flame Arc-hen",
-        "Shadowverse Flame Arc Hen",
-        "Shadowverse Arc Hen",
-        "Shadowverse Flame Archen",
-        "Shadowverse Anime",
-        "Shadowverse Flame Serie",
-        "Shadowverse Flame Arken",
-        "Shadowverse Flame Arc"
       ],
       "updatedAt": "2026-12-07T10:30:47.001Z"
     },
@@ -56280,24 +54670,6 @@
       ],
       "updatedAt": "2026-12-07T10:33:25.790Z"
     },
-    "last exile": {
-      "key": "last exile",
-      "title": "Last Exile: Ginyoku no Fam",
-      "jtitle": "Last Exile: Fam, the Silver Wing",
-      "aliases": [
-        "Last Exile",
-        "Last Exile Ginyoku no Fam",
-        "Last Exile Fam the Silver Wing",
-        "Last Exail",
-        "Last Exile Fam",
-        "Last Exile 2",
-        "Last Exil",
-        "Last Exile Argento",
-        "Last Exile Silver Wing",
-        "Last Exail Fam"
-      ],
-      "updatedAt": "2026-12-07T10:33:25.790Z"
-    },
     "nakoruru ano hito kara no okurimono": {
       "key": "nakoruru ano hito kara no okurimono",
       "title": "Nakoruru: Ano Hito kara no Okurimono",
@@ -56809,23 +55181,6 @@
       ],
       "updatedAt": "2026-12-07T10:34:52.790Z"
     },
-    "sailor moon cosmos": {
-      "key": "sailor moon cosmos",
-      "title": "Sailor Moon Cosmos",
-      "jtitle": "Bishoujo Senshi Sailor Moon Cosmos",
-      "aliases": [
-        "Sailor Moon Cosmos film",
-        "Sailor Moon Cosmos ita",
-        "Sailor Moon Cosmos anime",
-        "Sailor Moon Cosmos parte 1",
-        "Sailor Moon Cosmos parte 2",
-        "Sailor Moon Cosmos sub",
-        "Sailor Moon Cosmos film serie",
-        "Sailor Moon Cosmos movie",
-        "Bishoujo Senshi Sailor Moon"
-      ],
-      "updatedAt": "2026-12-07T10:34:52.790Z"
-    },
     "terminator zero": {
       "key": "terminator zero",
       "title": "Terminator Zero",
@@ -57207,9 +55562,18 @@
         "Grisaia PT",
         "Grisaia Phantom Trigger Anime",
         "Grisaia Fandom Trigger",
-        "Grisaia Phantom Trigger Series"
+        "Grisaia Phantom Trigger Series",
+        "Grisaia Phantom Trigger The Animation Stargazer",
+        "Grisaia Phantom Trigger Stargazer",
+        "Grisaia Stargazer",
+        "Phantom Trigger Stargazer",
+        "Grisaia Phantom Trigger Animation",
+        "Grisaia Phantom Trigger Stargaiser",
+        "Grisaia Star Gazer",
+        "Grisaia Stargazer anime",
+        "Grisaia Phantom Stargazer"
       ],
-      "updatedAt": "2026-12-07T10:35:04.665Z"
+      "updatedAt": "2026-12-07T10:13:13.185Z"
     },
     "i may be a guild receptionist but i ll solo any boss to clock out on time": {
       "key": "i may be a guild receptionist but i ll solo any boss to clock out on time",
@@ -58253,6 +56617,563 @@
         "Nana Toshi Monogatari Arctic Front"
       ],
       "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "inferno cop": {
+      "key": "inferno cop",
+      "title": "Inferno Cop",
+      "jtitle": "Inferno Cop",
+      "aliases": [
+        "InfernoCop",
+        "InfernoCop Anime",
+        "Infernocop serie",
+        "Inferno cop ita",
+        "Inferno cop sub",
+        "Infernokop",
+        "Inferno cop anime ita",
+        "Inferno cop streaming",
+        "Inferno cop sub ita",
+        "Infernocop serie tv",
+        "Inferno cop completo"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "dr slump": {
+      "key": "dr slump",
+      "title": "Dr. Slump",
+      "jtitle": "Dr. Slump",
+      "aliases": [
+        "Dr Slump",
+        "Dottor Slump",
+        "Dr.Slump Arale",
+        "Dr Slump e Arale",
+        "Dottor Slump e Arale",
+        "Dr Slump serie",
+        "DrSlump",
+        "DottorSlump",
+        "Dr Slamp",
+        "Dottor Slamp",
+        "Dr Slump anime",
+        "Dr Slump ita"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "jin roh uomini e lupi": {
+      "key": "jin roh uomini e lupi",
+      "title": "Jin-Roh - Uomini e lupi",
+      "jtitle": "Jin-Rou",
+      "aliases": [
+        "Jin Roh",
+        "Jin-Roh",
+        "Jin Rou",
+        "JinRoh",
+        "Jin Roh Uomini e Lupi",
+        "Jin Roh Film",
+        "Jin Roh anime",
+        "Jin Roh ITA",
+        "Jin-Roh Uomini e Lupi",
+        "Jin Ro",
+        "Jinro"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits dan il guerriero rosso": {
+      "key": "battle spirits dan il guerriero rosso",
+      "title": "Battle Spirits - Dan il Guerriero Rosso",
+      "jtitle": "Battle Spirits: Shounen Gekiha Dan",
+      "aliases": [
+        "Battle Spirits Dan",
+        "Battle Spirits Dan il guerriero",
+        "Battle Spirits Shounen Gekiha Dan",
+        "Battle Spirits 1",
+        "Battle Spirits serie 1",
+        "BS Dan il guerriero rosso",
+        "Battlespirits Dan",
+        "Battle Spirits Dan ITA",
+        "Battle Spirits prima serie",
+        "Battle Spirit Dan",
+        "Battle Spirits Dan guerriero"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits brave": {
+      "key": "battle spirits brave",
+      "title": "Battle Spirits - Brave",
+      "jtitle": "Battle Spirits: Brave",
+      "aliases": [
+        "Battle Spirits Brave",
+        "Battle Spirits Brave ITA",
+        "Battle Spirits 2",
+        "Battle Spirits serie 2",
+        "BS Brave",
+        "Battlespirits Brave",
+        "Battle Spirits Brave sub",
+        "Battle Spirits Brave anime",
+        "Battle Spirit Brave",
+        "Battle Spirits Brave ita streaming",
+        "Brave Battle Spirits"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits heroes": {
+      "key": "battle spirits heroes",
+      "title": "Battle Spirits - Heroes",
+      "jtitle": "Battle Spirits: Heroes",
+      "aliases": [
+        "Battle Spirits Heroes",
+        "Battle Spirits Heroes ITA",
+        "Battle Spirits 3",
+        "Battle Spirits serie 3",
+        "BS Heroes",
+        "Battlespirits Heroes",
+        "Battle Spirits Heroes sub",
+        "Battle Spirits Heroes anime",
+        "Battle Spirit Heroes",
+        "Battle Spirits Heroes ita streaming",
+        "Heroes Battle Spirits"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits sword eyes": {
+      "key": "battle spirits sword eyes",
+      "title": "Battle Spirits - Sword Eyes",
+      "jtitle": "Battle Spirits: Sword Eyes",
+      "aliases": [
+        "Battle Spirits Sword Eyes",
+        "Battle Spirits Sword Eyes ITA",
+        "Battle Spirits 4",
+        "BS Sword Eyes",
+        "Battlespirits Sword Eyes",
+        "Battle Spirits Sword Eyes sub",
+        "Battle Spirits Sword Eyes anime",
+        "Battle Spirit Sword Eyes",
+        "Battle Spirits Sword Eyes streaming",
+        "Sword Eyes Battle Spirits"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "super gals tre ragazze alla moda": {
+      "key": "super gals tre ragazze alla moda",
+      "title": "Super GALS! Tre Ragazze alla Moda",
+      "jtitle": "Super GALS! Kotobuki Ran",
+      "aliases": [
+        "Super Gals",
+        "Super Gals Tre Ragazze",
+        "Super Gals ITA",
+        "Super Gals anime",
+        "Super Gals serie",
+        "Super Gals Tre Ragazze alla Moda",
+        "SuperGals",
+        "Super Gals sub",
+        "Super Gals streaming",
+        "Super Gals Kotobuki",
+        "SuperGals Tre Ragazze"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "first squad the moment of truth": {
+      "key": "first squad the moment of truth",
+      "title": "First Squad: The Moment of Truth",
+      "jtitle": "First Squad: The Moment of Truth",
+      "aliases": [
+        "First Squad",
+        "First Squad Moment of Truth",
+        "First Squad ITA",
+        "First Squad film",
+        "First Squad anime",
+        "First Squad The Moment of Truth",
+        "First Squad sub",
+        "First Squad sub ita",
+        "First Squad streaming",
+        "First Squad completo",
+        "First Squad il momento della verita"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "milky highway": {
+      "key": "milky highway",
+      "title": "Milky☆Highway",
+      "jtitle": "Milky☆Highway",
+      "aliases": [
+        "Milky Highway",
+        "MilkyHighway",
+        "Milky Highway anime",
+        "Milky Highway ITA",
+        "Milky Highway sub",
+        "Milky Highway streaming",
+        "MilkyHighway anime",
+        "Milky Highway serie",
+        "Milky Highway sub ita",
+        "Milky Hiway",
+        "Milky Haiway",
+        "Milky Highway completo"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "un oceano di avventure per tico e nancy": {
+      "key": "un oceano di avventure per tico e nancy",
+      "title": "Un oceano di avventure per Tico e Nancy",
+      "jtitle": "Nanatsu no Umi no Tico",
+      "aliases": [
+        "Tico e Nancy",
+        "Tico of the Seven Seas",
+        "Tico and Nancy",
+        "Tico e Nensi",
+        "Un oceano di avventure",
+        "Nanatsu no Tico",
+        "Tiko e Nancy",
+        "Tico e nancy anime",
+        "Tico e Nansy",
+        "Tico e Nanzi",
+        "Tico and nancy un oceano di avventure"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "l isola di giovanni": {
+      "key": "l isola di giovanni",
+      "title": "L'isola di Giovanni",
+      "jtitle": "Giovanni no Shima",
+      "aliases": [
+        "Isola di Giovanni",
+        "Isola di Giuanni",
+        "Lisola di Giovanni",
+        "Giovanni Island",
+        "Giovanni no Sima",
+        "Giuvanni no Shima",
+        "L isola di Giovanni anime",
+        "Isola di Giovanin",
+        "Giovanni no Scima",
+        "Lisola di Giuanni"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "sandy dai mille colori": {
+      "key": "sandy dai mille colori",
+      "title": "Sandy dai mille colori",
+      "jtitle": "Mahou no Idol Pastel Yumi",
+      "aliases": [
+        "Sandy mille colori",
+        "Pastel Yumi",
+        "Sandy dai 1000 colori",
+        "Sandi dai mille colori",
+        "Sandy dei mille colori",
+        "Mahou no Idol Pastel Iumi",
+        "Sandy millecolori",
+        "Pastel Yumi anime",
+        "Sandi 1000 colori",
+        "Sandy dai mille colori anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "nana supergirl": {
+      "key": "nana supergirl",
+      "title": "Nanà Supergirl",
+      "jtitle": "Nanako SOS",
+      "aliases": [
+        "Nana Supergirl",
+        "Nana Super Girl",
+        "Nanako S.O.S.",
+        "Nanna Supergirl",
+        "Nana Supergirl anime",
+        "Nana Supergurl",
+        "Nanako SOS anime",
+        "Nanna Super Girl",
+        "Nana Supergir"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "garo guren no tsuki": {
+      "key": "garo guren no tsuki",
+      "title": "Garo: Guren no Tsuki",
+      "jtitle": "Garo: Crimson Moon",
+      "aliases": [
+        "Garo Crimson Moon",
+        "Garo Guren no Tsuki",
+        "Guren no Tsuki",
+        "Garo Crimson Moon anime",
+        "Garo Guren no Tsuki anime",
+        "Garo Guren no Suki",
+        "Garo Guren no Tzuki",
+        "Crimson Moon Garo",
+        "Garo Guren no Tsuqui",
+        "Garo guren no tsuki sub",
+        "Guren no Tsuki anime",
+        "Garo luna cremisi"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "le nuove avventure di pinocchio": {
+      "key": "le nuove avventure di pinocchio",
+      "title": "Le nuove avventure di Pinocchio",
+      "jtitle": "Pinocchio yori Piccolino no Bouken",
+      "aliases": [
+        "Pinocchio anime",
+        "Le avventure di Pinocchio",
+        "Piccolino no Bouken",
+        "Pinocchio yori Piccolino",
+        "Nuove avventure di Pinocchio",
+        "Pinocchio yori Pikkolino",
+        "Le nuove avventure di Pinocchio anime",
+        "Pinocchio e le nuove avventure",
+        "Piccolino Pinocchio",
+        "Pinocchio yori Piccolino no Boken"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "la leggenda di hikari": {
+      "key": "la leggenda di hikari",
+      "title": "La leggenda di Hikari",
+      "jtitle": "Hikari no Densetsu",
+      "aliases": [
+        "Hikari Densetsu",
+        "Leggenda di Hikari",
+        "Hikari no Denzetsu",
+        "Hikari no Densetsu anime",
+        "Hikari no Densetsu sub",
+        "Hikari no Dencetsu",
+        "La legenda di Hikari",
+        "La leggenda di Hicari",
+        "Hikari no Densetsu ita",
+        "La leggenda di Hikari anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "il segreto della sabbia": {
+      "key": "il segreto della sabbia",
+      "title": "Il segreto della sabbia",
+      "jtitle": "Patapata Hikousen no Bouken",
+      "aliases": [
+        "Patapata Hikousen",
+        "Segreto della sabbia",
+        "Patapata Hikousen no Boken",
+        "Il segreto della sabbia anime",
+        "Patapata Hikousen no Bouken anime",
+        "Il segreto della sabbia ita",
+        "Patapata Hikusen",
+        "Il segreto della sabia",
+        "Segreto sabbia",
+        "Patapata Hikousen no Bouken sub"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "this monster wants to eat me": {
+      "key": "this monster wants to eat me",
+      "title": "This Monster Wants to Eat Me",
+      "jtitle": "Watashi wo Tabetai, Hitodenashi",
+      "aliases": [
+        "Watashi wo Tabetai Hitodenashi",
+        "Watashi wo Tabetai Hitodenashi anime",
+        "This Monster Wants to Eat Me anime",
+        "Watashi wo Tabetai",
+        "This Monster Wants to Eat Me sub",
+        "Monster wants to eat me",
+        "Watashi o Tabetai Hitodenashi",
+        "Watashi wo Tabetai Hitodenashi ita",
+        "This Monster Wants to Eat Me manga",
+        "Watashi wo Tabetai Hitodenasci",
+        "Monster wants to eat me anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "la principessa zaffiro": {
+      "key": "la principessa zaffiro",
+      "title": "La principessa Zaffiro",
+      "jtitle": "Ribbon no Kishi",
+      "aliases": [
+        "Princess Knight",
+        "Principessa Zaffiro",
+        "Ribbon no Kishi anime",
+        "Ribbon no Kisi",
+        "Zaffiro principessa",
+        "La principessa Zafiro",
+        "Ribbon no Kishi ita",
+        "Principessa Zaffiro anime",
+        "Princess Knight anime",
+        "Ribbon no Kishi sub"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "oomuro ke dear friends": {
+      "key": "oomuro ke dear friends",
+      "title": "Oomuro-ke: Dear Friends",
+      "jtitle": "Oomuro-ke: Dear Friends",
+      "aliases": [
+        "Oomuroke",
+        "Oomuro ke",
+        "Omuroke",
+        "Omuro ke",
+        "Oomuro family",
+        "Dear Friends",
+        "Oomuro ke Dear Friends anime",
+        "Omuro ke Dear Friends",
+        "Oomuroke Dear Friends",
+        "Oomuro ke film"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "new panty stocking with garterbelt": {
+      "key": "new panty stocking with garterbelt",
+      "title": "New Panty & Stocking with Garterbelt",
+      "jtitle": "New Panty & Stocking with Garterbelt",
+      "aliases": [
+        "New Panty and Stocking",
+        "Panty e Stocking nuovo",
+        "New Panty Stocking",
+        "Panty and Stocking 2",
+        "Panty e Stocking",
+        "New Panty and Stocking with Garterbelt",
+        "New P and S",
+        "New Panty Stocking anime",
+        "New Panty and Stocking ITA"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "seishun buta yarou wa randoseru girl no yume wo minai": {
+      "key": "seishun buta yarou wa randoseru girl no yume wo minai",
+      "title": "Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai",
+      "jtitle": "Rascal Does Not Dream of a Knapsack Kid",
+      "aliases": [
+        "Knapsack Kid",
+        "Seishun Buta Yarou Randoseru",
+        "Bunny Girl Senpai film",
+        "Rascal Does Not Dream Randoseru",
+        "Seishun Buta Yarou film",
+        "Rascal Does Not Dream of a Knapsack",
+        "Seishun Buta Yarou 6",
+        "Randoseru Girl no Yume",
+        "Rascal Knapsack Kid"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "kilari": {
+      "key": "kilari",
+      "title": "Kilari",
+      "jtitle": "Kirarin Revolution",
+      "aliases": [
+        "Kilari anime",
+        "Kirarin Rev",
+        "Kilari revolution",
+        "Kilari cartone",
+        "Kirarin",
+        "Kilari serie",
+        "Kilari italiana",
+        "Kirarin Revolution anime",
+        "Kilari ita"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "tattoon master": {
+      "key": "tattoon master",
+      "title": "Tattoon Master",
+      "jtitle": "Tattoon Master",
+      "aliases": [
+        "Taton Master",
+        "TattoonMaster",
+        "Tattoon",
+        "Tattun Master",
+        "Tattoo Master",
+        "Tattoon Master anime",
+        "Tattoon Master OVA",
+        "Tattoon Master sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "rick and morty the anime": {
+      "key": "rick and morty the anime",
+      "title": "Rick and Morty: The Anime",
+      "jtitle": "Rick and Morty: The Anime",
+      "aliases": [
+        "Rick and Morty Anime",
+        "Rick e Morty anime",
+        "Rick and Morty Japanese version",
+        "Rick and Morty Anime serie",
+        "Rick and Morty anime ita",
+        "Rick e Morty",
+        "Rick and Morty the anime sub",
+        "Rick and Morty Japanese"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "the mononoke lecture logs of chuzenji sensei he just solves all the mysteries": {
+      "key": "the mononoke lecture logs of chuzenji sensei he just solves all the mysteries",
+      "title": "The Mononoke Lecture Logs of Chuzenji-sensei: He Just Solves All the Mysteries",
+      "jtitle": "Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara.",
+      "aliases": [
+        "Chuzenji Sensei Mononoke",
+        "Chuuzenji sensei",
+        "Chuzenji sensei lecture logs",
+        "Mononoke Lecture Logs",
+        "Sensei ga Nazo wo Hodoite Shimau kara",
+        "Chuzenji Mononoke",
+        "Chuuzenji sensei anime",
+        "Chuzenji sensei mystery",
+        "Chuzenji sensei misteri"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "chuuzenji sensei mini anime": {
+      "key": "chuuzenji sensei mini anime",
+      "title": "Chuuzenji-sensei Mini Anime",
+      "jtitle": "Chibizenji-sensei Inokori Kougiroku",
+      "aliases": [
+        "Chibizenji sensei",
+        "Chibizenji",
+        "Chuuzenji mini",
+        "Chibizenji sensei Inokori Kougiroku",
+        "Chuuzenji sensei chibi",
+        "Chuuzenji mini anime",
+        "Chibizenji anime",
+        "Chuuzenji short anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "marry me let s have a baby": {
+      "key": "marry me let s have a baby",
+      "title": "Marry Me, Let's Have a Baby",
+      "jtitle": "Dekichau made Kon",
+      "aliases": [
+        "Marry Me Let's Have a Baby",
+        "Marry Me Let s Have a Baby",
+        "Marry Me baby",
+        "Dekichau made Kon anime",
+        "Marry Me Let's Have a Baby anime",
+        "Marry Me baby anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "dragon raja 2 the mourner s eyes": {
+      "key": "dragon raja 2 the mourner s eyes",
+      "title": "Dragon Raja 2 -The Mourner's Eyes",
+      "jtitle": "Long Zu II: Daowangzhe Zhi Tong",
+      "aliases": [
+        "Dragon Raja 2",
+        "The Mourner's Eyes",
+        "Dragon Raja 2 Mourner's Eyes",
+        "Long Zu 2",
+        "Dragon Raja 2 The Mourner s Eyes",
+        "Dragon Raja seconda stagione",
+        "Dragon Raja II",
+        "Dragon Raja 2 sub ita",
+        "Dragon Raja 2 anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "last exile ginyoku no fam": {
+      "key": "last exile ginyoku no fam",
+      "title": "Last Exile: Ginyoku no Fam",
+      "jtitle": "Last Exile: Fam, the Silver Wing",
+      "aliases": [
+        "Last Exile",
+        "Last Exile Ginyoku no Fam",
+        "Last Exile Fam the Silver Wing",
+        "Last Exail",
+        "Last Exile Fam",
+        "Last Exile 2",
+        "Last Exil",
+        "Last Exile Argento",
+        "Last Exile Silver Wing",
+        "Last Exail Fam"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
     }
   },
   "searchIndex": {},
@@ -58300,6 +57221,12 @@
       "timestamp": "2026-12-07T10:39:43.395Z",
       "section": "json",
       "summary": "Modifica diretta del file JSON"
+    },
+    {
+      "id": "1796639978486-blghe",
+      "timestamp": "2026-12-07T10:39:38.464Z",
+      "section": "anime",
+      "summary": "Indicizzate 2965 serie uniche con alias ed errori AI"
     },
     {
       "id": "1796639962197-92qoy",
@@ -58588,12 +57515,6 @@
       "timestamp": "2026-12-07T10:12:35.269Z",
       "section": "anime",
       "summary": "Indicizzate 1201 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638325346-azth6",
-      "timestamp": "2026-12-07T10:12:05.326Z",
-      "section": "anime",
-      "summary": "Indicizzate 1171 serie uniche con alias ed errori AI"
     }
   ]
 }
