@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 320,
-  "updatedAt": "2026-12-07T10:45:00.154Z",
+  "version": 323,
+  "updatedAt": "2026-12-07T10:46:44.775Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -61851,6 +61851,532 @@
         "Sensei Orchestra film"
       ],
       "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "insufficient direction": {
+      "key": "insufficient direction",
+      "title": "Insufficient Direction",
+      "jtitle": "Kantoku Fuyuki Todoki",
+      "aliases": [
+        "Insuficient Direction",
+        "Kantoku Fuyukitodoki",
+        "Insufisient Direction",
+        "Kantoku Fuyuchi Todoki",
+        "Kantoku Fuyki Todoki",
+        "Insuficient Direcion",
+        "Kantoku Fuyuki Todok",
+        "Insufficent Direction",
+        "Kantoku Fuyuki"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "cooking master boy": {
+      "key": "cooking master boy",
+      "title": "Cooking Master Boy",
+      "jtitle": "Chuuka Ichiban",
+      "aliases": [
+        "Cukin Master Boy",
+        "Chuka Ichiban",
+        "Cucin Master Boy",
+        "Chuca Ichiban",
+        "Cooking Masterboi",
+        "Cuking Master Boy",
+        "Chuuka Ichibann",
+        "Cookin Master Boy",
+        "Chuka Ichibann"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "i cinque samurai": {
+      "key": "i cinque samurai",
+      "title": "I cinque samurai",
+      "jtitle": "Yoroiden Samurai Troopers",
+      "aliases": [
+        "Icinque samurai",
+        "Yoroiden Samurai Troper",
+        "I 5 samurai",
+        "Yoroiden Samura Troopers",
+        "Samurai Troopers",
+        "I cinquesamurai",
+        "Yoroideen Samurai Troopers",
+        "Samurai Troopers ITA",
+        "I cinque samuray"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "legend of crystania": {
+      "key": "legend of crystania",
+      "title": "Legend of Crystania",
+      "jtitle": "Legend of Crystania",
+      "aliases": [
+        "Leggend of Crystania",
+        "Legend of Kristania",
+        "Legend of Cristania",
+        "Leggenda di Crystania",
+        "Leggend of Kristania",
+        "Legend of Crystania ITA",
+        "Legend of Cristanya",
+        "Legend of Crystanya",
+        "Legend of Kristanya",
+        "Legenda Crystania"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "master keaton": {
+      "key": "master keaton",
+      "title": "Master Keaton",
+      "jtitle": "Master Keaton",
+      "aliases": [
+        "Master Keton",
+        "Master Keeton",
+        "Master Katon",
+        "Mastro Keaton",
+        "Master Cheaton",
+        "Master Keatton",
+        "Master Ketonn",
+        "Master Kiaton",
+        "Master Keaton ITA",
+        "Mastter Keaton"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "the beginning after the end": {
+      "key": "the beginning after the end",
+      "title": "The Beginning After the End",
+      "jtitle": "Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?",
+      "aliases": [
+        "TBATE",
+        "The Begining After the End",
+        "The Beginning After the End ITA",
+        "Beginning After the End",
+        "The Beginning After the End Anime",
+        "The Beginning After the End Sub",
+        "TBATE Anime"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "i made friends with the second prettiest girl in my class": {
+      "key": "i made friends with the second prettiest girl in my class",
+      "title": "I Made Friends with the Second Prettiest Girl in My Class",
+      "jtitle": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+      "aliases": [
+        "I Made Friends with the Second Prettiest Girl",
+        "Class de 2-banme ni Kawaii Onnanoko",
+        "Second Prettiest Girl in My Class",
+        "Second Prettiest Girl Class",
+        "I Made Friends Second Prettiest Girl",
+        "Class de 2-banme ni Kawaii",
+        "I Made Friends Second Prettiest Girl In My Class",
+        "Second Prettiest Girl In My Class Anime",
+        "Class de 2 banme ni Kawaii Onnanoko"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "the most heretical last boss queen from villainess to savior": {
+      "key": "the most heretical last boss queen from villainess to savior",
+      "title": "The Most Heretical Last Boss Queen: From Villainess to Savior",
+      "jtitle": "Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu.",
+      "aliases": [
+        "The Most Heretical Last Boss Queen",
+        "Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou",
+        "Last Boss Queen",
+        "The Most Heretical Last Boss Queen From Villainess to Savior",
+        "The Most Heretical Last Boss Queen ITA",
+        "Higeki no Genkyou",
+        "Most Heretical Last Boss Queen",
+        "Last Boss Queen Villainess to Savior",
+        "Higeki no Genkyou Last Boss",
+        "The Most Heretical Last Boss Queen Sub",
+        "Last Boss Queen Anime"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "petals of reincarnation": {
+      "key": "petals of reincarnation",
+      "title": "Petals of Reincarnation",
+      "jtitle": "Reincarnation no Kaben",
+      "aliases": [
+        "Petals of Reincrnation",
+        "Reincarnation no Kaven",
+        "Petals of Reincarnazion",
+        "Reincrnation no Kaben",
+        "Petals of Reincarnation ITA",
+        "Reincarnation no Kaben Anime",
+        "Petals of Reincarnation Sub",
+        "Petals of Reincanration"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "liar game": {
+      "key": "liar game",
+      "title": "Liar Game",
+      "jtitle": "Liar Game",
+      "aliases": [
+        "Layer Game",
+        "Liar Gane",
+        "Liar Gaim",
+        "Liar Game Anime",
+        "Liar Game Sub",
+        "Liar Game ITA",
+        "Lyar Game",
+        "Liar Game Live Action",
+        "Liar Game Serie",
+        "Liar Gam"
+      ],
+      "updatedAt": "2026-12-07T10:46:31.934Z"
+    },
+    "i want to end this love game": {
+      "key": "i want to end this love game",
+      "title": "I Want to End This Love Game",
+      "jtitle": "Aishiteru Game wo Owarasetai",
+      "aliases": [
+        "Aishiteru Game",
+        "Voglio finire questo gioco d'amore",
+        "Aishiteru Geimu",
+        "Aisiteru Game",
+        "Aishiteru game wo owaraseta",
+        "Voglio finire il gioco d'amore",
+        "Aishiteru game o owarasetai",
+        "Aishiterugame"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "needy girl overdose": {
+      "key": "needy girl overdose",
+      "title": "Needy Girl Overdose",
+      "jtitle": "Needy Girl Overdose",
+      "aliases": [
+        "Needy Streamer Overload",
+        "Needy Girl",
+        "Nidi girl overdose",
+        "Needy girloverdose",
+        "Needy girl over dose",
+        "Needigirl overdose",
+        "Needy girl overdoze",
+        "Needygirloverdose",
+        "Needy streamer"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "yowayowa teacher": {
+      "key": "yowayowa teacher",
+      "title": "Yowayowa Teacher",
+      "jtitle": "Yowayowa Sensei",
+      "aliases": [
+        "Yowa yowa sensei",
+        "Yowayowa sentei",
+        "Yowayowa teacher anime",
+        "Yowa yowa teacher",
+        "Iowaiowa sensei",
+        "Yowayowa sensai",
+        "Yowayowa",
+        "Yowayowasensei"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "gals can t be kind to otaku": {
+      "key": "gals can t be kind to otaku",
+      "title": "Gals Can't Be Kind to Otaku!?",
+      "jtitle": "Otaku ni Yasashii Gal wa Inai!?",
+      "aliases": [
+        "Otaku ni Yasashii Gal wa Inai",
+        "Gals Can't Be Kind to Otaku",
+        "Otaku ni yasashii gal",
+        "Gals cant be kind to otaku",
+        "Otaku ni iasashii gal",
+        "Gals non sono gentili con gli otaku",
+        "Otaku ni yashashii gal",
+        "Gals can t be kind",
+        "Otaku ni yasasii gal",
+        "Otakuniyasashiigal"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "agents of the four seasons dance of spring": {
+      "key": "agents of the four seasons dance of spring",
+      "title": "Agents of the Four Seasons: Dance of Spring",
+      "jtitle": "Shunkashuutou Daikousha: Haru no Mai",
+      "aliases": [
+        "Shunkashuutou Daikousha",
+        "Agents of the Four Seasons",
+        "Haru no Mai",
+        "Shunkashuto Daikousha",
+        "Shunkashutou daikousha",
+        "Agents of the four seasons dance of spring",
+        "Shunkashuutou daikousha haru no mai",
+        "Shunkashuuto daikosha",
+        "Daikousha haru no mai",
+        "Shunkashuutou"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "botan kamiina fully blossoms when drunk": {
+      "key": "botan kamiina fully blossoms when drunk",
+      "title": "Botan Kamiina Fully Blossoms When Drunk",
+      "jtitle": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+      "aliases": [
+        "Kamiina Botan",
+        "Kamiina Botan Yoeru Sugata wa Yuri no Hana",
+        "Botan Kamiina",
+        "Kamiina botan drunk",
+        "Kamiina botan fully blossoms",
+        "Kamiina botan yuri",
+        "Botan kamiina fully blossoms",
+        "Kamiina botan yoeru sugata",
+        "Kamiinabotan",
+        "Kamiina botan yuri no hana"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "mao": {
+      "key": "mao",
+      "title": "Mao",
+      "jtitle": "Mao",
+      "aliases": [
+        "Mao Rumiko Takahashi",
+        "Mao anime",
+        "Mao series",
+        "Mao manga",
+        "Mao di Rumiko Takahashi",
+        "Mao manga anime",
+        "Mao it",
+        "Mao ita",
+        "Mao sub",
+        "Mao rumiko"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "the strongest job is apparently not a hero or a sage but an appraiser provisional": {
+      "key": "the strongest job is apparently not a hero or a sage but an appraiser provisional",
+      "title": "The Strongest Job is Apparently Not a Hero or a Sage, but an Appraiser (Provisional)",
+      "jtitle": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi (Kari) Rashii desu yo?",
+      "aliases": [
+        "Kanteishi Kari",
+        "Saikyou no Shokugyou",
+        "The Strongest Job is Appraiser",
+        "Kanteishi kari rashii desu yo",
+        "The strongest job is not a hero",
+        "Kanteishi kari anime",
+        "The strongest job appraiser provisional",
+        "Saikyou no shokugyou wa yuusha demo",
+        "Kanteishikari",
+        "The strongest job is apparently not a hero"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "always a catch": {
+      "key": "always a catch",
+      "title": "Always a Catch",
+      "jtitle": "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken",
+      "aliases": [
+        "Nigashita Sakana wa Ookikatta",
+        "Nigashita sakana",
+        "Nigashita sakana wa ookikatta ga",
+        "Always a catch anime",
+        "Nigashitasakana",
+        "Tsuriageta sakana ga ookisugita",
+        "Nigashita sakana wa okikatta",
+        "Always a catch manga",
+        "Nigashita sakana ookikatta"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "ninja slayer from animation": {
+      "key": "ninja slayer from animation",
+      "title": "Ninja Slayer From Animation",
+      "jtitle": "Ninja Slayer From Animation",
+      "aliases": [
+        "Ninja Slayer",
+        "Ninjaslayer",
+        "Ninja sleier",
+        "Ninja slayer anime",
+        "Ninja sleier from animation",
+        "Ninjia slayer",
+        "Ninja slayer ita",
+        "Ninjia sleier",
+        "Ninja slayer sub ita",
+        "Ninja sleier anime"
+      ],
+      "updatedAt": "2026-12-07T10:46:38.009Z"
+    },
+    "kusunoki s garden of gods": {
+      "key": "kusunoki s garden of gods",
+      "title": "Kusunoki's Garden of Gods",
+      "jtitle": "Kami no Niwatsuki Kusunoki-tei",
+      "aliases": [
+        "Kusunoki s Garden of Gods",
+        "Kusunokis Garden of Gods",
+        "Giardino degli dei di Kusunoki",
+        "Kusunoki Garden of God",
+        "Kusunoki s Garden",
+        "Kusunoki Garden Gods",
+        "Kusunoki Garden",
+        "Kusunoki Garden of Gods",
+        "Kusunoki s Garden Gods",
+        "KusunokiGarden"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "haibara s teenage new game": {
+      "key": "haibara s teenage new game",
+      "title": "Haibara's Teenage New Game+",
+      "jtitle": "Haibara-kun no Tsuyokute Seishun New Game",
+      "aliases": [
+        "Haibara s Teenage New Game",
+        "Haibara Teenage New Game",
+        "Haibara New Game",
+        "Haibara kun Seishun New Game",
+        "Haibara Seishun New Game",
+        "Haibara New Game Plus",
+        "Haibara Teenage New Game Plus",
+        "Haibara NewGame",
+        "Haibara Teen New Game",
+        "Haibarakun Tsuyokute Seishun"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "a hundred scenes of awajima": {
+      "key": "a hundred scenes of awajima",
+      "title": "A Hundred Scenes of Awajima",
+      "jtitle": "Awajima Hyakkei",
+      "aliases": [
+        "100 Scenes of Awajima",
+        "Cento scene di Awajima",
+        "Awajima Hundred Scenes",
+        "Awajima Hyakei",
+        "Awajima 100",
+        "Scenes of Awajima",
+        "Awajimahyakkei",
+        "Centoscene di Awajima",
+        "Awajima Century Scenes"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "kujima why sing when you can warble": {
+      "key": "kujima why sing when you can warble",
+      "title": "Kujima: Why Sing, When You Can Warble?",
+      "jtitle": "Kujima Utaeba Ie Hororo",
+      "aliases": [
+        "Kujima Why Sing When You Can Warble",
+        "Kujima",
+        "Kujima Utaeba",
+        "Kujima Warble",
+        "Kujima Why Sing",
+        "Kujima anime",
+        "Kujima Utaeba Ie",
+        "Kujima canto",
+        "Kujima Hororo",
+        "KujimaUtaeba"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "the klutzy class monitor and the girl with the short skirt": {
+      "key": "the klutzy class monitor and the girl with the short skirt",
+      "title": "The Klutzy Class Monitor and the Girl with the Short Skirt",
+      "jtitle": "Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi",
+      "aliases": [
+        "The Klutzy Class Monitor",
+        "Ponkotsu Fuuki Iin to Skirt-take",
+        "Klutzy Class Monitor",
+        "Ponkotsu Fuuki Iin",
+        "Girl with the short skirt",
+        "Ponkotsu Fuuki",
+        "Klutzy Monitor",
+        "Ponkotsu Skirt",
+        "Ponkotsu Fuuki Iin Skirt-take",
+        "Ponkotsu Fuuki Iin to Skirt take",
+        "Klutzy Monitor Girl"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "i became a legend after my 10 year long last stand": {
+      "key": "i became a legend after my 10 year long last stand",
+      "title": "I Became a Legend After My 10 Year-Long Last Stand.",
+      "jtitle": "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.",
+      "aliases": [
+        "I Became a Legend",
+        "Koko wa Ore ni Makasete",
+        "Koko wa Ore ni Makasete 10-nen",
+        "I Became a Legend 10 year",
+        "Legend after 10 year",
+        "Koko wa Ore ni Makasete Saki ni Ike",
+        "I Became a Legend After 10 Years",
+        "Koko wa Ore ni Makasete Saki ni Ike to Itte",
+        "Koko wa Ore ni Makasete 10-nen ga Tattara",
+        "Legend 10 year last stand"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "mobile suit gundam 0083 stardust memory": {
+      "key": "mobile suit gundam 0083 stardust memory",
+      "title": "Mobile Suit Gundam 0083: Stardust Memory",
+      "jtitle": "Kidou Senshi Gundam 0083: Stardust Memory",
+      "aliases": [
+        "Gundam 0083",
+        "Stardust Memory",
+        "Mobile Suit Gundam 0083",
+        "Kidou Senshi Gundam 0083",
+        "Gundam 0083 Stardust Memory",
+        "Gundam Stardust Memory",
+        "Gundam 83",
+        "Stardust Memory Gundam",
+        "Gundam 0083 Stardust",
+        "Mobile Suit Gundam 83",
+        "Gundam 0083 ITA"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "starzinger": {
+      "key": "starzinger",
+      "title": "Starzinger",
+      "jtitle": "SF Saiyuuki Starzinger",
+      "aliases": [
+        "Space Dragon",
+        "Starzinger anime",
+        "Starzinger serie",
+        "Starzinger 80s",
+        "Starzinger sigla",
+        "Starzinger ita",
+        "Starzinger SF Saiyuuki",
+        "Starginger",
+        "Starznger"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "an observation log of my fiancee who calls herself a villainess": {
+      "key": "an observation log of my fiancee who calls herself a villainess",
+      "title": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+      "jtitle": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+      "aliases": [
+        "An Observation Log of My Fiancee",
+        "Jishou Akuyaku Reijou na Konyakusha",
+        "Villainess Observation Log",
+        "Kansatsu Kiroku",
+        "Jishou Akuyaku Reijou",
+        "An Observation Log of My Fiancée",
+        "Observation Log of Villainess",
+        "Fiancee Villainess",
+        "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku",
+        "Osservazione fidanzata villainess",
+        "Jishou Akuyaku"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
+    },
+    "eren the southpaw": {
+      "key": "eren the southpaw",
+      "title": "Eren the Southpaw",
+      "jtitle": "Hidarikiki no Eren",
+      "aliases": [
+        "Eren Southpaw",
+        "Hidarikiki no Eren anime",
+        "Eren the Southpaw anime",
+        "Eren the Southpaw ita",
+        "Eren the Southpaw sub",
+        "HidarikikinoEren",
+        "Eren South paw",
+        "Hidarikiki no Eren serie",
+        "Eren il mancino"
+      ],
+      "updatedAt": "2026-12-07T10:46:44.775Z"
     }
   },
   "searchIndex": {},
@@ -61893,6 +62419,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796640404793-v56ir",
+      "timestamp": "2026-12-07T10:46:44.775Z",
+      "section": "anime",
+      "summary": "Indicizzate 3153 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796640202745-8f2n7",
       "timestamp": "2026-12-07T10:43:22.721Z",
@@ -62186,12 +62718,6 @@
       "timestamp": "2026-12-07T10:13:33.952Z",
       "section": "anime",
       "summary": "Indicizzate 1772 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638400673-nk6ae",
-      "timestamp": "2026-12-07T10:13:20.656Z",
-      "section": "anime",
-      "summary": "Indicizzate 1263 serie uniche con alias ed errori AI"
     }
   ]
 }
