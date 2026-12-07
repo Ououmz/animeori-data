@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 226,
-  "updatedAt": "2026-12-07T10:18:55.352Z",
+  "version": 229,
+  "updatedAt": "2026-12-07T10:19:15.353Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -42181,6 +42181,538 @@
         "Anima yell streaming"
       ],
       "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "heidi": {
+      "key": "heidi",
+      "title": "Heidi",
+      "jtitle": "Alps no Shoujo Heidi",
+      "aliases": [
+        "Heidy",
+        "Heidi delle Alpi",
+        "Heidi anime",
+        "Heidy delle Alpi",
+        "Heidi cartone",
+        "Heidi serie",
+        "Hidi",
+        "Alp no Shoujo Heidi",
+        "Heidi Takahashi"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "5 cm al secondo": {
+      "key": "5 cm al secondo",
+      "title": "5 cm al secondo",
+      "jtitle": "5 Centimeters Per Second",
+      "aliases": [
+        "5 centimetri al secondo",
+        "5 cm per second",
+        "Byousoku 5 Centimeter",
+        "5cm al secondo",
+        "5 centimetri al secondo anime",
+        "Cinque centimetri al secondo",
+        "5cm per second",
+        "Byosoku 5 Centimeter",
+        "5cm al secondo anime",
+        "5 cm al secondo film"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "monday s melancholy": {
+      "key": "monday s melancholy",
+      "title": "Monday's Melancholy",
+      "jtitle": "Monday's Melancholy",
+      "aliases": [
+        "Mondays Melancholy",
+        "Monday Melancholy",
+        "Monday s Melancoly",
+        "Monday s Melancholia",
+        "Mondays Melancholia",
+        "Monday s Melancholi",
+        "Monday s Malancholy",
+        "MondaysMelancholy",
+        "Mondays Melancoly",
+        "Monday s Melancholie"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "mister darling": {
+      "key": "mister darling",
+      "title": "Mister Darling",
+      "jtitle": "Mister Darling",
+      "aliases": [
+        "Mr Darling",
+        "MisterDarling",
+        "Mr. Darling",
+        "Mister Darliing",
+        "Mister Darlin",
+        "Mr Darliing",
+        "Mister Darling anime",
+        "Mister Darlingen",
+        "Mister Darlinq",
+        "Mister Darliin"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "choco kano": {
+      "key": "choco kano",
+      "title": "Choco Kano",
+      "jtitle": "Choco Kano",
+      "aliases": [
+        "Chocokano",
+        "Choko Kano",
+        "Choko Kanno",
+        "Chocolate Kano",
+        "Choco Kanou",
+        "Choco Kano anime",
+        "Chocokano serie",
+        "ChokoKano",
+        "Choco Kanno",
+        "Choco Kano manga"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "heroine ikusei keikaku": {
+      "key": "heroine ikusei keikaku",
+      "title": "Heroine Ikusei Keikaku",
+      "jtitle": "Heroine Ikusei Keikaku",
+      "aliases": [
+        "Heroine Ikusei Keikaku anime",
+        "Heroine Ikusei Keikaku serie",
+        "Heroine Ikusei Keikaku sub ita",
+        "Heroine Ikusei Keikaku ita",
+        "Heroine Ikusei Keikaku HD",
+        "Heroine Ikusei Keikaku sub",
+        "Heroine IkuseiKeikaku",
+        "Heroine Ikusei Keikaku watch",
+        "Heroine Ikusei Kekaku",
+        "Heroine Ikusei Keykaku"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "a small lion": {
+      "key": "a small lion",
+      "title": "A Small Lion",
+      "jtitle": "Chiisana Lion",
+      "aliases": [
+        "Small Lion",
+        "Chiisana Raion",
+        "A Small Lion anime",
+        "Chiisana Lion anime",
+        "A Small Lion ita",
+        "Piccolo Leone",
+        "ASmallLion",
+        "ChiisanaRaion",
+        "A Small Lyon"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "bae love": {
+      "key": "bae love",
+      "title": "Bae-Love",
+      "jtitle": "Bae-Love",
+      "aliases": [
+        "Bae Love",
+        "Baelove",
+        "Bae Love anime",
+        "Bae Love serie",
+        "BaeLove anime",
+        "Bae Love sub ita",
+        "Bae Love ita",
+        "Be Love",
+        "Bae Luv",
+        "Bae Love HD"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "yume fanfare": {
+      "key": "yume fanfare",
+      "title": "Yume Fanfare",
+      "jtitle": "Yume Fanfare",
+      "aliases": [
+        "Yumefanfare",
+        "Yume Fanfare anime",
+        "Yume Fanfare sub ita",
+        "Yume Fanfare ita",
+        "Yume Fanfare movie",
+        "Yume Fanfar",
+        "Yume Fanfare HD",
+        "Yume Fanfara",
+        "Yume Fanfere",
+        "Yume Fanfare serie"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "tell your world": {
+      "key": "tell your world",
+      "title": "Tell Your World",
+      "jtitle": "Tell Your World",
+      "aliases": [
+        "Tellyourworld",
+        "Tell Your World anime",
+        "Tell Your World sub ita",
+        "Tell Your World ita",
+        "Tell Your World song",
+        "Tell Your World video",
+        "Tell Your World HD",
+        "Tell Your World PV",
+        "Tel Your World",
+        "Tell Your Worl"
+      ],
+      "updatedAt": "2026-12-07T10:19:05.249Z"
+    },
+    "answer": {
+      "key": "answer",
+      "title": "Answer",
+      "jtitle": "Answer (2016",
+      "aliases": [
+        "Answer anime",
+        "Answer 2016",
+        "Anser",
+        "Answerr",
+        "Amswer",
+        "Answer corto",
+        "Answer film",
+        "Answer sub ita",
+        "Anser anime",
+        "Answer mv"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "bokura mada underground": {
+      "key": "bokura mada underground",
+      "title": "Bokura Mada Underground",
+      "jtitle": "We're Still Underground",
+      "aliases": [
+        "We are still underground",
+        "Bokura mada undergraund",
+        "Bocura mada underground",
+        "Bokuramada underground",
+        "Bokura mada",
+        "Bokura mada undergronde",
+        "Bokura mada andargraund",
+        "We are still undergraund",
+        "Bokura mada undergroud"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "airy me": {
+      "key": "airy me",
+      "title": "Airy Me",
+      "jtitle": "Airy Me",
+      "aliases": [
+        "Airime",
+        "Airy Mie",
+        "Airi me",
+        "Airy mi",
+        "Ery me",
+        "Airy me anime",
+        "Airy me video",
+        "Airy me corto",
+        "Airy me sub"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "redial": {
+      "key": "redial",
+      "title": "Redial",
+      "jtitle": "Redial",
+      "aliases": [
+        "Riedial",
+        "Redi al",
+        "Redial anime",
+        "Redial sub",
+        "Redial video",
+        "Redial vocaloid",
+        "Redial corto",
+        "Ridial"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "bacterial contamination": {
+      "key": "bacterial contamination",
+      "title": "Bacterial Contamination",
+      "jtitle": "Bacterial Contamination",
+      "aliases": [
+        "Contaminazione batterica",
+        "Bacterial contammination",
+        "Bacterical contamination",
+        "Bacterial contamina",
+        "Bacterial contamination anime",
+        "Batterical contamination",
+        "Bacterialcontam",
+        "Bacterial contamination sub",
+        "Bacterial contamination ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "nihonbashi koukashita r keikaku": {
+      "key": "nihonbashi koukashita r keikaku",
+      "title": "Nihonbashi Koukashita R Keikaku",
+      "jtitle": "Nihonbashi Koukashita R Keikaku",
+      "aliases": [
+        "Nihonbashi",
+        "Nionbashi koukashita",
+        "Nihonbashi kokashita",
+        "Nihonbashi r keikaku",
+        "Nihonbashi koukashita r",
+        "Nion bashi koukashita",
+        "Nihonbashi koukashita r keikacu",
+        "Nihonbashi project",
+        "Nihonbashi koukashita rkeikaku"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "suna no wakusei": {
+      "key": "suna no wakusei",
+      "title": "Suna no Wakusei",
+      "jtitle": "DUNE",
+      "aliases": [
+        "Dune anime",
+        "Suna no wakuse",
+        "Suna no vakusei",
+        "Suna no wacusei",
+        "Sunanowakusei",
+        "Suna no wakusei duna",
+        "Suna no wakusei vocaloid",
+        "Suna no wakusei sub"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "black shout": {
+      "key": "black shout",
+      "title": "Black Shout",
+      "jtitle": "Black Shout",
+      "aliases": [
+        "Blak shout",
+        "Black shaut",
+        "Blackscout",
+        "Black shout anime",
+        "Black shout rosellia",
+        "Black shout live",
+        "Blak scaut",
+        "Black shout sub",
+        "Blakshout"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "aimai elegy": {
+      "key": "aimai elegy",
+      "title": "Aimai Elegy",
+      "jtitle": "Aimai Elegy",
+      "aliases": [
+        "Aimai elegi",
+        "Amai elegy",
+        "Aimai eleji",
+        "Aimai elegy anime",
+        "Aimai elegy video",
+        "Aimai elergy",
+        "Aimai elegy sub",
+        "Aimai elegy vocaloid",
+        "Aimei elegy"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "korekuraide utau": {
+      "key": "korekuraide utau",
+      "title": "Korekuraide Utau",
+      "jtitle": "Korekuraide Utau",
+      "aliases": [
+        "Korekuraideutau",
+        "Kore kuraide utau",
+        "Korekuraide utau anime",
+        "Korekuraide utau sub",
+        "Korekuraide",
+        "Korekuraide utau video",
+        "Korekuraide utau ita",
+        "Korekurade utau",
+        "Korekuraide utao"
+      ],
+      "updatedAt": "2026-12-07T10:19:10.200Z"
+    },
+    "cobalt world": {
+      "key": "cobalt world",
+      "title": "Cobalt World",
+      "jtitle": "Gunjou Sekai",
+      "aliases": [
+        "CobaltWorld",
+        "Gunjio Sekai",
+        "Gionjo Sekai",
+        "Cobat World",
+        "Cobalt Word",
+        "GunjouSekai",
+        "Kobalt World",
+        "Gunjo Sekai",
+        "Colbalt World",
+        "Gunjoo Sekai"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "egomama": {
+      "key": "egomama",
+      "title": "Egomama",
+      "jtitle": "Egomama",
+      "aliases": [
+        "Ego mama",
+        "Ego-mama",
+        "Egomamma",
+        "Eggomama",
+        "Egomam",
+        "Egomame",
+        "Egomama anime",
+        "Egomama ita",
+        "Egomma",
+        "Ego mamaa"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "game over feat hatsune miku": {
+      "key": "game over feat hatsune miku",
+      "title": "Game Over feat. Hatsune Miku",
+      "jtitle": "GAME OVER feat. Hatsune Miku",
+      "aliases": [
+        "Game Over feat Hatsune Miku",
+        "Game Over Hatsune Miku",
+        "Hatsune Miku Game Over",
+        "Game Over Miku",
+        "GameOver feat Hatsune Miku",
+        "Game Over feat Miku",
+        "Gameover Hatsune Miku",
+        "Miku Game Over",
+        "Game Over miku anime",
+        "Game Over feat HatsuneMiku",
+        "Game Over ft Hatsune Miku"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "boku wa sonzai shiteinakatta": {
+      "key": "boku wa sonzai shiteinakatta",
+      "title": "Boku wa Sonzai Shiteinakatta",
+      "jtitle": "Boku wa Sonzai Shiteinakatta",
+      "aliases": [
+        "Boku wa Sonzai Shiteinai katta",
+        "Boku wa Sonzaishiteinakatta",
+        "Boku wa Sonzai Shiteinakata",
+        "Boku wa Sonzai Shitainakatta",
+        "Bokuwa Sonzai Shiteinakatta",
+        "Boku wa Sonzai",
+        "Sonzai Shiteinakatta",
+        "Boku wa Sonzai Shiteinakatta anime",
+        "Boku wa Sonzai Shiteinakatta sub",
+        "Boku wa Sonzai Shiteinakatta ita",
+        "Boku wa Sonzai Shiteinakkata"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "utakata hanabi": {
+      "key": "utakata hanabi",
+      "title": "Utakata Hanabi",
+      "jtitle": "Utakata Hanabi",
+      "aliases": [
+        "UtakataHanabi",
+        "Utakatta Hanabi",
+        "Utakata Hannabi",
+        "Utakata Hanabbi",
+        "Utakata hanaby",
+        "Uta kata hanabi",
+        "Utakatha Hanabi",
+        "Utakata Hanabi anime",
+        "Utakata Hanabi sub",
+        "Utakata Hanabi ita",
+        "Utakata Hanab"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "dramaturgy": {
+      "key": "dramaturgy",
+      "title": "Dramaturgy",
+      "jtitle": "Dramaturgy",
+      "aliases": [
+        "Dramaturgy anime",
+        "Dramaturgy sub",
+        "Dramaturgy ita",
+        "Dramaturgie",
+        "Dramaturge",
+        "Dramaturgy song",
+        "Drammaturgy",
+        "Dramaturgy music",
+        "Dramaturgy mv",
+        "Dramaturgy video",
+        "Dramaturgy anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "eden": {
+      "key": "eden",
+      "title": "Eden",
+      "jtitle": "EDEN",
+      "aliases": [
+        "Eden anime",
+        "Eden serie",
+        "Eden ita",
+        "Eden sub",
+        "Eden anime ita",
+        "Eden anime sub",
+        "Eden Netflix",
+        "Eden netflix anime",
+        "Eden official",
+        "Eden anime online",
+        "Eden ep"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "ano ko secret": {
+      "key": "ano ko secret",
+      "title": "Ano Ko Secret",
+      "jtitle": "The Secret About That Girl",
+      "aliases": [
+        "Ano Ko Secret anime",
+        "AnoKo Secret",
+        "Ano Ko Secret ita",
+        "Ano Ko Secret sub",
+        "Ano Ko Secret song",
+        "Ano Ko Secret mv",
+        "Ano Ko Secret official",
+        "Ano Ko Secret music",
+        "Ano Ko Secret anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "oki ni mesu mama": {
+      "key": "oki ni mesu mama",
+      "title": "Oki ni Mesu mama",
+      "jtitle": "As You Like It",
+      "aliases": [
+        "Oki ni Mesumama",
+        "Okinimesu mama",
+        "Oki ni Mesu Mama anime",
+        "Oki ni Mesu mama ita",
+        "Oki ni Mesu mama sub",
+        "Oki ni Mesu mama song",
+        "Oki ni Mesu mama mv",
+        "Okinimesumama",
+        "Oki ni mesu mama anime ita",
+        "Oki ni mesu mama music"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "neo aspect": {
+      "key": "neo aspect",
+      "title": "Neo-Aspect",
+      "jtitle": "Neo-Aspect",
+      "aliases": [
+        "Neo Aspect",
+        "NeoAspect",
+        "Neo Aspect anime",
+        "Neo Aspect ita",
+        "Neo Aspect sub",
+        "Neo Aspect song",
+        "Neo Aspect mv",
+        "Neo Aspect music",
+        "Neo Aspect video",
+        "Neo Aspect official",
+        "Neo Aspect anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:15.353Z"
     }
   },
   "searchIndex": {},
@@ -42223,6 +42755,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638755366-pr3kr",
+      "timestamp": "2026-12-07T10:19:15.353Z",
+      "section": "anime",
+      "summary": "Indicizzate 2177 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638735365-ny69c",
       "timestamp": "2026-12-07T10:18:55.352Z",
@@ -42516,12 +43054,6 @@
       "timestamp": "2026-12-07T09:58:55.053Z",
       "section": "anime",
       "summary": "Indicizzate 518 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637533036-q5cy4",
-      "timestamp": "2026-12-07T09:58:53.032Z",
-      "section": "anime",
-      "summary": "Indicizzate 642 serie uniche con alias ed errori AI"
     }
   ]
 }
