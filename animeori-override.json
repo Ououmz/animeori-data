@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 152,
-  "updatedAt": "2026-12-07T10:07:12.880Z",
+  "version": 155,
+  "updatedAt": "2026-12-07T10:07:34.930Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -25487,6 +25487,525 @@
         "Crying for Rain anime"
       ],
       "updatedAt": "2026-12-07T10:06:57.937Z"
+    },
+    "obsolete": {
+      "key": "obsolete",
+      "title": "Obsolete",
+      "jtitle": "Obsolete",
+      "aliases": [
+        "Obsollet",
+        "Obsolet",
+        "Anime Obsolete",
+        "Obsolete serie",
+        "Obsolete sub ita",
+        "Obsolete anime ita",
+        "Obsolte",
+        "Obsoleet",
+        "Obsolet anime",
+        "Serie Obsolete"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "the house spirit tatami chan": {
+      "key": "the house spirit tatami chan",
+      "title": "The House Spirit Tatami-chan",
+      "jtitle": "Zashiki Warashi no Tatami-chan",
+      "aliases": [
+        "Tatami chan",
+        "Tatami-chan",
+        "Zashiki Warashi",
+        "Tatami chan anime",
+        "The House Spirit Tatami chan",
+        "Zashiki warashi tatami chan",
+        "Tatami chan ita",
+        "Tatami cian",
+        "Zashiki warasi tatami chan",
+        "The house spirit tatami"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "sorcerous stabber orphen": {
+      "key": "sorcerous stabber orphen",
+      "title": "Sorcerous Stabber Orphen",
+      "jtitle": "Majutsushi Orphen Hagure Tabi: Urbanrama-hen",
+      "aliases": [
+        "Majutsushi Orphen",
+        "Orphen",
+        "Sorcerous Stabber Orphen ita",
+        "Orphen anime",
+        "Majutsushi Orphen Hagure Tabi",
+        "Sorcerous Staber Orphen",
+        "Sorcereous Stabber Orphen",
+        "Orfen",
+        "Mago Orphen",
+        "Sorcerous Stabber Orfen",
+        "Orphen anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "mamma sono finito in un isekai": {
+      "key": "mamma sono finito in un isekai",
+      "title": "Mamma sono finito in un isekai",
+      "jtitle": "Mamma sono finito in un isekai",
+      "aliases": [
+        "Mamma sono finito in un isekai anime",
+        "Mamma sono finito in un isekay",
+        "Mamma sono finito in un iseka",
+        "Mamma sono finito in un isekai sub",
+        "Mamma sono finito",
+        "Mamma sono finito in un isekai ita",
+        "Mamma sono finito isekai",
+        "Mamma sono finito in un isekai serie",
+        "Mamma sono finito in un isekai anime ita",
+        "Mamma sono finito in un isekay anime"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "il ritorno del mago pancione": {
+      "key": "il ritorno del mago pancione",
+      "title": "Il ritorno del Mago Pancione",
+      "jtitle": "Hakushon Daimaou 2020",
+      "aliases": [
+        "Mago Pancione",
+        "Il ritorno del Mago Pancione ita",
+        "Hakushon Daimaou",
+        "Il ritorno del Mago Pancione 2020",
+        "Mago Pancione 2020",
+        "Mago Pancione ritorno",
+        "Hakushon Daimaou 2020 ita",
+        "Il ritorno del mago pancione anime",
+        "Mago pancione nuovo"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "our last crusade or the rise of a new world": {
+      "key": "our last crusade or the rise of a new world",
+      "title": "Our Last Crusade or the Rise of a New World",
+      "jtitle": "Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen",
+      "aliases": [
+        "Kimi to Boku no Saigo no Senjou",
+        "KimiSen",
+        "Our Last Crusade",
+        "Kimi to Boku no Saigo no Senjou Aruiwa Sekai ga Hajimaru Seisen",
+        "Our Last Crusade anime",
+        "Our Last Crusade ita",
+        "KimiSen anime",
+        "Our Last Crusade or the rise of a new world ita",
+        "Kimi to boku no saigo no senjou anime",
+        "Kimisen serie"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "koi to producer evol love": {
+      "key": "koi to producer evol love",
+      "title": "Koi to Producer: EVOL×LOVE",
+      "jtitle": "Mr Love: Queen's Choice",
+      "aliases": [
+        "Koi to Producer",
+        "Evol Love",
+        "Koi to Producer EVOL LOVE",
+        "Mr Love Queens Choice",
+        "Koi to Producer ita",
+        "Koi to producer anime",
+        "Evol love anime",
+        "Mr Love Queens Choice anime",
+        "Koi to producer sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "dragon quest dai no daibouken": {
+      "key": "dragon quest dai no daibouken",
+      "title": "Dragon Quest: Dai no Daibouken",
+      "jtitle": "Dragon Quest: The Adventure of Dai",
+      "aliases": [
+        "Dai no Daibouken",
+        "I Cavalieri di Dragon Quest",
+        "Dragon Quest Dai",
+        "Dragon Quest Adventure of Dai",
+        "Dai no Daiboken",
+        "Dragon Quest Dai anime",
+        "Dragon Quest Dai no Daibouken ita",
+        "The Adventure of Dai",
+        "Dragon Quest Dai no Daibuken"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "cromartie high school": {
+      "key": "cromartie high school",
+      "title": "Cromartie High School",
+      "jtitle": "Sakigake!! Cromartie Koukou",
+      "aliases": [
+        "Cromartie",
+        "Cromartie High",
+        "Cromarti High School",
+        "Cromartie High School anime",
+        "Cromartie High School ita",
+        "Sakigake Cromartie Koukou",
+        "Cromartie school",
+        "Cromartie hi school",
+        "Cromarti high"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "makura no danshi": {
+      "key": "makura no danshi",
+      "title": "Makura no Danshi",
+      "jtitle": "makuranodanshi",
+      "aliases": [
+        "Makura no Dansi",
+        "Makura no danshi anime",
+        "Makura no danshi sub",
+        "Makura no danshi ita",
+        "Makura no danshi serie",
+        "Makura no danshi sub ita",
+        "Makura no danshi ep",
+        "Makura no danshi eng",
+        "Makura no danshi anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:21.331Z"
+    },
+    "burn the witch": {
+      "key": "burn the witch",
+      "title": "Burn the Witch",
+      "jtitle": "Burn the Witch",
+      "aliases": [
+        "BurnTheWitch",
+        "BTW",
+        "Barnthewitch",
+        "Burn de witch",
+        "Burn the wich",
+        "Burn the witc",
+        "Burn the wic",
+        "Brucia la strega",
+        "Burn the witch anime"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "bikini warriors": {
+      "key": "bikini warriors",
+      "title": "Bikini Warriors",
+      "jtitle": "Bikini Warriors",
+      "aliases": [
+        "BikiniWarrior",
+        "Bikini Wariors",
+        "Bikini Warior",
+        "BikiniWariors",
+        "Guerriere in bikini",
+        "Bikini warrios",
+        "Bikini worriors",
+        "Bikini wariorrs",
+        "Bikini warrios anime"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "kashimashi girl meets girl": {
+      "key": "kashimashi girl meets girl",
+      "title": "Kashimashi: Girl Meets Girl",
+      "jtitle": "Girl Meets Girl",
+      "aliases": [
+        "Kashimashi Girl Meets Girl",
+        "Kashimashi",
+        "Kashimashi Girl Meets",
+        "Kashimashi girl meets girl anime",
+        "Kashimashi girl met girl",
+        "Kashimashi gir meet girl",
+        "Kasimashi",
+        "Kascimashi",
+        "Kashimashi girl meets girls"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "kandagawa jet girls": {
+      "key": "kandagawa jet girls",
+      "title": "Kandagawa Jet Girls",
+      "jtitle": "Kandagawa Jet Girls",
+      "aliases": [
+        "Kandagawa Jet Girl",
+        "Kandagawa",
+        "Kandagawa JetGirls",
+        "Kandagawa jetgirs",
+        "Kandagawa get girls",
+        "Kandagawa iet girls",
+        "Kandagawa jet girles",
+        "Kandagawa jet girl anime",
+        "Kandagawa jetgils"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "kiba": {
+      "key": "kiba",
+      "title": "Kiba",
+      "jtitle": "Kiba",
+      "aliases": [
+        "Kiba anime",
+        "Kiba serie",
+        "Kiba ita",
+        "Kiba sub",
+        "Kyba",
+        "Khiba",
+        "Kiba complete",
+        "Kiba episodes",
+        "Kiba serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "sweet blue flowers": {
+      "key": "sweet blue flowers",
+      "title": "Sweet Blue Flowers",
+      "jtitle": "Aoi Hana",
+      "aliases": [
+        "Sweet Blue Flower",
+        "AoiHana",
+        "Sweet blue flower anime",
+        "Sweet blu flowers",
+        "Sweet blue flouwers",
+        "Sweet blue floweres",
+        "Aoi hana anime",
+        "Sweet blue flower serie"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "iwa kakeru sport climbing girls": {
+      "key": "iwa kakeru sport climbing girls",
+      "title": "Iwa Kakeru!: Sport Climbing Girls",
+      "jtitle": "Iwakakeru -Sport Climbing Girls",
+      "aliases": [
+        "Iwa Kakeru Sport Climbing Girls",
+        "Iwakakeru",
+        "Sport Climbing Girls",
+        "Iwa Kakeru",
+        "Iwa kakeru anime",
+        "Iwakakeru climbing",
+        "Iwa kaker sport climbing",
+        "Iwa kakeru sport climbing girl",
+        "Iwa kakeru climbing girls",
+        "Iwakakeru sport climbing"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "magatsu wahrheit zuerst": {
+      "key": "magatsu wahrheit zuerst",
+      "title": "Magatsu Wahrheit: Zuerst",
+      "jtitle": "Magatsu Wahrheit: Zuerst",
+      "aliases": [
+        "Magatsu Wahrheit Zuerst",
+        "Magatsu Wahrheit",
+        "Zuerst",
+        "Magatsu Wahrheit Zuerst anime",
+        "Magatsu warheit",
+        "Magatsu wahrheit zurst",
+        "Magatsu wahrheir",
+        "Magatsu wahrhait",
+        "Magatsu wahrheit zuerst ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "sleepy princess in the demon castle": {
+      "key": "sleepy princess in the demon castle",
+      "title": "Sleepy Princess in the Demon Castle",
+      "jtitle": "Maoujou de Oyasumi",
+      "aliases": [
+        "Sleepy Princess",
+        "Demon Castle Princess",
+        "Sleepy princess demon castle",
+        "Sleepy princess in demon castle",
+        "Maoujou de oyasumi anime",
+        "Sleepy princess in the demon castel",
+        "Sleepy princes in the demon castle",
+        "Sleepy princess in the demon casle"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "georgie": {
+      "key": "georgie",
+      "title": "Georgie",
+      "jtitle": "Lady Georgie",
+      "aliases": [
+        "Georgie anime",
+        "Georgie ita",
+        "Lady georgie anime",
+        "Georgy",
+        "Georgie serie",
+        "Lady georgie ita",
+        "Georgie streaming",
+        "Georgie serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:07:28.778Z"
+    },
+    "strawberry marshmallow": {
+      "key": "strawberry marshmallow",
+      "title": "Strawberry Marshmallow",
+      "jtitle": "Ichigo Mashimaro",
+      "aliases": [
+        "Ichigo Mashimaro OVA",
+        "Stroberry Marshmellow",
+        "Ichigo Mascimaro",
+        "Strawberry Mashimaro",
+        "Fragola Marshmallow",
+        "Icigio Mashimaro",
+        "StrawberryMashmallow",
+        "IchigoMashimaro"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "null peta": {
+      "key": "null peta",
+      "title": "Null Peta",
+      "jtitle": "Null Peta",
+      "aliases": [
+        "Nul Peta",
+        "NullPeta",
+        "NulPeta",
+        "Null Petha",
+        "Nalla Peta",
+        "Null Peta Anime",
+        "Null e Peta",
+        "Nul Petha",
+        "Null Peta ep"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "haiyore nyaruko san yasashii teki no shitome kata": {
+      "key": "haiyore nyaruko san yasashii teki no shitome kata",
+      "title": "Haiyore! Nyaruko-san: Yasashii Teki no Shitome-kata",
+      "jtitle": "Haiyore! Nyaruko-san: Yasashii Teki no Shitome-kata",
+      "aliases": [
+        "Haiyore Nyaruko-san Yasashii Teki",
+        "Nyaruko-san OVA",
+        "Nyaruko san extra",
+        "Aiire Nyaruko san",
+        "Haiyore Niaruko",
+        "Nyaruko san Yasashii",
+        "Nyarko san",
+        "Haiyore Nyaruko san Yasashii Teki no Shitome kata",
+        "Niaruko san",
+        "Haiyore Nyaruko"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "sing yesterday for me extra": {
+      "key": "sing yesterday for me extra",
+      "title": "Sing \"Yesterday\" for Me Extra",
+      "jtitle": "Yesterday wo Utatte Haishin-ban Episode",
+      "aliases": [
+        "Sing Yesterday for Me Extra",
+        "Yesterday wo Utatte",
+        "Sing Yesterday for Me OVA",
+        "Sing Yesterday for Me Special",
+        "Sing Yesterday for Me",
+        "Yesterday wo Utatte Haishin",
+        "Sing Yesterday for Me Extra Episode",
+        "Yesterday wo Utatte Extra",
+        "Sing Yesterdey for Me",
+        "Yesterday wo Utatte Episode"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "hoshizora e kakaru hashi kakaru ka gakuensai ni koi no hashi": {
+      "key": "hoshizora e kakaru hashi kakaru ka gakuensai ni koi no hashi",
+      "title": "Hoshizora e Kakaru Hashi: Kakaru ka? Gakuensai ni Koi no Hashi",
+      "jtitle": "Hoshizora e Kakaru Hashi: Kakaru ka? Gakuensai ni Koi no Hashi",
+      "aliases": [
+        "Hoshizora e Kakaru Hashi OVA",
+        "Hoshizora e Kakaru Hashi Gakuensai",
+        "Hoshizora e Kakaru Hashi Special",
+        "Hoshizora no Hashi OVA",
+        "Hoshizora e Kakaru Hashi Kakaru ka",
+        "Hoshizora Gakuensai",
+        "Hoshizora e Kakaru Hashi Episode",
+        "Hoshizora e Kakaru",
+        "Hoshizora e Kakaru Hashi Koi no Hashi",
+        "Hoshizora e Kakaru Hashi"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "kemono jihen": {
+      "key": "kemono jihen",
+      "title": "Kemono Jihen",
+      "jtitle": "Kemono Jihen",
+      "aliases": [
+        "Kemono Jien",
+        "Kemono Gien",
+        "Kemono Jiin",
+        "Kemono Gihen",
+        "Kemono Jihen anime",
+        "Kemono Jihen ep",
+        "Kemono Jihen sub",
+        "KemonoJihen",
+        "Kemono Ihen"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "natsume yuujinchou movie utsusemi ni musubu": {
+      "key": "natsume yuujinchou movie utsusemi ni musubu",
+      "title": "Natsume Yuujinchou Movie: Utsusemi ni Musubu",
+      "jtitle": "Natsume Yujin-cho the Movie: Ephemeral Bond",
+      "aliases": [
+        "Natsume Yuujinchou Movie",
+        "Natsume Movie",
+        "Utsusemi ni Musubu",
+        "Natsume Yujin-cho Movie",
+        "Natsume Yuujinchou Utsusemi",
+        "Natsume Yuujinchou Film",
+        "Natsume Yuujinchou Utsusemi ni Musubu",
+        "Natsume Movie Ephemeral Bond",
+        "Natsume Yujinchou Movie",
+        "Natsume Yuujin Cho Movie"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "hori san to miyamura kun": {
+      "key": "hori san to miyamura kun",
+      "title": "Hori-san to Miyamura-kun",
+      "jtitle": "Hori-san to Miyamura-kun",
+      "aliases": [
+        "Hori san to Miyamura kun",
+        "Horisan to Miyamura kun",
+        "Hori e Miyamura",
+        "Hori Miyamura",
+        "Hori san to Miyamura",
+        "Hori san to Miyamura kun OVA",
+        "Horisan to Miyamura",
+        "Hori e Miyamura kun",
+        "Hori san Miyamura"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "k on ura on": {
+      "key": "k on ura on",
+      "title": "K-On!: Ura-On",
+      "jtitle": "K-On!: Ura-On",
+      "aliases": [
+        "K-On! Ura-On",
+        "K-On Uraon",
+        "K-On Ura On",
+        "K-On OVA",
+        "K-On Extra",
+        "K-On Specials",
+        "K-On Special",
+        "K-On Ura-On episode",
+        "Kon Ura-On",
+        "KOn Uraon"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
+    },
+    "k on live house": {
+      "key": "k on live house",
+      "title": "K-On!: Live House",
+      "jtitle": "K-On!: Live House",
+      "aliases": [
+        "K-On! Live House",
+        "K-On Live House",
+        "K-On! Live House OVA",
+        "K-On Live House Episode",
+        "K-On Live House Special",
+        "K-On Live House!",
+        "K-On! Live House SP",
+        "Kon Live House",
+        "K-On LiveHouse",
+        "K-On Live House S1"
+      ],
+      "updatedAt": "2026-12-07T10:07:34.930Z"
     }
   },
   "searchIndex": {},
@@ -25529,6 +26048,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638054939-tg07m",
+      "timestamp": "2026-12-07T10:07:34.930Z",
+      "section": "anime",
+      "summary": "Indicizzate 932 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638032889-4g948",
       "timestamp": "2026-12-07T10:07:12.880Z",
@@ -25820,12 +26345,6 @@
     {
       "id": "1796499589798-z6zex",
       "timestamp": "2026-12-05T19:39:49.798Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796498190831-amhn0",
-      "timestamp": "2026-12-05T19:16:30.831Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
