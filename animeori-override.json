@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 115,
-  "updatedAt": "2026-12-07T10:00:11.544Z",
+  "version": 118,
+  "updatedAt": "2026-12-07T10:00:36.127Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -16277,6 +16277,532 @@
         "That time i got reincarnated as slime"
       ],
       "updatedAt": "2026-12-07T10:00:11.544Z"
+    },
+    "radiant": {
+      "key": "radiant",
+      "title": "Radiant",
+      "jtitle": "Radiant",
+      "aliases": [
+        "Radiant anime",
+        "Rediant",
+        "Radian",
+        "Radiant manga",
+        "Radiant serie",
+        "Radiant sub ita",
+        "Radiant ita",
+        "Radient",
+        "Radyant",
+        "Radiant animazione",
+        "Radiant tv"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "irozuku sekai no ashita kara": {
+      "key": "irozuku sekai no ashita kara",
+      "title": "Irozuku Sekai no Ashita kara",
+      "jtitle": "Iroduku: The World in Colors",
+      "aliases": [
+        "Iroduku The World in Colors",
+        "Iroduku",
+        "Irozuku",
+        "Irozuku sekai",
+        "Iroduku sekai",
+        "Irozuku ashita kara",
+        "Irozuku the world",
+        "Irodooku",
+        "Irozucu sekai",
+        "Irozuku anime",
+        "Iroduku world in colors"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "yagate kimi ni naru": {
+      "key": "yagate kimi ni naru",
+      "title": "Yagate Kimi ni Naru",
+      "jtitle": "Bloom Into You",
+      "aliases": [
+        "Yagate kimi",
+        "Bloom into you anime",
+        "Yagate kimi ni naru sub ita",
+        "Yagate kimi ni naru ita",
+        "Yagate kimini naru",
+        "Yagate kimi ni naroo",
+        "Jagate kimi ni naru",
+        "Bloom into you serie",
+        "Yagate kimi ni naru manga",
+        "Yagate kimi ni naru yuri"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "release the spyce": {
+      "key": "release the spyce",
+      "title": "Release the Spyce",
+      "jtitle": "Release the Spyce",
+      "aliases": [
+        "Release the spice",
+        "Relis the spyce",
+        "Release the spyce anime",
+        "Release the spyce sub ita",
+        "Release the spyce ita",
+        "Release spyce",
+        "Releas the spyce",
+        "Release the spyce serie",
+        "Release the spice anime",
+        "Rilis the spyce",
+        "Release the spyce tv"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "ore ga suki nano wa imouto dakedo imouto ja nai": {
+      "key": "ore ga suki nano wa imouto dakedo imouto ja nai",
+      "title": "Ore ga Suki nano wa Imouto dakedo Imouto ja Nai",
+      "jtitle": "My Sister, My Writer",
+      "aliases": [
+        "My Sister My Writer",
+        "Ore ga suki",
+        "Ore ga suki nano wa imouto",
+        "Imouto dakedo imouto ja nai",
+        "Oreimo writer",
+        "My sister my writer anime",
+        "Ore ga suki nano wa imouto dakedo",
+        "Ore ga suki imouto",
+        "Ore ga suki nano wa imouto dakedo imouto ja nai sub ita",
+        "Ore ga suki nano wa imouto dakedo imouto ja nai ita",
+        "Ore ga suki anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "ingress": {
+      "key": "ingress",
+      "title": "Ingress",
+      "jtitle": "Ingress",
+      "aliases": [
+        "Ingress the animation",
+        "Ingress anime",
+        "Ingress serie",
+        "Ingres",
+        "Ingres anime",
+        "Ingress netflix",
+        "Ingress sub ita",
+        "Ingress ita",
+        "Ingress animazione",
+        "Ingress tv",
+        "Ingress serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "ulysses jehanne darc to renkin no kishi": {
+      "key": "ulysses jehanne darc to renkin no kishi",
+      "title": "Ulysses: Jehanne Darc to Renkin no Kishi",
+      "jtitle": "Ulysses: Jeanne d'Arc and the Alchemist Knight",
+      "aliases": [
+        "Ulysses Jehanne Darc to Renkin no Kishi",
+        "Ulysses Jeanne d'Arc and the Alchemist Knight",
+        "Ulysses Jeanne d Arc",
+        "Ulysses renkin no kishi",
+        "Ulysses anime",
+        "Ulysses alchemist knight",
+        "Ulysses jehanne darc",
+        "Ulysses sub ita",
+        "Ulysses ita",
+        "Ulysses jeanne darc anime",
+        "Ulisse anime",
+        "Ulysses renkin no kishi sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "hinomaru sumo": {
+      "key": "hinomaru sumo",
+      "title": "Hinomaru Sumo",
+      "jtitle": "Hinomaruzumou",
+      "aliases": [
+        "Hinomaru zumo",
+        "Hinomaru sumo anime",
+        "Hinomaru sumo sub ita",
+        "Hinomaru sumo ita",
+        "Hinomaru zomo",
+        "Hinomaru sumo serie",
+        "Hinomaru sumo manga",
+        "Hinomaru zumo anime",
+        "Hinomaru sumo sport",
+        "Hinomaruzumo"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "sora to umi no aida": {
+      "key": "sora to umi no aida",
+      "title": "Sora to Umi no Aida",
+      "jtitle": "Between the Sky and Sea",
+      "aliases": [
+        "Sora to umi",
+        "Sora to umi no aida anime",
+        "Sora to umi no aida sub ita",
+        "Sora to umi no aida ita",
+        "Between the sky and the sea",
+        "Sora to umi no aida serie",
+        "Sora to umi no aida tv",
+        "Sora to umi anime",
+        "Between sky and sea",
+        "Sora to umi no aida animazione"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "uchi no maid ga uzasugiru": {
+      "key": "uchi no maid ga uzasugiru",
+      "title": "Uchi no Maid ga Uzasugiru",
+      "jtitle": "UzaMaid",
+      "aliases": [
+        "Uchi no maid",
+        "Uchi no maid ga uzasugiru anime",
+        "Uchi no maid ga uzasugiru sub ita",
+        "Uchi no maid ga uzasugiru ita",
+        "Uzasugiru",
+        "Uza maid",
+        "Uchi no maid ga uzasugiru serie",
+        "Uchi no maid ga uzasugiru comedy",
+        "Uchi no maid ga uzasugiru tv",
+        "Uchi no maid ga usasugiru"
+      ],
+      "updatedAt": "2026-12-07T10:00:20.274Z"
+    },
+    "conception": {
+      "key": "conception",
+      "title": "Conception",
+      "jtitle": "Conception: Ore no Kodomo wo Undekure",
+      "aliases": [
+        "Conception Ore no Kodomo",
+        "Conception Anime",
+        "Concepsion",
+        "Conception Ore no Kodomo wo Undekure",
+        "Concepion",
+        "Conception Ita",
+        "Conception Sub",
+        "Conception Serie",
+        "Conception Anime ITA"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "gaikotsu shotenin honda san": {
+      "key": "gaikotsu shotenin honda san",
+      "title": "Gaikotsu Shotenin Honda-san",
+      "jtitle": "Skull-face Bookseller Honda-san",
+      "aliases": [
+        "Gaikotsu Shotenin Honda san",
+        "Skull face Bookseller Honda san",
+        "Gaikotsu Shotenin",
+        "Honda san Anime",
+        "Gaicotsu Shotenin Honda san",
+        "Gaikotsu Shotenin Honda",
+        "Libraio Honda",
+        "Gaikotsu Scioitenin",
+        "Gaikotsu Shotenin Honda San Sub",
+        "Gaikotsu Shotenin Honda san ITA"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "fate grand order first order": {
+      "key": "fate grand order first order",
+      "title": "Fate/Grand Order: First Order",
+      "jtitle": "Fate/Grand Order -First Order",
+      "aliases": [
+        "Fate Grand Order First Order",
+        "Fate FGO First Order",
+        "Fate Grand Order",
+        "Fate First Order",
+        "Fate Grand Order First",
+        "Fate Grand Order First Order ITA",
+        "FGO First Order",
+        "Fate grand order 1",
+        "Fate Grand Order First Order Sub",
+        "Fate First Order anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "yu gi oh gx": {
+      "key": "yu gi oh gx",
+      "title": "Yu-Gi-Oh! GX",
+      "jtitle": "Yu☆Gi☆Oh!: Duel Monsters GX",
+      "aliases": [
+        "Yu Gi Oh GX",
+        "YuGiOh GX",
+        "Yu Gi Oh Duel Monsters GX",
+        "Yu Gi Oh GX ITA",
+        "Yu Gi Oh GX Sub",
+        "Yu Gioh GX",
+        "Yu Gi Oh G X",
+        "Yugioh GX serie",
+        "Yu Gi Oh GX anime",
+        "Yughioh GX"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "darker than black kuro no keiyakusha": {
+      "key": "darker than black kuro no keiyakusha",
+      "title": "Darker than Black: Kuro no Keiyakusha",
+      "jtitle": "Darker than Black",
+      "aliases": [
+        "Darker than Black Kuro no Keiyakusha",
+        "Kuro no Keiyakusha",
+        "Darker than Black Ita",
+        "Darker than Black Sub",
+        "Darker than Black serie",
+        "Darker tan Black",
+        "Darcher than Black",
+        "Kuro no Keiyakusha anime",
+        "Darker than Black anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "astarotte no omocha": {
+      "key": "astarotte no omocha",
+      "title": "Astarotte no Omocha",
+      "jtitle": "Astarotte's Toy",
+      "aliases": [
+        "Astarottes Toy",
+        "Astarotte no Omocha anime",
+        "Astarotte no Omocha Ita",
+        "Astarotte no Omocha Sub",
+        "Astarotte",
+        "Astarotte toy",
+        "Astarotte no Omocha serie",
+        "Astarotte no Omocia"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "unbreakable machine doll": {
+      "key": "unbreakable machine doll",
+      "title": "Unbreakable Machine-Doll",
+      "jtitle": "Machine-Doll wa Kizutsukanai",
+      "aliases": [
+        "Unbreakable Machine Doll",
+        "Machine Doll wa Kizutsukanai",
+        "Unbreakable Machine Doll anime",
+        "Unbreakable Machine Doll ITA",
+        "Unbreakable Machine Doll Sub",
+        "Machine Doll",
+        "Machine Doll anime",
+        "Unbrecabile Machine Doll",
+        "Machine Doll wa Kizutsukanai anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "gokukoku no brynhildr": {
+      "key": "gokukoku no brynhildr",
+      "title": "Gokukoku no Brynhildr",
+      "jtitle": "Brynhildr in the Darkness",
+      "aliases": [
+        "Gokukoku no Brynhildr anime",
+        "Gokukoku no Brynhildr ITA",
+        "Gokukoku no Brynhildr Sub",
+        "Brynhildr",
+        "Gokukoku no Brinhildr",
+        "Gokukoku no Brynhilder",
+        "Gokukoku no Brynhildr serie",
+        "Brynhildr in the Darkness anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "recorder to randoseru do": {
+      "key": "recorder to randoseru do",
+      "title": "Recorder to Randoseru Do♪",
+      "jtitle": "Recorder and Randsell",
+      "aliases": [
+        "Recorder to Randoseru Do",
+        "Recorder to Randoseru",
+        "Recorder to Randoseru Do anime",
+        "Recorder to Randoseru ITA",
+        "Recorder to Randsell",
+        "Recorder to Randoseru Sub",
+        "Recorder to Randoseru Do serie",
+        "Recorder to Randoseru Do 2"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "hoshizora e kakaru hashi": {
+      "key": "hoshizora e kakaru hashi",
+      "title": "Hoshizora e Kakaru Hashi",
+      "jtitle": "A Bridge to the Starry Skies",
+      "aliases": [
+        "Hoshizora e Kakaru Hashi anime",
+        "Hoshizora e Kakaru Hashi ITA",
+        "Hoshizora e Kakaru Hashi Sub",
+        "Hoshizora e Kakaru Hashi serie",
+        "Hoshizora e Kakaru Hasci",
+        "Hoshizora a kakaru hashi",
+        "A Bridge to the Starry Skies anime",
+        "Hoshizora e Kakaru Hashi it"
+      ],
+      "updatedAt": "2026-12-07T10:00:26.862Z"
+    },
+    "code breaker": {
+      "key": "code breaker",
+      "title": "Code:Breaker",
+      "jtitle": "Code:Breaker",
+      "aliases": [
+        "Code Breaker",
+        "CodeBreaker",
+        "Code-Breaker",
+        "Code Breacker",
+        "Codebrecher",
+        "Cod breaker",
+        "Codebreicker",
+        "Codo Breaker",
+        "Code Breiker",
+        "Code Breaker Anime",
+        "Code Breaker Ita"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "sacred seven": {
+      "key": "sacred seven",
+      "title": "Sacred Seven",
+      "jtitle": "Sacred Seven",
+      "aliases": [
+        "Sacred7",
+        "Seicred Seven",
+        "Sacred Seve",
+        "Sacredseven",
+        "Sekred Seven",
+        "Sacred Sevn",
+        "Sacred Siven",
+        "Sacred Sevan",
+        "Sacred Seven Anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "cardfight vanguard": {
+      "key": "cardfight vanguard",
+      "title": "Cardfight!! Vanguard",
+      "jtitle": "Cardfight!! Vanguard",
+      "aliases": [
+        "Cardfight Vanguard",
+        "Vanguard",
+        "Cardfight",
+        "Card figth Vanguard",
+        "Cardfayt Vanguard",
+        "Cardfite Vanguard",
+        "Vanguard Anime",
+        "Cardfight Vanguard Ita",
+        "Cardfight Vangard"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "super dragon ball heroes": {
+      "key": "super dragon ball heroes",
+      "title": "Super Dragon Ball Heroes",
+      "jtitle": "Dragon Ball Heroes",
+      "aliases": [
+        "SDBH",
+        "DBH",
+        "Super Dragonbal Heroes",
+        "Super Dragon Ball Heros",
+        "Dragonball Heroes",
+        "Supper Dragon Ball Heroes",
+        "Super Dragon Ball Herroes",
+        "S D B H"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "natsuyuki rendezvous": {
+      "key": "natsuyuki rendezvous",
+      "title": "Natsuyuki Rendezvous",
+      "jtitle": "Natsuyuki Rendezvous",
+      "aliases": [
+        "Natsuyuki Rendevous",
+        "Natsuyuki Rendevu",
+        "Natsuyuki Rendevouz",
+        "Natsuyki Rendezvous",
+        "Natsuyuki Rende-vous",
+        "Natsuyuki Rendewous",
+        "Natsuyuki Rendez vus",
+        "Natsuyuki",
+        "Natsuyuki Rendezvous Anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "to be heroine": {
+      "key": "to be heroine",
+      "title": "To Be Heroine",
+      "jtitle": "Tu Bian Ying Xiong Leaf",
+      "aliases": [
+        "ToBeHeroine",
+        "To Be Herione",
+        "To Be Heroin",
+        "To Bi Heroine",
+        "To Be Eroiine",
+        "Tu Bian Ying Xiong",
+        "To Be Heroine Anime",
+        "To Be Heroine Ita"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "kemono friends": {
+      "key": "kemono friends",
+      "title": "Kemono Friends",
+      "jtitle": "Kemono Friends",
+      "aliases": [
+        "Kemonofriends",
+        "Kemono Frends",
+        "Kemono Friend",
+        "Kemono Friens",
+        "Kemono Frenz",
+        "Kemono Friends Anime",
+        "Kemono Frinds",
+        "Kemono Friends Ita",
+        "Kemonu Friends"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "m3 sono kuroki hagane": {
+      "key": "m3 sono kuroki hagane",
+      "title": "M3: Sono Kuroki Hagane",
+      "jtitle": "M3: Sono Kuroki Hagane",
+      "aliases": [
+        "M3 Sono Kuroki Hagane",
+        "M3",
+        "Sono Kuroki Hagane",
+        "M3 Kuroki Hagane",
+        "M3 Sono Kuroki",
+        "M3 Sono Kuroki Haganni",
+        "M3 Sono Kurochi Hagane",
+        "M3 Sono Kuroki Hagane Anime",
+        "M3 Sono Kurok Hagane",
+        "M3 Sono Kuroki Hagan"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "neppuu kairiku bushi road": {
+      "key": "neppuu kairiku bushi road",
+      "title": "Neppuu Kairiku Bushi Road",
+      "jtitle": "Neppuu Kairiku Bushi Road",
+      "aliases": [
+        "Bushi Road",
+        "Neppu Kairiku Bushi Road",
+        "Neppuu Kairiku Bushiroad",
+        "Neppuu Kairiku Bushi Road Anime",
+        "Neppu Kairiku Bushi",
+        "Neppuu Kairiku Bushi Road Ita",
+        "Neppuu Kairiku Bushy Road",
+        "Neppuu Kairiku Bushi Rod"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "baccano": {
+      "key": "baccano",
+      "title": "Baccano",
+      "jtitle": "Baccano",
+      "aliases": [
+        "Baccano!",
+        "Bacano",
+        "Baccanno",
+        "Bacanno",
+        "Bakano",
+        "Baccano Anime",
+        "Baccano Ita",
+        "Baccano Serie",
+        "Baccano Episodi"
+      ],
+      "updatedAt": "2026-12-07T10:00:36.127Z"
     }
   },
   "searchIndex": {},
@@ -16319,6 +16845,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637636136-gfquo",
+      "timestamp": "2026-12-07T10:00:36.127Z",
+      "section": "anime",
+      "summary": "Indicizzate 811 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637611550-dvq9i",
       "timestamp": "2026-12-07T10:00:11.544Z",
