@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 258,
-  "updatedAt": "2026-12-07T10:23:42.740Z",
+  "version": 261,
+  "updatedAt": "2026-12-07T10:24:01.230Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -49281,6 +49281,557 @@
         "Ippo Mashiba vs Kimura anime"
       ],
       "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "love live hasunosora jogakuin school idol club": {
+      "key": "love live hasunosora jogakuin school idol club",
+      "title": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "jtitle": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "aliases": [
+        "Love Live Hasunosora",
+        "Hasunosora Jogakuin",
+        "Hasunosora School Idol Club",
+        "Hasunosora",
+        "Love Live Hasunozora",
+        "Hasunozora School Idol",
+        "Hasunosora Idol Club",
+        "Hasu no Sora",
+        "Love Live Hasunosora Jogakuin",
+        "Hasunosora Scool Idol Club",
+        "Hasunosora club",
+        "LL Hasunosora"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "hana kimi": {
+      "key": "hana kimi",
+      "title": "Hana-Kimi",
+      "jtitle": "Hanazakari no Kimitachi e",
+      "aliases": [
+        "Hana Kimi",
+        "Hanazakari no Kimitachi",
+        "Hanazakari",
+        "Hanakimi",
+        "Hanazakari Kimitachi e",
+        "Hana Kimi Italia",
+        "Hanazakari no Kimitachie",
+        "Hanazakari no Kimitachié",
+        "Hanazakari no Kimi tachi e",
+        "Hanakimi anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "nikke outpost off duty tales": {
+      "key": "nikke outpost off duty tales",
+      "title": "NIKKE Outpost: Off-Duty Tales",
+      "jtitle": "Shouri no Megami NIKKE - Nikenichi! Non Non Zenshou Kichi",
+      "aliases": [
+        "NIKKE Outpost Off-Duty Tales",
+        "Nikke Outpost",
+        "Nikenichi",
+        "Shouri no Megami NIKKE",
+        "Nikke anime",
+        "Nikke Off Duty Tales",
+        "Nikenichi Non Non Zenshou Kichi",
+        "Nikke Outpost Non Non",
+        "Nikenichi anime",
+        "Nikke Off-Duty",
+        "Nikenichi Zenshou Kichi",
+        "Nikke outpost tales"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "you and idol pretty cure": {
+      "key": "you and idol pretty cure",
+      "title": "You and Idol Pretty Cure ♪",
+      "jtitle": "Kimi to Idol Precure♪ Movie: Omatase! Kimi ni Todokeru Kirakki Live",
+      "aliases": [
+        "You and Idol Pretty Cure",
+        "Kimi to Idol Precure",
+        "You and Idol Precure",
+        "Kimi to Idol Precure Movie",
+        "Kimi to Idol",
+        "Idol Pretty Cure",
+        "Pretty Cure Kimi to Idol",
+        "Kimi to Idol Precure Kirakki Live",
+        "You and Idol Pretty Cure Movie",
+        "Kimitoidol Precure",
+        "Idol Precure",
+        "Precure Kimi to Idol"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "piccolo lord": {
+      "key": "piccolo lord",
+      "title": "Piccolo Lord",
+      "jtitle": "Shoukoushi Cedie",
+      "aliases": [
+        "Cedie",
+        "Il piccolo Lord",
+        "Shoukoushi Sedie",
+        "PiccoloLord",
+        "Shokoushi Cedie",
+        "Cedie anime",
+        "Piccolo Lord anime",
+        "Shoukoushi Cedie anime",
+        "Shoukoushi",
+        "Cedie il piccolo lord"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "milky subway the galactic limited express": {
+      "key": "milky subway the galactic limited express",
+      "title": "Milky☆Subway: The Galactic Limited Express",
+      "jtitle": "Ginga Tokkyuu Milky☆Subway Movie: Kakueki Teisha Gekijou Yuki",
+      "aliases": [
+        "Milky Subway",
+        "The Galactic Limited Express",
+        "Ginga Tokkyuu Milky Subway",
+        "Milky Subway Ginga Tokkyuu",
+        "Milky Subway Movie",
+        "Milky Subway Galactic Limited Express",
+        "Ginga Tokkyuu",
+        "Milky Subway anime",
+        "Milky☆Subway",
+        "Milky Subway Kakueki Teisha",
+        "Galactic Limited Express",
+        "Milky Subway Gekijou Yuki"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "eclipse of illusion": {
+      "key": "eclipse of illusion",
+      "title": "Eclipse of Illusion",
+      "jtitle": "Yun Shen Buzhi Meng",
+      "aliases": [
+        "Eclipse of Illusion anime",
+        "Eclipse of Illusione",
+        "Eclisse di illusione",
+        "Yun Shen Buzhi Meng anime",
+        "Yun Shen",
+        "Eclipse of Illusion serie",
+        "Illusion Eclipse",
+        "Yun Shen Buzhi",
+        "Eclipse of Illusio",
+        "YunShenBuzhiMeng"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "quiet please": {
+      "key": "quiet please",
+      "title": "Quiet Please",
+      "jtitle": "Jebal Joyonghi Jom Hae",
+      "aliases": [
+        "Jebal Joyonghi",
+        "Quiet Please anime",
+        "Quiet Plese",
+        "Jebal Joyonghi Jom Hae anime",
+        "Joyonghi Jom Hae",
+        "Quiet Please serie",
+        "Jebal Joyongi Jom Hae",
+        "Jebal Joyonghi JomHae",
+        "Quiet Please koreana"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "isekai office worker the other world s books depend on the bean counter": {
+      "key": "isekai office worker the other world s books depend on the bean counter",
+      "title": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
+      "jtitle": "Isekai no Sata wa Shachiku Shidai: Omoi wo Hasemashita",
+      "aliases": [
+        "Isekai Office Worker",
+        "Isekai no Sata wa Shachiku Shidai",
+        "The Other World's Books",
+        "Isekai Office Worker anime",
+        "Isekai Shachiku Shidai",
+        "Isekai no Sata",
+        "Bean Counter Isekai",
+        "Isekai Office Worker Bean Counter",
+        "Isekai no Sata wa Shachiku",
+        "Isekai Shachiku",
+        "Isekai Office Worker books",
+        "Isekai no Sata wa"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "dragon girl problem": {
+      "key": "dragon girl problem",
+      "title": "Dragon Girl Problem",
+      "jtitle": "Yonghansonyeo",
+      "aliases": [
+        "Dragon Girl Problem anime",
+        "Dragon Girl Problema",
+        "DragonGirlProblem",
+        "Yonghansonyeo anime",
+        "Dragon Girl problem serie",
+        "Yong han sonyeo",
+        "Dragon Girl Problem ITA",
+        "Problem Dragon Girl",
+        "Yonghansonyeo serie",
+        "Dragon Girl Problemi"
+      ],
+      "updatedAt": "2026-12-07T10:23:51.567Z"
+    },
+    "perfect addiction": {
+      "key": "perfect addiction",
+      "title": "Perfect Addiction",
+      "jtitle": "Perfect Addiction",
+      "aliases": [
+        "Perfekt Addiction",
+        "Perfet Adiction",
+        "Perfect Adiccion",
+        "Perfect Adiction",
+        "Perfect Adition",
+        "Perfett Addiction",
+        "Perfect Adiktion",
+        "Perfect Adiczione",
+        "PerfectAddiction",
+        "Perfetta Addiction"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "saved by the ice cold prince s embrace": {
+      "key": "saved by the ice cold prince s embrace",
+      "title": "Saved by the Ice Cold Prince's Embrace",
+      "jtitle": "Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita",
+      "aliases": [
+        "Saved by the Ice Cold Prince",
+        "Migawari Reijou",
+        "Reikoku Mujihi na Koori no Ouji",
+        "Koori no Ouji no Ai",
+        "Saved by the Ice Cold Prince Embrace",
+        "Ice Cold Prince Embrace",
+        "Migawari Reijo",
+        "Migawari Reiou",
+        "Koori no Ouji",
+        "Ice Cold Prince",
+        "Reikoku Mujihi"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "jujutsu kaisen hidden inventory premature death": {
+      "key": "jujutsu kaisen hidden inventory premature death",
+      "title": "Jujutsu Kaisen: Hidden Inventory/Premature Death",
+      "jtitle": "Jujutsu Kaisen: Kaigyoku/Gyokusetsu",
+      "aliases": [
+        "Jujutsu Kaisen Hidden Inventory",
+        "Jujutsu Kaisen Kaigyoku",
+        "Jujutsu Kaisen Gyokusetsu",
+        "Jujutsu Kaisen 2",
+        "Jujutsu Kaisen Kaigoku",
+        "Jujutsu Kaisen Premature Death",
+        "Jujutsu Kaisen Hidden Inventory Premature Death",
+        "Jujutsu Kaisen Kaigyoku Gyokusetsu",
+        "Jujutsu Kaisen 2 stagione",
+        "Jujutsu Kaisen Hidden",
+        "Jujutsu Kaisen Inventario Nascosto"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "wonderful pretty cure movie dokidoki game no sekai de daibouken": {
+      "key": "wonderful pretty cure movie dokidoki game no sekai de daibouken",
+      "title": "Wonderful Pretty Cure! Movie: Dokidoki Game no Sekai de Daibouken",
+      "jtitle": "Wonderful Precure! Movie: Dokidoki Game no Sekai de Daibouken",
+      "aliases": [
+        "Wonderful Pretty Cure Movie",
+        "Wonderful Precure Movie",
+        "Dokidoki Game no Sekai",
+        "Wonderful Precure Dokidoki Game",
+        "Wonderful Pretty Cure Dokidoki",
+        "Wanpuri Movie",
+        "Wonderful Pretty Cure Game",
+        "Wonderfull Pretty Cure",
+        "Wonderful Precure Dai bouken",
+        "Pretty Cure Movie",
+        "Wonderful Precure Daibouken"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "though i am an inept villainess": {
+      "key": "though i am an inept villainess",
+      "title": "Though I Am an Inept Villainess",
+      "jtitle": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+      "aliases": [
+        "Futsutsuka na Akujo",
+        "Futsutsuka na Akujo dewa",
+        "Inept Villainess",
+        "Futsutsuka na Akujo Anime",
+        "Though I Am Inept Villainess",
+        "Futsutsuka Akujo",
+        "Futsutsuka na Akujo dewa Gozaimasu ga",
+        "Though I Am An Inept Vilainess",
+        "Futsutsuka na Akuio"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "baki dou the invincible samurai": {
+      "key": "baki dou the invincible samurai",
+      "title": "Baki-dou: The Invincible Samurai",
+      "jtitle": "Baki-dou",
+      "aliases": [
+        "Baki Dou",
+        "Baki Dou The Invincible Samurai",
+        "Baki Invincible Samurai",
+        "Baki Dou Samurai",
+        "Baki Do",
+        "Baki Dou Invincibile Samurai",
+        "Baki Dou The Invincible",
+        "Baki Dou Anime",
+        "Bakidou",
+        "Baki Dou Invincible"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "zombieland saga movie yumeginga paradise": {
+      "key": "zombieland saga movie yumeginga paradise",
+      "title": "Zombieland Saga Movie: Yumeginga Paradise",
+      "jtitle": "Zombieland Saga Movie: Yumeginga Paradise",
+      "aliases": [
+        "Zombieland Saga Movie",
+        "Yumeginga Paradise",
+        "Zombieland Saga Yumeginga Paradise",
+        "Zombieland Saga Film",
+        "Zombieland Saga Movie Yumeginga",
+        "Zombieland Saga Paradise",
+        "Zombieland Saga Yume Ginga",
+        "Zombie Land Saga Movie",
+        "Zombieland Saga Yumeginga",
+        "Zombieland Saga Paradise Movie",
+        "Zombieland Saga Paradise Film"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "lord of mysteries": {
+      "key": "lord of mysteries",
+      "title": "Lord of Mysteries",
+      "jtitle": "Guimi Zhi Zhu Tebie Pian: Liewu",
+      "aliases": [
+        "Lord of Mysteries Anime",
+        "Guimi Zhi Zhu",
+        "Guimi Zhi Zhu Liewu",
+        "Lord of Mystery",
+        "Lord of Mysteries Donghua",
+        "Lord of Mysteries Liewu",
+        "Guimi Zhi Zhu Tebie Pian",
+        "Lord of Mistery",
+        "Lord of Mysteri",
+        "Liewu Anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "love live nijigasaki gakuen school idol doukoukai kanketsu hen": {
+      "key": "love live nijigasaki gakuen school idol doukoukai kanketsu hen",
+      "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen",
+      "jtitle": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen",
+      "aliases": [
+        "Love Live Nijigasaki Kanketsu Hen",
+        "Nijigasaki Kanketsu Hen",
+        "Love Live Nijigasaki Gakuen",
+        "Love Live Nijigasaki Doukoukai",
+        "Nijigasaki Movie",
+        "Nijigasaki Gakuen School Idol",
+        "Love Live Nijigasaki Movie",
+        "Nijigasaki School Idol",
+        "Nijigasaki Kanketsu",
+        "Love Live Nijigasaki",
+        "Love Live Nijigasaki School Idol"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "the one piece": {
+      "key": "the one piece",
+      "title": "The One Piece",
+      "jtitle": "The One Piece",
+      "aliases": [
+        "One Piece Remake",
+        "The One Piece Wit Studio",
+        "One Piece Wit",
+        "One Piece Reboot",
+        "The One Piece Anime",
+        "One Piece 2024",
+        "The One Piece Remake",
+        "One Piece Remake 2024",
+        "The One Piece Serie",
+        "One Piece Wit Remake"
+      ],
+      "updatedAt": "2026-12-07T10:23:56.838Z"
+    },
+    "die please": {
+      "key": "die please",
+      "title": "Die, Please",
+      "jtitle": "Butagini Jugeojura",
+      "aliases": [
+        "Die Please",
+        "Die Please anime",
+        "Die Please ita",
+        "Die Please sub",
+        "DiePlese",
+        "Die Please serie",
+        "Die Please sub ita",
+        "Die Please streaming",
+        "Butagini Jugeo Jura",
+        "Die Please episodio"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "observing elena evoy": {
+      "key": "observing elena evoy",
+      "title": "Observing Elena Evoy",
+      "jtitle": "Elena Evoy Gwanchal Ilji",
+      "aliases": [
+        "Elena Evoy",
+        "Observing Elena",
+        "Elena Evoy anime",
+        "Observing Elena Evoy ita",
+        "ElenaEvoy",
+        "Elena Evoy sub",
+        "Osservando Elena Evoy",
+        "Elena Evoy streaming",
+        "Elena Evoy ep"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "crowned in a hundred days": {
+      "key": "crowned in a hundred days",
+      "title": "Crowned in a Hundred Days",
+      "jtitle": "Bai Ri Cheng Wang",
+      "aliases": [
+        "Crowned in 100 Days",
+        "Crowned in a Hundred Days anime",
+        "Crowned in a Hundred Days ita",
+        "Bai Ri ChengWang",
+        "Crowned in a Hundred Days sub",
+        "Crownedinahundreddays",
+        "Crowned in a Hundred Days streaming",
+        "Bairichengwang",
+        "Crowned in a Hundred Days ep"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "dimension movement of nazca": {
+      "key": "dimension movement of nazca",
+      "title": "Dimension Movement of Nazca",
+      "jtitle": "Jikuu Tenshou Nazca",
+      "aliases": [
+        "Nazca",
+        "Jikuu Tensho Nazca",
+        "Dimension Movement of Nazca anime",
+        "Nazca anime",
+        "Dimension Movement of Nazca ita",
+        "Jiku Tenshou Nazca",
+        "Dimension Movement of Nazca sub",
+        "Jikuu Tenshu Nazca",
+        "Nazca streaming"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "jeanie dai lunghi capelli": {
+      "key": "jeanie dai lunghi capelli",
+      "title": "Jeanie dai lunghi capelli",
+      "jtitle": "Kaze no Naka no Shoujo: Kinpatsu no Jeanie",
+      "aliases": [
+        "Kaze no Naka no Shoujo",
+        "Jeanie",
+        "Jeanie dai lunghi capelli anime",
+        "Kaze no Naka no Shoujo Kinpatsu no Jeanie",
+        "Jeannie dai lunghi capelli",
+        "Jeanie dai lunghi capelli ita",
+        "Jeanie dai lunghi capelli sub",
+        "Jeanie dai lunghi capelli streaming",
+        "Jeany dai lunghi capelli",
+        "Jeanie dai lunghi capelli ep"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "shuten doji the star hand kid": {
+      "key": "shuten doji the star hand kid",
+      "title": "Shuten Doji - The Star Hand Kid",
+      "jtitle": "Shuten Douji",
+      "aliases": [
+        "Shuten Doji",
+        "Shuten Doji The Star Hand Kid",
+        "Shuten Doji anime",
+        "Shuten Doji The Star Hand Kid ita",
+        "Shuten Doji The Star Hand Kid sub",
+        "ShutenDoji",
+        "Shuten Doji streaming",
+        "Shuten Doji the star hand",
+        "Shuten Doji the starhandkid",
+        "Shuten Doji ep"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "shiboyugi playing death games to put food on the table 44 cloudy beach": {
+      "key": "shiboyugi playing death games to put food on the table 44 cloudy beach",
+      "title": "Shiboyugi: Playing Death Games to Put Food on the Table: 44 - Cloudy Beach",
+      "jtitle": "Shibou Yuugi de Meshi wo Kuu. 44: Cloudy Beach",
+      "aliases": [
+        "Shiboyugi",
+        "Shibou Yuugi de Meshi wo Kuu",
+        "Shiboyugi 44",
+        "Shibou Yuugi de Meshi wo Kuu 44",
+        "Shiboyugi anime",
+        "Shiboyugi ita",
+        "Shiboyugi sub",
+        "Shiboyugi streaming",
+        "Shibou Yuugi 44",
+        "Shibou Yuugi",
+        "Shiboyugi Cloudy Beach"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "tezuka osamu no don dracula": {
+      "key": "tezuka osamu no don dracula",
+      "title": "Tezuka Osamu no Don Dracula",
+      "jtitle": "Tezuka Osamu no Don Dracula",
+      "aliases": [
+        "Don Dracula",
+        "Don Dracula anime",
+        "Don Dracula ita",
+        "Don Dracula sub",
+        "Don Dracula streaming",
+        "Tezuka Osamu Don Dracula",
+        "DonDracula",
+        "Don Dracula ep",
+        "Don Dracula serie",
+        "Don Dracula sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "dracula sovereign of the damned": {
+      "key": "dracula sovereign of the damned",
+      "title": "Dracula: Sovereign of the Damned",
+      "jtitle": "Yami no Teio: Kyuuketsuki Dracula",
+      "aliases": [
+        "Dracula Sovereign of the Damned",
+        "Yami no Teio",
+        "Kyuuketsuki Dracula",
+        "Dracula Sovereign of the Damned anime",
+        "Dracula Sovereign of the Damned ita",
+        "Dracula Sovereign of the Damned sub",
+        "Dracula Sovereign of the Damned streaming",
+        "Dracula Sovereign of the Damned ep",
+        "Yami no Teio Kyuuketsuki Dracula",
+        "Dracula Sovereign of the Damned movie"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "sky girls": {
+      "key": "sky girls",
+      "title": "Sky Girls",
+      "jtitle": "Sky Girls",
+      "aliases": [
+        "Sky Girls anime",
+        "Sky Girls ita",
+        "Sky Girls sub",
+        "Sky Girls streaming",
+        "Sky Girls serie",
+        "SkyGirls",
+        "Sky Girls episodio",
+        "Sky Girls ep",
+        "Sky Girls sub ita",
+        "Sky Girls streaming ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:01.230Z"
     }
   },
   "searchIndex": {},
@@ -49323,6 +49874,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639041260-w7f1v",
+      "timestamp": "2026-12-07T10:24:01.230Z",
+      "section": "anime",
+      "summary": "Indicizzate 1792 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639022769-xtkqu",
       "timestamp": "2026-12-07T10:23:42.740Z",
@@ -49616,12 +50173,6 @@
       "timestamp": "2026-12-07T10:03:11.997Z",
       "section": "anime",
       "summary": "Indicizzate 1037 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637778469-0ze5w",
-      "timestamp": "2026-12-07T10:02:58.452Z",
-      "section": "anime",
-      "summary": "Indicizzate 742 serie uniche con alias ed errori AI"
     }
   ]
 }
