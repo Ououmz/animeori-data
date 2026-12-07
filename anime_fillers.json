@@ -310,6 +310,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "akagami no shirayuki hime",
+    "mal_id": 30123,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "akagami no shirayuki hime 2",
+    "mal_id": 31173,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "akakill theater",
     "mal_id": 25241,
     "fillerEpisodes": []
@@ -364,6 +374,11 @@
   {
     "normalizedTitle": "aldnoah zero 2",
     "mal_id": 27655,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "alice academy",
+    "mal_id": 74,
     "fillerEpisodes": []
   },
   {
@@ -1111,6 +1126,27 @@
     "normalizedTitle": "black bullet",
     "mal_id": 20787,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "black butler",
+    "mal_id": 4898,
+    "fillerEpisodes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
   },
   {
     "normalizedTitle": "black butler book of the atlantic",
@@ -4894,6 +4930,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "grisaia no kajitsu",
+    "mal_id": 17729,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "grisaia no rakuen",
+    "mal_id": 29095,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "groove adventure rave",
     "mal_id": 246,
     "fillerEpisodes": []
@@ -5211,6 +5257,11 @@
   {
     "normalizedTitle": "hello world",
     "mal_id": 38816,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hentai ouji to warawanai neko",
+    "mal_id": 15225,
     "fillerEpisodes": []
   },
   {
@@ -7387,6 +7438,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "made in abyss",
+    "mal_id": 34599,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "made in abyss movie 1 tabidachi no yoake",
     "mal_id": 37514,
     "fillerEpisodes": []
@@ -7782,6 +7838,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "mashiro iro symphony the color of lovers",
+    "mal_id": 10397,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "mashiro no oto",
     "mal_id": 42590,
     "fillerEpisodes": []
@@ -8066,6 +8127,11 @@
   {
     "normalizedTitle": "mon soni senritsu no lucifer tada hitotsu no hajimari no uta",
     "mal_id": 35465,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "mondaiji tachi ga isekai kara kuru sou desu yo",
+    "mal_id": 15315,
     "fillerEpisodes": []
   },
   {
@@ -9932,6 +9998,16 @@
   {
     "normalizedTitle": "reign of the seven spellblades",
     "mal_id": 50582,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "reikenzan eichi e no shikaku",
+    "mal_id": 33019,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "reikenzan hoshikuzu tachi no utage",
+    "mal_id": 32094,
     "fillerEpisodes": []
   },
   {
@@ -12922,6 +12998,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "yu gi oh vrains",
+    "mal_id": 34866,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "yu gi oh zexal 2",
     "mal_id": 15489,
     "fillerEpisodes": []
@@ -12969,6 +13050,16 @@
   {
     "normalizedTitle": "yuru camp movie",
     "mal_id": 38475,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yuru yuri",
+    "mal_id": 10495,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yuru yuri san hai",
+    "mal_id": 30279,
     "fillerEpisodes": []
   },
   {
