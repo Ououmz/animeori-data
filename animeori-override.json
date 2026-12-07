@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 121,
-  "updatedAt": "2026-12-07T10:00:58.362Z",
+  "version": 124,
+  "updatedAt": "2026-12-07T10:02:13.692Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -17639,6 +17639,535 @@
         "Manga de Wakaru FGO anime"
       ],
       "updatedAt": "2026-12-07T10:00:44.815Z"
+    },
+    "code geass lelouch of the rebellion": {
+      "key": "code geass lelouch of the rebellion",
+      "title": "Code Geass: Lelouch of the Rebellion",
+      "jtitle": "Code Geass: Hangyaku no Lelouch",
+      "aliases": [
+        "Code Geass",
+        "Code Geass Lelouch",
+        "Hangyaku no Lelouch",
+        "Code Gias",
+        "Codge Geass",
+        "Code Giass",
+        "Code Geass Rebellion",
+        "Lelouch of the Rebellion",
+        "Codegieass",
+        "Code Geass Lelouch of Rebellion"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "lucky star original na visual to animation": {
+      "key": "lucky star original na visual to animation",
+      "title": "Lucky Star: Original na Visual to Animation",
+      "jtitle": "Lucky☆Star: Original na Visual to Animation",
+      "aliases": [
+        "Lucky Star",
+        "Lucky Star OVA",
+        "Lucky Star OAV",
+        "Lakistar",
+        "Lucky Star Original na Visual",
+        "LuckyStar",
+        "Lucky Star Animation",
+        "Lachi Star",
+        "Lucky Star Originale",
+        "Lucky Star Visual to Animation"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "a foreign love affair": {
+      "key": "a foreign love affair",
+      "title": "A Foreign Love Affair",
+      "jtitle": "Ikoku Irokoi Romantan",
+      "aliases": [
+        "Foreign Love Affair",
+        "Ikoku Irokoi",
+        "A Foreign Love",
+        "Ikoku Irokoy Romantan",
+        "Foreign Love",
+        "Ikoku Irokoi Romance",
+        "A Foreign Love Afer",
+        "Ikoku Irokoi Romantann",
+        "Aferein Love Affair"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "this boy caught a merman": {
+      "key": "this boy caught a merman",
+      "title": "This Boy Caught A Merman",
+      "jtitle": "Kono Danshi, Ningyo Hiroimashita.",
+      "aliases": [
+        "Kono Danshi Ningyo Hiroimashita",
+        "This Boy Merman",
+        "Kono Danshi",
+        "Kono Danshi Ningyo",
+        "This Boy Caught Merman",
+        "Kono Danshi Hiroimashita",
+        "This Boy Cought a Merman",
+        "Kono Danshi Ningo",
+        "This Boy Caught A Merrman"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "ai no kusabi": {
+      "key": "ai no kusabi",
+      "title": "Ai no Kusabi",
+      "jtitle": "Ai no Kusabi",
+      "aliases": [
+        "Aino Kusabi",
+        "Ai no Kusabby",
+        "Ai no Kusabi OVA",
+        "AinoKusabi",
+        "Ai no Kusabi Remake",
+        "Ai no Kusabi Serie",
+        "Ai no Cusabi",
+        "Ai no Kusabi 1992",
+        "Ai no Kusabi 2012"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "vassalord": {
+      "key": "vassalord",
+      "title": "Vassalord.",
+      "jtitle": "Vassalord",
+      "aliases": [
+        "Vassalord OVA",
+        "Vassalord OAV",
+        "Vasallord",
+        "Vassalord Anime",
+        "Vassalord Manga",
+        "Vassalord Ita",
+        "Vassalord Sub",
+        "Vassalord Char",
+        "Vassalord Johnny"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "wild adapter": {
+      "key": "wild adapter",
+      "title": "Wild Adapter",
+      "jtitle": "Wild Adapter",
+      "aliases": [
+        "Wild Adaptor",
+        "Wild Adapter OVA",
+        "Wild Adapter OAV",
+        "WildAdapter",
+        "Wild Adapter anime",
+        "Wild Adaptar",
+        "Wild Adapter ita",
+        "Wild Adapter sub",
+        "Wild Adapter kubo"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "full metal panic fumoffu": {
+      "key": "full metal panic fumoffu",
+      "title": "Full Metal Panic? Fumoffu",
+      "jtitle": "Full Metal Panic? Fumoffu",
+      "aliases": [
+        "Full Metal Panic Fumoffu",
+        "Fumoffu",
+        "Full Metal Panic Fumo",
+        "Full Metal Panic Fumofu",
+        "Full Metal Panic Fumoffu Ita",
+        "Full Metal Panic Spin off",
+        "Full Metal Panic Comedy",
+        "Fumoffu Full Metal Panic",
+        "Full Metal Panik Fumoffu",
+        "Full Metal Panik"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "bernard jou iwaku": {
+      "key": "bernard jou iwaku",
+      "title": "Bernard-jou Iwaku.",
+      "jtitle": "Miss Bernard said.",
+      "aliases": [
+        "Bernard jou Iwaku",
+        "Miss Bernard said",
+        "Bernard-jou Iwaku",
+        "Bernard Jou Iwaku Anime",
+        "Bernard Jou Iwaku Ita",
+        "Bernardjou Iwaku",
+        "Miss Bernard",
+        "Bernard jou Iwaku Sub",
+        "BernardjouIwaku",
+        "Bernard Jou Iwak"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "escha logy no atelier": {
+      "key": "escha logy no atelier",
+      "title": "Escha & Logy no Atelier",
+      "jtitle": "Escha & Logy no Atelier: Tasogare no Sora no Renkinjutsushi",
+      "aliases": [
+        "Escha and Logy",
+        "Escha Logy",
+        "Escha e Logy",
+        "Escha Logy Atelier",
+        "Escha and Logy no Atelier",
+        "Eshca and Logy",
+        "Escha & Logy",
+        "Escha Logy anime",
+        "Escha no Atelier",
+        "Atelier Escha e Logy",
+        "Escha Logy no Atelier Ita"
+      ],
+      "updatedAt": "2026-12-07T10:01:57.802Z"
+    },
+    "break blade": {
+      "key": "break blade",
+      "title": "Break Blade",
+      "jtitle": "Broken Blade",
+      "aliases": [
+        "Brek Blade",
+        "BreakBlade",
+        "BrokenBlade",
+        "Bureiku Bureido",
+        "Break Blade anime",
+        "Break Blade ita",
+        "Brak Blade",
+        "Broken Blaid"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "fushigi na somera chan": {
+      "key": "fushigi na somera chan",
+      "title": "Fushigi na Somera-chan",
+      "jtitle": "Fushigi na Somera-chan",
+      "aliases": [
+        "Somera-chan",
+        "Fushigina Somerachan",
+        "Fushigi na Somera",
+        "Fushigi na Somera chan",
+        "Somera chan",
+        "Fushigi Somera",
+        "Fushigina Somera",
+        "Somera-chan anime",
+        "Fushigi na Someracian"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "active raid": {
+      "key": "active raid",
+      "title": "Active Raid",
+      "jtitle": "Active Raid: Kidou Kyoushuushitsu Dai Hachi Gakari",
+      "aliases": [
+        "Active Raid Kidou Kyoushuushitsu",
+        "Active Raid Dai Hachi Gakari",
+        "ActiveRaid",
+        "Active Raid ita",
+        "Active Reid",
+        "Attive Raid",
+        "Active Raid anime",
+        "Active Raid 8",
+        "Active Raid stagione"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "dance with devils": {
+      "key": "dance with devils",
+      "title": "Dance with Devils",
+      "jtitle": "Dance with Devils",
+      "aliases": [
+        "DancewithDevils",
+        "Dance with Devil",
+        "Dans with Devils",
+        "Dance uith Devils",
+        "Dance with Devls",
+        "Dance with Devils ita",
+        "Dance with Devils anime",
+        "Dances with Devils",
+        "Dance with Devilz"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "onegai teacher": {
+      "key": "onegai teacher",
+      "title": "Onegai Teacher",
+      "jtitle": "Onegai☆Teacher",
+      "aliases": [
+        "Onegai Teacher anime",
+        "Onegai Teacher ita",
+        "Onegai Techer",
+        "Onegai Ticher",
+        "Onegai Teacher ep",
+        "Onegai Teacher sub",
+        "Onegai Teacer"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "full metal panic the second raid": {
+      "key": "full metal panic the second raid",
+      "title": "Full Metal Panic! The Second Raid",
+      "jtitle": "Full Metal Panic! The Second Raid",
+      "aliases": [
+        "Full Metal Panic The Second Raid",
+        "FMP The Second Raid",
+        "Full Metal Panic Second Raid",
+        "The Second Raid",
+        "FMP TSR",
+        "Full Metal Panic TSR",
+        "Full Metal Panic 2nd Raid",
+        "Full Metal Panic The Second Raid ita",
+        "Full Metal Panic The Second Raid anime",
+        "Full Metal Panic SecondRaid"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "yu gi oh 5d s": {
+      "key": "yu gi oh 5d s",
+      "title": "Yu-Gi-Oh! 5D's",
+      "jtitle": "Yu☆Gi☆Oh! 5D's",
+      "aliases": [
+        "YuGiOh 5Ds",
+        "5Ds",
+        "Yu Gi Oh 5Ds",
+        "Yu-Gi-Oh 5Ds",
+        "YuGiOh 5D",
+        "Yu-Gi-Oh 5D's anime",
+        "Yugioh 5Ds ita",
+        "Yugyoh 5Ds"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "towa no quon 1 utakata no kaben": {
+      "key": "towa no quon 1 utakata no kaben",
+      "title": "Towa no Quon 1: Utakata no Kaben",
+      "jtitle": "Towanoquon: The Ephemeral Petals",
+      "aliases": [
+        "Towa no Quon 1",
+        "Utakata no Kaben",
+        "Towa no Quon Utakata no Kaben",
+        "Towanoquon 1",
+        "Towa no Quon 1 Utakata",
+        "Towa no Quon 1 Ephemeral Petals",
+        "Towa no Quon Capitolo 1",
+        "Towa no Quon 1 ita",
+        "Towa no Quon 1 anime",
+        "Towa no Quon Utakata"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "towa no quon 2 konton no ranbu": {
+      "key": "towa no quon 2 konton no ranbu",
+      "title": "Towa no Quon 2: Konton no Ranbu",
+      "jtitle": "Towanoquon: Dancing Orchid in Chaos",
+      "aliases": [
+        "Towa no Quon 2",
+        "Konton no Ranbu",
+        "Towa no Quon 2 Konton no Ranbu",
+        "Towanoquon 2",
+        "Towa no Quon 2 Dancing Orchid",
+        "Towa no Quon Capitolo 2",
+        "Towa no Quon 2 ita",
+        "Towa no Quon 2 anime",
+        "Towa no Quon Konton",
+        "Towa no Quon 2 Chaos"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "towa no quon 3 mugen no renza": {
+      "key": "towa no quon 3 mugen no renza",
+      "title": "Towa no Quon 3: Mugen no Renza",
+      "jtitle": "Towanoquon: The Complicity of Dreams",
+      "aliases": [
+        "Towa no Quon 3",
+        "Mugen no Renza",
+        "Towa no Quon 3 Mugen no Renza",
+        "Towanoquon 3",
+        "Towa no Quon 3 Complicity of Dreams",
+        "Towa no Quon Capitolo 3",
+        "Towa no Quon 3 ita",
+        "Towa no Quon 3 anime",
+        "Towa no Quon Mugen",
+        "Towa no Quon 3 Renza"
+      ],
+      "updatedAt": "2026-12-07T10:02:07.477Z"
+    },
+    "towa no quon 4 guren no shoushin": {
+      "key": "towa no quon 4 guren no shoushin",
+      "title": "Towa no Quon 4: Guren no Shoushin",
+      "jtitle": "Towanoquon: The Roaring Anxiety",
+      "aliases": [
+        "Towa no Quon 4",
+        "Towa no Quon parte 4",
+        "Towanoquon 4",
+        "Towa no Quon Guren no Shoushin",
+        "Towa no Quon 4 Roaring Anxiety",
+        "Towa no Kuon 4",
+        "Towa no Quon quarta parte",
+        "Towa no Quon 4 sub ita",
+        "Towa no Quon 4 streaming",
+        "Towa no Quon 4 ita",
+        "Towanoquon 4 Guren no Shoshin"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "towa no quon 5 souzetsu no raifuku": {
+      "key": "towa no quon 5 souzetsu no raifuku",
+      "title": "Towa no Quon 5: Souzetsu no Raifuku",
+      "jtitle": "Towanoquon: The Return of the Invincible",
+      "aliases": [
+        "Towa no Quon 5",
+        "Towa no Quon parte 5",
+        "Towanoquon 5",
+        "Towa no Quon Souzetsu no Raifuku",
+        "Towa no Quon 5 Return of the Invincible",
+        "Towa no Kuon 5",
+        "Towa no Quon quinta parte",
+        "Towa no Quon 5 sub ita",
+        "Towa no Quon 5 streaming",
+        "Towa no Quon 5 ita",
+        "Towanoquon 5 Souzetsu no Raifuku"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "towa no quon 6 towa no quon": {
+      "key": "towa no quon 6 towa no quon",
+      "title": "Towa no Quon 6: Towa no Quon",
+      "jtitle": "Towanoquon: Eternal Quon",
+      "aliases": [
+        "Towa no Quon 6",
+        "Towa no Quon parte 6",
+        "Towanoquon 6",
+        "Towa no Quon Eternal Quon",
+        "Towa no Kuon 6",
+        "Towa no Quon finale",
+        "Towa no Quon 6 sub ita",
+        "Towa no Quon 6 streaming",
+        "Towa no Quon 6 ita",
+        "Towa no Quon ultima parte",
+        "Towanoquon 6 finale"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "area no kishi": {
+      "key": "area no kishi",
+      "title": "Area no Kishi",
+      "jtitle": "The Knight in the Area",
+      "aliases": [
+        "Areanokishi",
+        "Area no Kisci",
+        "Area no Kishi sub ita",
+        "Area no Kishi streaming",
+        "Area no Kishi ita",
+        "Il cavaliere dell area",
+        "Area no Kishi calcio",
+        "Area no Kishi serie",
+        "Are no Kishi",
+        "Area no Kisci anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "mawaru penguindrum": {
+      "key": "mawaru penguindrum",
+      "title": "Mawaru Penguindrum",
+      "jtitle": "Mawaru Penguindrum",
+      "aliases": [
+        "Penguindrum",
+        "Mawaru Pinguindrum",
+        "Mawaru Pengin Drum",
+        "Mawaru Penguindrum sub ita",
+        "Mawaru Penguindrum streaming",
+        "Mawaru Penguindrum ita",
+        "Penguin Drum",
+        "Mawaru Penguindrum anime",
+        "Mawaru Pinguin Drum",
+        "Penguindrum ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "air": {
+      "key": "air",
+      "title": "Air",
+      "jtitle": "Air",
+      "aliases": [
+        "Air anime",
+        "Air serie",
+        "Air sub ita",
+        "Air streaming",
+        "Air ita",
+        "Air key",
+        "Air tv",
+        "Air visual novel anime",
+        "Air drama",
+        "Air serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "air in summer": {
+      "key": "air in summer",
+      "title": "Air in Summer",
+      "jtitle": "Air in Summer",
+      "aliases": [
+        "Air in Summer sub ita",
+        "Air in Summer streaming",
+        "Air in Summer ita",
+        "Air summer edition",
+        "Air speciale summer",
+        "Air in Summer oav",
+        "Air in Summer special",
+        "Air in Summer anime",
+        "Air in Summer episodio",
+        "Air in Summer film"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "hangyakusei million arthur": {
+      "key": "hangyakusei million arthur",
+      "title": "Hangyakusei Million Arthur",
+      "jtitle": "Operation Han-Gyaku-Sei Million Arthur",
+      "aliases": [
+        "Million Arthur",
+        "Operation Han Gyaku Sei Million Arthur",
+        "Hangyakusei Milion Arthur",
+        "Hangyakusei Million Arthur sub ita",
+        "Hangyakusei Million Arthur streaming",
+        "Hangyakusei Million Arthur ita",
+        "Hangyakusei Million Arthur anime",
+        "Hangyakusei Million Arthur serie",
+        "Million Arthur anime",
+        "Hangyakusei Milion Artur"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "miru tights": {
+      "key": "miru tights",
+      "title": "Miru Tights",
+      "jtitle": "Miru Tights",
+      "aliases": [
+        "Miru Tights sub ita",
+        "Miru Tights streaming",
+        "Miru Tights ita",
+        "Miru Tights anime",
+        "Miru Taits",
+        "Mirutights",
+        "Miru Tights shorts",
+        "Miru Tights episodio",
+        "Miru Tights episodio 1",
+        "Miru Tights ep"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
+    },
+    "katsute kami datta kemono tachi e": {
+      "key": "katsute kami datta kemono tachi e",
+      "title": "Katsute Kami Datta Kemono-tachi e",
+      "jtitle": "To the Abandoned Sacred Beasts",
+      "aliases": [
+        "Katsute Kami datta Kemono tachi e",
+        "Katsute Kami datta",
+        "Kemono tachi e",
+        "Katsute Kami datta Kemono tachi e sub ita",
+        "Katsute Kami datta Kemono tachi e streaming",
+        "Katsute Kami datta Kemono tachi e ita",
+        "Katsute Kami datta Kemono tachi",
+        "Sacred Beasts anime",
+        "Katsute Kami datta Kemono tachi e anime",
+        "Katsute Kami datta Kemono tachi e serie"
+      ],
+      "updatedAt": "2026-12-07T10:02:13.692Z"
     }
   },
   "searchIndex": {},
@@ -17681,6 +18210,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637733698-t6bhl",
+      "timestamp": "2026-12-07T10:02:13.692Z",
+      "section": "anime",
+      "summary": "Indicizzate 679 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637658374-n9buh",
       "timestamp": "2026-12-07T10:00:58.362Z",
