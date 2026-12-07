@@ -1149,6 +1149,16 @@
     ]
   },
   {
+    "normalizedTitle": "black butler 2",
+    "mal_id": 6707,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "black butler book of circus",
+    "mal_id": 22145,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "black butler book of the atlantic",
     "mal_id": 31812,
     "fillerEpisodes": []
@@ -2289,6 +2299,11 @@
   {
     "normalizedTitle": "danmachi gaiden sword oratoria",
     "mal_id": 32887,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "danshi koukousei no nichijou",
+    "mal_id": 11843,
     "fillerEpisodes": []
   },
   {
@@ -4050,6 +4065,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "elsword el lady",
+    "mal_id": 32613,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "emiya san chi no kyou no gohan",
     "mal_id": 37033,
     "fillerEpisodes": []
@@ -4760,6 +4780,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "girls und panzer",
+    "mal_id": 14131,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "given",
     "mal_id": 39533,
     "fillerEpisodes": []
@@ -5020,6 +5045,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "haiyore nyaruko san",
+    "mal_id": 11785,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "haiyore nyaruko san f",
     "mal_id": 26023,
     "fillerEpisodes": []
@@ -5198,6 +5228,32 @@
     "normalizedTitle": "hatsukoi monster",
     "mal_id": 31109,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hayate no gotoku",
+    "mal_id": 2026,
+    "fillerEpisodes": [
+      18,
+      19,
+      26,
+      27,
+      28,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      45,
+      46,
+      48,
+      50,
+      51
+    ]
   },
   {
     "normalizedTitle": "he does a body good",
@@ -5636,6 +5692,11 @@
   {
     "normalizedTitle": "hugtto pretty cure x futari wa pretty cure movie all stars memories",
     "mal_id": 37501,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hundred",
+    "mal_id": 31338,
     "fillerEpisodes": []
   },
   {
@@ -6291,6 +6352,19 @@
     "normalizedTitle": "juushinki pandora",
     "mal_id": 33531,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "k on",
+    "mal_id": 5680,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "k on 2",
+    "mal_id": 7791,
+    "fillerEpisodes": [
+      25,
+      26
+    ]
   },
   {
     "normalizedTitle": "k on keikaku",
@@ -7313,6 +7387,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "lucky star",
+    "mal_id": 1887,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "lucky star original na visual to animation",
     "mal_id": 4472,
     "fillerEpisodes": []
@@ -7580,6 +7659,11 @@
   {
     "normalizedTitle": "mahou shoujo site",
     "mal_id": 36266,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "mahoujin guru guru 2017",
+    "mal_id": 34745,
     "fillerEpisodes": []
   },
   {
@@ -10166,6 +10250,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "rosario to vampire",
+    "mal_id": 2993,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "rosario to vampire 2",
+    "mal_id": 4214,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "rozen maiden zuruckspulen",
     "mal_id": 18041,
     "fillerEpisodes": []
@@ -10433,6 +10527,16 @@
   {
     "normalizedTitle": "seisen cerberus ryuukoku no fatalites",
     "mal_id": 32595,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "seitokai yakuindomo",
+    "mal_id": 8675,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "seitokai yakuindomo 2",
+    "mal_id": 20847,
     "fillerEpisodes": []
   },
   {
@@ -11701,6 +11805,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "the irresponsible galaxy tylor",
+    "mal_id": 35730,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "the king s avatar",
     "mal_id": 33926,
     "fillerEpisodes": []
@@ -12855,6 +12964,11 @@
   {
     "normalizedTitle": "yama no susume 3",
     "mal_id": 35672,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yamada kun to 7 nin no majo",
+    "mal_id": 28677,
     "fillerEpisodes": []
   },
   {
