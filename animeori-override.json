@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 302,
-  "updatedAt": "2026-12-07T10:39:22.169Z",
+  "version": 304,
+  "updatedAt": "2026-12-07T10:39:38.464Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -18,7 +18,134 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
-  "animeOverrides": {},
+  "animeOverrides": {
+    "one-piece-ita.d5nahE": {
+      "slug": "one-piece-ita.d5nahE",
+      "updatedAt": "2026-12-06T02:08:19.869Z",
+      "title": "One Piece (ITA)",
+      "jtitle": "One Piece (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBZcIwQMLE9CXlUJcQ.jpg",
+      "type": "TV",
+      "isDub": true,
+      "searchAliases": [
+        "one piece",
+        "One Piece ITA",
+        "One Piece Italiano",
+        "One Piece Doppiato",
+        "OnePiece",
+        "OnePiece ITA",
+        "OP",
+        "OP ITA",
+        "Wan Pisu",
+        "Wanpisu",
+        "Wan Pīsu",
+        "One Peace",
+        "OnePeace",
+        "One Peace ITA",
+        "One Pice",
+        "OnePice",
+        "One Pice ITA",
+        "One Pece",
+        "OnePece",
+        "One Peice",
+        "OnePeice",
+        "On Piece",
+        "OnPiece",
+        "One Pies",
+        "OnePies",
+        "One Pisce",
+        "Uan Pis",
+        "Uanpis",
+        "One Piece All arrembaggio",
+        "All arrembaggio",
+        "One Piece dub ita",
+        "One Piece audio ita"
+      ]
+    },
+    "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W": {
+      "slug": "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W",
+      "updatedAt": "2026-12-06T01:55:39.012Z",
+      "title": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "jtitle": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAUHe1UzRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "searchAliases": [
+        "atack on titan",
+        "Magic Repo Man",
+        "Magic Repoman",
+        "Majic Repo Man",
+        "Magic Repo Men",
+        "Magic Repo Man Dumped by My Party",
+        "Dumped by My Party",
+        "Cute Support Fairy",
+        "Magic Repo Man Cute Support Fairy",
+        "Magic Repo Man Ill Cash In",
+        "Kashita Maryoku",
+        "Kashita Marioku",
+        "Cashita Maryoku",
+        "Kashita Maryoku wa Revo Barai",
+        "Kashita Maryoku Revo Barai",
+        "Revo Barai",
+        "Rebo Barai",
+        "Revo Barai de Kyousei Choushuu",
+        "Kyousei Choushuu",
+        "Kyosei Choshu",
+        "Kyousei Choushu",
+        "Kyosei Choushuu",
+        "Kiose Choshu",
+        "Kyousei Choshuu",
+        "Kashita Maryoku wa Rebo Barai",
+        "Kashita Maryoku de Kyousei Choushuu",
+        "Kashita Maryoku wa Revo Barai de Kyosei Choshu",
+        "Magic Repo Man Become the Strongest",
+        "Magic Repo Man Ita",
+        "Kashita Maryoku Ita",
+        "Revo Barai Ita"
+      ]
+    },
+    "my-girlfriends-friend.JZBR4": {
+      "slug": "my-girlfriends-friend.JZBR4",
+      "updatedAt": "2026-12-06T01:58:03.678Z",
+      "title": "My Girlfriend's Friend",
+      "jtitle": "Kanojo no Tomodachi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgzDzdQRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "searchAliases": [
+        "test",
+        "My Girlfriends Friend",
+        "My Girlfriend Friend",
+        "My Girlfrend's Friend",
+        "My Girlfrends Friend",
+        "My Girlfriends Frend",
+        "My Girlfrend Frend",
+        "My Girlfreind's Friend",
+        "My Girlfriend's Freind",
+        "My Girlfrind's Friend",
+        "My Girlfriend's Frind",
+        "MyGirlfriendsFriend",
+        "Girlfriend's Friend",
+        "Girlfriends Friend",
+        "L'amica della mia ragazza",
+        "L amica della mia ragazza",
+        "Amica della mia ragazza",
+        "L'amica della mia ragaza",
+        "Kanojono Tomodachi",
+        "Kanojo Tomodachi",
+        "Kanojo no Tomodaci",
+        "Canogio no Tomodachi",
+        "Kanojo no Tomodaki",
+        "Kanojo no Tomodashi",
+        "Kanojo no Tomodach",
+        "Kanojo no Tomodacchi",
+        "Kanojyo no Tomodachi",
+        "Kanjo no Tomodachi",
+        "Kanojo no Tomdachi",
+        "Kanojo no Tomodchi"
+      ]
+    }
+  },
   "seriesAliases": {
     "black clover": {
       "key": "black clover",
@@ -58253,6 +58380,545 @@
         "Nana Toshi Monogatari Arctic Front"
       ],
       "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "inferno cop": {
+      "key": "inferno cop",
+      "title": "Inferno Cop",
+      "jtitle": "Inferno Cop",
+      "aliases": [
+        "InfernoCop",
+        "InfernoCop Anime",
+        "Infernocop serie",
+        "Inferno cop ita",
+        "Inferno cop sub",
+        "Infernokop",
+        "Inferno cop anime ita",
+        "Inferno cop streaming",
+        "Inferno cop sub ita",
+        "Infernocop serie tv",
+        "Inferno cop completo"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "dr slump": {
+      "key": "dr slump",
+      "title": "Dr. Slump",
+      "jtitle": "Dr. Slump",
+      "aliases": [
+        "Dr Slump",
+        "Dottor Slump",
+        "Dr.Slump Arale",
+        "Dr Slump e Arale",
+        "Dottor Slump e Arale",
+        "Dr Slump serie",
+        "DrSlump",
+        "DottorSlump",
+        "Dr Slamp",
+        "Dottor Slamp",
+        "Dr Slump anime",
+        "Dr Slump ita"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "jin roh uomini e lupi": {
+      "key": "jin roh uomini e lupi",
+      "title": "Jin-Roh - Uomini e lupi",
+      "jtitle": "Jin-Rou",
+      "aliases": [
+        "Jin Roh",
+        "Jin-Roh",
+        "Jin Rou",
+        "JinRoh",
+        "Jin Roh Uomini e Lupi",
+        "Jin Roh Film",
+        "Jin Roh anime",
+        "Jin Roh ITA",
+        "Jin-Roh Uomini e Lupi",
+        "Jin Ro",
+        "Jinro"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits dan il guerriero rosso": {
+      "key": "battle spirits dan il guerriero rosso",
+      "title": "Battle Spirits - Dan il Guerriero Rosso",
+      "jtitle": "Battle Spirits: Shounen Gekiha Dan",
+      "aliases": [
+        "Battle Spirits Dan",
+        "Battle Spirits Dan il guerriero",
+        "Battle Spirits Shounen Gekiha Dan",
+        "Battle Spirits 1",
+        "Battle Spirits serie 1",
+        "BS Dan il guerriero rosso",
+        "Battlespirits Dan",
+        "Battle Spirits Dan ITA",
+        "Battle Spirits prima serie",
+        "Battle Spirit Dan",
+        "Battle Spirits Dan guerriero"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits brave": {
+      "key": "battle spirits brave",
+      "title": "Battle Spirits - Brave",
+      "jtitle": "Battle Spirits: Brave",
+      "aliases": [
+        "Battle Spirits Brave",
+        "Battle Spirits Brave ITA",
+        "Battle Spirits 2",
+        "Battle Spirits serie 2",
+        "BS Brave",
+        "Battlespirits Brave",
+        "Battle Spirits Brave sub",
+        "Battle Spirits Brave anime",
+        "Battle Spirit Brave",
+        "Battle Spirits Brave ita streaming",
+        "Brave Battle Spirits"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits heroes": {
+      "key": "battle spirits heroes",
+      "title": "Battle Spirits - Heroes",
+      "jtitle": "Battle Spirits: Heroes",
+      "aliases": [
+        "Battle Spirits Heroes",
+        "Battle Spirits Heroes ITA",
+        "Battle Spirits 3",
+        "Battle Spirits serie 3",
+        "BS Heroes",
+        "Battlespirits Heroes",
+        "Battle Spirits Heroes sub",
+        "Battle Spirits Heroes anime",
+        "Battle Spirit Heroes",
+        "Battle Spirits Heroes ita streaming",
+        "Heroes Battle Spirits"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "battle spirits sword eyes": {
+      "key": "battle spirits sword eyes",
+      "title": "Battle Spirits - Sword Eyes",
+      "jtitle": "Battle Spirits: Sword Eyes",
+      "aliases": [
+        "Battle Spirits Sword Eyes",
+        "Battle Spirits Sword Eyes ITA",
+        "Battle Spirits 4",
+        "BS Sword Eyes",
+        "Battlespirits Sword Eyes",
+        "Battle Spirits Sword Eyes sub",
+        "Battle Spirits Sword Eyes anime",
+        "Battle Spirit Sword Eyes",
+        "Battle Spirits Sword Eyes streaming",
+        "Sword Eyes Battle Spirits"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "super gals tre ragazze alla moda": {
+      "key": "super gals tre ragazze alla moda",
+      "title": "Super GALS! Tre Ragazze alla Moda",
+      "jtitle": "Super GALS! Kotobuki Ran",
+      "aliases": [
+        "Super Gals",
+        "Super Gals Tre Ragazze",
+        "Super Gals ITA",
+        "Super Gals anime",
+        "Super Gals serie",
+        "Super Gals Tre Ragazze alla Moda",
+        "SuperGals",
+        "Super Gals sub",
+        "Super Gals streaming",
+        "Super Gals Kotobuki",
+        "SuperGals Tre Ragazze"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "first squad the moment of truth": {
+      "key": "first squad the moment of truth",
+      "title": "First Squad: The Moment of Truth",
+      "jtitle": "First Squad: The Moment of Truth",
+      "aliases": [
+        "First Squad",
+        "First Squad Moment of Truth",
+        "First Squad ITA",
+        "First Squad film",
+        "First Squad anime",
+        "First Squad The Moment of Truth",
+        "First Squad sub",
+        "First Squad sub ita",
+        "First Squad streaming",
+        "First Squad completo",
+        "First Squad il momento della verita"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "milky highway": {
+      "key": "milky highway",
+      "title": "Milky☆Highway",
+      "jtitle": "Milky☆Highway",
+      "aliases": [
+        "Milky Highway",
+        "MilkyHighway",
+        "Milky Highway anime",
+        "Milky Highway ITA",
+        "Milky Highway sub",
+        "Milky Highway streaming",
+        "MilkyHighway anime",
+        "Milky Highway serie",
+        "Milky Highway sub ita",
+        "Milky Hiway",
+        "Milky Haiway",
+        "Milky Highway completo"
+      ],
+      "updatedAt": "2026-12-07T10:39:26.132Z"
+    },
+    "un oceano di avventure per tico e nancy": {
+      "key": "un oceano di avventure per tico e nancy",
+      "title": "Un oceano di avventure per Tico e Nancy",
+      "jtitle": "Nanatsu no Umi no Tico",
+      "aliases": [
+        "Tico e Nancy",
+        "Tico of the Seven Seas",
+        "Tico and Nancy",
+        "Tico e Nensi",
+        "Un oceano di avventure",
+        "Nanatsu no Tico",
+        "Tiko e Nancy",
+        "Tico e nancy anime",
+        "Tico e Nansy",
+        "Tico e Nanzi",
+        "Tico and nancy un oceano di avventure"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "l isola di giovanni": {
+      "key": "l isola di giovanni",
+      "title": "L'isola di Giovanni",
+      "jtitle": "Giovanni no Shima",
+      "aliases": [
+        "Isola di Giovanni",
+        "Isola di Giuanni",
+        "Lisola di Giovanni",
+        "Giovanni Island",
+        "Giovanni no Sima",
+        "Giuvanni no Shima",
+        "L isola di Giovanni anime",
+        "Isola di Giovanin",
+        "Giovanni no Scima",
+        "Lisola di Giuanni"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "sandy dai mille colori": {
+      "key": "sandy dai mille colori",
+      "title": "Sandy dai mille colori",
+      "jtitle": "Mahou no Idol Pastel Yumi",
+      "aliases": [
+        "Sandy mille colori",
+        "Pastel Yumi",
+        "Sandy dai 1000 colori",
+        "Sandi dai mille colori",
+        "Sandy dei mille colori",
+        "Mahou no Idol Pastel Iumi",
+        "Sandy millecolori",
+        "Pastel Yumi anime",
+        "Sandi 1000 colori",
+        "Sandy dai mille colori anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "nana supergirl": {
+      "key": "nana supergirl",
+      "title": "Nanà Supergirl",
+      "jtitle": "Nanako SOS",
+      "aliases": [
+        "Nana Supergirl",
+        "Nana Super Girl",
+        "Nanako S.O.S.",
+        "Nanna Supergirl",
+        "Nana Supergirl anime",
+        "Nana Supergurl",
+        "Nanako SOS anime",
+        "Nanna Super Girl",
+        "Nana Supergir"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "garo guren no tsuki": {
+      "key": "garo guren no tsuki",
+      "title": "Garo: Guren no Tsuki",
+      "jtitle": "Garo: Crimson Moon",
+      "aliases": [
+        "Garo Crimson Moon",
+        "Garo Guren no Tsuki",
+        "Guren no Tsuki",
+        "Garo Crimson Moon anime",
+        "Garo Guren no Tsuki anime",
+        "Garo Guren no Suki",
+        "Garo Guren no Tzuki",
+        "Crimson Moon Garo",
+        "Garo Guren no Tsuqui",
+        "Garo guren no tsuki sub",
+        "Guren no Tsuki anime",
+        "Garo luna cremisi"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "le nuove avventure di pinocchio": {
+      "key": "le nuove avventure di pinocchio",
+      "title": "Le nuove avventure di Pinocchio",
+      "jtitle": "Pinocchio yori Piccolino no Bouken",
+      "aliases": [
+        "Pinocchio anime",
+        "Le avventure di Pinocchio",
+        "Piccolino no Bouken",
+        "Pinocchio yori Piccolino",
+        "Nuove avventure di Pinocchio",
+        "Pinocchio yori Pikkolino",
+        "Le nuove avventure di Pinocchio anime",
+        "Pinocchio e le nuove avventure",
+        "Piccolino Pinocchio",
+        "Pinocchio yori Piccolino no Boken"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "la leggenda di hikari": {
+      "key": "la leggenda di hikari",
+      "title": "La leggenda di Hikari",
+      "jtitle": "Hikari no Densetsu",
+      "aliases": [
+        "Hikari Densetsu",
+        "Leggenda di Hikari",
+        "Hikari no Denzetsu",
+        "Hikari no Densetsu anime",
+        "Hikari no Densetsu sub",
+        "Hikari no Dencetsu",
+        "La legenda di Hikari",
+        "La leggenda di Hicari",
+        "Hikari no Densetsu ita",
+        "La leggenda di Hikari anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "il segreto della sabbia": {
+      "key": "il segreto della sabbia",
+      "title": "Il segreto della sabbia",
+      "jtitle": "Patapata Hikousen no Bouken",
+      "aliases": [
+        "Patapata Hikousen",
+        "Segreto della sabbia",
+        "Patapata Hikousen no Boken",
+        "Il segreto della sabbia anime",
+        "Patapata Hikousen no Bouken anime",
+        "Il segreto della sabbia ita",
+        "Patapata Hikusen",
+        "Il segreto della sabia",
+        "Segreto sabbia",
+        "Patapata Hikousen no Bouken sub"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "this monster wants to eat me": {
+      "key": "this monster wants to eat me",
+      "title": "This Monster Wants to Eat Me",
+      "jtitle": "Watashi wo Tabetai, Hitodenashi",
+      "aliases": [
+        "Watashi wo Tabetai Hitodenashi",
+        "Watashi wo Tabetai Hitodenashi anime",
+        "This Monster Wants to Eat Me anime",
+        "Watashi wo Tabetai",
+        "This Monster Wants to Eat Me sub",
+        "Monster wants to eat me",
+        "Watashi o Tabetai Hitodenashi",
+        "Watashi wo Tabetai Hitodenashi ita",
+        "This Monster Wants to Eat Me manga",
+        "Watashi wo Tabetai Hitodenasci",
+        "Monster wants to eat me anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "la principessa zaffiro": {
+      "key": "la principessa zaffiro",
+      "title": "La principessa Zaffiro",
+      "jtitle": "Ribbon no Kishi",
+      "aliases": [
+        "Princess Knight",
+        "Principessa Zaffiro",
+        "Ribbon no Kishi anime",
+        "Ribbon no Kisi",
+        "Zaffiro principessa",
+        "La principessa Zafiro",
+        "Ribbon no Kishi ita",
+        "Principessa Zaffiro anime",
+        "Princess Knight anime",
+        "Ribbon no Kishi sub"
+      ],
+      "updatedAt": "2026-12-07T10:39:33.590Z"
+    },
+    "oomuro ke dear friends": {
+      "key": "oomuro ke dear friends",
+      "title": "Oomuro-ke: Dear Friends",
+      "jtitle": "Oomuro-ke: Dear Friends",
+      "aliases": [
+        "Oomuroke",
+        "Oomuro ke",
+        "Omuroke",
+        "Omuro ke",
+        "Oomuro family",
+        "Dear Friends",
+        "Oomuro ke Dear Friends anime",
+        "Omuro ke Dear Friends",
+        "Oomuroke Dear Friends",
+        "Oomuro ke film"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "new panty stocking with garterbelt": {
+      "key": "new panty stocking with garterbelt",
+      "title": "New Panty & Stocking with Garterbelt",
+      "jtitle": "New Panty & Stocking with Garterbelt",
+      "aliases": [
+        "New Panty and Stocking",
+        "Panty e Stocking nuovo",
+        "New Panty Stocking",
+        "Panty and Stocking 2",
+        "Panty e Stocking",
+        "New Panty and Stocking with Garterbelt",
+        "New P and S",
+        "New Panty Stocking anime",
+        "New Panty and Stocking ITA"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "seishun buta yarou wa randoseru girl no yume wo minai": {
+      "key": "seishun buta yarou wa randoseru girl no yume wo minai",
+      "title": "Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai",
+      "jtitle": "Rascal Does Not Dream of a Knapsack Kid",
+      "aliases": [
+        "Knapsack Kid",
+        "Seishun Buta Yarou Randoseru",
+        "Bunny Girl Senpai film",
+        "Rascal Does Not Dream Randoseru",
+        "Seishun Buta Yarou film",
+        "Rascal Does Not Dream of a Knapsack",
+        "Seishun Buta Yarou 6",
+        "Randoseru Girl no Yume",
+        "Rascal Knapsack Kid"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "kilari": {
+      "key": "kilari",
+      "title": "Kilari",
+      "jtitle": "Kirarin Revolution",
+      "aliases": [
+        "Kilari anime",
+        "Kirarin Rev",
+        "Kilari revolution",
+        "Kilari cartone",
+        "Kirarin",
+        "Kilari serie",
+        "Kilari italiana",
+        "Kirarin Revolution anime",
+        "Kilari ita"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "tattoon master": {
+      "key": "tattoon master",
+      "title": "Tattoon Master",
+      "jtitle": "Tattoon Master",
+      "aliases": [
+        "Taton Master",
+        "TattoonMaster",
+        "Tattoon",
+        "Tattun Master",
+        "Tattoo Master",
+        "Tattoon Master anime",
+        "Tattoon Master OVA",
+        "Tattoon Master sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "rick and morty the anime": {
+      "key": "rick and morty the anime",
+      "title": "Rick and Morty: The Anime",
+      "jtitle": "Rick and Morty: The Anime",
+      "aliases": [
+        "Rick and Morty Anime",
+        "Rick e Morty anime",
+        "Rick and Morty Japanese version",
+        "Rick and Morty Anime serie",
+        "Rick and Morty anime ita",
+        "Rick e Morty",
+        "Rick and Morty the anime sub",
+        "Rick and Morty Japanese"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "the mononoke lecture logs of chuzenji sensei he just solves all the mysteries": {
+      "key": "the mononoke lecture logs of chuzenji sensei he just solves all the mysteries",
+      "title": "The Mononoke Lecture Logs of Chuzenji-sensei: He Just Solves All the Mysteries",
+      "jtitle": "Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara.",
+      "aliases": [
+        "Chuzenji Sensei Mononoke",
+        "Chuuzenji sensei",
+        "Chuzenji sensei lecture logs",
+        "Mononoke Lecture Logs",
+        "Sensei ga Nazo wo Hodoite Shimau kara",
+        "Chuzenji Mononoke",
+        "Chuuzenji sensei anime",
+        "Chuzenji sensei mystery",
+        "Chuzenji sensei misteri"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "chuuzenji sensei mini anime": {
+      "key": "chuuzenji sensei mini anime",
+      "title": "Chuuzenji-sensei Mini Anime",
+      "jtitle": "Chibizenji-sensei Inokori Kougiroku",
+      "aliases": [
+        "Chibizenji sensei",
+        "Chibizenji",
+        "Chuuzenji mini",
+        "Chibizenji sensei Inokori Kougiroku",
+        "Chuuzenji sensei chibi",
+        "Chuuzenji mini anime",
+        "Chibizenji anime",
+        "Chuuzenji short anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "marry me let s have a baby": {
+      "key": "marry me let s have a baby",
+      "title": "Marry Me, Let's Have a Baby",
+      "jtitle": "Dekichau made Kon",
+      "aliases": [
+        "Marry Me Let's Have a Baby",
+        "Marry Me Let s Have a Baby",
+        "Marry Me baby",
+        "Dekichau made Kon anime",
+        "Marry Me Let's Have a Baby anime",
+        "Marry Me baby anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
+    },
+    "dragon raja 2 the mourner s eyes": {
+      "key": "dragon raja 2 the mourner s eyes",
+      "title": "Dragon Raja 2 -The Mourner's Eyes",
+      "jtitle": "Long Zu II: Daowangzhe Zhi Tong",
+      "aliases": [
+        "Dragon Raja 2",
+        "The Mourner's Eyes",
+        "Dragon Raja 2 Mourner's Eyes",
+        "Long Zu 2",
+        "Dragon Raja 2 The Mourner s Eyes",
+        "Dragon Raja seconda stagione",
+        "Dragon Raja II",
+        "Dragon Raja 2 sub ita",
+        "Dragon Raja 2 anime"
+      ],
+      "updatedAt": "2026-12-07T10:39:38.464Z"
     }
   },
   "searchIndex": {},
@@ -58295,6 +58961,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639978486-blghe",
+      "timestamp": "2026-12-07T10:39:38.464Z",
+      "section": "anime",
+      "summary": "Indicizzate 2965 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639962197-92qoy",
       "timestamp": "2026-12-07T10:39:22.169Z",
@@ -58588,12 +59260,6 @@
       "timestamp": "2026-12-07T10:12:05.326Z",
       "section": "anime",
       "summary": "Indicizzate 1171 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638296936-49f79",
-      "timestamp": "2026-12-07T10:11:36.925Z",
-      "section": "anime",
-      "summary": "Indicizzate 1141 serie uniche con alias ed errori AI"
     }
   ]
 }
