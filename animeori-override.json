@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 337,
-  "updatedAt": "2026-12-07T14:10:53.000Z",
+  "version": 338,
+  "updatedAt": "2026-12-07T18:11:45.481Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -59638,9 +59638,44 @@
         "Dragon Ball film castello",
         "Dragon Ball 2",
         "Dragon Bal La bella addormentata",
-        "Castello dei misteri DB"
+        "Castello dei misteri DB",
+        "Yamosh",
+        "Dragon Ball Super: Broly",
+        "Dragon Ball",
+        "Dragon Ball Super",
+        "Broly",
+        "Yamoshi",
+        "DBS Broly",
+        "Dragon Ball Broly",
+        "Dragon Ball Z",
+        "DB Super",
+        "DBZ",
+        "Leggenda del Super Saiyan",
+        "Super Saiyan Legend",
+        "Legendary Super Saiyan",
+        "Yamoshi SSJ",
+        "Saiyan God",
+        "Yamosh typo",
+        "Yamoshi DB",
+        "Dragon Ball film",
+        "Dragon Ball movie",
+        "DBS movie",
+        "Yamoshi form",
+        "Super Saiyan God",
+        "Super Saiyan God original",
+        "Yamoshi Dragon Ball",
+        "Yamoshi DBZ",
+        "Yamoshi DBS",
+        "Yamoshi Super",
+        "Yamoshi origin",
+        "Yamosh anime",
+        "DB Super movie",
+        "Dragon Ball Yamoshi",
+        "Leggenda Saiyan",
+        "Super Saiyan Divino",
+        "Yamosh search"
       ],
-      "updatedAt": "2026-12-07T10:33:25.790Z"
+      "updatedAt": "2026-12-07T18:11:45.481Z"
     },
     "the prince of tennis ii u 17 world cup": {
       "key": "the prince of tennis ii u 17 world cup",
@@ -64049,6 +64084,12 @@
   },
   "changelog": [
     {
+      "id": "1796667105523-wit7a",
+      "timestamp": "2026-12-07T18:11:45.481Z",
+      "section": "anime",
+      "summary": "Ricerca AI memorizzata per serie (\"Yamosh\" -> \"Dragon Ball Super: Broly\")"
+    },
+    {
       "id": "1796652376173-akozh",
       "timestamp": "2026-12-07T14:06:16.134Z",
       "section": "anime",
@@ -64341,12 +64382,6 @@
       "timestamp": "2026-12-07T10:15:06.543Z",
       "section": "anime",
       "summary": "Indicizzate 1325 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638438003-16oyy",
-      "timestamp": "2026-12-07T10:13:57.988Z",
-      "section": "anime",
-      "summary": "Indicizzate 1831 serie uniche con alias ed errori AI"
     }
   ]
 }
