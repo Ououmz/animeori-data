@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 214,
-  "updatedAt": "2026-12-07T10:17:02.239Z",
+  "version": 215,
+  "updatedAt": "2026-12-07T10:17:10.567Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -39665,6 +39665,182 @@
         "Made in abyss journey dawn"
       ],
       "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "warlords of sigrdrifa": {
+      "key": "warlords of sigrdrifa",
+      "title": "Warlords of Sigrdrifa",
+      "jtitle": "Senyoku no Sigrdrifa",
+      "aliases": [
+        "Warlords of Sigdrifa",
+        "Signrdrifa",
+        "Warlords of Sigrdrifa anime",
+        "Senyoku no Sigurdrifa",
+        "Warlords of Sigrdrifa sub ita",
+        "Sigrdrifa",
+        "Warlords of Sigfrida",
+        "Warlords of Sigridrifa",
+        "Senyoku no Sigrdrifa ita"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "the god of high school": {
+      "key": "the god of high school",
+      "title": "The God of High School",
+      "jtitle": "The God of High School",
+      "aliases": [
+        "God of Highschool",
+        "GoH",
+        "GOHS",
+        "The God of Highschool anime",
+        "God of High School sub ita",
+        "The God of Haiscul",
+        "God of High School ita",
+        "God of Highschool anime",
+        "G O H",
+        "The God of High School serie"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "i m standing on a million lives": {
+      "key": "i m standing on a million lives",
+      "title": "I'm Standing on a Million Lives",
+      "jtitle": "100-man no Inochi no Ue ni Ore wa Tatteiru",
+      "aliases": [
+        "Im Standing on a Million Lives",
+        "Million Lives",
+        "I am standing on a million lives",
+        "100 man no inochi",
+        "I'm Standing on a Million Lives anime",
+        "Million Lives anime",
+        "Standing on a million lives",
+        "I m standing on a million lives",
+        "100man no inochi"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "tonikaku kawaii": {
+      "key": "tonikaku kawaii",
+      "title": "Tonikaku Kawaii",
+      "jtitle": "TONIKAWA: Over The Moon For You",
+      "aliases": [
+        "TONIKAWA",
+        "Over The Moon For You",
+        "Tonikaku Cawaii",
+        "Tonikawa anime",
+        "Tonikaku Kawai",
+        "Tonikaku Kawaii sub ita",
+        "Tonikaku Kawaii ita",
+        "Tonikawa Over The Moon",
+        "Tonikaku Kawayi",
+        "Tonikaku Kawaii anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "otherside picnic": {
+      "key": "otherside picnic",
+      "title": "Otherside Picnic",
+      "jtitle": "Urasekai Picnic",
+      "aliases": [
+        "Other Side Picnic",
+        "Otherside Pic nic",
+        "Urasekai Piknik",
+        "Otherside Picnic anime",
+        "Urasekai Picnic sub ita",
+        "Otherside Picnik",
+        "Ura sekai picnic",
+        "Otherside Picnic ita",
+        "Otherside Picnic sub"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "scrapped princess": {
+      "key": "scrapped princess",
+      "title": "Scrapped Princess",
+      "jtitle": "Scrapped Princess",
+      "aliases": [
+        "Scraped Princess",
+        "Scrapped Princes",
+        "Scrap Princess",
+        "Scrapped Princess anime",
+        "Scrapped Princess sub ita",
+        "Skrapped Princess",
+        "Scrapped Princess ita",
+        "Scrapped Princesa",
+        "Scrapd Princess",
+        "Scrapped Princess serie"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "teekyuu": {
+      "key": "teekyuu",
+      "title": "Teekyuu",
+      "jtitle": "Teekyu",
+      "aliases": [
+        "Te-kyuu",
+        "Tekyu",
+        "Teekyu anime",
+        "Teekyuu sub ita",
+        "Teekyu ita",
+        "Teekyuu anime sub",
+        "Teekyuu comedy",
+        "Teekyuu serie",
+        "Te kyu"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "skate leading stars": {
+      "key": "skate leading stars",
+      "title": "Skate-Leading☆Stars",
+      "jtitle": "Skate-Leading☆Stars",
+      "aliases": [
+        "Skate-Leading Stars",
+        "Skate Leading Stars",
+        "Skate Leading Star",
+        "Skate Leading Stars anime",
+        "Skate-Leading Stars sub ita",
+        "Skate Leading Stars ita",
+        "Skateleading Stars",
+        "Skate Leading Stars sub",
+        "Skate Leading Star anime",
+        "Skate Leading Stars serie",
+        "Skate Leading Stars eng"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "with a dog and a cat every day is fun": {
+      "key": "with a dog and a cat every day is fun",
+      "title": "With a Dog AND a Cat, Every Day is Fun",
+      "jtitle": "Inu to Neko Docchi mo Katteru to Mainichi Tanoshii",
+      "aliases": [
+        "With a Dog and a Cat Every Day is Fun",
+        "Dog and Cat Every Day is Fun",
+        "Inu to Neko",
+        "With a dog and a cat",
+        "Inu to Neko anime",
+        "With a dog and a cat anime",
+        "Inu to Neko sub ita",
+        "Inu to Neko ita",
+        "Inu to Neko Docchi mo",
+        "With a dog and a cat everyday"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "miyo un amore felino": {
+      "key": "miyo un amore felino",
+      "title": "Miyo - Un amore felino",
+      "jtitle": "Nakitai Watashi wa Neko wo Kaburu",
+      "aliases": [
+        "Miyo Un Amore Felino",
+        "Miyo un amore felino film",
+        "Miyo un amore felino ita",
+        "Nakitai Watashi wa Neko",
+        "Miyo un amore felino anime",
+        "A whisker away",
+        "A whisker away ita",
+        "Nakitai Watashi wa Neko wo Kaburu sub ita",
+        "Miyo un amore felino streaming"
+      ],
+      "updatedAt": "2026-12-07T10:17:10.567Z"
     }
   },
   "searchIndex": {},
