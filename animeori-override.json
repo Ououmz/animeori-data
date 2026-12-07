@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 297,
-  "updatedAt": "2026-12-07T10:38:02.761Z",
+  "version": 298,
+  "updatedAt": "2026-12-07T10:38:05.035Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -18,7 +18,134 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
-  "animeOverrides": {},
+  "animeOverrides": {
+    "my-girlfriends-friend.JZBR4": {
+      "slug": "my-girlfriends-friend.JZBR4",
+      "updatedAt": "2026-12-06T01:58:03.678Z",
+      "title": "My Girlfriend's Friend",
+      "jtitle": "Kanojo no Tomodachi",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgzDzdQRwtCVw.jpg",
+      "type": "ONA",
+      "isDub": false,
+      "searchAliases": [
+        "test",
+        "My Girlfriends Friend",
+        "My Girlfriend Friend",
+        "My Girlfrend's Friend",
+        "My Girlfrends Friend",
+        "My Girlfriends Frend",
+        "My Girlfrend Frend",
+        "My Girlfreind's Friend",
+        "My Girlfriend's Freind",
+        "My Girlfrind's Friend",
+        "My Girlfriend's Frind",
+        "MyGirlfriendsFriend",
+        "Girlfriend's Friend",
+        "Girlfriends Friend",
+        "L'amica della mia ragazza",
+        "L amica della mia ragazza",
+        "Amica della mia ragazza",
+        "L'amica della mia ragaza",
+        "Kanojono Tomodachi",
+        "Kanojo Tomodachi",
+        "Kanojo no Tomodaci",
+        "Canogio no Tomodachi",
+        "Kanojo no Tomodaki",
+        "Kanojo no Tomodashi",
+        "Kanojo no Tomodach",
+        "Kanojo no Tomodacchi",
+        "Kanojyo no Tomodachi",
+        "Kanjo no Tomodachi",
+        "Kanojo no Tomdachi",
+        "Kanojo no Tomodchi"
+      ]
+    },
+    "one-piece-ita.d5nahE": {
+      "slug": "one-piece-ita.d5nahE",
+      "updatedAt": "2026-12-06T02:08:19.869Z",
+      "title": "One Piece (ITA)",
+      "jtitle": "One Piece (ITA)",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBZcIwQMLE9CXlUJcQ.jpg",
+      "type": "TV",
+      "isDub": true,
+      "searchAliases": [
+        "one piece",
+        "One Piece ITA",
+        "One Piece Italiano",
+        "One Piece Doppiato",
+        "OnePiece",
+        "OnePiece ITA",
+        "OP",
+        "OP ITA",
+        "Wan Pisu",
+        "Wanpisu",
+        "Wan Pīsu",
+        "One Peace",
+        "OnePeace",
+        "One Peace ITA",
+        "One Pice",
+        "OnePice",
+        "One Pice ITA",
+        "One Pece",
+        "OnePece",
+        "One Peice",
+        "OnePeice",
+        "On Piece",
+        "OnPiece",
+        "One Pies",
+        "OnePies",
+        "One Pisce",
+        "Uan Pis",
+        "Uanpis",
+        "One Piece All arrembaggio",
+        "All arrembaggio",
+        "One Piece dub ita",
+        "One Piece audio ita"
+      ]
+    },
+    "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W": {
+      "slug": "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W",
+      "updatedAt": "2026-12-06T01:55:39.012Z",
+      "title": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "jtitle": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAUHe1UzRxFcVw.jpg",
+      "type": "TV",
+      "isDub": false,
+      "searchAliases": [
+        "atack on titan",
+        "Magic Repo Man",
+        "Magic Repoman",
+        "Majic Repo Man",
+        "Magic Repo Men",
+        "Magic Repo Man Dumped by My Party",
+        "Dumped by My Party",
+        "Cute Support Fairy",
+        "Magic Repo Man Cute Support Fairy",
+        "Magic Repo Man Ill Cash In",
+        "Kashita Maryoku",
+        "Kashita Marioku",
+        "Cashita Maryoku",
+        "Kashita Maryoku wa Revo Barai",
+        "Kashita Maryoku Revo Barai",
+        "Revo Barai",
+        "Rebo Barai",
+        "Revo Barai de Kyousei Choushuu",
+        "Kyousei Choushuu",
+        "Kyosei Choshu",
+        "Kyousei Choushu",
+        "Kyosei Choushuu",
+        "Kiose Choshu",
+        "Kyousei Choshuu",
+        "Kashita Maryoku wa Rebo Barai",
+        "Kashita Maryoku de Kyousei Choushuu",
+        "Kashita Maryoku wa Revo Barai de Kyosei Choshu",
+        "Magic Repo Man Become the Strongest",
+        "Magic Repo Man Ita",
+        "Kashita Maryoku Ita",
+        "Revo Barai Ita"
+      ]
+    }
+  },
   "seriesAliases": {
     "black clover": {
       "key": "black clover",
@@ -57574,6 +57701,519 @@
         "Dogs Bullets Carnage anime"
       ],
       "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "strait jacket": {
+      "key": "strait jacket",
+      "title": "Strait Jacket",
+      "jtitle": "Strait Jacket",
+      "aliases": [
+        "Straight Jacket",
+        "StraitJacket",
+        "Stret Jacket",
+        "Strait Giacket",
+        "Strayt Jacket",
+        "Strait Giacche",
+        "Strayt Giacket",
+        "Strait Jaket",
+        "Stret Giacket"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "tales of gekijou": {
+      "key": "tales of gekijou",
+      "title": "Tales of Gekijou",
+      "jtitle": "Tales of Gekijou",
+      "aliases": [
+        "Tales of Gekijo",
+        "Tales of Gechijo",
+        "Tales of Gekicio",
+        "Tales of Gekijoou",
+        "Tales of Gekiyou",
+        "Tels of Gekijou",
+        "Tales of Gecciuo",
+        "Tales of Gekgio",
+        "Tales of Gekijo anime",
+        "Tales of Gechiou"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "tales of eternia": {
+      "key": "tales of eternia",
+      "title": "Tales of Eternia",
+      "jtitle": "Tales of Eternia",
+      "aliases": [
+        "Tales of Ethernia",
+        "Tales of Eternya",
+        "Tels of Eternia",
+        "Tales of Eturnia",
+        "Tales of Eternia anime",
+        "Tales of Eternia ita",
+        "Tales of Eternia subs",
+        "TalesofEternia",
+        "Tals of Eternia",
+        "Tales of Etenia"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "saiyuuki": {
+      "key": "saiyuuki",
+      "title": "Saiyuuki",
+      "jtitle": "Gensoumaden Saiyuki",
+      "aliases": [
+        "Saiyuki",
+        "Saiyuki anime",
+        "Saiyuki ita",
+        "Saiyuki subs",
+        "Saiyuki saga",
+        "Saiyuki serie",
+        "Saiuki",
+        "Saiyuki Gensoumaden",
+        "Saiyuki jappo",
+        "Saiyuki anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "pyramid game": {
+      "key": "pyramid game",
+      "title": "Pyramid Game",
+      "jtitle": "Pyramid Game",
+      "aliases": [
+        "Piramid Game",
+        "Pyramid Geim",
+        "Piramide Game",
+        "PyramidGame",
+        "Piramide Geim",
+        "Pyramid Ghem",
+        "Piramid Geim",
+        "Pyramid Game anime",
+        "Pyramid Game sub",
+        "Piramide Geim anime"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "final approach": {
+      "key": "final approach",
+      "title": "Final Approach",
+      "jtitle": "Final Approach",
+      "aliases": [
+        "Fainal Approach",
+        "Final Aproc",
+        "Final Aproach",
+        "Final Approch",
+        "FinalApproch",
+        "Final Aprocc",
+        "Final Approach anime",
+        "Final Approach ita",
+        "Final Approch anime",
+        "Fainal Aproach"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "hells": {
+      "key": "hells",
+      "title": "Hells",
+      "jtitle": "Hells",
+      "aliases": [
+        "Hells Angels",
+        "Hells Anime",
+        "Hells anime ita",
+        "Hells subs",
+        "Hells film",
+        "Hells movie",
+        "Hel",
+        "Hels",
+        "Hells 2008",
+        "Hells film anime"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "pupipo": {
+      "key": "pupipo",
+      "title": "Pupipo",
+      "jtitle": "Pupipo",
+      "aliases": [
+        "Pu-pipo",
+        "Pupipoo",
+        "Pupipo anime",
+        "Pupipo ita",
+        "Pupipo sub",
+        "Pupipo subs",
+        "Pupipo serie",
+        "Pupo",
+        "Pupipo corto",
+        "Pupipo ep"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "flag": {
+      "key": "flag",
+      "title": "Flag",
+      "jtitle": "Flag",
+      "aliases": [
+        "Flag anime",
+        "Flag serie",
+        "Flag ita",
+        "Flag sub",
+        "Flag anime ita",
+        "Flag 2006",
+        "Flag serie tv",
+        "Flag series",
+        "Fleg",
+        "Flag ep"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "rocket girls": {
+      "key": "rocket girls",
+      "title": "Rocket Girls",
+      "jtitle": "Rocket Girls",
+      "aliases": [
+        "RocketGirls",
+        "Rocket Garls",
+        "Rocket Girls anime",
+        "Rocket Girls ita",
+        "Rocket Girls sub",
+        "Rocket Girls serie",
+        "Rochet Girls",
+        "Rocket Gurls",
+        "Rocket Girls 2007",
+        "Rocket Girl"
+      ],
+      "updatedAt": "2026-12-07T10:37:50.233Z"
+    },
+    "mina": {
+      "key": "mina",
+      "title": "Mina",
+      "jtitle": "Getsumen to Heiki Mina",
+      "aliases": [
+        "Getsumen Heiki Mina",
+        "Mina Luna",
+        "Mina l'arma lunare",
+        "Getsumento Heiki Mina",
+        "Getsumen to Heiki Miina",
+        "Getsumen to Heki Mina",
+        "Mina anime",
+        "Mina serie"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "princess nine": {
+      "key": "princess nine",
+      "title": "Princess Nine",
+      "jtitle": "Princess Nine: Kisaragi Joshikou Yakyuubu",
+      "aliases": [
+        "Kisaragi Joshikou Yakyuubu",
+        "Princess Nine Kisaragi",
+        "Principesse del baseball",
+        "Princess Nain",
+        "Princes Nine",
+        "Princess Nine anime",
+        "Princess 9",
+        "Princess Nine Kisaragi Joshiko",
+        "Princess Nine Yakyuubu"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "disgaea": {
+      "key": "disgaea",
+      "title": "Disgaea",
+      "jtitle": "Makai Senki Disgaea",
+      "aliases": [
+        "Disgaea anime",
+        "Disgaea serie",
+        "Disgea",
+        "Disgaya",
+        "Makai Senki",
+        "Disgaea Makai Senki",
+        "Disgaea italia",
+        "Disgaea sub"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "nyanpire": {
+      "key": "nyanpire",
+      "title": "Nyanpire",
+      "jtitle": "Nyanpire",
+      "aliases": [
+        "Nyanpire the Animation",
+        "Nyanpire il vampiro",
+        "Nianpire",
+        "Nyanpyre",
+        "Nyanpire anime",
+        "Nyanpire serie",
+        "Nian pire",
+        "Nyanpire gatto",
+        "Nyanpire sub"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "miyuki chan in wonderland": {
+      "key": "miyuki chan in wonderland",
+      "title": "Miyuki-chan in Wonderland",
+      "jtitle": "Fushigi no Kuni no Miyuki-chan",
+      "aliases": [
+        "Miyuki chan",
+        "Miyuki chan in wonderland anime",
+        "Miyuki chan nel paese delle meraviglie",
+        "Miyuki-chan",
+        "Miyukichan",
+        "Miyuki chan wonder land",
+        "Miyuki chan sub",
+        "Miyuki chan ita"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "mottainai": {
+      "key": "mottainai",
+      "title": "Mottainai",
+      "jtitle": "Mottainai",
+      "aliases": [
+        "Mottainai Grandma",
+        "Mottainai Obaa-san",
+        "Mottainai baa-san",
+        "Motainai",
+        "Mottainai anime",
+        "Mottainai serie",
+        "Mottainai ita",
+        "Mottainai sub",
+        "Mottainai nonna"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "takopi s original sin": {
+      "key": "takopi s original sin",
+      "title": "Takopi's Original Sin",
+      "jtitle": "Takopii no Genzai",
+      "aliases": [
+        "Takopi",
+        "Takopi no Genzai",
+        "Takopis Original Sin",
+        "Takopi s original sin anime",
+        "Takopi originale",
+        "Takopi ita",
+        "Takopi sub",
+        "Takopi manga anime"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "gachiakuta": {
+      "key": "gachiakuta",
+      "title": "Gachiakuta",
+      "jtitle": "Gachiakuta",
+      "aliases": [
+        "Gachia kuta",
+        "Gachiacuta",
+        "Gachiakuta anime",
+        "Gachiakuta serie",
+        "Gachiakuta ita",
+        "Gachiakuta sub",
+        "Gachakuta",
+        "Gachi akuta",
+        "Gachiakuta manga"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "yotsunoha": {
+      "key": "yotsunoha",
+      "title": "Yotsunoha",
+      "jtitle": "Yotsunoha",
+      "aliases": [
+        "Yotsunoha anime",
+        "Yotsunoha serie",
+        "Yotsunoha ova",
+        "Yotsunoha ita",
+        "Yotsunoha sub",
+        "Yotsunoha visual novel",
+        "Yotsunoba",
+        "Yotsunoha 4 foglie",
+        "Yotsu no ha"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "ebiten": {
+      "key": "ebiten",
+      "title": "Ebiten",
+      "jtitle": "Ebiten: Kouritsu Ebisugawa Koukou Tenmonbu",
+      "aliases": [
+        "Ebiten Kouritsu Ebisugawa Koukou Tenmonbu",
+        "Ebiten Ebisugawa",
+        "Ebiten anime",
+        "Ebiten serie",
+        "Ebiten ita",
+        "Ebiten sub",
+        "Ebiten club astronomia",
+        "Ebi ten",
+        "Ebiten Kouritsu"
+      ],
+      "updatedAt": "2026-12-07T10:38:00.182Z"
+    },
+    "kamichu": {
+      "key": "kamichu",
+      "title": "Kamichu",
+      "jtitle": "Kamichu",
+      "aliases": [
+        "Kamichu!",
+        "Kamichuu",
+        "Kamiciu",
+        "Kamichu la dea scolara",
+        "Kamichu anime",
+        "Kamichu ita",
+        "Kamichu sub",
+        "Kamichu serie",
+        "Kamichu sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "super robot wars the original generation": {
+      "key": "super robot wars the original generation",
+      "title": "Super Robot Wars The Original Generation",
+      "jtitle": "Super Robot Taisen OG",
+      "aliases": [
+        "Super Robot Wars OG",
+        "SRW OG",
+        "Super Robot Wars Original Generation",
+        "SRW Original Generation",
+        "Super Robot Taisen Original Generation",
+        "SRW OG anime",
+        "Super Robot Wars OG ita",
+        "Super Robot Wars OG sub"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "super robot wars og the inspector": {
+      "key": "super robot wars og the inspector",
+      "title": "Super Robot Wars OG: The Inspector",
+      "jtitle": "Super Robot Taisen OG: The Inspector",
+      "aliases": [
+        "Super Robot Wars OG The Inspector",
+        "SRW OG The Inspector",
+        "Super Robot Taisen OG The Inspector",
+        "The Inspector anime",
+        "Super Robot Wars Inspector",
+        "SRW The Inspector",
+        "Super Robot Taisen Inspector",
+        "SRW OG Inspector",
+        "Inspector anime",
+        "Super Robot Wars OG The Inspector sub"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "the king of braves gaogaigar": {
+      "key": "the king of braves gaogaigar",
+      "title": "The King of Braves: GaoGaiGar",
+      "jtitle": "Yuusha-Ou GaoGaiGar",
+      "aliases": [
+        "GaoGaiGar",
+        "The King of Braves GaoGaiGar",
+        "Yuusha Ou GaoGaiGar",
+        "Gaogaiga",
+        "Gao Gai Gar",
+        "Re dei coraggiosi GaoGaiGar",
+        "Gaogaigar anime",
+        "GaoGaiGar ita",
+        "GaoGaiGar sub",
+        "Yuusha Ou"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "ultimate girls": {
+      "key": "ultimate girls",
+      "title": "Ultimate Girls",
+      "jtitle": "UG☆Ultimate Girls",
+      "aliases": [
+        "UG Ultimate Girls",
+        "Ultimate Girls anime",
+        "Ultimate Girls ita",
+        "Ultimate Girls sub",
+        "Ultimate Girls sub ita",
+        "Ultimate Girl",
+        "Ultimate Girls serie",
+        "UG Ultimate Girls anime",
+        "Ultimate Girls serie completa"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "geneshaft": {
+      "key": "geneshaft",
+      "title": "Geneshaft",
+      "jtitle": "Gene Shaft",
+      "aliases": [
+        "Gene Shaft anime",
+        "Geneshaft anime",
+        "Gene Shaft ita",
+        "Gene Shaft sub",
+        "Geneshaft sub ita",
+        "Geneshaft serie",
+        "Geneshaft sub",
+        "Gene Shaft serie"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "guyver the bioboosted armor": {
+      "key": "guyver the bioboosted armor",
+      "title": "Guyver: The Bioboosted Armor",
+      "jtitle": "Kyoushoku Soukou Guyver",
+      "aliases": [
+        "Guyver",
+        "Guyver The Bioboosted Armor",
+        "Guyver bioboosted",
+        "Guyver anime",
+        "Guyver ita",
+        "Guyver sub",
+        "Guyver 2005",
+        "Guyver serie",
+        "Guyver serie completa",
+        "Guyver sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "under the dog": {
+      "key": "under the dog",
+      "title": "Under the Dog",
+      "jtitle": "Under the Dog",
+      "aliases": [
+        "Under the Dog anime",
+        "Under the Dog ita",
+        "Under the Dog sub",
+        "Under the Dog sub ita",
+        "Underthedog",
+        "Under the Dog movie",
+        "Under the Dog film",
+        "Under the Dog serie"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "kamen no maid guy": {
+      "key": "kamen no maid guy",
+      "title": "Kamen no Maid Guy",
+      "jtitle": "Kamen no Maid Guy",
+      "aliases": [
+        "Maid Guy",
+        "Kamen no Maid Gai",
+        "Kamen Maid Guy",
+        "Kamen no Maid Guy anime",
+        "Kamen no Maid Guy ita",
+        "Kamen no Maid Guy sub",
+        "Kamen Maid Gai",
+        "Maid Guy anime"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "asura": {
+      "key": "asura",
+      "title": "Asura",
+      "jtitle": "Asura",
+      "aliases": [
+        "Asura anime",
+        "Asura movie",
+        "Asura film",
+        "Asura sub",
+        "Asura ita",
+        "Asura 2012",
+        "Asura film anime",
+        "Asura sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:38:05.035Z"
     }
   },
   "searchIndex": {},
@@ -57616,6 +58256,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639885063-hzyxg",
+      "timestamp": "2026-12-07T10:38:05.035Z",
+      "section": "anime",
+      "summary": "Indicizzate 2925 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639882793-af3mz",
       "timestamp": "2026-12-07T10:38:02.761Z",
@@ -57909,12 +58555,6 @@
       "timestamp": "2026-12-07T10:09:56.590Z",
       "section": "anime",
       "summary": "Indicizzate 1031 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638142083-vx8ci",
-      "timestamp": "2026-12-07T10:09:02.073Z",
-      "section": "anime",
-      "summary": "Indicizzate 1410 serie uniche con alias ed errori AI"
     }
   ]
 }
