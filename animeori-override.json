@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 127,
-  "updatedAt": "2026-12-07T10:02:38.311Z",
+  "version": 128,
+  "updatedAt": "2026-12-07T10:02:44.511Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -19241,6 +19241,548 @@
         "Kuromukro"
       ],
       "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "the idolm ster sidem": {
+      "key": "the idolm ster sidem",
+      "title": "The iDOLM@STER SideM: Wake Atte Mini",
+      "jtitle": "THE IDOLM@STER SideM Wakeatte Mini",
+      "aliases": [
+        "the idolmaster sidem",
+        "idolm ster sidem",
+        "idolmaster sidem wakeatte mini",
+        "sidem mini",
+        "the idolmaster side m",
+        "idolmster sidem",
+        "the idolm@ster sidem",
+        "idolmaster sidem wakeatte",
+        "the idolmaster side m wakeatte mini",
+        "aidolmaster sidem",
+        "idolmaster side m"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "shuudengo capsule hotel de joushi ni binetsu tsutawaru yoru": {
+      "key": "shuudengo capsule hotel de joushi ni binetsu tsutawaru yoru",
+      "title": "Shuudengo, Capsule Hotel de, Joushi ni Binetsu Tsutawaru Yoru.",
+      "jtitle": "Shuudengo, Capsule Hotel de, Joushi ni Binetsu Tsutawaru Yoru.",
+      "aliases": [
+        "shuudengo capsule hotel",
+        "capsule hotel anime",
+        "shudengo capsule hotel",
+        "shuudengo capsule hotel de joushi",
+        "capsule hotel joushi",
+        "shuudengo capsule hotel de josci",
+        "capsule hotel anime italiano",
+        "shuudengo capsule hotel binetsu",
+        "shudengo capsule hotel de josci",
+        "capsule hotel yoru",
+        "shuudengo capsulet hotel"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "azumanga daioh": {
+      "key": "azumanga daioh",
+      "title": "Azumanga Daioh",
+      "jtitle": "Azumanga Daioh",
+      "aliases": [
+        "azumanga",
+        "azumanga daio",
+        "azumanga daioh serie",
+        "azumanga dayo",
+        "azumangadaioh",
+        "azzumanga daioh",
+        "asumanga daioh",
+        "azumanga daiyo",
+        "azumanga daioh anime",
+        "azumanga dajo"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "denki gai no honya san": {
+      "key": "denki gai no honya san",
+      "title": "Denki-gai no Honya-san",
+      "jtitle": "Denki-gai",
+      "aliases": [
+        "denki gai",
+        "denkigai",
+        "denki gai no honya san",
+        "denki gai honya san",
+        "denki gai no honya",
+        "denki gai no honyasan",
+        "denkigai no honyasan",
+        "denki gai anime",
+        "denki gai no honya san anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "beatless final stage": {
+      "key": "beatless final stage",
+      "title": "Beatless Final Stage",
+      "jtitle": "Beatless Final Stage",
+      "aliases": [
+        "beatless",
+        "beatless final",
+        "beatless stage",
+        "beatles final stage",
+        "beatless final stage anime",
+        "beatless serie",
+        "beatless finale",
+        "bitless final stage",
+        "beatless final stage ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "shinryaku ika musume": {
+      "key": "shinryaku ika musume",
+      "title": "Shinryaku! Ika Musume",
+      "jtitle": "The Squid Girl",
+      "aliases": [
+        "ika musume",
+        "squid girl",
+        "shinryaku ika musume anime",
+        "shinriaku ika musume",
+        "ika musume anime",
+        "ika musume ita",
+        "squid girl anime",
+        "shinryaku ikamusume",
+        "shinriaku squid girl",
+        "ika musume squid"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "yarichin bitch bu": {
+      "key": "yarichin bitch bu",
+      "title": "Yarichin☆Bitch-bu",
+      "jtitle": "Yarichin☆Bitch-bu",
+      "aliases": [
+        "yarichin bitch",
+        "yarichin bitch-bu",
+        "yarichin",
+        "yarichin bitch bu anime",
+        "yarichin bicho bu",
+        "yarichin bichi bu",
+        "yarichin bitchbu",
+        "yarichin bitch bu ita",
+        "yarichin bitch club",
+        "yarichin bittch bu"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "gyakuten saiban": {
+      "key": "gyakuten saiban",
+      "title": "Gyakuten Saiban",
+      "jtitle": "Ace Attorney",
+      "aliases": [
+        "ace attorney anime",
+        "gyakuten saiban anime",
+        "ace attorney serie",
+        "giakuten saiban",
+        "gyakuten saiban ita",
+        "ace attorney ita",
+        "gyakuten saiban ace attorney",
+        "gjakuten saiban",
+        "gyakuten saiban serie",
+        "ace attorney saga"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "sono toki kanojo wa": {
+      "key": "sono toki kanojo wa",
+      "title": "Sono Toki, Kanojo wa.",
+      "jtitle": "Sono Toki, Kanojo wa",
+      "aliases": [
+        "sono toki kanojo wa",
+        "sono toki kanojo",
+        "sono toki kanojo wa anime",
+        "sonotoki kanojo wa",
+        "sono toki kanojo wa ita",
+        "sono toki kanojo wa serie",
+        "sono toki kanojo wa short",
+        "sono toki kanojo wa 2018"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "hashiri tsuzukete yokattatte": {
+      "key": "hashiri tsuzukete yokattatte",
+      "title": "Hashiri Tsuzukete Yokattatte.",
+      "jtitle": "I'm glad I could keep running.",
+      "aliases": [
+        "hashiri tsuzukete yokattatte",
+        "hashiri tsuzukete yokattatte anime",
+        "i'm glad i could keep running",
+        "hashiri tsuzukete",
+        "hashiri tsuzukete yokattatte ita",
+        "hashiri tsuzukete yokattate",
+        "hashiri tsuzukete yokattatte serie",
+        "hashiri tsuzukete yokattatte sub",
+        "hashiritsuzukete yokattatte",
+        "hashiri tsuzukete yokattatte full"
+      ],
+      "updatedAt": "2026-12-07T10:02:33.511Z"
+    },
+    "detroit metal city": {
+      "key": "detroit metal city",
+      "title": "Detroit Metal City",
+      "jtitle": "Detroit Metal City: The Animated Series",
+      "aliases": [
+        "DMC",
+        "Detrois Metal City",
+        "Detroi Metal City",
+        "Detroit Metl City",
+        "D M C",
+        "DetroitMetalCity",
+        "Detroyt Metal City",
+        "Detroit Metal Citty",
+        "Detroi Metol City",
+        "Detroy Metal City",
+        "Detroit Metal Sity"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "ken en ken aoki kagayaki": {
+      "key": "ken en ken aoki kagayaki",
+      "title": "Ken En Ken: Aoki Kagayaki",
+      "jtitle": "Xuan Yuan Sword Luminary",
+      "aliases": [
+        "Ken En Ken",
+        "Aoki Kagayaki",
+        "Ken En Ken Aoki Kagayaki",
+        "KenEnKen",
+        "Ken En Ken Aochi Kagayaki",
+        "Ken En Ken Aoki Cagayaki",
+        "KenEnKenAokiKagayaki",
+        "Ken En Ken Aoki Kagayachi",
+        "Ken En Ken Aoki Cagayachi"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "trinity seven movie 1 eternity library to alchemic girl": {
+      "key": "trinity seven movie 1 eternity library to alchemic girl",
+      "title": "Trinity Seven Movie 1: Eternity Library to Alchemic Girl",
+      "jtitle": "Trinity Seven: Eternity Library & Alchemic Girl",
+      "aliases": [
+        "Trinity Seven Movie",
+        "Trinity Seven",
+        "Eternity Library to Alchemic Girl",
+        "Trinity Seven Alchemic Girl",
+        "Trinity Seven Movie 1",
+        "Trinity 7",
+        "Trinity Seven Eterniti Library",
+        "Triniti Seven Alchemic Girl",
+        "Trinity Seven Alchemi Girl",
+        "Trinity Seven Eternity",
+        "Trinity Seven Alchemy Girl",
+        "Trinity 7 Movie"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "tamako love story": {
+      "key": "tamako love story",
+      "title": "Tamako Love Story",
+      "jtitle": "Tamako Love Story",
+      "aliases": [
+        "Tamako Love Stori",
+        "Tamako Lov Story",
+        "Tamako LoveStory",
+        "Tamako Love",
+        "Tamako Love Estory",
+        "Tamako Love Storie",
+        "Tamaco Love Story",
+        "Tamako Love Storiy"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "hunter x hunter": {
+      "key": "hunter x hunter",
+      "title": "Hunter x Hunter Movie 1: Phantom Rouge",
+      "jtitle": "Hunter x Hunter: Phantom Rouge",
+      "aliases": [
+        "Hunter x Hunter",
+        "Hunter Hunter",
+        "HxH",
+        "Hunter X Hunter Phantom Rouge",
+        "Hxh Phantom Rouge",
+        "Hunter per Hunter",
+        "Hunter x Hunter Movie",
+        "Hunter X Hunter Film",
+        "Hanter X Hanter",
+        "Hunter X Hunter Fantom Rouge",
+        "H x H"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "takanashi rikka kai chuunibyou demo koi ga shitai": {
+      "key": "takanashi rikka kai chuunibyou demo koi ga shitai",
+      "title": "Takanashi Rikka Kai: Chuunibyou demo Koi ga Shitai",
+      "jtitle": "Love, Chunibyo & Other Delusions!: Rikka Version",
+      "aliases": [
+        "Takanashi Rikka Kai",
+        "Chuunibyou",
+        "Love Chunibyo and Other Delusions",
+        "Takanashi Rikka",
+        "Chuunibyou demo Koi ga Shitai",
+        "Takanashi Rika Kai",
+        "Chuunibio",
+        "Chunibyo",
+        "Takanashi Rikka Kai Chuunibyo",
+        "Chuunibyou Rikka Version",
+        "Takanashi Rikka Kai Chuunibio",
+        "Takanashi Rika"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "kizumonogatari i tekketsu hen": {
+      "key": "kizumonogatari i tekketsu hen",
+      "title": "Kizumonogatari I: Tekketsu-hen",
+      "jtitle": "Kizumonogatari Part 1: Tekketsu",
+      "aliases": [
+        "Kizumonogatari I",
+        "Tekketsu Hen",
+        "Kizumonogatari 1",
+        "Kizumonogatari Tekketsu",
+        "Kizumonogatari Part 1",
+        "Kizumonogatari Part 1 Tekketsu",
+        "Kizumonogatari I Tekketsuhen",
+        "Kizumonogatari Tekketsu Hen",
+        "Kizumonogatari Part 1 Tekketsu Hen",
+        "Kizumonogatari 1 Tekketsu",
+        "Kizumono Tekketsu"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "kizumonogatari ii nekketsu hen": {
+      "key": "kizumonogatari ii nekketsu hen",
+      "title": "Kizumonogatari II: Nekketsu-hen",
+      "jtitle": "Kizumonogatari Part 2: Nekketsu",
+      "aliases": [
+        "Kizumonogatari II",
+        "Nekketsu Hen",
+        "Kizumonogatari 2",
+        "Kizumonogatari Nekketsu",
+        "Kizumonogatari Part 2",
+        "Kizumonogatari Part 2 Nekketsu",
+        "Kizumonogatari II Nekketsuhen",
+        "Kizumonogatari Nekketsu Hen",
+        "Kizumonogatari Part 2 Nekketsu Hen",
+        "Kizumonogatari 2 Nekketsu",
+        "Kizumono Nekketsu"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "kizumonogatari iii reiketsu hen": {
+      "key": "kizumonogatari iii reiketsu hen",
+      "title": "Kizumonogatari III: Reiketsu-hen",
+      "jtitle": "Kizumonogatari Part 3: Reiketsu",
+      "aliases": [
+        "Kizumonogatari III",
+        "Reiketsu Hen",
+        "Kizumonogatari 3",
+        "Kizumonogatari Reiketsu",
+        "Kizumonogatari Part 3",
+        "Kizumonogatari Part 3 Reiketsu",
+        "Kizumonogatari III Reiketsuhen",
+        "Kizumonogatari Reiketsu Hen",
+        "Kizumonogatari Part 3 Reiketsu Hen",
+        "Kizumonogatari 3 Reiketsu",
+        "Kizumono Reiketsu"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "girls und panzer": {
+      "key": "girls und panzer",
+      "title": "Girls und Panzer",
+      "jtitle": "Girls & Panzer",
+      "aliases": [
+        "GuP",
+        "Girls and Panzer",
+        "Girls und Pantsu",
+        "Girl und Panzer",
+        "Girls und Panser",
+        "Girls und Pantser",
+        "Girls und Pancer",
+        "GaruPan"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.518Z"
+    },
+    "shakugan no shana": {
+      "key": "shakugan no shana",
+      "title": "Shakugan no Shana",
+      "jtitle": "Shakugan no Shana",
+      "aliases": [
+        "Shana",
+        "Shakugan no Sana",
+        "Shakugan di Shana",
+        "Scakugan no Shana",
+        "Shana occhi di fuoco",
+        "Sana",
+        "ShakugannoShana",
+        "Shakugan no Shanna",
+        "Shakuganno Shana",
+        "Shakugan no Sciana"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "gurren lagann the movie childhood s end": {
+      "key": "gurren lagann the movie childhood s end",
+      "title": "Gurren Lagann The Movie: Childhood's End",
+      "jtitle": "Tengen Toppa Gurren Lagann Movie 1: Gurren-hen",
+      "aliases": [
+        "Gurren Lagann Movie 1",
+        "Gurren-hen",
+        "Guren Lagann Movie Childhoods End",
+        "Gurren Lagann il film 1",
+        "Tengen Toppa Gurren Lagann Movie 1",
+        "Gurren Lagan Movie",
+        "Guren Lagan Movie",
+        "Gurren Lagann Childhood End",
+        "Gurren Lagann film childhood",
+        "Tengen Toppa Gurren-hen",
+        "Gurren Lagann Movie 1 Childhoods End"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "gurren lagann the movie the lights in the sky are stars": {
+      "key": "gurren lagann the movie the lights in the sky are stars",
+      "title": "Gurren Lagann The Movie: The Lights in the Sky are Stars",
+      "jtitle": "Tengen Toppa Gurren Lagann Movie 2: Lagann-hen",
+      "aliases": [
+        "Gurren Lagann Movie 2",
+        "Lagann-hen",
+        "Gurren Lagann Lights in the Sky",
+        "Gurren Lagann film 2",
+        "Tengen Toppa Gurren Lagann Movie 2",
+        "Gurren Lagan Movie 2",
+        "Guren Lagan the lights in the sky",
+        "Gurren Lagann the stars",
+        "Lagann hen",
+        "Gurren Lagann Movie The Lights",
+        "Guren Lagann movie 2"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "piccoli problemi di cuore": {
+      "key": "piccoli problemi di cuore",
+      "title": "Piccoli problemi di cuore",
+      "jtitle": "Marmalade Boy",
+      "aliases": [
+        "Piccoli problemi del cuore",
+        "Piccoli problemi",
+        "Marmalade Boy anime",
+        "Piccoli problemi di cuore anime",
+        "Marmalade Boi",
+        "Piccoli problemi di cuoro",
+        "Piccoli problemi di cuori",
+        "Marmelade Boy",
+        "Problemi di cuore"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "k missing kings": {
+      "key": "k missing kings",
+      "title": "K: Missing Kings",
+      "jtitle": "K: Missing Kings",
+      "aliases": [
+        "K Missing Kings",
+        "K Project Missing Kings",
+        "K movie",
+        "K Missing King",
+        "K Mising Kings",
+        "K the movie",
+        "K Missing Kings film",
+        "K series movie",
+        "K film",
+        "K missing king movie",
+        "K MissingKings"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "ancien to mahou no tablet mou hitotsu no hirune hime": {
+      "key": "ancien to mahou no tablet mou hitotsu no hirune hime",
+      "title": "Ancien to Mahou no Tablet: Mou Hitotsu no Hirune Hime",
+      "jtitle": "Ancien and the Magic Tablet: Another Story",
+      "aliases": [
+        "Ancien and the Magic Tablet",
+        "Hirune Hime",
+        "Ancien and the Magic Tablet Another Story",
+        "Ancien to mahou no tablet",
+        "Ancien e la tavoletta magica",
+        "Ancien and Magic Tablet",
+        "Mou hitotsu no hirune hime",
+        "Hirune Hime another story",
+        "Ancien to Mahou",
+        "Ancien tavoletta magica",
+        "Ancien e la tavoletta"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "k on": {
+      "key": "k on",
+      "title": "K-On",
+      "jtitle": "K-ON",
+      "aliases": [
+        "K On",
+        "K On anime",
+        "Kon",
+        "K-On!",
+        "Kion",
+        "K-On anime",
+        "K-On serie",
+        "K-On ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "yozakura quartet hoshi no umi": {
+      "key": "yozakura quartet hoshi no umi",
+      "title": "Yozakura Quartet: Hoshi no Umi",
+      "jtitle": "Yozakura Quartet: Hoshi no Umi",
+      "aliases": [
+        "Yozakura Quartet Hoshi no Umi",
+        "Yozakura Quartet OAV",
+        "Hoshi no Umi",
+        "Yozakura Quartet",
+        "Yozakura Quartett",
+        "Yozakura Hoshi no Umi",
+        "Yozakura Quartet Hoshinokumi",
+        "Yozakura Quartet Hoshi no Umi OAV",
+        "Jozakura Quartet",
+        "Yozakura Quartetto Hoshi no Umi",
+        "Yozakura Quartetto"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "vivid strike": {
+      "key": "vivid strike",
+      "title": "ViVid Strike",
+      "jtitle": "ViVid Strike",
+      "aliases": [
+        "VividStrike",
+        "Vivid Straik",
+        "Vivid Strik",
+        "ViVid Strike anime",
+        "Vivid Strike series",
+        "Vivid Stike",
+        "Vivid Strike ita",
+        "ViVid Strike sub",
+        "Vivid Srtike"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "otona no bouguya san": {
+      "key": "otona no bouguya san",
+      "title": "Otona no Bouguya-san",
+      "jtitle": "Armor Shop for Ladies & Gentlemen",
+      "aliases": [
+        "Otona no Bouguyasan",
+        "Otona no Bouguya san",
+        "Armor Shop anime",
+        "Otona no Bouguya",
+        "Otona no Buguya-san",
+        "Otona no Bouguya-san anime",
+        "Armor Shop for Ladies",
+        "Armor Shop for Gentlemen",
+        "Otona no Bouguya-san ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:44.511Z"
     }
   },
   "searchIndex": {},
@@ -19283,6 +19825,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637764520-izzmw",
+      "timestamp": "2026-12-07T10:02:44.511Z",
+      "section": "anime",
+      "summary": "Indicizzate 977 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637758326-0bsgc",
       "timestamp": "2026-12-07T10:02:38.311Z",
