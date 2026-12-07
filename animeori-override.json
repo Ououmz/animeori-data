@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 190,
-  "updatedAt": "2026-12-07T10:13:20.656Z",
+  "version": 192,
+  "updatedAt": "2026-12-07T10:13:33.952Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -34554,6 +34554,544 @@
         "Road of naruto anniversary"
       ],
       "updatedAt": "2026-12-07T10:13:20.656Z"
+    },
+    "guin saga": {
+      "key": "guin saga",
+      "title": "Guin Saga",
+      "jtitle": "Guin Saga",
+      "aliases": [
+        "Gwin Saga",
+        "GuinSaga",
+        "La Saga di Guin",
+        "Ghin Saga",
+        "Guin Saga anime",
+        "GwinSaga",
+        "Saga Guin",
+        "Guin Saga serie",
+        "Ghuin Saga",
+        "Guin Saga ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "time of eve": {
+      "key": "time of eve",
+      "title": "Time of Eve",
+      "jtitle": "Eve no Jikan",
+      "aliases": [
+        "Evenojikan",
+        "Il tempo di Eve",
+        "Time of Ev",
+        "Eve no Jican",
+        "TimeofEve",
+        "Eave no Jikan",
+        "Time of Eve anime",
+        "Eve no Jikan sub",
+        "Tempo di Eve",
+        "Ebe no Jikan"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "canaan": {
+      "key": "canaan",
+      "title": "Canaan",
+      "jtitle": "Canaan",
+      "aliases": [
+        "Kanaan",
+        "Canaan anime",
+        "Cana an",
+        "Kanan",
+        "Canaan serie",
+        "Caanan",
+        "Canaan sub",
+        "Canaan ita",
+        "Canaan studio type moon",
+        "Cannan",
+        "Canaann"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "honoo no mirage minagiwa no hangyakusha": {
+      "key": "honoo no mirage minagiwa no hangyakusha",
+      "title": "Honoo no Mirage: Minagiwa no Hangyakusha",
+      "jtitle": "Mirage of Blaze: Rebels of the River Edge",
+      "aliases": [
+        "Honoo no Mirage",
+        "Mirage of Blaze",
+        "Honoo no Mirage OVA",
+        "Minagiwa no Hangyakusha",
+        "Honoo no Mirage Rebels",
+        "Mirage of Blaze Rebels",
+        "Honono Mirage",
+        "Honoo no Miraggi",
+        "Honoo no Mirage sub",
+        "Mirage of Blaze OVA",
+        "Honoo no Mirage Minagiwa",
+        "Hono no Mirage"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "ef a tale of melodies": {
+      "key": "ef a tale of melodies",
+      "title": "ef: A Tale of Melodies.",
+      "jtitle": "ef - a tale of melodies.",
+      "aliases": [
+        "ef a tale of melodies",
+        "ef melodies",
+        "ef a tale of",
+        "ef tale of melodies",
+        "ef melodies anime",
+        "ef a tale of melodies ita",
+        "ef seconda stagione",
+        "ef series melodies",
+        "ef melody",
+        "ef a tale of melodies sub",
+        "ef a tale of melodies visual novel",
+        "ef melodies shaft"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "kuma miko": {
+      "key": "kuma miko",
+      "title": "Kuma Miko",
+      "jtitle": "Kumamiko: Girl Meets Bear",
+      "aliases": [
+        "Kumamiko",
+        "Girl Meets Bear",
+        "Kuma Miko Girl Meets Bear",
+        "Kuma Miko anime",
+        "Kumamiko Girl Meets Bear",
+        "Kuma Miko ita",
+        "Kuma Mico",
+        "Cuma Miko",
+        "Kumamiko sub",
+        "Kuma Miko serie",
+        "Kuma Miko orso"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "oretachi ni tsubasa wa nai under the innocent sky": {
+      "key": "oretachi ni tsubasa wa nai under the innocent sky",
+      "title": "Oretachi ni Tsubasa wa Nai: Under the Innocent Sky.",
+      "jtitle": "We Without Wings – Under the Innocent Sky",
+      "aliases": [
+        "Oretachi ni Tsubasa wa Nai",
+        "We Without Wings",
+        "Oretachi ni Tsubasa",
+        "Oretachi ni Tsubasa wa Nai anime",
+        "We Without Wings anime",
+        "Oretachi ni Tsubasa Under the Innocent Sky",
+        "Oretachi ni Tsubasa wa Nai ita",
+        "Oretachi ni Tsubasa wa Nai sub",
+        "Oretachi ni Tsubasa wa Nai serie",
+        "Oretachi",
+        "OreTsuba",
+        "We Without Wings innocent sky"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "oretachi ni tsubasa wa nai hadairo ritsu kyuuwari zou": {
+      "key": "oretachi ni tsubasa wa nai hadairo ritsu kyuuwari zou",
+      "title": "Oretachi ni Tsubasa wa Nai: Hadairo Ritsu Kyuuwari Zou!?",
+      "jtitle": "Oretachi ni Tsubasa wa Nai: Hadairo Ritsu Kyuuwari Zou!?",
+      "aliases": [
+        "Oretachi ni Tsubasa Hadairo",
+        "Hadairo Ritsu Kyuuwari Zou",
+        "Oretachi ni Tsubasa Hadairo Ritsu",
+        "Oretachi ni Tsubasa wa Nai Hadairo",
+        "Oretachi ni Tsubasa Special",
+        "Oretachi ni Tsubasa wa Nai OVA",
+        "Hadairo Ritsu Kyuwari Zou",
+        "Oretachi ni Tsubasa Hadairo Ritsu Kyuwari",
+        "Oretachi ni Tsubasa Hadairo anime",
+        "Hadairo Ritsu Kyuuwari Zou anime",
+        "Oretachi ni Tsubasa wa Nai episode",
+        "Oretachi ni Tsubasa OVA"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "star twinkle pretty cure": {
+      "key": "star twinkle pretty cure",
+      "title": "Star Twinkle Pretty Cure",
+      "jtitle": "Star☆Twinkle Precure",
+      "aliases": [
+        "Star Twinkle Precure",
+        "Pretty Cure Star Twinkle",
+        "Star Twinkle Precure anime",
+        "Star Twinkle Pretty Cure ita",
+        "Star Twinkle Precure sub",
+        "Star Twinkle PreCure serie",
+        "Star Twinkle Pretty Cure sigla",
+        "Star Twinkle Precure episodi",
+        "Startwinkle Pretty Cure",
+        "Star Twinkle Pretty Cure 2019"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "houkago saikoro club": {
+      "key": "houkago saikoro club",
+      "title": "Houkago Saikoro Club",
+      "jtitle": "After School Dice Club",
+      "aliases": [
+        "Houkago Saikoro Club anime",
+        "After School Dice Club anime",
+        "Saikoro Club",
+        "Houkago Saikoro Club ita",
+        "Houkago Saikoro Club sub",
+        "Houkago Saikoro Club serie",
+        "After School Dice Club ita",
+        "Houkago Saikoro Club giochi",
+        "Houkago Saikoro Clab",
+        "Houcago Saikoro Club"
+      ],
+      "updatedAt": "2026-12-07T10:13:20.169Z"
+    },
+    "watashi nouryoku wa heikinchi de tte itta yo ne": {
+      "key": "watashi nouryoku wa heikinchi de tte itta yo ne",
+      "title": "Watashi, Nouryoku wa Heikinchi de tte Itta yo ne",
+      "jtitle": "Didn't I Say to Make My Abilities Average in the Next Life?",
+      "aliases": [
+        "Didn't I Say to Make My Abilities Average",
+        "Watashi Nouryoku wa Heikinchi",
+        "Abilities Average in the Next Life",
+        "Average Abilities Anime",
+        "Watashi Noryoku wa Heikinchi",
+        "Heikinchi de tte Itta yo ne",
+        "Didn't I Say to Make My Abilities Average in the Next Life",
+        "Watashi Nouryoku",
+        "Watashi Nooryoku wa Heikinchi",
+        "My Abilities Average"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "keep your hands off eizouken": {
+      "key": "keep your hands off eizouken",
+      "title": "Keep Your Hands Off Eizouken",
+      "jtitle": "Eizouken ni wa Te wo Dasu na",
+      "aliases": [
+        "Eizouken",
+        "Eizoken",
+        "Keep Your Hand Off Eizouken",
+        "Eizouken ni wa Te o Dasu na",
+        "Eizukken",
+        "Eizouken ni wa Te wo Dasuna",
+        "Eizouken anime",
+        "Hands Off Eizouken",
+        "Eizoken ni wa Te wo Dasu na"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "ajimu kaigan monogatari": {
+      "key": "ajimu kaigan monogatari",
+      "title": "Ajimu: Kaigan Monogatari",
+      "jtitle": "Ajimu: Kaigan Monogatari",
+      "aliases": [
+        "Ajimu",
+        "Kaigan Monogatari",
+        "Ajimu Kaigan",
+        "Ajimu Kaigan Monogatari",
+        "Agimu Kaigan Monogatari",
+        "Ajimu Kaigan Story",
+        "Ajimu Anime",
+        "Ajimu Kaigan Monogattari",
+        "Ajimu Kaigan Monogatari anime",
+        "Ajimu Monogatari",
+        "Agimu Kaigan"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "welcome chitose": {
+      "key": "welcome chitose",
+      "title": "Welcome, Chitose",
+      "jtitle": "Okoshiyasu, Chitose-chan",
+      "aliases": [
+        "Okoshiyasu Chitose-chan",
+        "Welcome Chitose",
+        "Okoshiyasu Chitose",
+        "Chitose-chan",
+        "Welcome Chitose-chan",
+        "Okoshiyasu Chitose chan",
+        "Chitose Chan",
+        "Okoshiyasu Chitosechan",
+        "Benvenuti Chitose",
+        "Okoshiyasu Chitose chan anime",
+        "Chitose anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "nyanko days": {
+      "key": "nyanko days",
+      "title": "Nyanko Days",
+      "jtitle": "Nyanko Days",
+      "aliases": [
+        "Nianko Days",
+        "Nyanko Dei",
+        "Nyanko Days anime",
+        "Nyanko",
+        "Nianko Deis",
+        "Giorni Nyanko",
+        "Nyanko Days serie",
+        "Nyanko Daze",
+        "Nyanko Day",
+        "Nianko"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "minami kamakura koukou joshi jitenshabu": {
+      "key": "minami kamakura koukou joshi jitenshabu",
+      "title": "Minami Kamakura Koukou Joshi Jitenshabu",
+      "jtitle": "Minami Kamakura High School Girls Cycling Club",
+      "aliases": [
+        "Minami Kamakura",
+        "Minami Kamakura Joshi Jitenshabu",
+        "Minami Kamakura Cycling Club",
+        "Minami Kamakura Kouko",
+        "Minami Kamakura High School Cycling",
+        "Jitenshabu Anime",
+        "Minami Kamakura Joshi",
+        "Minami Kamakura Koukou",
+        "Minami Kamakura Cycling"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "silver spoon": {
+      "key": "silver spoon",
+      "title": "Silver Spoon",
+      "jtitle": "Gin no Saji",
+      "aliases": [
+        "Gin no Sagi",
+        "Silver Spun",
+        "Silver Spoon anime",
+        "Ginnosaji",
+        "Silver Spoon Arakawa",
+        "Cucchiaio d'Argento",
+        "Silver Spon",
+        "Gin no Saji anime",
+        "Gin no Saji ITA"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "a day before us": {
+      "key": "a day before us",
+      "title": "A Day Before Us",
+      "jtitle": "Yeon-ae Halujeon",
+      "aliases": [
+        "A Day Before Us Anime",
+        "A Day Before Us ITA",
+        "Day Before Us",
+        "Yeon-ae Halujeon Anime",
+        "A Day Before Us sub",
+        "Yeonae Halujeon",
+        "A Day Before Us serie",
+        "A Day Before Us Korean",
+        "A Day Before Us Eng"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "sd gundam world sangoku souketsuden": {
+      "key": "sd gundam world sangoku souketsuden",
+      "title": "SD Gundam World: Sangoku Souketsuden",
+      "jtitle": "SD Gundam World: Sangoku Soketsuden",
+      "aliases": [
+        "SD Gundam World Sangoku Souketsuden",
+        "SD Gundam Sangoku Souketsuden",
+        "Sangoku Souketsuden",
+        "SD Gundam World",
+        "Sangoku Soketsuden",
+        "SD Gundam Sangoku Soketsuden",
+        "Sangoku Souketsuden anime",
+        "SD Gundam World Sangoku",
+        "SD Gundam Sangoku",
+        "Gundam Sangoku Souketsuden",
+        "SD Gundam World Soketsuden"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "azur lane": {
+      "key": "azur lane",
+      "title": "Azur Lane",
+      "jtitle": "Azur Lane",
+      "aliases": [
+        "Azur Lane anime",
+        "Azure Lane",
+        "Azur Lane ITA",
+        "Azur Lane sub",
+        "Azur Lane serie",
+        "Azur Lane game anime",
+        "Azur Lane season",
+        "Azur Lane official",
+        "Azur Lane anime ita",
+        "Azur Lane full"
+      ],
+      "updatedAt": "2026-12-07T10:13:26.470Z"
+    },
+    "22 7": {
+      "key": "22 7",
+      "title": "22/7",
+      "jtitle": "22/7",
+      "aliases": [
+        "22 7 anime",
+        "ventidue sette",
+        "nanabun no nijyuuni",
+        "nanabun no nijuni",
+        "22 sette",
+        "227 anime",
+        "ventiduesette",
+        "22 diviso 7",
+        "nanabun no nijyu ni"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "blazblue alter memory": {
+      "key": "blazblue alter memory",
+      "title": "BlazBlue: Alter Memory",
+      "jtitle": "BlazBlue: Alter Memory",
+      "aliases": [
+        "BlazBlue Alter Memory",
+        "BlazBlue",
+        "Blaz Blue Alter Memory",
+        "Blazblue AlterMemorry",
+        "Blazeblue",
+        "BlazBlu",
+        "Blazblue Anime",
+        "Blaz Blue",
+        "BureiBuru",
+        "BlazBlue Alter Memori"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "persona 4 the golden animation": {
+      "key": "persona 4 the golden animation",
+      "title": "Persona 4 the Golden Animation",
+      "jtitle": "Persona 4 the Golden ANIMATION",
+      "aliases": [
+        "Persona 4 Golden",
+        "P4GA",
+        "Persona 4 Golden Animation",
+        "Persona4 Golden",
+        "Persona 4 Golden Anime",
+        "P4G Anime",
+        "Persona quattro golden animation",
+        "Persona 4 The Golden",
+        "Persona Quattro"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "aria": {
+      "key": "aria",
+      "title": "Aria",
+      "jtitle": "Aria",
+      "aliases": [
+        "Aria the Animation",
+        "Aria anime",
+        "Aria serie",
+        "Aria the Origination",
+        "Aria the Natural",
+        "Aria capolavoro",
+        "Serie Aria",
+        "Aria Venezia",
+        "Aria manga anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "the rolling girls": {
+      "key": "the rolling girls",
+      "title": "The Rolling Girls",
+      "jtitle": "Rolling☆Girls",
+      "aliases": [
+        "Rolling Girls",
+        "The Rolling Girls anime",
+        "Rolling Girls anime",
+        "RollingGirl",
+        "RollingGirs",
+        "Rolling Girls serie",
+        "The RollingGirl",
+        "Roling Girls"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "moshidora": {
+      "key": "moshidora",
+      "title": "Moshidora",
+      "jtitle": "Moshidora",
+      "aliases": [
+        "Moshi Dora",
+        "Mosidora",
+        "Moshidora anime",
+        "Moshidora serie",
+        "Moshidora staff",
+        "Moshi Dora anime",
+        "Moshidora sub ita",
+        "Mosidola",
+        "Moshi Dora serie"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "pioggia di ricordi": {
+      "key": "pioggia di ricordi",
+      "title": "Pioggia di ricordi",
+      "jtitle": "Omoide Poroporo",
+      "aliases": [
+        "Omoide Poro Poro",
+        "Studio Ghibli Pioggia di ricordi",
+        "Pioggia di ricordi Ghibli",
+        "Omoide Poroporo Ghibli",
+        "Pioggia di ricordi film",
+        "Omoide Poroporo film",
+        "Pioggia di ricodi",
+        "Omoide Poroporo Ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "colorful": {
+      "key": "colorful",
+      "title": "Colorful",
+      "jtitle": "Colorful The Motion Picture",
+      "aliases": [
+        "Colorful film",
+        "Colorful anime",
+        "Colorful Ghibli style",
+        "Colorful movie",
+        "Colorful film anime",
+        "Colorful motion picture",
+        "Colorfull",
+        "Colorfull anime",
+        "Colorful film giapponese"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "porte": {
+      "key": "porte",
+      "title": "Porte",
+      "jtitle": "porte",
+      "aliases": [
+        "Porte anime",
+        "Porte serie",
+        "Porte film",
+        "Porte serie anime",
+        "Anime Porte",
+        "Porte ita",
+        "Porte sub ita",
+        "Porte streaming",
+        "Porte visual novel"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "sampei": {
+      "key": "sampei",
+      "title": "Sampei",
+      "jtitle": "Tsurikichi Sanpei",
+      "aliases": [
+        "Sampei il pescatore",
+        "Sanpei",
+        "Tsurikichi Sampei",
+        "Sampei anime",
+        "Sampei sigla",
+        "Sampei serie classica",
+        "Sampei cartone animato",
+        "Sampei episodio",
+        "Sanpei il pescatore"
+      ],
+      "updatedAt": "2026-12-07T10:13:33.952Z"
     }
   },
   "searchIndex": {},
@@ -34596,6 +35134,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638413966-7ymlr",
+      "timestamp": "2026-12-07T10:13:33.952Z",
+      "section": "anime",
+      "summary": "Indicizzate 1772 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638400673-nk6ae",
       "timestamp": "2026-12-07T10:13:20.656Z",
@@ -34889,12 +35433,6 @@
       "timestamp": "2026-12-07T09:56:01.755Z",
       "section": "anime",
       "summary": "Indicizzate 331 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637342849-10gjg",
-      "timestamp": "2026-12-07T09:55:42.846Z",
-      "section": "anime",
-      "summary": "Indicizzate 301 serie uniche con alias ed errori AI"
     }
   ]
 }
