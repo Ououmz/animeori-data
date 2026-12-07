@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 263,
-  "updatedAt": "2026-12-07T10:24:26.286Z",
+  "version": 266,
+  "updatedAt": "2026-12-07T10:25:42.069Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -50900,6 +50900,542 @@
         "I Shall Survive Potions Sub"
       ],
       "updatedAt": "2026-12-07T10:24:26.286Z"
+    },
+    "blades of the guardians": {
+      "key": "blades of the guardians",
+      "title": "Blades of the Guardians",
+      "jtitle": "Biao Ren",
+      "aliases": [
+        "Biaoren",
+        "Blade of the Guardian",
+        "Blades of Guardians",
+        "BiaoRen anime",
+        "Blades of the Guardian",
+        "Blades of the Guardiani",
+        "Bleides of de guardians",
+        "Biaoren sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "mobile suit gundam hathaway the sorcery of nymph circe": {
+      "key": "mobile suit gundam hathaway the sorcery of nymph circe",
+      "title": "Mobile Suit Gundam: Hathaway - The Sorcery of Nymph Circe",
+      "jtitle": "Kidou Senshi Gundam: Senkou no Hathaway - Circe no Majo",
+      "aliases": [
+        "Gundam Hathaway",
+        "Hathaway Flash",
+        "Senkou no Hathaway",
+        "Mobile Suit Gundam Hathaway",
+        "Gundam Hathaway Circe",
+        "Hathaway Sorcery of Nymph Circe",
+        "Hataway Gundam",
+        "Gundam Hatway",
+        "Mobile Suit Gundam Hathaway ita",
+        "Gundam Senkou no Hatoway"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "junket bank": {
+      "key": "junket bank",
+      "title": "Junket Bank",
+      "jtitle": "Junket Bank",
+      "aliases": [
+        "JunketBank",
+        "Junket Banc",
+        "Junket Bang",
+        "Yunket Bank",
+        "Junket Bank anime",
+        "Junket Bank ita",
+        "Junket Bank sub",
+        "Gunket Bank",
+        "Juncket Bank"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "one room ta": {
+      "key": "one room ta",
+      "title": "One-Room TA",
+      "jtitle": "One Room Jogyo-nim",
+      "aliases": [
+        "One Room TA",
+        "One Room Jogyonim",
+        "One Room TA anime",
+        "OneRoomTA",
+        "One Room Teaching Assistant",
+        "One Room Jogyonim sub ita",
+        "One Room Jojonim"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "bem il mostro umano": {
+      "key": "bem il mostro umano",
+      "title": "BEM il mostro umano",
+      "jtitle": "Youkai Ningen Bem",
+      "aliases": [
+        "Bem anime",
+        "Bem il mostro",
+        "Bem mostro umano",
+        "Yokai Ningen Bem",
+        "Bem il mostro umano anime",
+        "Bemm il mostro umano",
+        "Bem umano",
+        "BEM"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "bubblegum crash": {
+      "key": "bubblegum crash",
+      "title": "Bubblegum Crash",
+      "jtitle": "Bubblegum Crash",
+      "aliases": [
+        "BubblegumCrush",
+        "Babolgum Crash",
+        "Bubblegum Crash anime",
+        "Bubblegum Crash ita",
+        "Bubble gum crash",
+        "Babblegum Crash",
+        "Bubble gum krash",
+        "Crash anime",
+        "Bubblegum Crash sub"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "fool night": {
+      "key": "fool night",
+      "title": "Fool Night",
+      "jtitle": "Fool Night",
+      "aliases": [
+        "Full Night",
+        "FoolNight",
+        "Ful Night",
+        "Fool Night anime",
+        "Fool Night manga anime",
+        "Fool Night ita",
+        "Full Knight",
+        "Fool Nait",
+        "Foll Night"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "disney twisted wonderland the animation episode of savanaclaw": {
+      "key": "disney twisted wonderland the animation episode of savanaclaw",
+      "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "jtitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "aliases": [
+        "Twisted Wonderland Animation",
+        "Disney Twisted Wonderland",
+        "Episode of Savanaclaw",
+        "Twisted Wonderland Savanaclaw",
+        "Twisted Wonderland anime",
+        "Savanaclaw episode",
+        "Twisted Wonderland",
+        "Disney Twisted Wonderland anime",
+        "Twisted Wonder land",
+        "Twisted Wonderland Savanaclaw anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "il gatto con gli stivali": {
+      "key": "il gatto con gli stivali",
+      "title": "Il gatto con gli stivali",
+      "jtitle": "Nagagutsu wo Haita Neko",
+      "aliases": [
+        "Puss in Boots anime",
+        "Gatto con gli stivali anime",
+        "Nagagutsu Neko",
+        "Il gatto con gli stivali ita",
+        "Nagagutsu wo Haita Neko anime",
+        "Il gatto con li stivali",
+        "Gato con gli stivali",
+        "Nagagutsu o Haita Neko"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "continuavano a chiamarlo il gatto con gli stivali": {
+      "key": "continuavano a chiamarlo il gatto con gli stivali",
+      "title": "Continuavano a chiamarlo il gatto con gli stivali",
+      "jtitle": "Nagagutsu Sanjuushi",
+      "aliases": [
+        "Gatto con gli stivali 2",
+        "Continuavano a chiamarlo il gatto",
+        "Nagagutsu Sanjushi",
+        "Gatto con gli stivali seguito",
+        "Continuavano a chiamarlo gatto stivali",
+        "Nagagutsu Sanjuushi anime",
+        "Il gatto con gli stivali 2",
+        "Gatto con gli stivali Nagagutsu"
+      ],
+      "updatedAt": "2026-12-07T10:25:30.683Z"
+    },
+    "fireball": {
+      "key": "fireball",
+      "title": "Fireball",
+      "jtitle": "Fireball",
+      "aliases": [
+        "Fayerbol",
+        "Faireball",
+        "Fire ball",
+        "Fireball anime",
+        "Fire ball disney",
+        "Fireball serie",
+        "Faierebol",
+        "Fire ball serie",
+        "Fayreball"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "nozo x kimi": {
+      "key": "nozo x kimi",
+      "title": "Nozo x Kimi",
+      "jtitle": "Nozo x Kimi",
+      "aliases": [
+        "Nozo Kimi",
+        "Nozo per Kimi",
+        "NozoxKimi",
+        "Nozo x Kime",
+        "Noso x Kimi",
+        "Nozo e Kimi",
+        "Nozo Kime",
+        "Nozokimi",
+        "Nozo x kimi manga",
+        "Nozo per kimi anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "hana yori dango mille emozioni tra le pagine del destino per marie yvonne": {
+      "key": "hana yori dango mille emozioni tra le pagine del destino per marie yvonne",
+      "title": "Hana Yori Dango - Mille emozioni tra le pagine del destino per Marie Yvonne",
+      "jtitle": "Hana Yori Dango",
+      "aliases": [
+        "Mille Emozioni",
+        "Mille Emozioni tra le pagine",
+        "Hana Yori Dango Mille Emozioni",
+        "Marie Yvonne anime",
+        "Hana Yori Dango Marie Yvonne",
+        "Hana Yori Dango ita",
+        "Hana Yori Dango serie",
+        "Mille emozioni per Marie Yvonne",
+        "Hana Yori Dango Marie",
+        "Hana Yori Dango ita serie"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "angel cop": {
+      "key": "angel cop",
+      "title": "Angel Cop",
+      "jtitle": "Angel Cop",
+      "aliases": [
+        "Angel Copp",
+        "Anghel Cop",
+        "Angel Cop anime",
+        "Angel cop ita",
+        "Angel Cop serie",
+        "Angel cop 1989",
+        "Angel Cop italiano",
+        "Angel Cop ova",
+        "Anghel Copp",
+        "Anjel Cop"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "the idolm ster 765 pro to iu monogatari": {
+      "key": "the idolm ster 765 pro to iu monogatari",
+      "title": "The iDOLM@STER: 765 Pro to Iu Monogatari",
+      "jtitle": "The iDOLM@STER: 765 Pro to Iu Monogatari",
+      "aliases": [
+        "The Idolm@ster",
+        "Idolm@ster",
+        "Idolmaster",
+        "The Idolmaster 765",
+        "Idolmaster 765 pro",
+        "Idolmaster monogatari",
+        "Idolmaster 765 pro to iu monogatari",
+        "Idol master",
+        "Idolmster",
+        "Idolmster 765",
+        "Idol master 765"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "maken ki secret training": {
+      "key": "maken ki secret training",
+      "title": "Maken-Ki! Secret Training",
+      "jtitle": "Maken-Ki",
+      "aliases": [
+        "Maken Ki",
+        "Maken Ki Secret Training",
+        "Maken Ki training",
+        "Makenki",
+        "Maken-Ki secret",
+        "Makenki secret training",
+        "Maken chi",
+        "Maken ki serie",
+        "Maken ki ita",
+        "Maken-ki ova"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "darker than black kuro no keiyakusha sakura no hana no mankai no shita": {
+      "key": "darker than black kuro no keiyakusha sakura no hana no mankai no shita",
+      "title": "Darker than Black: Kuro no Keiyakusha - Sakura no Hana no Mankai no Shita",
+      "jtitle": "Darker than Black Episode 26: Beneath the Fully Bloomed Cherry Blossoms",
+      "aliases": [
+        "Darker than Black",
+        "Darker than Black Sakura",
+        "Kuro no Keiyakusha",
+        "Darker than Black ova",
+        "Darker than Black episodio 26",
+        "Darker than Black sakura no hana",
+        "Darker than Black speciale",
+        "Sakura no hana no mankai no shita",
+        "Darter than black",
+        "Darker than black serie",
+        "Darker than black ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "chuunibyou demo koi ga shitai ren": {
+      "key": "chuunibyou demo koi ga shitai ren",
+      "title": "Chuunibyou demo Koi ga Shitai! Ren Lite",
+      "jtitle": "Love, Chunibyo & Other Delusions!: Heart Throb Lite Shorts",
+      "aliases": [
+        "Chuunibyou demo Koi ga Shitai",
+        "Chuunibyou",
+        "Love Chunibyo & Other Delusions",
+        "Chuunibyou Ren",
+        "Chuunibyou lite",
+        "Chuunibyou Ren Lite",
+        "Ciunibio",
+        "Chuunibyou demo koi",
+        "Chunibyo",
+        "Chuunibyo Ren",
+        "Chuunibyou serie",
+        "Chuunibyou ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "code geass akito the exiled the wyvern arrives": {
+      "key": "code geass akito the exiled the wyvern arrives",
+      "title": "Code Geass: Akito the Exiled - The Wyvern Arrives",
+      "jtitle": "Code Geass: Boukoku no Akito 1 - Yokuryuu wa Maiorita",
+      "aliases": [
+        "Code Geass Akito",
+        "Akito the Exiled",
+        "Code Geass Akito 1",
+        "The Wyvern Arrives",
+        "Akito the Exiled 1",
+        "Code Geass Akito the Wyvern Arrives",
+        "Akito the Exiled il risveglio della viverna",
+        "Code geass akito ita",
+        "Code geass akito serie",
+        "Akito the exiled movie",
+        "Akito the exiled ova"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "code geass akito the exiled the wyvern divided": {
+      "key": "code geass akito the exiled the wyvern divided",
+      "title": "Code Geass: Akito the Exiled - The Wyvern Divided",
+      "jtitle": "Code Geass: Boukoku no Akito 2 - Hikisakareshi Yokuryuu",
+      "aliases": [
+        "Code Geass Akito 2",
+        "Akito the Exiled 2",
+        "The Wyvern Divided",
+        "Code Geass Akito the Wyvern Divided",
+        "Akito the Exiled la viverna divisa",
+        "Akito the Exiled parte 2",
+        "Code geass akito 2 ita",
+        "Code geass akito",
+        "Akito 2",
+        "Wyvern divided",
+        "Code geass akito movie 2"
+      ],
+      "updatedAt": "2026-12-07T10:25:36.144Z"
+    },
+    "code geass akito the exiled the brightness falls": {
+      "key": "code geass akito the exiled the brightness falls",
+      "title": "Code Geass: Akito the Exiled - The Brightness Falls",
+      "jtitle": "Code Geass: Boukoku no Akito 3 - Kagayaku Mono Ten yori Otsu",
+      "aliases": [
+        "Code Geass Akito 3",
+        "Akito the Exiled 3",
+        "Boukoku no Akito 3",
+        "Kagayaku Mono Ten yori Otsu",
+        "Code Geass Akito brightness falls",
+        "Akito the Exiled brightness falls",
+        "Codegeass Akito 3",
+        "Akito il raggio di luce",
+        "Code Geass Boukoku no Akito 3",
+        "Akito the exiled terzi episodio",
+        "Code Geass Akito the Exiled 3"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "code geass akito the exiled memories of hatred": {
+      "key": "code geass akito the exiled memories of hatred",
+      "title": "Code Geass: Akito the Exiled - Memories of Hatred",
+      "jtitle": "Code Geass: Boukoku no Akito 4 - Nikushimi no Kioku kara",
+      "aliases": [
+        "Code Geass Akito 4",
+        "Akito the Exiled 4",
+        "Boukoku no Akito 4",
+        "Nikushimi no Kioku kara",
+        "Code Geass Akito memories of hatred",
+        "Akito the Exiled memories of hatred",
+        "Codegeass Akito 4",
+        "Code Geass Boukoku no Akito 4",
+        "Akito the exiled quarto episodio",
+        "Code Geass Akito the Exiled 4",
+        "Akito memoria dell odio"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "code geass akito the exiled to beloved ones": {
+      "key": "code geass akito the exiled to beloved ones",
+      "title": "Code Geass: Akito the Exiled - To Beloved Ones",
+      "jtitle": "Code Geass: Boukoku no Akito 5 - Itoshiki Mono-tachi e",
+      "aliases": [
+        "Code Geass Akito 5",
+        "Akito the Exiled 5",
+        "Boukoku no Akito 5",
+        "Itoshiki Mono-tachi e",
+        "Code Geass Akito to beloved ones",
+        "Akito the Exiled to beloved ones",
+        "Codegeass Akito 5",
+        "Code Geass Boukoku no Akito 5",
+        "Akito the exiled quinto episodio",
+        "Code Geass Akito the Exiled 5",
+        "Akito ai cari amati"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "panda go panda": {
+      "key": "panda go panda",
+      "title": "Panda! Go Panda",
+      "jtitle": "Panda Kopanda",
+      "aliases": [
+        "Pandagopanda",
+        "Panda Go Panda Ghibli",
+        "Panda go panda film",
+        "Panda ko panda italia",
+        "Panda go panda altai",
+        "Pandacopanda",
+        "Panda go panda streaming",
+        "Panda go panda miyazaki",
+        "Panda go panda ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "casshern sins": {
+      "key": "casshern sins",
+      "title": "Casshern Sins",
+      "jtitle": "Casshern Sins",
+      "aliases": [
+        "Casher Sins",
+        "Casshern Sins serie",
+        "Casher sin",
+        "Cassher Sins",
+        "Kasher Sins",
+        "Casshern Sins ita",
+        "Casshern Sins sub",
+        "Casshern sins anime",
+        "Cascer Sins",
+        "Casshern Sins doppiato",
+        "Casshern Sins italia"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "moon mask rider": {
+      "key": "moon mask rider",
+      "title": "Moon Mask Rider",
+      "jtitle": "Seigi wo Aisuru Mono Gekkou Kamen",
+      "aliases": [
+        "Gekkou Kamen",
+        "Seigi wo Aisuru Mono",
+        "Moon Mask Rider anime",
+        "Gekko Kamen",
+        "Gekkou kamen italia",
+        "Moon Mask Rider ita",
+        "Gekkuo kamen",
+        "Moon mask raider",
+        "Moon mask rider streaming",
+        "L uomo mascherato di luna",
+        "Gekkou mask"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "casshan robot hunter": {
+      "key": "casshan robot hunter",
+      "title": "Casshan: Robot Hunter",
+      "jtitle": "Casshern: Robot Hunter",
+      "aliases": [
+        "Casshan Robot Hunter",
+        "Casshern Robot Hunter",
+        "Casshan OAV",
+        "Casshan robot",
+        "Casshan hunter",
+        "Casher robot hunter",
+        "Casshan robot hunter italia",
+        "Casshan robot hunter sub",
+        "Casshan anime 90",
+        "Casshan 1993",
+        "Casshan robot hunter ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "jenny la tennista": {
+      "key": "jenny la tennista",
+      "title": "Jenny la tennista - Il",
+      "jtitle": "Ace wo Nerae",
+      "aliases": [
+        "Jenny la tennista serie",
+        "Ace wo nerae italia",
+        "Jenny la tennista anime",
+        "Jenny la tennista ita",
+        "Jenny tennista",
+        "Ace o nerae",
+        "Ace wo nerai",
+        "Jenny la tennista episodi",
+        "Jenny la tennista anni 70",
+        "Jenny la tennista completo"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "puella magi yotsugi peace": {
+      "key": "puella magi yotsugi peace",
+      "title": "Puella Magi Yotsugi☆Peace",
+      "jtitle": "Puella Magi Yotsugi Peace",
+      "aliases": [
+        "Yotsugi Peace",
+        "Puella magi yotsugi",
+        "Puella magi yotsugi pece",
+        "Yotsugi peace anime",
+        "Puella magi yotsugi peace ita",
+        "Puela magi yotsugi peace",
+        "Puella magi yotsugi peace sub",
+        "Yotsugi peace serie",
+        "Puella magi yotsugi peace italia",
+        "Puella magi yotsugi pace"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "seeing double": {
+      "key": "seeing double",
+      "title": "Seeing Double",
+      "jtitle": "Seeing Double",
+      "aliases": [
+        "Seeing Double anime",
+        "Seeing Double film",
+        "Seeing Double ita",
+        "Seeing duble",
+        "Seeing double sub",
+        "Seeing double streaming",
+        "Seeing double italia",
+        "Seeing double film completo",
+        "Seeing double subs",
+        "Seeing double anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:42.069Z"
     }
   },
   "searchIndex": {},
@@ -50942,6 +51478,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639142095-u4xzu",
+      "timestamp": "2026-12-07T10:25:42.069Z",
+      "section": "anime",
+      "summary": "Indicizzate 1842 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639057262-sfijz",
       "timestamp": "2026-12-07T10:24:17.249Z",
@@ -51235,12 +51777,6 @@
       "timestamp": "2026-12-07T10:05:55.830Z",
       "section": "anime",
       "summary": "Indicizzate 808 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637893207-ra5gh",
-      "timestamp": "2026-12-07T10:04:53.201Z",
-      "section": "anime",
-      "summary": "Indicizzate 1096 serie uniche con alias ed errori AI"
     }
   ]
 }
