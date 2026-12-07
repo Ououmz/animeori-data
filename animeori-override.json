@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 134,
-  "updatedAt": "2026-12-07T10:03:27.942Z",
+  "version": 137,
+  "updatedAt": "2026-12-07T10:04:53.201Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -21605,6 +21605,515 @@
         "Bokura ga Itha"
       ],
       "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "seishun buta yarou wa yumemiru shoujo no yume wo minai": {
+      "key": "seishun buta yarou wa yumemiru shoujo no yume wo minai",
+      "title": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+      "jtitle": "Rascal Does Not Dream of a Dreaming Girl",
+      "aliases": [
+        "Bunny Girl Senpai Movie",
+        "Seishun Buta Yarou Movie",
+        "Seishun Butayarou",
+        "Rascal Does Not Dream",
+        "Aobuta",
+        "Seishun Buta Yaro",
+        "Seisun Buta Yarou",
+        "Seishun Buta Jaro",
+        "Rascal Dreaming Girl",
+        "Buta Yarou Movie"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "so ra no wo to": {
+      "key": "so ra no wo to",
+      "title": "So Ra No Wo To",
+      "jtitle": "Sound of the Sky",
+      "aliases": [
+        "Sora no Woto",
+        "Sorano Woto",
+        "So Ra No Woto",
+        "Soranowoto",
+        "Sound of Sky",
+        "Sora no Oto",
+        "Sorano Oto",
+        "So Ra No Oto",
+        "Sora no Uoto"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "kimi no koe wo todoketai": {
+      "key": "kimi no koe wo todoketai",
+      "title": "Kimi no Koe wo Todoketai",
+      "jtitle": "Your Voice -KIMIKOE",
+      "aliases": [
+        "Your Voice",
+        "KIMIKOE",
+        "Kimi no Koe",
+        "Kimi no Koetodoketai",
+        "Kimi no Koe o Todoketai",
+        "Your Voice Kimikoe",
+        "Kimi no Koe Todoketai",
+        "Kimikoe Anime",
+        "Kimi no Koeo Todoketai"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "magmel of the sea blue": {
+      "key": "magmel of the sea blue",
+      "title": "Magmel of the Sea Blue",
+      "jtitle": "Gunjou no Magmel",
+      "aliases": [
+        "Magmel of Sea Blue",
+        "Gunjou no Magumeru",
+        "Magmel Anime",
+        "Gunjono Magmel",
+        "Magmel Sea Blue",
+        "Gunjou no Magmelu",
+        "Magmel della distesa blu",
+        "Magmel of the SeaBlue"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "mayonaka no occult koumuin": {
+      "key": "mayonaka no occult koumuin",
+      "title": "Mayonaka no Occult Koumuin",
+      "jtitle": "Midnight Occult Civil Servants",
+      "aliases": [
+        "Mayonaka no Occult Kouin",
+        "Occult Koumuin",
+        "Midnight Occult",
+        "Mayonaka Occult",
+        "Mayonaka no Okult Koumuin",
+        "Mayonaka no Occult Komuin",
+        "Mayonaka Occult Civil Servants",
+        "Mayonaka no Ocult Koumuin"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "midara na ao chan wa benkyou ga dekinai": {
+      "key": "midara na ao chan wa benkyou ga dekinai",
+      "title": "Midara na Ao-chan wa Benkyou ga Dekinai",
+      "jtitle": "Ao-chan Can't Study",
+      "aliases": [
+        "Midara na Ao-chan",
+        "Aochan wa Benkyou ga Dekinai",
+        "Midara na Aochan",
+        "Ao Chan Cant Study",
+        "Midarana Aochan",
+        "Aochan Can't Study",
+        "Ao-chan Benkyou",
+        "Aochan Benkyou ga Dekinai",
+        "Midara na Aochan Benkyou"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "mix meisei story": {
+      "key": "mix meisei story",
+      "title": "Mix: Meisei Story",
+      "jtitle": "Mix",
+      "aliases": [
+        "Mix Meisei Story",
+        "Meisei Story",
+        "Mix Meisei",
+        "Mix Mesei Story",
+        "Mix Mesai Story",
+        "Mix Meisei Stori",
+        "Mix Meisei Story Anime",
+        "Meisei Mix",
+        "Mix Story"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "nobunaga sensei no osanazuma": {
+      "key": "nobunaga sensei no osanazuma",
+      "title": "Nobunaga-sensei no Osanazuma",
+      "jtitle": "Nobunaga teacher's young bride",
+      "aliases": [
+        "Nobunaga Sensei Osanazuma",
+        "Nobunaga no Osanazuma",
+        "Nobunaga Sensei no Osanazuma",
+        "Nobunaga Sensei Young Bride",
+        "Nobunaga Sensei Osana Zuma",
+        "NobunagaSensei no Osanazuma",
+        "Nobunaga-sensei no Osanazuma Anime",
+        "Nobunaga Sensei no Osana Zuma"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "chrome shelled regios": {
+      "key": "chrome shelled regios",
+      "title": "Chrome Shelled Regios",
+      "jtitle": "Koukaku no Regios",
+      "aliases": [
+        "Regios",
+        "Chrome Shelled",
+        "Koukaku no Regiosu",
+        "Chrome Shell Regios",
+        "Crome Shelled Regios",
+        "Koukaku no Reggio",
+        "Chrome Shell Regiosu",
+        "Koukaku Regios"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "legend of regios": {
+      "key": "legend of regios",
+      "title": "Legend of Regios",
+      "jtitle": "Legend of Regios",
+      "aliases": [
+        "Regios Legend",
+        "Legend of Regio",
+        "Legend of Regiosu",
+        "Legend of Reggios",
+        "Leggenda di Regios",
+        "LegendofRegios",
+        "Regiosu Legend",
+        "Legend of Reigios",
+        "Legend of Regioas"
+      ],
+      "updatedAt": "2026-12-07T10:04:42.221Z"
+    },
+    "sengoku otome momoiro paradox": {
+      "key": "sengoku otome momoiro paradox",
+      "title": "Sengoku Otome: Momoiro Paradox",
+      "jtitle": "Battle Girls: Time Paradox",
+      "aliases": [
+        "Sengoku Otome",
+        "Battle Girls Time Paradox",
+        "Momoiro Paradox",
+        "Sengoku Otome Momoiro",
+        "Sengoku Otome Battle Girls",
+        "Sengoku Otome anime",
+        "SengokuOtome",
+        "Sengoku Othome",
+        "Battel Girls Time Paradox",
+        "Sengoku Otome momoiero",
+        "Battle Girls anime"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "glasslip": {
+      "key": "glasslip",
+      "title": "Glasslip",
+      "jtitle": "Glasslip",
+      "aliases": [
+        "Glaslip",
+        "Glass lip",
+        "Graslip",
+        "Glasslip anime",
+        "Glas lip",
+        "Glasslipp",
+        "Glasslip serie",
+        "Glasslib",
+        "Glass-lip"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "lord el melloi ii sei no jikenbo": {
+      "key": "lord el melloi ii sei no jikenbo",
+      "title": "Lord El-Melloi II-sei no Jikenbo",
+      "jtitle": "Lord El-Melloi II Sei no Jikenbo: Rail Zeppelin Grace Note - Hakamori to Neko to Majutsushi",
+      "aliases": [
+        "Lord El-Melloi II",
+        "Rail Zeppelin Grace Note",
+        "Lord El Melloi",
+        "Jikenbo",
+        "Lord El-Melloi II anime",
+        "Lord El Melloi 2",
+        "Lord El-Melloi II Sei no Jikenbo",
+        "Lord El-Melloi 2 Jikenbo",
+        "Lord Elmelloi",
+        "Lord El Melloi II sei no Jiken bo",
+        "Rail Zeppelin"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "yatogame chan kansatsu nikki": {
+      "key": "yatogame chan kansatsu nikki",
+      "title": "Yatogame-chan Kansatsu Nikki",
+      "jtitle": "Yatogame-chan Kansatsu Nikki",
+      "aliases": [
+        "Yatogame-chan",
+        "Yatogame chan Kansatsu Nikki",
+        "Yatogame chan",
+        "Yatogame-chan Kansatsu",
+        "Yatogamechan",
+        "Yatogame chan Kanzatsu Nikki",
+        "Yatogame",
+        "Yatogame chan nikki",
+        "Yatogame-chan Kansatsu-Nikki",
+        "Yatogame chan kansatsu niki",
+        "Yatogame anime"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "robihachi": {
+      "key": "robihachi",
+      "title": "RobiHachi",
+      "jtitle": "RobiHachi",
+      "aliases": [
+        "Robi Hachi",
+        "Robihaci",
+        "Robi-Hachi",
+        "Robihachi anime",
+        "Robi Hacci",
+        "RobyHachi",
+        "Robi Hachi anime",
+        "Robihachi serie",
+        "Roby Hachi"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "choukadou girl": {
+      "key": "choukadou girl",
+      "title": "Choukadou Girl ⅙",
+      "jtitle": "Amazing Stranger",
+      "aliases": [
+        "Choukadou Girl",
+        "Choukadou Girl 1/6",
+        "Chokadou Girl",
+        "Choukadou Girl anime",
+        "Chou-kadou Girl",
+        "Amazing Stranger anime",
+        "Choukadou Girl 1 6",
+        "Chou kado girl"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "ultraman": {
+      "key": "ultraman",
+      "title": "Ultraman",
+      "jtitle": "Ultraman",
+      "aliases": [
+        "Ultra man",
+        "Ultraman anime",
+        "Ultranman",
+        "Ultraman serie",
+        "Ultraman 3D",
+        "Ultraman Netflix",
+        "Ultra-man",
+        "Ultramann",
+        "Ultraman ITA"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "arifureta shokugyou de sekai saikyou": {
+      "key": "arifureta shokugyou de sekai saikyou",
+      "title": "Arifureta Shokugyou de Sekai Saikyou",
+      "jtitle": "Arifureta: From Commonplace to World's Strongest",
+      "aliases": [
+        "Arifureta",
+        "Arifureta From Commonplace to World's Strongest",
+        "Arifureta anime",
+        "Arifureta Shokugyou",
+        "Arifureta sekai saikyou",
+        "Arifureta serie",
+        "Arifuretta",
+        "Arifureta Shokugyou de Sekai",
+        "Arifureta ITA"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "usagi drop": {
+      "key": "usagi drop",
+      "title": "Usagi Drop",
+      "jtitle": "Bunny Drop",
+      "aliases": [
+        "Usagi Drop anime",
+        "Usagi Dorop",
+        "Usagi Drop serie",
+        "Usagidrop",
+        "Usagi Drop ITA",
+        "Usagi Drop sub",
+        "Usagi drop anime ITA",
+        "Usagi Doroppu"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "heavy object": {
+      "key": "heavy object",
+      "title": "Heavy Object",
+      "jtitle": "Heavy Object",
+      "aliases": [
+        "Heavy Obiect",
+        "Heavy Object anime",
+        "Hevi Object",
+        "HeavyObject",
+        "Heavy Obgect",
+        "Heavy Object serie",
+        "Heavy Object ITA",
+        "Heavy Object sub",
+        "Heavy Ob-ject"
+      ],
+      "updatedAt": "2026-12-07T10:04:47.777Z"
+    },
+    "bloodivores": {
+      "key": "bloodivores",
+      "title": "Bloodivores",
+      "jtitle": "Bloodivores",
+      "aliases": [
+        "Blodivores",
+        "Blodivore",
+        "Blooduivores",
+        "Bloodivors",
+        "Blodivors",
+        "Bloodyvores",
+        "Blood ivores",
+        "Blodivore anime",
+        "Bloodivores serie"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "ookamikakushi": {
+      "key": "ookamikakushi",
+      "title": "Ookamikakushi",
+      "jtitle": "Okamikakushi: Masque of the Wolf",
+      "aliases": [
+        "Okamikakushi",
+        "Masque of the Wolf",
+        "Ookami kakushi",
+        "Ocamikakushi",
+        "Okami kakushi",
+        "Ookamikakusi",
+        "Ookamikakusci",
+        "Okamikakusi",
+        "Ookami",
+        "Ookamikakushi anime"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "udon no kuni no kiniro kemari": {
+      "key": "udon no kuni no kiniro kemari",
+      "title": "Udon no Kuni no Kiniro Kemari",
+      "jtitle": "Poco's Udon World",
+      "aliases": [
+        "Udon no Kuni",
+        "Pocos Udon World",
+        "Udon no kuni no kiniro",
+        "Udon no kuni kiniro kemari",
+        "Udon no kuni no kineri kemari",
+        "Udon no kuni no kiniro kemari anime",
+        "Udon no kuni no kiniro kembari"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "mecha ude": {
+      "key": "mecha ude",
+      "title": "Mecha-ude",
+      "jtitle": "Mechanical Arms",
+      "aliases": [
+        "Mechaude",
+        "Mecha ude",
+        "Meca ude",
+        "Mechaud",
+        "Mecha ude anime",
+        "Mechaude mechanical arms",
+        "Mecha-ude anime",
+        "Mechaude serie"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "voglio mangiare il tuo pancreas": {
+      "key": "voglio mangiare il tuo pancreas",
+      "title": "Voglio mangiare il tuo pancreas",
+      "jtitle": "Kimi no Suizou wo Tabetai",
+      "aliases": [
+        "Voglio mangiare il tuo pancreas film",
+        "Voglio mangiare il tuo pancreas anime",
+        "Kimi no suizo wo tabetai",
+        "Pancreas anime",
+        "Mangiare il tuo pancreas",
+        "Kimi no suizou",
+        "Voglio mangiare tuo pancreas",
+        "Voglio mangiarti il pancreas"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "captain earth": {
+      "key": "captain earth",
+      "title": "Captain Earth",
+      "jtitle": "Captain Earth",
+      "aliases": [
+        "Capitan Earth",
+        "Captain Eart",
+        "Capitan Eart",
+        "CaptainEarth",
+        "CapitanEarth",
+        "Captain earth anime",
+        "Captain erth",
+        "Captain earth serie",
+        "Captain earth sub"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "umineko no naku koro ni": {
+      "key": "umineko no naku koro ni",
+      "title": "Umineko no Naku Koro ni",
+      "jtitle": "Umineko: When They Cry",
+      "aliases": [
+        "Umineko When They Cry",
+        "Umineko",
+        "Umineko naku koro ni",
+        "Umineko no naku koro ni anime",
+        "Umineko when they cri",
+        "Umineko no naku koroni",
+        "Umineko anime",
+        "Umineko no naku koro",
+        "Umineko serie"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "danchigai": {
+      "key": "danchigai",
+      "title": "Danchigai",
+      "jtitle": "Danchigai",
+      "aliases": [
+        "Dancigai",
+        "Danchigaii",
+        "Dancigaii",
+        "Danchigai anime",
+        "Danchigai serie",
+        "Danchigay",
+        "Danchigai sub",
+        "Dancigai anime",
+        "Danchigai ita"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "shounen hollywood holly stage for 49": {
+      "key": "shounen hollywood holly stage for 49",
+      "title": "Shounen Hollywood: Holly Stage for 49",
+      "jtitle": "Shounen Hollywood: Holly Stage for 49",
+      "aliases": [
+        "Shounen Hollywood",
+        "Holly Stage for 49",
+        "Shonen Hollywood",
+        "Shounen Hollywood 49",
+        "Shounen hollywood holly stage",
+        "Shonen hollywood holly stage",
+        "Shounen hollywood anime",
+        "Shounen hollywood serie",
+        "Shounen holly stage",
+        "Shounen hollywood holly stage for 49"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "kono bijutsubu ni wa mondai ga aru": {
+      "key": "kono bijutsubu ni wa mondai ga aru",
+      "title": "Kono Bijutsubu ni wa Mondai ga Aru",
+      "jtitle": "This Art Club Has a Problem",
+      "aliases": [
+        "Kono Bijutsubu",
+        "Konobijutsubu",
+        "This art club",
+        "Kono bijutsubu anime",
+        "Kono bijutsubu mondai ga aru",
+        "Kono bijutsubu ni wa mondai",
+        "Kono bijutsubu niwa mondai ga aru",
+        "This art club has a problem anime",
+        "Kono bijutsubu serie"
+      ],
+      "updatedAt": "2026-12-07T10:04:53.201Z"
     }
   },
   "searchIndex": {},
@@ -21647,6 +22156,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637893207-ra5gh",
+      "timestamp": "2026-12-07T10:04:53.201Z",
+      "section": "anime",
+      "summary": "Indicizzate 1096 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637792011-fpebs",
       "timestamp": "2026-12-07T10:03:11.997Z",
@@ -21940,12 +22455,6 @@
       "timestamp": "2026-12-05T18:46:43.116Z",
       "section": "json",
       "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796496393559-0mhqw",
-      "timestamp": "2026-12-05T18:46:33.559Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" in calendario"
     }
   ]
 }
