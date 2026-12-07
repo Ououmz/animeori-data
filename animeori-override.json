@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 192,
-  "updatedAt": "2026-12-07T10:13:33.952Z",
+  "version": 193,
+  "updatedAt": "2026-12-07T10:13:42.558Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -35092,6 +35092,570 @@
         "Sanpei il pescatore"
       ],
       "updatedAt": "2026-12-07T10:13:33.952Z"
+    },
+    "berserk of gluttony": {
+      "key": "berserk of gluttony",
+      "title": "Berserk of Gluttony",
+      "jtitle": "Boushoku no Berserk",
+      "aliases": [
+        "Boshoku no Berserk",
+        "Berserk of Gluttony anime",
+        "Berserk della Gola",
+        "Berserk of Gluttoni",
+        "Berserk of Gluttony ita",
+        "Buscioku no Berserk",
+        "Berserk of Gluttoni anime",
+        "Boushoku no Beruseruku",
+        "Berserk of Gluttone",
+        "Gluttony anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "the demon prince of momochi house": {
+      "key": "the demon prince of momochi house",
+      "title": "The Demon Prince of Momochi House",
+      "jtitle": "Momochi-san Chi no Ayakashi Ouji",
+      "aliases": [
+        "Momochi san Chi no Ayakashi Ouji",
+        "The Demon Prince of Momochi",
+        "Momochi House anime",
+        "Momocci san Chi no Ayakashi Ouji",
+        "Il principe demone di Momochi",
+        "Momochi-san Chi no Ayakashi Ogi",
+        "The Demon Prince of Momochi House ita",
+        "Momochi house",
+        "Momocci house",
+        "Momochi san Chi"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "tearmoon empire": {
+      "key": "tearmoon empire",
+      "title": "Tearmoon Empire",
+      "jtitle": "Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",
+      "aliases": [
+        "Tearmoon Teikoku Monogatari",
+        "Tearmoon Empire anime",
+        "Tearmoon Empire ita",
+        "Tearmon Empire",
+        "Tiermoon Empire",
+        "L'impero di Tearmoon",
+        "Tearmoon Teikoku",
+        "Tear moon Empire",
+        "Tearmoon Impire",
+        "Tearmoon Teikoku Monogatari anime",
+        "Principessa di Tearmoon"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "migi dali": {
+      "key": "migi dali",
+      "title": "Migi&Dali",
+      "jtitle": "Migi to Dali",
+      "aliases": [
+        "Migi and Dali",
+        "Migi & Dali",
+        "Migi e Dali",
+        "MigieDali",
+        "Migi to Dary",
+        "Migi Dali anime",
+        "Migi & Dali anime",
+        "Migi e Dali anime",
+        "Migi & Dali ita",
+        "Migi e Dary"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "ishura": {
+      "key": "ishura",
+      "title": "Ishura",
+      "jtitle": "Ishura",
+      "aliases": [
+        "Ishura anime",
+        "Ishura ita",
+        "Ishura sub",
+        "Isura",
+        "Ishura serie",
+        "Ishura streaming",
+        "Ishura anime ita",
+        "Iscura",
+        "Ishura il nuovo mondo",
+        "Ishura fantasy",
+        "Ishura serie anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "unnamed memory": {
+      "key": "unnamed memory",
+      "title": "Unnamed Memory",
+      "jtitle": "Unnamed Memory",
+      "aliases": [
+        "Unnamed Memory anime",
+        "Unnamed Memory ita",
+        "Unnamed Memory sub",
+        "Unamed Memory",
+        "Unnammed Memory",
+        "Unnamed Memori",
+        "Unnamed Memory serie",
+        "Unnamed Memory streaming",
+        "Unnamed Memory anime ita",
+        "Unnamed memory italia",
+        "Memoria senza nome"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "sabikui bisco": {
+      "key": "sabikui bisco",
+      "title": "Sabikui Bisco",
+      "jtitle": "Sabikui Bisco",
+      "aliases": [
+        "Bisco mangiatore di ruggine",
+        "Sabikui Bisco anime",
+        "Sabikui Bisco ita",
+        "Sabikui Bisco sub",
+        "Sabikui Bisko",
+        "Sabikui Visco",
+        "Sabikui Bisco streaming",
+        "Sabikui Bisco serie",
+        "Sabikui Bisco italia",
+        "Bisco anime",
+        "Sabikui Bisco ita sub"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "busted darklord": {
+      "key": "busted darklord",
+      "title": "Busted! Darklord.",
+      "jtitle": "Xiao Mo Tou Baolu La",
+      "aliases": [
+        "Busted Darklord",
+        "Busted Darklord anime",
+        "Busted Darklord ita",
+        "Busted Darklord sub",
+        "Basted Darklord",
+        "Busted Darklord streaming",
+        "Busted Darklord serie",
+        "Busted Dark Lord",
+        "Xiao Mo Tou",
+        "Busted Darklord italia"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "curiosando nei cortili del cuore": {
+      "key": "curiosando nei cortili del cuore",
+      "title": "Curiosando nei Cortili del Cuore",
+      "jtitle": "Gokinjo Monogatari",
+      "aliases": [
+        "Cortili del cuore",
+        "Curiosando nei cortili del cuore anime",
+        "Gokinjo Monogatari anime",
+        "Gokinjo Monogatari ita",
+        "Curiosando nei cortili del cuore ita",
+        "Cortili del cuore anime",
+        "Gokinjo Monogatari streaming",
+        "Curiosando nei cortili del cuore streaming",
+        "Gokinjo",
+        "Curiosando nei cortili del cuore serie"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "five star stories": {
+      "key": "five star stories",
+      "title": "Five Star Stories",
+      "jtitle": "The Five Star Stories",
+      "aliases": [
+        "Five Star Stories anime",
+        "Five Star Stories ita",
+        "Five Star Stories sub",
+        "Five Star Story",
+        "FSS anime",
+        "The Five Star Story",
+        "Five Star Stories film",
+        "Five Star Stories streaming",
+        "Five Star Stories italia",
+        "Five Star Stories serie"
+      ],
+      "updatedAt": "2026-12-07T10:13:28.525Z"
+    },
+    "kemeko deluxe": {
+      "key": "kemeko deluxe",
+      "title": "Kemeko Deluxe",
+      "jtitle": "Kemeko DX",
+      "aliases": [
+        "Kemeko Delux",
+        "Kemeko De-luxe",
+        "KemekoDeluxe",
+        "Kemeko D X",
+        "Kemeko De lux",
+        "Kemeco Deluxe",
+        "Kemeco DX",
+        "Kemeko Delucs",
+        "Kemeko Deluxt",
+        "Kemeko De lucs"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "ushiro no shoumen daare": {
+      "key": "ushiro no shoumen daare",
+      "title": "Ushiro no Shoumen Daare",
+      "jtitle": "Who's Left Behind?",
+      "aliases": [
+        "Ushiro no Shoumen Dare",
+        "Who is left behind",
+        "Ushiro no Shomen Daare",
+        "Ushiro no Showmen Daare",
+        "Ushiro no Scoumen Daare",
+        "Ushirono Shoumen Daare",
+        "Ushiro no Shoumen Diare",
+        "Ushiro no Scoumen",
+        "UshironoShoumenDaare",
+        "Ushiro no Scomen",
+        "Ushiro no Showmen"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "kirakira kirari": {
+      "key": "kirakira kirari",
+      "title": "Kirakira Kirari",
+      "jtitle": "Kirakira Kirari☆",
+      "aliases": [
+        "Kira Kira Kirari",
+        "KirakiraKirari",
+        "Kira Kira",
+        "Kirakira",
+        "Kirarari",
+        "Kirakira Kirary",
+        "Kira Kira Kirary",
+        "Kirakira Kirarì",
+        "Kira Kirari",
+        "Kirakira Kirali"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "isekai meikyuu de harem wo": {
+      "key": "isekai meikyuu de harem wo",
+      "title": "Isekai Meikyuu de Harem wo",
+      "jtitle": "Harem in the Labyrinth of Another World",
+      "aliases": [
+        "Isekai Meikyuu",
+        "Isekai Harem",
+        "Isekai Meikyu de Harem wo",
+        "Isekai Meikyuu de Harem",
+        "Isekai Meiku de Harem",
+        "Isekai Meikyuu Harem",
+        "Isekai Meikiu de Harem",
+        "Isekai Meikyu de Harem",
+        "Isekai Meikyuu de Haremwo",
+        "Isekai Meikyuu di Harem",
+        "Harem in Labyrinth"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "the demon sword master of excalibur academy": {
+      "key": "the demon sword master of excalibur academy",
+      "title": "The Demon Sword Master of Excalibur Academy",
+      "jtitle": "Seiken Gakuin no Makentsukai",
+      "aliases": [
+        "Demon Sword Master",
+        "Excalibur Academy",
+        "The Demon Sword Master",
+        "Seiken Gakuin",
+        "Makentsukai",
+        "Demon Sword Master Excalibur Academy",
+        "Seiken Gakuin no Makentsukai anime",
+        "Demon Sword Master of Excalibur",
+        "The Demon Sword Master Excalibur",
+        "Seiken Gakuin Makentsukai",
+        "The Demon Sword"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "kaiju no": {
+      "key": "kaiju no",
+      "title": "Kaiju No.",
+      "jtitle": "Kaijuu 8-gou",
+      "aliases": [
+        "Kaiju No 8",
+        "Kaiju 8",
+        "Kaiju n 8",
+        "Kaiju Number 8",
+        "Kaijuu 8",
+        "Kaijuu Eight",
+        "Kaiju 8gou",
+        "Kaiju Number Eight",
+        "Kaiju n. 8",
+        "Kaiju num 8",
+        "Kaiju 8 g"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "my new boss is goofy": {
+      "key": "my new boss is goofy",
+      "title": "My New Boss is Goofy",
+      "jtitle": "Atarashii Joushi wa Do Tennen",
+      "aliases": [
+        "My New Boss",
+        "New Boss is Goofy",
+        "Atarashii Joushi",
+        "Atarashii Joushi wa DoTennen",
+        "My New Boss Goofy",
+        "My New Bos is Goofy",
+        "Atarashii Joshi wa Do Tennen",
+        "My New Bossi s Goofy",
+        "My New Boss e Goofy",
+        "Atarashii Joushi Do Tennen",
+        "My New Boss Goofy Anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "dog signal": {
+      "key": "dog signal",
+      "title": "Dog Signal",
+      "jtitle": "Dog Signal",
+      "aliases": [
+        "DogSignal",
+        "Dog Sigal",
+        "Dog Siganal",
+        "Doc Signal",
+        "Dog Signal Anime",
+        "Dogg Signal",
+        "Dog Sig",
+        "Dog Signall",
+        "Dog Signel",
+        "Dog Signol",
+        "Dog Signal Manga",
+        "Dog Signal ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "kawagoe boys sing now or never": {
+      "key": "kawagoe boys sing now or never",
+      "title": "Kawagoe Boys Sing -Now or Never",
+      "jtitle": "Kawagoe Boys Sing",
+      "aliases": [
+        "Now or Never",
+        "Kawagoe Boys",
+        "Kawagoe Boys Sing Now",
+        "Kawagoe Boys Sing Now Never",
+        "Kawagoe Boys Sing Never",
+        "Kawagoe Boy Sing",
+        "Kawagoe Boys Sing Now or Never",
+        "Kawagoe Bois Sing",
+        "Kawagoe Boys Sing NoworNever",
+        "Kawagoe Boyssing",
+        "Kawagoe Boys Sing Now or Never ITA"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "good night world": {
+      "key": "good night world",
+      "title": "Good Night World",
+      "jtitle": "Good Night World",
+      "aliases": [
+        "GoodNight World",
+        "Good NightWorld",
+        "Good Night World Anime",
+        "Good Night World Netflix",
+        "Gud Night World",
+        "Good Night Wold",
+        "Good Nait World",
+        "Good Night Werld",
+        "GoodNightWorld",
+        "Good Night World ITA",
+        "Good Night World Sub"
+      ],
+      "updatedAt": "2026-12-07T10:13:34.699Z"
+    },
+    "gamera rebirth": {
+      "key": "gamera rebirth",
+      "title": "Gamera: Rebirth",
+      "jtitle": "Gamera: Rebirth",
+      "aliases": [
+        "Gamera Rebirth",
+        "GameraRibirth",
+        "Gamera Riberth",
+        "Gamera Rebirth Anime",
+        "Gamera Rebirth Netflix",
+        "Gamera Re-birth",
+        "Gamera Re birth",
+        "Gamera Rebirth serie",
+        "Gamera Riberth anime",
+        "Gamera Reboot",
+        "Gamera nuova serie",
+        "Gamera Rebirth sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "sengoku youko": {
+      "key": "sengoku youko",
+      "title": "Sengoku Youko",
+      "jtitle": "Sengoku Youko",
+      "aliases": [
+        "Sengoku Yoko",
+        "Sengoku Ioco",
+        "Sengoku Yuko",
+        "SengokuYoko",
+        "Sengoku Youko anime",
+        "Sengoku Youko sub ita",
+        "Sengoku Yoco",
+        "Sengoku Iouko",
+        "Sengoku Yoko serie",
+        "Sengoku Youco",
+        "Sengoku Yoko anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "mignon": {
+      "key": "mignon",
+      "title": "Mignon",
+      "jtitle": "Mignon",
+      "aliases": [
+        "Mignon anime",
+        "Mignon serie",
+        "Minion anime",
+        "Mignon BL",
+        "Mignon sub ita",
+        "Mignon cartone",
+        "Mignone",
+        "Mignon manhwa anime",
+        "Mignon webtoon",
+        "Mignon serie completa",
+        "Mignon bl anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "azur lane queen s orders": {
+      "key": "azur lane queen s orders",
+      "title": "Azur Lane: Queen's Orders",
+      "jtitle": "Azur Lane: Queen's Orders",
+      "aliases": [
+        "Azur Lane Queen's Orders",
+        "Azur Lane Queens Orders",
+        "Queens Orders",
+        "Azur Lane Queen Orders",
+        "Azur Lane spin off",
+        "Azur Lane Queen s Orders",
+        "Azur Lane Queen",
+        "Azur Lane QueensOrder",
+        "Azur Lane Queen Order",
+        "Azur Lane Queen's Order",
+        "Azur Lane spin-off",
+        "Azur Lane Queen's Orders anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "16bit sensation another layer": {
+      "key": "16bit sensation another layer",
+      "title": "16bit Sensation: Another Layer",
+      "jtitle": "16bit Sensation: Another Layer",
+      "aliases": [
+        "16bit Sensation Another Layer",
+        "16bit Sensation",
+        "16 bit Sensation",
+        "16bit Sensation AnotherLayer",
+        "16 bit Sensation Another Layer",
+        "16bit Sensation anime",
+        "16bit Sensation sub ita",
+        "16 bit Sensation AnotherLayer",
+        "Sedici bit Sensation",
+        "16bit Sensation ita",
+        "16bit Sensation serie"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "lamu urusei yatsura": {
+      "key": "lamu urusei yatsura",
+      "title": "Lamù - Urusei Yatsura",
+      "jtitle": "Urusei Yatsura",
+      "aliases": [
+        "Lamu",
+        "Lamu Urusei Yatsura",
+        "Lamu la ragazza dello spazio",
+        "Urusei Yatsura nuovo",
+        "Urusei Yatsura remake",
+        "Urusei Iatsura",
+        "Lamu nuova serie",
+        "Urusei Yatsura 2022",
+        "Lamu anime",
+        "Lamu Urusei Yatsura remake",
+        "Urusei Iatsura anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "shigurui death frenzy": {
+      "key": "shigurui death frenzy",
+      "title": "Shigurui: Death Frenzy",
+      "jtitle": "Shigurui",
+      "aliases": [
+        "Shigurui Death Frenzy",
+        "Shigurui Death Frensy",
+        "Shigurui anime",
+        "Shigurui sub ita",
+        "Shigurui Death Frenzy anime",
+        "Shiguru Death Frenzy",
+        "Shigurui Frenzy",
+        "Shigurui serie",
+        "Shigurui Death Frency",
+        "Shigurui DeathFrenzy",
+        "Shigurui sub ita completa"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "sora wo miageru shoujo no hitomi ni utsuru sekai": {
+      "key": "sora wo miageru shoujo no hitomi ni utsuru sekai",
+      "title": "Sora wo Miageru Shoujo no Hitomi ni Utsuru Sekai",
+      "jtitle": "Sora wo Miageru Shoujo no Hitomi ni Utsuru Sekai",
+      "aliases": [
+        "Munto",
+        "Sora wo Miageru",
+        "Sora wo Miageru Shoujo",
+        "Sora no Sekai",
+        "Sora wo Miageru Shoujo no Hitomi",
+        "Sora wo Miageru Shoujo no Hitomi ni Utsuru",
+        "Munto anime",
+        "Sora wo miageru shojo",
+        "Sora wo Miageru anime",
+        "Sora wo Miageru Shoujo no Hitomi utsuru sekai"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "tenjoubito to akutobito saigo no tatakai": {
+      "key": "tenjoubito to akutobito saigo no tatakai",
+      "title": "Tenjoubito to Akutobito Saigo no Tatakai",
+      "jtitle": "Tenjoubito to Akutobito Saigo no Tatakai",
+      "aliases": [
+        "Tenjoubito to Akutobito",
+        "Tenjoubito to Akutobito Saigo no Tatakai anime",
+        "Tenjoubito e Akutobito",
+        "Tenjoubito to Akutobito Saigo",
+        "Tenjoubito to Akutobito finale",
+        "Tenjobito to Akutobito",
+        "Tenjoubito to Akutobito Saigo no Tatakai sub",
+        "Tenjoubito to Akutobito movie",
+        "Tenjobito to Akutobito Saigo no Tatakai",
+        "Tenjoubito to Akutobito film",
+        "Tenjoubito to Akutobito Saigo no Tatakai ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "happy birthday inochi kagayaku toki": {
+      "key": "happy birthday inochi kagayaku toki",
+      "title": "Happy Birthday: Inochi Kagayaku Toki",
+      "jtitle": "Re-Birthday",
+      "aliases": [
+        "Happy Birthday Inochi Kagayaku Toki",
+        "Happy Birthday Inochi",
+        "Re Birthday",
+        "Happy Birthday anime",
+        "Inochi Kagayaku Toki",
+        "Happy Birthday film",
+        "Happy Birthday Inochi Kagayaku",
+        "ReBirthday anime",
+        "Happy Birthday Inochi Kagayaku Toki anime",
+        "Happy Birthday movie",
+        "Happy Birthday Inochi Kagayaku Toki sub"
+      ],
+      "updatedAt": "2026-12-07T10:13:42.558Z"
     }
   },
   "searchIndex": {},
@@ -35134,6 +35698,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638422597-clb0x",
+      "timestamp": "2026-12-07T10:13:42.558Z",
+      "section": "anime",
+      "summary": "Indicizzate 1293 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638413966-7ymlr",
       "timestamp": "2026-12-07T10:13:33.952Z",
@@ -35427,12 +35997,6 @@
       "timestamp": "2026-12-07T09:56:13.738Z",
       "section": "anime",
       "summary": "Indicizzate 368 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637361759-vt46m",
-      "timestamp": "2026-12-07T09:56:01.755Z",
-      "section": "anime",
-      "summary": "Indicizzate 331 serie uniche con alias ed errori AI"
     }
   ]
 }
