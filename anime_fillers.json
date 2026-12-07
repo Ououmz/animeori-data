@@ -5,6 +5,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "91 days",
+    "mal_id": 32998,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "a certain dark item",
     "mal_id": 61014,
     "fillerEpisodes": []
@@ -158,6 +163,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "bang dream",
+    "mal_id": 33573,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "battery",
     "mal_id": 32947,
     "fillerEpisodes": []
@@ -219,6 +229,13 @@
     "normalizedTitle": "boku no hero academia",
     "mal_id": 31964,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "boku no hero academia 2",
+    "mal_id": 33486,
+    "fillerEpisodes": [
+      19
+    ]
   },
   {
     "normalizedTitle": "booty royale never go down without a fight",
@@ -361,8 +378,18 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "busou shoujo machiavellianism",
+    "mal_id": 33475,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "campione",
     "mal_id": 12293,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "chaos child",
+    "mal_id": 30485,
     "fillerEpisodes": []
   },
   {
@@ -411,6 +438,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "clockwork planet",
+    "mal_id": 32407,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "comet lucifer",
     "mal_id": 31318,
     "fillerEpisodes": []
@@ -451,6 +483,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "danmachi gaiden sword oratoria",
+    "mal_id": 32887,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "dark machine the animation",
     "mal_id": 59415,
     "fillerEpisodes": []
@@ -458,6 +495,11 @@
   {
     "normalizedTitle": "deadman wonderland",
     "mal_id": 6880,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "demi chan wa kataritai",
+    "mal_id": 33988,
     "fillerEpisodes": []
   },
   {
@@ -1614,6 +1656,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "eromanga sensei",
+    "mal_id": 32901,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "even the student council has its holes",
     "mal_id": 61578,
     "fillerEpisodes": []
@@ -1636,6 +1683,16 @@
   {
     "normalizedTitle": "flip flappers",
     "mal_id": 32979,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "freezing",
+    "mal_id": 9367,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "freezing vibration",
+    "mal_id": 18001,
     "fillerEpisodes": []
   },
   {
@@ -1756,6 +1813,11 @@
   {
     "normalizedTitle": "himegoto",
     "mal_id": 22835,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hinako note",
+    "mal_id": 33948,
     "fillerEpisodes": []
   },
   {
@@ -1890,6 +1952,11 @@
   {
     "normalizedTitle": "keijo",
     "mal_id": 32686,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kenka banchou otome girl beats boys",
+    "mal_id": 34501,
     "fillerEpisodes": []
   },
   {
@@ -2337,6 +2404,11 @@
     ]
   },
   {
+    "normalizedTitle": "netoge no yome wa onnanoko ja nai to omotta",
+    "mal_id": 31404,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "nisekoi",
     "mal_id": 18897,
     "fillerEpisodes": []
@@ -2684,6 +2756,11 @@
   {
     "normalizedTitle": "the vermilion mask",
     "mal_id": 61999,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "tiger mask w",
+    "mal_id": 32881,
     "fillerEpisodes": []
   },
   {
