@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 181,
-  "updatedAt": "2026-12-07T10:12:05.326Z",
+  "version": 184,
+  "updatedAt": "2026-12-07T10:12:35.269Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -31911,6 +31911,538 @@
         "Harem Camp H"
       ],
       "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "the human crazy university": {
+      "key": "the human crazy university",
+      "title": "The Human Crazy University",
+      "jtitle": "Human Bug Daigaku",
+      "aliases": [
+        "Human Bug University",
+        "The Human Crazy Universiti",
+        "Human Crazy Univ",
+        "Human Bug Daigaku Ita",
+        "Human Bug Daigaku Sub",
+        "Human Bug Daigacu",
+        "Uman Crazy University",
+        "Homan Bug Daigaku"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "ame wo tsugeru hyouryuu danchi": {
+      "key": "ame wo tsugeru hyouryuu danchi",
+      "title": "Ame wo Tsugeru Hyouryuu Danchi",
+      "jtitle": "Drifting Home",
+      "aliases": [
+        "La casa alla deriva",
+        "Ame wo Tsugeru",
+        "Hyouryuu Danchi",
+        "Drifting Home Ita",
+        "Ame wo Zugeru",
+        "Ame wo Tsugeru Iorriu Danchi",
+        "Drifting Om",
+        "Hioriu Danchi"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "vazzrock": {
+      "key": "vazzrock",
+      "title": "Vazzrock",
+      "jtitle": "Vazzrock",
+      "aliases": [
+        "Vazrock",
+        "Vazz rok",
+        "Vazzrock anime",
+        "Vazzrock ita",
+        "Vazzrock sub",
+        "Vazz rock",
+        "Vazrok",
+        "Vazzrock the animation",
+        "Vazzrock series"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "jujutsu kaisen 0": {
+      "key": "jujutsu kaisen 0",
+      "title": "Jujutsu Kaisen 0",
+      "jtitle": "Jujutsu Kaisen 0",
+      "aliases": [
+        "Jujutsu Kaisen Zero",
+        "Jujutsu Kaisen film",
+        "Giu giutsu kaisen",
+        "Jujutsu kaisn 0",
+        "Jujutsu 0",
+        "Jujutsu Kaisen zero film",
+        "Giugutsu Kaisen",
+        "Jujutzu Kaisen",
+        "Jujutsu kaisen 0 ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "boku ga aishita subete no kimi e": {
+      "key": "boku ga aishita subete no kimi e",
+      "title": "Boku ga Aishita Subete no Kimi e",
+      "jtitle": "To Every You I’ve Loved Before",
+      "aliases": [
+        "Boku ga Aishita",
+        "Boku ga Aishita Subete",
+        "To Every You",
+        "Boku ga Aishita Subete no Kimi",
+        "Boku ga Aishita Subete no kimi e ita",
+        "Boku gha Aishita"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "kimi wo aishita hitori no boku e": {
+      "key": "kimi wo aishita hitori no boku e",
+      "title": "Kimi wo Aishita Hitori no Boku e",
+      "jtitle": "To Me, The One Who Loved You",
+      "aliases": [
+        "Kimi wo Aishita Hitori",
+        "Kimi wo Aishita",
+        "To Me The One Who Loved You",
+        "Kimi wo Aishita Hitori no Boku",
+        "Kimi wo Aishita Hitori no Boku e ita",
+        "Kimi o Aishita",
+        "Kimi wo Aishita Hitori no Boku e sub"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "tonikaku kawaii seifuku": {
+      "key": "tonikaku kawaii seifuku",
+      "title": "Tonikaku Kawaii: Seifuku",
+      "jtitle": "TONIKAWA: Over the Moon for You - Uniform",
+      "aliases": [
+        "Tonikaku Kawaii Seifuku",
+        "Tonikawa Seifuku",
+        "Tonikawa OVA Seifuku",
+        "Tonikaku Kawaii Uniform",
+        "Tonikawa uniform",
+        "Tonikaku Kawaii OAV",
+        "Tonikaku Kawai Seifuku",
+        "Tonikaku Kawaii Seifuku ita",
+        "Tonikawa Seifuku ova",
+        "Tonikaku Kawaii uniform anime"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "the fire hunter": {
+      "key": "the fire hunter",
+      "title": "The Fire Hunter",
+      "jtitle": "Hikari no Ou",
+      "aliases": [
+        "Cacciatore di fuoco",
+        "Fire Hunter",
+        "The Fire Hunter anime",
+        "Hikari no Ou ita",
+        "The Fire Hunter sub",
+        "Hikari no O",
+        "The Fire Hunder",
+        "Hikari no Ou serie"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "spy x family": {
+      "key": "spy x family",
+      "title": "Spy x Family",
+      "jtitle": "Spy x Family",
+      "aliases": [
+        "Spy family",
+        "Spyxfamily",
+        "Spy x Family ita",
+        "Spy x Family sub",
+        "Spy family anime",
+        "Spay family",
+        "Spy per family",
+        "Spy x Family streaming",
+        "Spy family ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "arknights prelude to dawn": {
+      "key": "arknights prelude to dawn",
+      "title": "Arknights: Prelude to Dawn",
+      "jtitle": "Arknights: Reimei Zensou",
+      "aliases": [
+        "Arknights Prelude to Dawn",
+        "Arknights Reimei Zensou",
+        "Arknights anime",
+        "Arknights Prelude to Dawn ita",
+        "Arknights Reimei Zensou anime",
+        "Arknights Prelude to Down",
+        "Arknights serie",
+        "Arknights Prelude",
+        "Arknights ita",
+        "Arknights Reimei Zensou ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:14.381Z"
+    },
+    "aria the benedizione": {
+      "key": "aria the benedizione",
+      "title": "Aria the Benedizione",
+      "jtitle": "Aria the Benedizione",
+      "aliases": [
+        "Aria la benedizione",
+        "Aria the Benedizione movie",
+        "Aria benedizione",
+        "Aria the benidizione",
+        "Aria labenedizione",
+        "Aria the benedizion",
+        "Aria the benedizzione",
+        "Aria film benedizione",
+        "Aria benedizzione"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "by the grace of the gods": {
+      "key": "by the grace of the gods",
+      "title": "By the Grace of the Gods",
+      "jtitle": "Kami-tachi ni Hirowareta Otoko",
+      "aliases": [
+        "Kamitachi ni Hirowareta Otoko",
+        "By the grace of gods",
+        "Kami tachi ni hirowareta otoko",
+        "By the grace of the god",
+        "By the grace of the gods ita",
+        "Kamitachi ni hirowareta",
+        "By the grace of gods anime",
+        "Kamitacci ni hirowareta",
+        "By the grase of the gods",
+        "Kamitachi ni hirowareta otoko anime"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "kubo won t let me be invisible": {
+      "key": "kubo won t let me be invisible",
+      "title": "Kubo Won't Let Me Be Invisible",
+      "jtitle": "Kubo-san wa Mob wo Yurusanai",
+      "aliases": [
+        "Kubo san wa mob wo yurusanai",
+        "Kubo wont let me be invisible",
+        "Kubo san",
+        "Kubo won t let me be invisible",
+        "Kubo non mi lascia essere invisibile",
+        "Kubo san wa mobo yurusanai",
+        "Kubo san wa mob wo yurusani",
+        "Kubo-san wa mob",
+        "Kubo won let me be invisible"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "nier automata ver1 1a": {
+      "key": "nier automata ver1 1a",
+      "title": "NieR:Automata Ver1.1a",
+      "jtitle": "NieR:Automata Ver 1.1a",
+      "aliases": [
+        "Nier automata",
+        "Nier automata ver 1.1a",
+        "Nier automata anime",
+        "Nier automata ver 1 1a",
+        "Nier automat ver1 1a",
+        "Nier automata serie",
+        "Nier automata 1.1a",
+        "Nier automata ver 11a",
+        "Nier automata ver11a",
+        "Nier automata ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "nijiyon animation": {
+      "key": "nijiyon animation",
+      "title": "Nijiyon Animation",
+      "jtitle": "Nijiyon Animation",
+      "aliases": [
+        "Nijiyon",
+        "Nijiyon anime",
+        "Love Live Nijiyon",
+        "Nijiyon animation ita",
+        "Nijiyon animation sub",
+        "Nijion animation",
+        "Niji yon animation",
+        "Nijiyon anime series",
+        "Nijiyon animation eng",
+        "Nijiyon ani"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "ryuu to sobakasu no hime": {
+      "key": "ryuu to sobakasu no hime",
+      "title": "Ryuu to Sobakasu no Hime",
+      "jtitle": "Belle",
+      "aliases": [
+        "Belle anime",
+        "Ryu to sobakasu no hime",
+        "Belle film",
+        "Ryuu to sobakasu",
+        "Ryuu to sobakasu no hime film",
+        "Belle ryuu to sobakasu no hime",
+        "Ryu to sobakasu no hime ita",
+        "Belle anime film",
+        "Ryuu to sobakasu no hime ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "pokemon 2019 kami to yobareshi arceus": {
+      "key": "pokemon 2019 kami to yobareshi arceus",
+      "title": "Pokemon (2019): Kami to Yobareshi Arceus",
+      "jtitle": "Pokémon: The Arceus Chronicles",
+      "aliases": [
+        "Pokemon 2019 Kami to Yobareshi Arceus",
+        "Pokemon The Arceus Chronicles",
+        "The Arceus Chronicles",
+        "Pokemon kami to yobareshi arceus",
+        "Arceus Chronicles",
+        "Pokemon arceus chronicles",
+        "Pokemon arceus chronicles ita",
+        "Pokemon 2019 arceus",
+        "Pokemon kami to yobareshi arceus ita",
+        "Arceus chronicles anime",
+        "Pokemon arceus chronicles film"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "the daily life of the immortal king": {
+      "key": "the daily life of the immortal king",
+      "title": "The Daily Life of the Immortal King",
+      "jtitle": "Xian Wang de Richang Shenghuo",
+      "aliases": [
+        "Daily Life of the Immortal King",
+        "Immortal King",
+        "Daily life immortal king",
+        "Xian wang de richang shenghuo anime",
+        "The daily life of immortal king",
+        "Immortal king anime",
+        "Daily life of the immortal king ita",
+        "Xian wang de richang",
+        "The daily life of the immortal king sub"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "ars no kyojuu": {
+      "key": "ars no kyojuu",
+      "title": "Ars no Kyojuu",
+      "jtitle": "Giant Beasts of Ars",
+      "aliases": [
+        "Ars no kyoju",
+        "Giant beast of ars",
+        "Ars no kyojuu anime",
+        "Ars no kyojuu ita",
+        "Giant beasts of ars anime",
+        "Ars no kyojuu sub",
+        "Ars no kyoju anime",
+        "Ars no kyojuu eng",
+        "Ars no kyojuu 2023"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "koori zokusei danshi to cool na douryou joshi": {
+      "key": "koori zokusei danshi to cool na douryou joshi",
+      "title": "Koori Zokusei Danshi to Cool na Douryou Joshi",
+      "jtitle": "The Ice Guy and His Cool Female Colleague",
+      "aliases": [
+        "Ice Guy and Cool Female Colleague",
+        "Koori zokusei danshi",
+        "The ice guy and his cool colleague",
+        "Koori zokusei danshi to cool na douryou",
+        "Koori zokusei danshi to cool",
+        "Koori zokusei danshi ita",
+        "Ice guy cool female colleague",
+        "Koori zokusei danshi to cool na doryou joshi",
+        "Koori zokusei danshi anime"
+      ],
+      "updatedAt": "2026-12-07T10:12:29.630Z"
+    },
+    "uniteup": {
+      "key": "uniteup",
+      "title": "UniteUp",
+      "jtitle": "UniteUp",
+      "aliases": [
+        "Unite Up",
+        "UniteUp anime",
+        "Uniteap",
+        "Unitap",
+        "Unite App",
+        "Uniteup italia",
+        "Uniteup eng",
+        "Uniteup sub",
+        "Uniteup serie",
+        "Unite up idol",
+        "Uniteup music",
+        "Uniteup ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "edens zero": {
+      "key": "edens zero",
+      "title": "Edens Zero",
+      "jtitle": "Edens Zero",
+      "aliases": [
+        "EdensZero",
+        "Eden Zero",
+        "EdenZero",
+        "Eden Zero anime",
+        "Edens Zero ita",
+        "Edens Zero sub",
+        "Edenszero netflix",
+        "Edenszero mashima",
+        "Edens zero serie",
+        "Ede zero",
+        "Edens zero ita sub",
+        "Edens zero manga"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "my home hero": {
+      "key": "my home hero",
+      "title": "My Home Hero",
+      "jtitle": "My Home Hero",
+      "aliases": [
+        "MyHomeHero",
+        "My home iro",
+        "Mai hom hiro",
+        "My home hero anime",
+        "My home hero sub ita",
+        "My home hero serie",
+        "Mai home hero",
+        "My home hero eng",
+        "My home hero manga",
+        "My home hero thriller",
+        "Maiomhiro",
+        "My home hero episodio"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "the legendary hero is dead": {
+      "key": "the legendary hero is dead",
+      "title": "The Legendary Hero Is Dead",
+      "jtitle": "Yuusha ga Shinda",
+      "aliases": [
+        "Yusha ga Shinda",
+        "Yusciaga scinda",
+        "Legendary hero dead",
+        "The legendary hero is dead ita",
+        "Yusha ga shinda sub",
+        "Yusha ga shinda anime",
+        "Yuushaga shinda",
+        "The legendary hero is dead serie",
+        "Legendary hero is dead",
+        "Yusha ga scinda"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "summer time rendering": {
+      "key": "summer time rendering",
+      "title": "Summer Time Rendering",
+      "jtitle": "Summertime Render",
+      "aliases": [
+        "Summer time render",
+        "Sammer time rendering",
+        "Summer time rendering ita",
+        "Summer time rendering sub",
+        "Summertime render anime",
+        "Summer time render serie",
+        "Summer time rendering disney",
+        "Samertaim render",
+        "Summer time rendaring",
+        "Summertime rendering",
+        "Summertime render ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "tiger bunny": {
+      "key": "tiger bunny",
+      "title": "Tiger & Bunny",
+      "jtitle": "Tiger & Bunny",
+      "aliases": [
+        "Tiger and Bunny",
+        "Tiger e bunny",
+        "Tiger bunny anime",
+        "Taiger e bani",
+        "Taiger bunny",
+        "Tiger bunny sub ita",
+        "Tiger bunny serie",
+        "Taiga e bani",
+        "Tiger e bunny anime",
+        "Tiger bunny ita",
+        "Tiger bunny netflix"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "shy": {
+      "key": "shy",
+      "title": "SHY",
+      "jtitle": "Shy",
+      "aliases": [
+        "Shai",
+        "Sci",
+        "Shy anime",
+        "Shy serie",
+        "Shy sub ita",
+        "Shy manga",
+        "Shai anime",
+        "Shy sub",
+        "Shy ita",
+        "Shy girl",
+        "Shy hero"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "all saints street": {
+      "key": "all saints street",
+      "title": "All Saints Street",
+      "jtitle": "Wan Sheng Jie",
+      "aliases": [
+        "All saint street",
+        "All saints strit",
+        "All saints street anime",
+        "All saint street sub",
+        "Wan sceng gie",
+        "All saints street ita",
+        "All saints street eng",
+        "All saints street comedy",
+        "All saint street serie",
+        "All saints stritt"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "the magical revolution of the reincarnated princess and the genius young lady": {
+      "key": "the magical revolution of the reincarnated princess and the genius young lady",
+      "title": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
+      "jtitle": "Tensei Oujo to Tensai Reijou no Mahou Kakumei",
+      "aliases": [
+        "Tenten Kakumei",
+        "MagiRevo",
+        "Tensei Oujo",
+        "Tensei Oujo to Tensai Reijou",
+        "The magical revolution",
+        "Magical revolution anime",
+        "Tenten kakumei sub",
+        "Magirevo ita",
+        "Magical revolution princess",
+        "Tensei oujo anime",
+        "Tensei ojou",
+        "The magical revolution ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
+    },
+    "ningen fushin no boukensha tachi ga sekai wo sukuu you desu": {
+      "key": "ningen fushin no boukensha tachi ga sekai wo sukuu you desu",
+      "title": "Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu",
+      "jtitle": "Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World",
+      "aliases": [
+        "Ningen Fushin",
+        "Ningen Fushin anime",
+        "Ningen fushin sub",
+        "Ningen fushin ita",
+        "Ningen fuscin",
+        "Ningen fushin no boukensha",
+        "Ningen fushin serie",
+        "Adventurers who dont believe in humanity",
+        "Ningen fushin eng",
+        "Ningen fushin adventure",
+        "Ningen fuscin no bukensha",
+        "Ningen fushin anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:35.269Z"
     }
   },
   "searchIndex": {},
@@ -31953,6 +32485,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638355288-80fww",
+      "timestamp": "2026-12-07T10:12:35.269Z",
+      "section": "anime",
+      "summary": "Indicizzate 1201 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638325346-azth6",
       "timestamp": "2026-12-07T10:12:05.326Z",
@@ -32244,12 +32782,6 @@
     {
       "id": "1796560091271-lloz1",
       "timestamp": "2026-12-06T12:28:11.269Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796558822261-cphpx",
-      "timestamp": "2026-12-06T12:07:02.259Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
