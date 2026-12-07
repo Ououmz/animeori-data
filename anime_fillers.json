@@ -335,6 +335,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "air",
+    "mal_id": 101,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "air gear",
     "mal_id": 857,
     "fillerEpisodes": []
@@ -345,8 +350,18 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "air in summer",
+    "mal_id": 656,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "air master",
     "mal_id": 230,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "air movie",
+    "mal_id": 713,
     "fillerEpisodes": []
   },
   {
@@ -830,6 +845,11 @@
   {
     "normalizedTitle": "are you lost",
     "mal_id": 39456,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "area no kishi",
+    "mal_id": 11697,
     "fillerEpisodes": []
   },
   {
@@ -6685,6 +6705,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "hangyakusei million arthur 2",
+    "mal_id": 38268,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "happiness charge pretty cure",
     "mal_id": 21407,
     "fillerEpisodes": []
@@ -8589,6 +8614,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "katsute kami datta kemono tachi e",
+    "mal_id": 39199,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "katte ni kaizou",
     "mal_id": 10191,
     "fillerEpisodes": []
@@ -9111,6 +9141,11 @@
   {
     "normalizedTitle": "koutetsujou no kabaneri movie 2 moeru inochi",
     "mal_id": 33520,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "koutetsujou no kabaneri movie 3 unato kessen",
+    "mal_id": 34544,
     "fillerEpisodes": []
   },
   {
@@ -10416,6 +10451,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "mawaru penguindrum",
+    "mal_id": 10721,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "mayo chiki",
     "mal_id": 10110,
     "fillerEpisodes": []
@@ -10613,6 +10653,11 @@
   {
     "normalizedTitle": "miru paths to my future",
     "mal_id": 55727,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "miru tights",
+    "mal_id": 38935,
     "fillerEpisodes": []
   },
   {
@@ -16166,6 +16211,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "totsukuni no shoujo",
+    "mal_id": 39495,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "totto chan the little girl at the window",
     "mal_id": 54764,
     "fillerEpisodes": []
@@ -16208,6 +16258,26 @@
   {
     "normalizedTitle": "towa no quon 2 konton no ranbu",
     "mal_id": 10713,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "towa no quon 3 mugen no renza",
+    "mal_id": 10714,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "towa no quon 4 guren no shoushin",
+    "mal_id": 10715,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "towa no quon 5 souzetsu no raifuku",
+    "mal_id": 10716,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "towa no quon 6 towa no quon",
+    "mal_id": 10717,
     "fillerEpisodes": []
   },
   {
@@ -17456,6 +17526,11 @@
   {
     "normalizedTitle": "yume oukoku to nemureru 100 nin no ouji sama",
     "mal_id": 33966,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yumeiro patissiere",
+    "mal_id": 6586,
     "fillerEpisodes": []
   },
   {
