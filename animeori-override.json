@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 184,
-  "updatedAt": "2026-12-07T10:12:38.428Z",
+  "version": 187,
+  "updatedAt": "2026-12-07T10:12:58.163Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -32987,6 +32987,515 @@
         "Druaga no tou the suord of uruk"
       ],
       "updatedAt": "2026-12-07T10:12:38.428Z"
+    },
+    "spy classroom": {
+      "key": "spy classroom",
+      "title": "Spy Classroom",
+      "jtitle": "Spy Kyoushitsu",
+      "aliases": [
+        "SpyClasroom",
+        "Spy Class Room",
+        "Spai Classroom",
+        "Spy Chioushitsu",
+        "Spy Kyushitsu",
+        "Spy Class Rom",
+        "Spy Classrom",
+        "Spy Kyoushitsu anime",
+        "SpyKio"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "trigun stampede": {
+      "key": "trigun stampede",
+      "title": "Trigun Stampede",
+      "jtitle": "Trigun Stampede",
+      "aliases": [
+        "Trigun Stampeed",
+        "Trigun Stanpede",
+        "Trigun Stampde",
+        "Trigun Stamped",
+        "Nuovo Trigun",
+        "Trigun 2023",
+        "Trigun Anime",
+        "TrigunStampeed",
+        "Trigun Stam pede",
+        "Trigun Stampeide"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "new saga": {
+      "key": "new saga",
+      "title": "New Saga",
+      "jtitle": "Tsuyokute New Saga",
+      "aliases": [
+        "Tsuoyokute New Saga",
+        "NewSaga",
+        "Tsuyokute Nu Saga",
+        "Tsuyokute NewSaga",
+        "Tsuyokute New Sega",
+        "Tsuyokute NewSager",
+        "Tsuyoku te New Saga",
+        "Tsuyokute NuSaga"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "death billiards": {
+      "key": "death billiards",
+      "title": "Death Billiards",
+      "jtitle": "Death Billiards",
+      "aliases": [
+        "Death Billiard",
+        "Death Biliards",
+        "Death Biliard",
+        "Desu Biriards",
+        "Death Billiards anime",
+        "DeathBilliards",
+        "Death Biliardos",
+        "Billiards Death",
+        "Desu Biriado"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "eldlive": {
+      "key": "eldlive",
+      "title": "ēlDLIVE",
+      "jtitle": "elDLIVE",
+      "aliases": [
+        "el DLIVE",
+        "el-DLIVE",
+        "eld live",
+        "eldlive anime",
+        "el d live",
+        "eldlaiv",
+        "eldlive studio pierrot"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "mahou shoujo madoka magica movie 1 hajimari no monogatari": {
+      "key": "mahou shoujo madoka magica movie 1 hajimari no monogatari",
+      "title": "Mahou Shoujo Madoka★Magica Movie 1: Hajimari no Monogatari",
+      "jtitle": "Puella Magi Madoka Magica the Movie Part 1: Beginnings",
+      "aliases": [
+        "Madoka Magica Movie 1",
+        "Hajimari no Monogatari",
+        "Madoka Magica Beginnings",
+        "Madoka Film 1",
+        "Mahou Shoujo Madoka Magica Hajimari",
+        "Madoka Magica Primo Film",
+        "Madoka Movie 1",
+        "Madoka Magica 1",
+        "Madoka Magica Hajimari No Monogatari",
+        "Hajimari no Monogatari Movie",
+        "Puella Magi Madoka Magica Part 1"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "mahou shoujo madoka magica movie 2 eien no monogatari": {
+      "key": "mahou shoujo madoka magica movie 2 eien no monogatari",
+      "title": "Mahou Shoujo Madoka★Magica Movie 2: Eien no Monogatari",
+      "jtitle": "Puella Magi Madoka Magica the Movie Part 2: Eternal",
+      "aliases": [
+        "Madoka Magica Movie 2",
+        "Eien no Monogatari",
+        "Madoka Magica Eternal",
+        "Madoka Film 2",
+        "Mahou Shoujo Madoka Magica Eien",
+        "Madoka Magica Secondo Film",
+        "Madoka Movie 2",
+        "Madoka Magica 2",
+        "Madoka Magica Eien No Monogatari",
+        "Eien no Monogatari Movie",
+        "Puella Magi Madoka Magica Part 2"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "mahou shoujo madoka magica movie 3 hangyaku no monogatari": {
+      "key": "mahou shoujo madoka magica movie 3 hangyaku no monogatari",
+      "title": "Mahou Shoujo Madoka★Magica Movie 3: Hangyaku no Monogatari",
+      "jtitle": "Puella Magi Madoka Magica the Movie: Rebellion",
+      "aliases": [
+        "Madoka Magica Movie 3",
+        "Hangyaku no Monogatari",
+        "Madoka Magica Rebellion",
+        "Madoka Film 3",
+        "Mahou Shoujo Madoka Magica Hangyaku",
+        "Madoka Magica Terzo Film",
+        "Madoka Movie 3",
+        "Madoka Magica Rebellion Story",
+        "Madoka Magica Hangyaku No Monogatari",
+        "Hangyaku no Monogatari Movie",
+        "Puella Magi Madoka Magica Rebellion"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "sing a bit of harmony": {
+      "key": "sing a bit of harmony",
+      "title": "Sing a Bit of Harmony",
+      "jtitle": "Ai no Utagoe wo Kikasete",
+      "aliases": [
+        "Sing a Bit Of Harmony anime",
+        "Singabitofharmony",
+        "Ai no Utagoe",
+        "Sing a Bit of Armony",
+        "Sing a Bit of Harmoni",
+        "Canta una canzone di armonia",
+        "Sing a Bit of Harmony film",
+        "Ai no Utagoe wo Kikasete movie",
+        "Ai no Utagoe o Kikasete"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "bakuten": {
+      "key": "bakuten",
+      "title": "Bakuten",
+      "jtitle": "Backflip",
+      "aliases": [
+        "Bakuten anime",
+        "Bakuten!!",
+        "Bakutten",
+        "Bakuten 2021",
+        "Bakuten ginnastica",
+        "Bakuten ginnastica ritmica",
+        "Backflip anime",
+        "Bakuten staff",
+        "Bakuten serie"
+      ],
+      "updatedAt": "2026-12-07T10:12:44.079Z"
+    },
+    "hula fulla dance": {
+      "key": "hula fulla dance",
+      "title": "Hula Fulla Dance",
+      "jtitle": "Hula Fulla Dance",
+      "aliases": [
+        "Hula Fula Dance",
+        "Hula Fulla",
+        "Hula Dance",
+        "Hulla Fula Dance",
+        "Hulafulladance",
+        "Hulla Fulla Dance",
+        "Hula Fula",
+        "Hula Fulla Dence",
+        "Hura Fura Dansu"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "bastions": {
+      "key": "bastions",
+      "title": "BASTIONS",
+      "jtitle": "BASTIONS",
+      "aliases": [
+        "Bastion",
+        "Bastion s",
+        "Bastions anime",
+        "Bastioms",
+        "Bastiuns",
+        "Bastions serie",
+        "Bastions ita",
+        "Bastions sub"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "the idolm ster million live": {
+      "key": "the idolm ster million live",
+      "title": "The iDOLM@STER Million Live",
+      "jtitle": "The iDOLM@STER Million Live",
+      "aliases": [
+        "Idolmaster Million Live",
+        "Idolmster Million Live",
+        "Million Live",
+        "Idol master Million Live",
+        "The Idolmster",
+        "Idolmaster",
+        "Idol mster",
+        "Idolmaster Million",
+        "Million Live anime"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "yami shibai 11": {
+      "key": "yami shibai 11",
+      "title": "Yami Shibai 11",
+      "jtitle": "Yamishibai: Japanese Ghost Stories 11",
+      "aliases": [
+        "Yami Shibai",
+        "Yamishibai",
+        "Japanese Ghost Stories",
+        "Yami Scibai",
+        "Yami Sibai",
+        "Yami Scibay",
+        "Yamishibai 11",
+        "Yamy Shibai",
+        "Yami Shybai",
+        "YamiScibai"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "hanma baki son of ogre": {
+      "key": "hanma baki son of ogre",
+      "title": "Hanma Baki: Son of Ogre",
+      "jtitle": "Baki Hanma",
+      "aliases": [
+        "Hanma Baki",
+        "Son of Ogre",
+        "Baki Son of Ogre",
+        "Hanma Baki Son of Ogre",
+        "Baki Hanma Son of Ogre",
+        "Hanma Baki anime",
+        "Baki Hanma ita",
+        "Hanma Bachi",
+        "Hanma Baki Ogre"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "shiba inuko san": {
+      "key": "shiba inuko san",
+      "title": "Shiba Inuko-san",
+      "jtitle": "Shiba Inuko-san",
+      "aliases": [
+        "Shiba Inuko san",
+        "Shiba Inuko",
+        "Shiba Inukosan",
+        "Shiba Inucco-san",
+        "Shiba Inuko chan",
+        "Shiba Inu ko san",
+        "Shiba Inuko san anime",
+        "Siba Inuko san",
+        "Shiba Inukko san"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "occhi di gatto": {
+      "key": "occhi di gatto",
+      "title": "Occhi di gatto",
+      "jtitle": "Cat's Eye",
+      "aliases": [
+        "Cat Eye",
+        "Occhi di gatto anime",
+        "Occhi di gatto serie",
+        "Occi di gatto",
+        "Occhi di gato",
+        "Occhi di gatto ita",
+        "Cats Eye",
+        "Occi di gato"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "lovely sara": {
+      "key": "lovely sara",
+      "title": "Lovely Sara",
+      "jtitle": "A Little Princess Sara",
+      "aliases": [
+        "Princess Sara",
+        "Sara",
+        "Lovely Sara anime",
+        "Lovely Sara ita",
+        "Lavely Sara",
+        "Lovely Sarah",
+        "Lovely Sara serie",
+        "Lovely Sara sub"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "malevolent spirits mononogatari": {
+      "key": "malevolent spirits mononogatari",
+      "title": "Malevolent Spirits: Mononogatari",
+      "jtitle": "Mononogatari",
+      "aliases": [
+        "Malevolent Spirits Mononogatari",
+        "Malevolent Spirits",
+        "Mononogatari anime",
+        "Malevolent Spirits Mononogatari ita",
+        "Mononogatari sub",
+        "Malevolent Spirit Mononogatari",
+        "Mononogattari",
+        "Malevolent Spirits Monogatari",
+        "Malevolent Spirits Mononogatari serie"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "level 1 demon lord and one room hero": {
+      "key": "level 1 demon lord and one room hero",
+      "title": "Level 1 Demon Lord and One Room Hero",
+      "jtitle": "Lv1 Maou to One Room Yuusha",
+      "aliases": [
+        "Level 1 Demon Lord",
+        "One Room Hero",
+        "Lv1 Maou",
+        "Livello 1 Demon Lord",
+        "Level one Demon Lord",
+        "Level 1 Demon Lord One Room Hero",
+        "Lv 1 Demon Lord",
+        "Maou to One Room Yuusha"
+      ],
+      "updatedAt": "2026-12-07T10:12:52.055Z"
+    },
+    "trinity blood": {
+      "key": "trinity blood",
+      "title": "Trinity Blood",
+      "jtitle": "Trinity Blood",
+      "aliases": [
+        "Triniti Blod",
+        "Trinyti Blud",
+        "TrinityBlud",
+        "Trinitiblud",
+        "Tinity Blood",
+        "Trinity Blod",
+        "Triniti Blood",
+        "Trinitti Blod",
+        "TrinityBlod"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "speed grapher": {
+      "key": "speed grapher",
+      "title": "Speed Grapher",
+      "jtitle": "Speed Grapher",
+      "aliases": [
+        "Spid Grafer",
+        "Speed Graffer",
+        "Spid Graffer",
+        "SpeedGrafer",
+        "SpidGrapher",
+        "Speed Grafher",
+        "Speed Grafo",
+        "Speedgrafher"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "the family circumstances of the irregular witch": {
+      "key": "the family circumstances of the irregular witch",
+      "title": "The Family Circumstances of the Irregular Witch",
+      "jtitle": "Dekoboko Majo no Oyako Jijou",
+      "aliases": [
+        "Dekoboko Majo",
+        "Irregular Witch",
+        "Dekoboko Majo no Oyako",
+        "Decoboco Majo",
+        "Dekoboko Majo no Oyako Jijo",
+        "Famiglia irregolare strega",
+        "Dekoboko Majo no Oyako Gijo",
+        "Majo no Oyako Jijou",
+        "Dekoboko Majo no Oyako Jijyo"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "stardust telepath": {
+      "key": "stardust telepath",
+      "title": "Stardust Telepath",
+      "jtitle": "Hoshikuzu Telepath",
+      "aliases": [
+        "Hoshikuzu Terepato",
+        "Stardust Telepat",
+        "Stardast Telepath",
+        "Stardast Telepat",
+        "Hoshikuzu Telepat",
+        "Hoshikusu Telepath",
+        "StardustTelepath",
+        "HoshikuzuTelepath",
+        "Telepath Stardust"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "house of five leaves": {
+      "key": "house of five leaves",
+      "title": "House of Five Leaves",
+      "jtitle": "Saraiya Goyou",
+      "aliases": [
+        "Saraya Goyou",
+        "Saraiya Gojo",
+        "Saraiya Goio",
+        "House of 5 Leaves",
+        "Five Leaves House",
+        "Saraiya Go You",
+        "House of Five Leves",
+        "House of Fiv Leaves",
+        "Saraiia Goyou"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "bucchigiri": {
+      "key": "bucchigiri",
+      "title": "Bucchigiri?",
+      "jtitle": "Bucchigiri?",
+      "aliases": [
+        "Bucchigiri",
+        "Buccigiri",
+        "Buchigiri",
+        "Bucchigiri anime",
+        "Bucchigiri MAPPA",
+        "Buccigiri anime",
+        "Bucchigiri sub ita",
+        "Bucchigiri serie",
+        "Bucchigiri ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "showtime uta no oneesan datte shitai": {
+      "key": "showtime uta no oneesan datte shitai",
+      "title": "Showtime! Uta no Oneesan datte Shitai",
+      "jtitle": "Show Time",
+      "aliases": [
+        "Showtime Uta no Oneesan",
+        "Uta no Oneesan datte Shitai",
+        "Showtime Oneesan",
+        "Showtime anime",
+        "Uta no Oneesan",
+        "Showtime Uta no Onnesan",
+        "Showtime Uta no Oneesan datte",
+        "Showtime! Uta no Oneesan"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "shin jeeg robot d acciaio": {
+      "key": "shin jeeg robot d acciaio",
+      "title": "Shin Jeeg Robot d'acciaio",
+      "jtitle": "Koutetsushin Jeeg",
+      "aliases": [
+        "Shin Jeeg",
+        "Jeeg d'acciaio",
+        "Nuovo Jeeg Robot",
+        "Shin Jeeg Robot",
+        "Koutetsushin Jeeg Robot",
+        "Jeeg Robot Shin",
+        "Shin Jeeg d'acciaio",
+        "Jeeg Robot d acciaio",
+        "Shin Jig Robot"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "ragna crimson": {
+      "key": "ragna crimson",
+      "title": "Ragna Crimson",
+      "jtitle": "Ragna Crimson",
+      "aliases": [
+        "RagnaCrimson",
+        "Ragna Krimson",
+        "Ragna Krinson",
+        "Ragna Crimzon",
+        "Ragna Crimsom",
+        "Ragna Crinsom",
+        "RagnaCrimson anime",
+        "Ragna Crimson sub ita",
+        "Ragna Crimson ita"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
+    },
+    "hina logi from luck logic": {
+      "key": "hina logi from luck logic",
+      "title": "Hina Logi: From Luck & Logic",
+      "jtitle": "Hina Logic – from Luck & Logic",
+      "aliases": [
+        "Hina Logic",
+        "Hina Logi",
+        "Hina Logi From Luck and Logic",
+        "Hina Logi From Luck Logic",
+        "Hina Logy",
+        "Hina Logi Luck Logic",
+        "HinaLogi",
+        "Hina Logi Luck and Logic",
+        "Hina Logi anime"
+      ],
+      "updatedAt": "2026-12-07T10:12:58.163Z"
     }
   },
   "searchIndex": {},
@@ -33029,6 +33538,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638378174-e82cw",
+      "timestamp": "2026-12-07T10:12:58.163Z",
+      "section": "anime",
+      "summary": "Indicizzate 1232 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638358444-bxd5l",
       "timestamp": "2026-12-07T10:12:38.428Z",
@@ -33322,12 +33837,6 @@
       "timestamp": "2026-12-07T09:55:11.247Z",
       "section": "anime",
       "summary": "Indicizzate 304 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637170299-a4l17",
-      "timestamp": "2026-12-07T09:52:50.295Z",
-      "section": "anime",
-      "summary": "Auto-memorizzati 26 alias AI per la serie \"Demon Slayer: Kimetsu no Yaiba\""
     }
   ]
 }
