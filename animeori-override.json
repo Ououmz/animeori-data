@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 229,
-  "updatedAt": "2026-12-07T10:19:15.353Z",
+  "version": 232,
+  "updatedAt": "2026-12-07T10:19:33.952Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -42713,6 +42713,534 @@
         "Neo Aspect anime ita"
       ],
       "updatedAt": "2026-12-07T10:19:15.353Z"
+    },
+    "micchiri neko march": {
+      "key": "micchiri neko march",
+      "title": "Micchiri Neko March",
+      "jtitle": "Micchiri Neko March",
+      "aliases": [
+        "Micchiri Neko",
+        "Michiri Neko",
+        "Micciri Neko",
+        "MicchiriNeko",
+        "Miccirineko",
+        "Mitchiri Neko",
+        "Micchiri Neko Anime",
+        "Micchiri Neko Marci",
+        "Micchiri"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "kimi ni sekai": {
+      "key": "kimi ni sekai",
+      "title": "Kimi ni Sekai",
+      "jtitle": "This World to You",
+      "aliases": [
+        "Kimi ni Sekai Anime",
+        "Kimini Sekai",
+        "Kimi ni Seckai",
+        "Kimi ni Sekay",
+        "Kimi ni Sekai Ita",
+        "Kimi ni Sekai Sub",
+        "Kimi ni Sekai Italiano",
+        "Kiminisekai"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "miyakawa ke no kuufuku": {
+      "key": "miyakawa ke no kuufuku",
+      "title": "Miyakawa-ke no Kuufuku",
+      "jtitle": "Miyakawa-ke no Kuufuku",
+      "aliases": [
+        "Miyakawake no Kufuku",
+        "Miyakawa ke no Kufuku",
+        "Miyakawake",
+        "Miyakawa Ke",
+        "Miyakawa no Kuufuku",
+        "Miyakawa ke no Kuufuku Anime",
+        "Miyakawake no Kuufuku Ita",
+        "Miyakawake no Kufuku sub",
+        "Miyakawa ke kuufuku"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "major": {
+      "key": "major",
+      "title": "Major",
+      "jtitle": "Major",
+      "aliases": [
+        "Major Anime",
+        "Major Sport",
+        "Major Baseball",
+        "Major serie",
+        "Maior",
+        "Major Ita",
+        "Major streaming",
+        "Major serie tv",
+        "Major sport anime"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "dr ramune mysterious disease specialist": {
+      "key": "dr ramune mysterious disease specialist",
+      "title": "Dr. Ramune -Mysterious Disease Specialist",
+      "jtitle": "Kai Byoui Ramune",
+      "aliases": [
+        "Dr. Ramune",
+        "Dr Ramune",
+        "Ramune Mysterious Disease Specialist",
+        "Dr Ramune Mysterious Disease",
+        "Dr Ramune Anime",
+        "Dottor Ramune",
+        "Kai Byoui Ramune Anime",
+        "Ramune",
+        "Dr Ramune Ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "wonder egg priority": {
+      "key": "wonder egg priority",
+      "title": "Wonder Egg Priority",
+      "jtitle": "Wonder Egg Priority",
+      "aliases": [
+        "Wep",
+        "Wonder Egg",
+        "Wonder Egg Priority Anime",
+        "Wonder Eg Priority",
+        "Wonder Egg Prioriti",
+        "Wonder Egg Priority Ita",
+        "Wonder Egg Priority Sub",
+        "Wonder Egg P",
+        "Wondereggpriority"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "tokyo magnitude 8 0": {
+      "key": "tokyo magnitude 8 0",
+      "title": "Tokyo Magnitude 8.0",
+      "jtitle": "Tokyo Magnitude 8.0",
+      "aliases": [
+        "Tokyo Magnitude",
+        "Tokyo Magnitude 8",
+        "Tokyo Magnitude 80",
+        "Tokyo Magnitude 8.0 Ita",
+        "Tokyo Magnitude Otto",
+        "Tokyo Magnitude otto punto zero",
+        "Tokyo Magnitude 8.0 Anime",
+        "Tokyo Magnitude Sub",
+        "Magnitude 8.0"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "due come noi": {
+      "key": "due come noi",
+      "title": "Due come noi",
+      "jtitle": "Kyou kara Ore wa",
+      "aliases": [
+        "Kyou kara Ore wa!!",
+        "Due come noi anime",
+        "Due come noi serie",
+        "Kyou kara Orewa",
+        "Kyo kara Ore wa",
+        "Kyoukaraorewa",
+        "Due come noi ita",
+        "Kyou kara Ore wa Ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "master mosquiton": {
+      "key": "master mosquiton",
+      "title": "Master Mosquiton",
+      "jtitle": "Master of Mosquiton",
+      "aliases": [
+        "Master Moskiton",
+        "Master Mosquiton Anime",
+        "Master Mosquiton Ita",
+        "Master Mosquiton Sub",
+        "Master Mosquiton serie",
+        "Mastar Mosquiton",
+        "Master Mosquiton tv"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "pia carrot e youkoso sayaka no koi monogatari": {
+      "key": "pia carrot e youkoso sayaka no koi monogatari",
+      "title": "Pia Carrot e Youkoso!!: Sayaka no Koi Monogatari",
+      "jtitle": "Welcome to Pia Carrot! Sayaka's Love Story",
+      "aliases": [
+        "Pia Carrot",
+        "Pia Carrot e Youkoso",
+        "Sayaka no Koi Monogatari",
+        "Welcome to Pia Carrot",
+        "Pia Carrot Sayaka",
+        "Pia Carrot Anime",
+        "Pia Carrot Ita",
+        "Pia Carrot e Youkoso Sayaka",
+        "Pia Carrot Sayaka no Koi",
+        "Pia Carrot love story"
+      ],
+      "updatedAt": "2026-12-07T10:19:23.083Z"
+    },
+    "22 7 8 3": {
+      "key": "22 7 8 3",
+      "title": "22/7: 8＋3=?",
+      "jtitle": "22/7",
+      "aliases": [
+        "ventidue su sette",
+        "22 su 7",
+        "ventidue settimi",
+        "22 sette",
+        "nanabun no nijyuuni",
+        "22 7 anime",
+        "ventidue sette",
+        "nanabun no nijuni",
+        "22 su 7 8 3"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "uchiage hanabi shita kara miru ka yoko kara miru ka": {
+      "key": "uchiage hanabi shita kara miru ka yoko kara miru ka",
+      "title": "Uchiage Hanabi, Shita kara Miru ka? Yoko kara Miru ka?",
+      "jtitle": "Fireworks, Should We See It from the Side or the Bottom?",
+      "aliases": [
+        "Fireworks",
+        "Uchiage Hanabi",
+        "Should We See It from the Side or the Bottom",
+        "Uchiage Hanabi film",
+        "Fireworks anime",
+        "Uchiage Hanabi ita",
+        "Uchiage hanabi shita kara",
+        "Fireworks should we see it",
+        "Uciage hanabi",
+        "Uchiage hanabi sub"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "world trigger": {
+      "key": "world trigger",
+      "title": "World Trigger",
+      "jtitle": "World Trigger",
+      "aliases": [
+        "World Triger",
+        "WorldTriger",
+        "Wotrigger",
+        "World Trigger anime",
+        "World Trigger ita",
+        "World Trigger sub",
+        "W Trigger",
+        "Uorld trigger"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "don t call us a junk game": {
+      "key": "don t call us a junk game",
+      "title": "Don't Call Us A JUNK GAME",
+      "jtitle": "Kusoge tte Iuna! Animation",
+      "aliases": [
+        "Kusoge tte Iuna",
+        "Dont call us a junk game",
+        "Kusoge te iuna",
+        "Non chiamatelo junk game",
+        "Junk game anime",
+        "Kusoge tte iuna anime",
+        "Don t call us junk game",
+        "Kusoge ti iuna"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "haikara san ga tooru movie 2 hana no tokyo dai roman": {
+      "key": "haikara san ga tooru movie 2 hana no tokyo dai roman",
+      "title": "Haikara-san ga Tooru Movie 2: Hana no Tokyo Dai Roman",
+      "jtitle": "Haikara-san ga Tooru Movie 2: Hana no Tokyo Dai Roman",
+      "aliases": [
+        "Haikara-san ga Tooru Movie 2",
+        "Haikara san ga Tooru 2",
+        "Hana no Tokyo Dai Roman",
+        "Haikara san 2",
+        "Haikara san ga tooru",
+        "Haikara san movie 2",
+        "Hana no Tokyo Dairoman",
+        "Haikara-san movie 2",
+        "Haikarasan 2",
+        "Haikara san 2 hana no tokyo"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "tenkuu shinpan": {
+      "key": "tenkuu shinpan",
+      "title": "Tenkuu Shinpan",
+      "jtitle": "High-Rise Invasion",
+      "aliases": [
+        "High Rise Invasion",
+        "Tenku Shinpan",
+        "Tenkuu sinpan",
+        "Tenku sinpan",
+        "Invasione dai grattacieli",
+        "Highrise invasion",
+        "Tenkuu shinpan anime",
+        "High rise invasion ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "godzilla s p": {
+      "key": "godzilla s p",
+      "title": "Godzilla: S.P",
+      "jtitle": "Godzilla: Singular Point",
+      "aliases": [
+        "Godzilla Singular Point",
+        "Godzilla S.P",
+        "Godzilla SP",
+        "Godzilla Singular Point anime",
+        "Godzilla SP anime",
+        "Godzilla singular point ita",
+        "Godzilla singular point sub",
+        "Godzilla s.p.",
+        "Godzilla sp serie",
+        "Godzilla s p"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "rwby volume 08": {
+      "key": "rwby volume 08",
+      "title": "RWBY - Volume 08",
+      "jtitle": "RWBY - Volume 08",
+      "aliases": [
+        "RWBY",
+        "RWBY 8",
+        "RWBY volume 8",
+        "RWBY volume otto",
+        "RWBY stagione 8",
+        "RWBY 8 ita",
+        "RWBY 8 sub",
+        "RWBY vol 8",
+        "RWBY season 8",
+        "RWBY v8"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "midori no hibi": {
+      "key": "midori no hibi",
+      "title": "Midori no Hibi",
+      "jtitle": "Midori Days",
+      "aliases": [
+        "Midori no hibi anime",
+        "Midori days anime",
+        "Midori no hibi ita",
+        "Midori no hibi sub",
+        "Midori days ita",
+        "Midori days sub",
+        "Midori no hibi serie",
+        "Midori days serie"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "cestvs the roman fighter": {
+      "key": "cestvs the roman fighter",
+      "title": "Cestvs: The Roman Fighter",
+      "jtitle": "Cestvs: The Roman Fighter",
+      "aliases": [
+        "Cestvs",
+        "The Roman Fighter",
+        "Cestvs The Roman Fighter",
+        "Cestvs anime",
+        "Cestus the roman fighter",
+        "Cestvs roman fighter",
+        "Cestus",
+        "Cestvs the roman fighter ita",
+        "Cestvs the roman fighter sub",
+        "Cestvs fighter"
+      ],
+      "updatedAt": "2026-12-07T10:19:28.429Z"
+    },
+    "mars red": {
+      "key": "mars red",
+      "title": "Mars Red",
+      "jtitle": "Mars Red",
+      "aliases": [
+        "MarsRed",
+        "Marsred anime",
+        "Mars Read",
+        "Mars Rett",
+        "Marz Red",
+        "Mars Red anime italiano",
+        "Mars Red sub",
+        "Mars Red serie",
+        "Mars Red streaming",
+        "Mars Red ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "the idaten deities know only peace": {
+      "key": "the idaten deities know only peace",
+      "title": "The Idaten Deities Know Only Peace",
+      "jtitle": "Heion Sedai no Idaten-tachi",
+      "aliases": [
+        "Idaten Deities",
+        "Heion Sedai no Idaten tachi",
+        "Idaten Deities Know Only Peace",
+        "Idaten Deities anime",
+        "Idaten Deities ita",
+        "Idaten Dei",
+        "Idaten Deities sub",
+        "Idaten Deities streaming",
+        "Idaten Deties",
+        "Heion Sedai",
+        "Idaten Deities serie"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "kanojo mo kanojo": {
+      "key": "kanojo mo kanojo",
+      "title": "Kanojo mo Kanojo",
+      "jtitle": "Girlfriend, Girlfriend",
+      "aliases": [
+        "Girlfriend Girlfriend",
+        "Kanojo mo Kanojo anime",
+        "Kanojo mo Kanojo ita",
+        "Kanojo mo Kanojo sub",
+        "Kanojo mo Kanojo streaming",
+        "Kanomo Kanojo",
+        "Kanojo mo Kanojo serie",
+        "Girlfriend Girlfriend anime",
+        "Kanojo mo Kanojo eng",
+        "Kanojo mo"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "boruto jump festa 2016": {
+      "key": "boruto jump festa 2016",
+      "title": "Boruto: Jump Festa 2016",
+      "jtitle": "Boruto: Jump Festa 2016",
+      "aliases": [
+        "Boruto Jump Festa 2016",
+        "Boruto Jump Festa",
+        "Boruto 2016",
+        "Boruto OAV 2016",
+        "Boruto Jump Festa Special",
+        "Boruto Jump Festa ita",
+        "Boruto Jump Festa sub",
+        "Boruto Jump Festa 16",
+        "Boruto Jumpfesta",
+        "Boruto Jump Festa anime",
+        "Boruto Festa 2016",
+        "Boruto 2016 Special"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "higurashi no naku koro ni special nekogoroshi hen": {
+      "key": "higurashi no naku koro ni special nekogoroshi hen",
+      "title": "Higurashi no Naku Koro ni Special: Nekogoroshi-hen",
+      "jtitle": "Higurashi no Naku Koro ni Special: Nekogoroshi-hen",
+      "aliases": [
+        "Nekogoroshi hen",
+        "Higurashi Nekogoroshi hen",
+        "Higurashi Special Nekogoroshi",
+        "Nekogoroshi hen ita",
+        "Nekogoroshi hen sub",
+        "Higurashi Nekogoroshi",
+        "Higurashi Nekogoroshi hen anime",
+        "Higurashi Special",
+        "Nekogoroshi",
+        "Nekogoroshihen",
+        "Higurashi Special Nekogoroshi hen",
+        "Nekogorosi hen"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "dragon goes house hunting": {
+      "key": "dragon goes house hunting",
+      "title": "Dragon Goes House-Hunting",
+      "jtitle": "Dragon, Ie wo Kau.",
+      "aliases": [
+        "Dragon Goes House Hunting",
+        "Dragon Ie wo Kau",
+        "Dragon Goes House Hunting ita",
+        "Dragon Goes House Hunting anime",
+        "Dragon Goes House Hunting sub",
+        "Dragon House Hunting",
+        "Dragon Ie wo Kau anime",
+        "Dragon Goes House Hunting streaming",
+        "Dragon Goes HouseHunting",
+        "Dragon Goes House",
+        "Dragon Goes House Hunting serie",
+        "Dragon Ie wo Kau ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "pretty boy detective club": {
+      "key": "pretty boy detective club",
+      "title": "Pretty Boy Detective Club",
+      "jtitle": "Bishounen Tanteidan",
+      "aliases": [
+        "Pretty Boy Detective",
+        "Pretty Boy Detective Club ita",
+        "Pretty Boy Detective Club sub",
+        "Bishonen Tanteidan",
+        "Pretty Boy Detective Club anime",
+        "Pretty Boy Detective Club streaming",
+        "Pretty Boy Detective Club serie",
+        "Bishounen Tanteidan anime",
+        "Pretty Boy Detective Club eng",
+        "Pretty Boy Detective Club italiano"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "genjitsu shugi yuusha no oukoku saikenki": {
+      "key": "genjitsu shugi yuusha no oukoku saikenki",
+      "title": "Genjitsu Shugi Yuusha no Oukoku Saikenki",
+      "jtitle": "How a Realist Hero Rebuilt the Kingdom",
+      "aliases": [
+        "Realist Hero",
+        "Genjitsu Shugi Yuusha",
+        "Realist Hero anime",
+        "Genjitsu Shugi Yuusha ita",
+        "Realist Hero sub",
+        "Realist Hero streaming",
+        "Realist Hero serie",
+        "Realist Hero anime italiano",
+        "Genjitsu Shugi Yuusha anime",
+        "Realist Hero ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "onyx equinox": {
+      "key": "onyx equinox",
+      "title": "Onyx Equinox",
+      "jtitle": "Onyx Equinox",
+      "aliases": [
+        "Onyx Equinox anime",
+        "Onyx Equinox ita",
+        "Onyx Equinox sub",
+        "Onyx Equinox streaming",
+        "Onyx Equinox serie",
+        "Onyx Equinox anime ita",
+        "Onix Equinox",
+        "Onyx Equinox sub ita",
+        "Onyx Equinox ep",
+        "Onyx Equinox ita sub",
+        "Onyx Equinox italiano"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
+    },
+    "sumomomo momomo chijou saikyou no yome": {
+      "key": "sumomomo momomo chijou saikyou no yome",
+      "title": "Sumomomo Momomo: Chijou Saikyou no Yome",
+      "jtitle": "Sumomomo Momomo: Chijou Saikyou no Yome",
+      "aliases": [
+        "Sumomomo Momomo",
+        "Sumomomo Momomo Chijou Saikyou no Yome",
+        "Sumomomo Momomo anime",
+        "Sumomomo Momomo ita",
+        "Sumomomo Momomo sub",
+        "Sumomomo Momomo streaming",
+        "Sumomomo Momomo serie",
+        "Sumomomo Momomo Chijou",
+        "Sumomomo Momomo anime ita",
+        "Sumomomo Momomo eng",
+        "Sumomomo Momomo italiano",
+        "Sumomomo"
+      ],
+      "updatedAt": "2026-12-07T10:19:33.952Z"
     }
   },
   "searchIndex": {},
@@ -42755,6 +43283,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638773969-rsk0i",
+      "timestamp": "2026-12-07T10:19:33.952Z",
+      "section": "anime",
+      "summary": "Indicizzate 2207 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638755366-pr3kr",
       "timestamp": "2026-12-07T10:19:15.353Z",
@@ -43048,12 +43582,6 @@
       "timestamp": "2026-12-07T09:59:13.315Z",
       "section": "anime",
       "summary": "Indicizzate 691 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637535059-2rv6y",
-      "timestamp": "2026-12-07T09:58:55.053Z",
-      "section": "anime",
-      "summary": "Indicizzate 518 serie uniche con alias ed errori AI"
     }
   ]
 }
