@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 91,
-  "updatedAt": "2026-12-07T09:57:34.303Z",
+  "version": 92,
+  "updatedAt": "2026-12-07T09:57:42.175Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -10104,6 +10104,515 @@
         "NeoAngelique Abyss"
       ],
       "updatedAt": "2026-12-07T09:57:34.303Z"
+    },
+    "dog days": {
+      "key": "dog days",
+      "title": "Dog Days",
+      "jtitle": "Dog Days''",
+      "aliases": [
+        "DogDays",
+        "Dog Deis",
+        "DogDeis",
+        "Dog Dayz",
+        "Dogdays anime",
+        "Dog Deiz",
+        "Dogg Days",
+        "Dog Days serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "ben to": {
+      "key": "ben to",
+      "title": "Ben-To",
+      "jtitle": "Ben-To",
+      "aliases": [
+        "Bento",
+        "Ben To",
+        "BenTo anime",
+        "Ben Too",
+        "Bennto",
+        "Bento serie",
+        "Ben To serie",
+        "Bentoo"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "yoru wa mijikashi arukeyo otome": {
+      "key": "yoru wa mijikashi arukeyo otome",
+      "title": "Yoru wa Mijikashi Arukeyo Otome",
+      "jtitle": "Night Is Short, Walk on Girl",
+      "aliases": [
+        "Night Is Short Walk on Girl",
+        "Yoru wa Mijikashi",
+        "Mijikashi Arukeyo Otome",
+        "Yoru wa Mijikashi anime",
+        "Yoru wa Mijikashi Aruteyo Otome",
+        "Night Is Short Walk on Girl anime",
+        "Yoru wa Mijikashi Arukeyo",
+        "Yoru wa Mijikashi movie"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "toaru kagaku no railgun": {
+      "key": "toaru kagaku no railgun",
+      "title": "Toaru Kagaku no Railgun",
+      "jtitle": "A Certain Scientific Railgun",
+      "aliases": [
+        "Railgun",
+        "Toaru Kagaku",
+        "To Aru Kagaku no Railgun",
+        "Toaru Railgun",
+        "Railgun anime",
+        "Toaru Kagaku no Reilgun",
+        "Toaru Kagaku no Reilgann",
+        "Certain Scientific Railgun",
+        "Toaru Railgun anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "uchuu patrol luluco": {
+      "key": "uchuu patrol luluco",
+      "title": "Uchuu Patrol Luluco",
+      "jtitle": "Space Patrol Luluco",
+      "aliases": [
+        "Luluco",
+        "Uchu Patrol Luluco",
+        "Uchuu Patorol Luluco",
+        "Uchuu Patrol Luluko",
+        "Uchuu Patrol Luluco anime",
+        "Space Patrol Luluco anime",
+        "Luluco anime",
+        "Uchuu Patorol"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "high speed free starting days": {
+      "key": "high speed free starting days",
+      "title": "High Speed!: Free! Starting Days",
+      "jtitle": "Free! Starting Days",
+      "aliases": [
+        "High Speed! Free! Starting Days",
+        "High Speed Starting Days",
+        "Free Starting Days",
+        "High Speed Free",
+        "High Speed",
+        "Free Starting Days anime",
+        "High Speed Starting Days anime",
+        "Free! Starting Days anime",
+        "Free Starting Days movie"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "ore ga ojousama gakkou ni shomin sample toshite gets sareta ken": {
+      "key": "ore ga ojousama gakkou ni shomin sample toshite gets sareta ken",
+      "title": "Ore ga Ojousama Gakkou ni \"Shomin Sample\" Toshite Gets♥Sareta Ken",
+      "jtitle": "Shomin Sample",
+      "aliases": [
+        "Ore ga Ojousama Gakkou",
+        "Shomin Sample anime",
+        "Ore ga Ojousama",
+        "Shomin Sample serie",
+        "Shomin Sanple",
+        "Ore ga Ojousama Gakkou ni Shomin Sample",
+        "Ore ga Ojousama Shomin Sample",
+        "Shomin Sanpule",
+        "Ore ga Ojousama Gakkou ni Shomin"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "fairy tail": {
+      "key": "fairy tail",
+      "title": "Fairy Tail: Final Series",
+      "jtitle": "Fairy Tail Final Series",
+      "aliases": [
+        "Fairy Tail",
+        "Fairy Tale",
+        "FairyTail",
+        "Fairy Tale Final Series",
+        "Fairy Tail anime",
+        "Fairy Tail serie",
+        "Fairy Tail Final",
+        "FairyTail anime",
+        "Fairy Tail finale"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "itazura majo to nemuranai machi": {
+      "key": "itazura majo to nemuranai machi",
+      "title": "Itazura Majo to Nemuranai Machi",
+      "jtitle": "Sorcery in the Big City",
+      "aliases": [
+        "Itazura Majo",
+        "Nemuranai Machi",
+        "Itazura Majo to Nemuranai",
+        "Sorcery in the Big City anime",
+        "Itazura Majo anime",
+        "Itazura Majo to Nemuranai Machi anime",
+        "Itazura Majio to Nemuranai Machi",
+        "Itazura Majo to Nemuranai Mashi"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "hirune hime shiranai watashi no monogatari": {
+      "key": "hirune hime shiranai watashi no monogatari",
+      "title": "Hirune Hime: Shiranai Watashi no Monogatari",
+      "jtitle": "Napping Princess",
+      "aliases": [
+        "Hirune Hime",
+        "Hirune Hime Shiranai Watashi no Monogatari",
+        "Shiranai Watashi no Monogatari",
+        "Hirune Hime anime",
+        "Napping Princess anime",
+        "Hirune Hime movie",
+        "Hirune Hime Shiranai",
+        "Hirune Hime Shiranai Watashi",
+        "Hirune Hime Napping Princess"
+      ],
+      "updatedAt": "2026-12-07T09:57:28.355Z"
+    },
+    "d n angel": {
+      "key": "d n angel",
+      "title": "D.N.Angel",
+      "jtitle": "D.N.Angel",
+      "aliases": [
+        "DN Angel",
+        "D N Angel",
+        "DNAngel",
+        "D.N. Angel",
+        "D N Angel anime",
+        "D N Angel ita",
+        "D N Angel sub",
+        "Dienne Angel",
+        "D N Angel serie",
+        "DN Angel sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "black lagoon": {
+      "key": "black lagoon",
+      "title": "Black Lagoon",
+      "jtitle": "Black Lagoon",
+      "aliases": [
+        "BlackLagoon",
+        "Blak Lagoon",
+        "Black Lagon",
+        "Black Lagun",
+        "Black Lagoon anime",
+        "Black Lagoon ita",
+        "Black Lagoon sub",
+        "Black Lagoon sub ita",
+        "Black Lagun anime",
+        "Black Lagoon completa"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "road to you": {
+      "key": "road to you",
+      "title": "Road to You",
+      "jtitle": "Road to You",
+      "aliases": [
+        "RoadtoYou",
+        "Road to Yu",
+        "Road to Iou",
+        "Road tu You",
+        "Road to You anime",
+        "Road to You ita",
+        "Road to You sub",
+        "Road to You corti",
+        "Road to You corto",
+        "Road to You sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "otome youkai zakuro": {
+      "key": "otome youkai zakuro",
+      "title": "Otome Youkai Zakuro",
+      "jtitle": "Zakuro",
+      "aliases": [
+        "Otome Yokai Zakuro",
+        "Otome Youkai Sakuro",
+        "Otome Iokai Zakuro",
+        "Otome Youkai Zakuro anime",
+        "Otome Youkai Zakuro ita",
+        "Otome Youkai Zakuro sub",
+        "Otome Youkai Zakuro sub ita",
+        "Otome Youkai Zakuro completo",
+        "Zakuro anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "ergo proxy": {
+      "key": "ergo proxy",
+      "title": "Ergo Proxy",
+      "jtitle": "Ergo Proxy",
+      "aliases": [
+        "ErgoProxy",
+        "Ergo Proxi",
+        "Ergo Proksi",
+        "Ergo Prossy",
+        "Ergo Proxy anime",
+        "Ergo Proxy ita",
+        "Ergo Proxy sub",
+        "Ergo Proxy sub ita",
+        "Ergo Proxy completo",
+        "Ergo Proxy serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "baja no studio": {
+      "key": "baja no studio",
+      "title": "Baja no Studio",
+      "jtitle": "Baja's Studio",
+      "aliases": [
+        "Bajas Studio",
+        "Baja no Sutudio",
+        "Baja no Stdio",
+        "Baja no Studio anime",
+        "Baja no Studio ita",
+        "Baja no Studio sub",
+        "Baja no Studio corto",
+        "Baja no Studio sub ita",
+        "Baja no Studio completo",
+        "Bajas Studio anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "barakamon": {
+      "key": "barakamon",
+      "title": "Barakamon",
+      "jtitle": "Barakamon",
+      "aliases": [
+        "Barakammon",
+        "Barakamon anime",
+        "Barakamon ita",
+        "Barakamon sub",
+        "Barakamon sub ita",
+        "Barakamon completo",
+        "Barakamon serie",
+        "Barakamon puntate",
+        "Barakamon in italiano",
+        "Barakamon sub ita streaming"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "ladies versus butlers": {
+      "key": "ladies versus butlers",
+      "title": "Ladies versus Butlers",
+      "jtitle": "Ladies versus Butlers",
+      "aliases": [
+        "Ladies vs Butlers",
+        "Ladies versus Butler",
+        "Ladies vs Butler",
+        "Ladies and Butlers",
+        "Ladies versus Butlers anime",
+        "Ladies versus Butlers ita",
+        "Ladies versus Butlers sub",
+        "Ladies versus Butlers sub ita",
+        "Ladies vs Butlers serie",
+        "Ladies versus Butlers completa"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "blame": {
+      "key": "blame",
+      "title": "Blame",
+      "jtitle": "Blame",
+      "aliases": [
+        "Blame!",
+        "Blame anime",
+        "Blame ita",
+        "Blame sub",
+        "Blame movie",
+        "Blame film",
+        "Blame sub ita",
+        "Blame completo",
+        "Blame Netflix",
+        "Blame serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "eiken eikenbu yori ai wo komete": {
+      "key": "eiken eikenbu yori ai wo komete",
+      "title": "Eiken: Eikenbu yori Ai wo Komete",
+      "jtitle": "Eiken",
+      "aliases": [
+        "Eiken Eikenbu yori Ai wo Komete",
+        "Eiken Eikenbu",
+        "Eikenbu yori Ai wo Komete",
+        "Eiken anime",
+        "Eiken ita",
+        "Eiken sub",
+        "Eiken sub ita",
+        "Eiken Eikenbu yori Ai wo Komete anime",
+        "Eiken Eikenbu yori Ai wo Komete ita",
+        "Eiken Eikenbu yori Ai wo Komete sub"
+      ],
+      "updatedAt": "2026-12-07T09:57:35.966Z"
+    },
+    "pop in q": {
+      "key": "pop in q",
+      "title": "Pop in Q",
+      "jtitle": "Popin Q",
+      "aliases": [
+        "PopinQ",
+        "Pop in Cue",
+        "Pop in Ciu",
+        "Popincue",
+        "Pop in q anime",
+        "Popinq serie",
+        "Popin q ita",
+        "Popinq film"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "mahou shoujo lyrical nanoha the movie 1st": {
+      "key": "mahou shoujo lyrical nanoha the movie 1st",
+      "title": "Mahou Shoujo Lyrical Nanoha: The Movie 1st",
+      "jtitle": "Magical Girl Lyrical Nanoha: The Movie 1st",
+      "aliases": [
+        "Mahou Shoujo Lyrical Nanoha",
+        "Magical Girl Lyrical Nanoha",
+        "Nanoha Movie 1",
+        "Nanoha Movie 1st",
+        "Lyrical Nanoha",
+        "Mahou shojo nanoha",
+        "Nanoha film 1",
+        "Nanoha the movie",
+        "Nanoha movie one",
+        "Magical girl nanoha",
+        "Nanoa movie"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "mahou shoujo lyrical nanoha the movie 2nd a s": {
+      "key": "mahou shoujo lyrical nanoha the movie 2nd a s",
+      "title": "Mahou Shoujo Lyrical Nanoha: The Movie 2nd A's",
+      "jtitle": "Magical Girl Lyrical Nanoha: The Movie 2nd A's",
+      "aliases": [
+        "Mahou Shoujo Lyrical Nanoha A's",
+        "Nanoha The Movie 2nd A's",
+        "Nanoha A's Movie",
+        "Nanoha 2nd As",
+        "Lyrical Nanoha As",
+        "Nanoha movie 2",
+        "Nanoha movie 2nd",
+        "Magical girl nanoha as",
+        "Nanoha second as",
+        "Nanoha a s movie",
+        "Nanoa as"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "terra formars": {
+      "key": "terra formars",
+      "title": "Terra Formars",
+      "jtitle": "Terraformars",
+      "aliases": [
+        "Tera formars",
+        "Terra farmers",
+        "Terra formas",
+        "Terra formaz",
+        "Terraformers",
+        "Terra forma",
+        "Terraformars anime",
+        "Terra formars ita",
+        "Terra formars serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "shinreigari": {
+      "key": "shinreigari",
+      "title": "Shinreigari",
+      "jtitle": "Ghost Hound",
+      "aliases": [
+        "Shinreigari Ghost Hound",
+        "Sinreigari",
+        "Shinreigari anime",
+        "Ghost hound anime",
+        "Shin reigari",
+        "Ghost haund",
+        "Shinrigari",
+        "Ghosthound"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "full moon wo sagashite": {
+      "key": "full moon wo sagashite",
+      "title": "Full Moon wo Sagashite",
+      "jtitle": "Searching for the Full Moon",
+      "aliases": [
+        "Full Moon wo Sagashite anime",
+        "Full moon sagashite",
+        "Full moon wo sagasite",
+        "Full moon o sagashite",
+        "Full moon sagasite",
+        "Full moon searching",
+        "Full moon anime",
+        "Full moon italia"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "ashita no nadja": {
+      "key": "ashita no nadja",
+      "title": "Ashita no Nadja",
+      "jtitle": "Tomorrow's Nadja",
+      "aliases": [
+        "Nadja",
+        "Ashita no Nadia",
+        "Asita no nadja",
+        "Nadja anime",
+        "Tomorrow nadja",
+        "Ashita no nadja ita",
+        "Nadja del domani"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "versatile mage": {
+      "key": "versatile mage",
+      "title": "Versatile Mage",
+      "jtitle": "Quanzhi Fashi",
+      "aliases": [
+        "Versatile Mage anime",
+        "Versatile mage sub",
+        "Quanzhi fashi anime",
+        "Quanzhi fashi sub",
+        "Versatile mage eng",
+        "Vessatile mage",
+        "Quanzhi fashi ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "toji no miko": {
+      "key": "toji no miko",
+      "title": "Toji no Miko",
+      "jtitle": "Katana Maidens: Toji no Miko",
+      "aliases": [
+        "Katana Maidens",
+        "Katana Maidens Toji no Miko",
+        "Toji no miko anime",
+        "Katana maidens anime",
+        "Toji no mico",
+        "Toji no miko ita",
+        "Toji no miko sub",
+        "Katana maidens ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "hitori no shita the outcast": {
+      "key": "hitori no shita the outcast",
+      "title": "Hitori no Shita: The Outcast",
+      "jtitle": "Yi Ren Zhi Xia",
+      "aliases": [
+        "Hitori no Shita",
+        "The Outcast",
+        "Hitori no Shita The Outcast",
+        "Hitori no shita anime",
+        "The outcast anime",
+        "Hitori no shita sub",
+        "Hitori no shita ita",
+        "Outcast anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:42.175Z"
     }
   },
   "searchIndex": {},
@@ -10146,6 +10655,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637462184-cg1le",
+      "timestamp": "2026-12-07T09:57:42.175Z",
+      "section": "anime",
+      "summary": "Indicizzate 420 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637454306-2tu8n",
       "timestamp": "2026-12-07T09:57:34.303Z",
