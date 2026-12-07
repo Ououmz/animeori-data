@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 318,
-  "updatedAt": "2026-12-07T10:43:22.721Z",
+  "version": 319,
+  "updatedAt": "2026-12-07T10:43:45.039Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -61476,6 +61476,190 @@
         "Maou Dante italia"
       ],
       "updatedAt": "2026-12-07T10:43:22.721Z"
+    },
+    "magica wars": {
+      "key": "magica wars",
+      "title": "Magica Wars",
+      "jtitle": "Mahou Shoujo Taisen",
+      "aliases": [
+        "MagicaWar",
+        "Magicawars anime",
+        "Mahoushoujo Taisen",
+        "Magica uars",
+        "Majica Wars",
+        "Mahou Shojo Taisen",
+        "Magica Wars ita",
+        "Magica Wars sub",
+        "Maho Shoujo Taisen",
+        "Mahou Sjojo Taisen"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "death hall": {
+      "key": "death hall",
+      "title": "Death Hall",
+      "jtitle": "Shiyakusho",
+      "aliases": [
+        "DeathHall",
+        "Death Hall anime",
+        "Shiakusho",
+        "Deathall",
+        "Shiyacusho",
+        "Siyakusho",
+        "Death Hall sub",
+        "Death Hall ita",
+        "Shiyakusho anime",
+        "Death Hall staffetta"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "about the girl": {
+      "key": "about the girl",
+      "title": "About the Girl",
+      "jtitle": "Shoujo Kou",
+      "aliases": [
+        "AboutTheGirl",
+        "Shojo Kou",
+        "About the Girl anime",
+        "ShoujoKo",
+        "Siojo Kou",
+        "Shoujo Kou ita",
+        "About the Girl sub",
+        "Shoujokou",
+        "ShojoKou",
+        "About the Girl serie"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "no home": {
+      "key": "no home",
+      "title": "No Home",
+      "jtitle": "Jibi Eopseo",
+      "aliases": [
+        "NoHome",
+        "Jibi Eopseo anime",
+        "No Home ita",
+        "No Home sub",
+        "Jibi Eop seo",
+        "Jibieopseo",
+        "NoHome anime",
+        "Gibi Eopseo",
+        "No Home serie",
+        "Jibi Eopseo sub"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "ren arisugawa is actually a girl": {
+      "key": "ren arisugawa is actually a girl",
+      "title": "Ren Arisugawa Is Actually a Girl",
+      "jtitle": "Arisugawa Ren tte Honto wa Onna Nanda yo ne.",
+      "aliases": [
+        "Arisugawa Ren",
+        "Ren Arisugawa",
+        "Arisugawa Ren tte Honto wa Onna",
+        "Arisugawa Ren anime",
+        "Arisugawa Ren sub",
+        "Arisugawa Ren ita",
+        "Ren Arisugawa is a girl",
+        "Arisugawa Ren true girl",
+        "Arisugawa Ren gender",
+        "Ren Arisugawa serie",
+        "Arisugawa Renn"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "there s no freaking way i ll be your lover unless next shine": {
+      "key": "there s no freaking way i ll be your lover unless next shine",
+      "title": "There's No Freaking Way I'll be Your Lover! Unless... ~Next Shine",
+      "jtitle": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?): Next Shine",
+      "aliases": [
+        "Watashi ga Koibito",
+        "Watamuri",
+        "Next Shine",
+        "Watashi ga Koibito ni Nareru Wake Nai jan",
+        "Watashi ga Koibito sub",
+        "Watamuri anime",
+        "Watashi ga Koibito ita",
+        "There is no freaking way",
+        "Watashi ga Koibito Next Shine",
+        "Watamuri Next Shine",
+        "Watashi ga Koibito serie",
+        "Watamuri ita"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "the legend of princess chang ge": {
+      "key": "the legend of princess chang ge",
+      "title": "The Legend of Princess Chang-Ge",
+      "jtitle": "Chang Ge Xing",
+      "aliases": [
+        "Chang Ge Xing anime",
+        "Princess Chang Ge",
+        "Chang Ge Xing ita",
+        "Chang Ge Xing sub",
+        "Chang Ge Xing serie",
+        "Legend of Chang Ge",
+        "ChangGe Xing",
+        "The Legend of Princess Chang Ge",
+        "ChangGeXing",
+        "Chang Ge Xing streaming"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "partner s territory": {
+      "key": "partner s territory",
+      "title": "Partner's Territory",
+      "jtitle": "Partner-ui Yeong-yeog",
+      "aliases": [
+        "Partner Territory",
+        "Partner ui Yeong yeog",
+        "Partner-ui Yeong-yeog anime",
+        "Partner Territory anime",
+        "Partner Territory ita",
+        "Partner Territory sub",
+        "Partners Territory",
+        "Partner ui Yeongyeog",
+        "Partner Territory streaming",
+        "Partner Territory serie"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "my aggravating sovereign": {
+      "key": "my aggravating sovereign",
+      "title": "My Aggravating Sovereign",
+      "jtitle": "Kunshu-sama ni Muneyake",
+      "aliases": [
+        "Kunshu sama ni Muneyake",
+        "Kunshu sama ni Muneyake anime",
+        "My Aggravating Sovereign ita",
+        "My Aggravating Sovereign sub",
+        "Kunshu-sama Muneyake",
+        "Kunshu sama Muneyake",
+        "Kunshu-sama ni Muneyake serie",
+        "My Aggravating Sovereign streaming",
+        "Kunshu sama ni Muneyake sub",
+        "Kunshu sama ni Muneyake ita"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "makaryuudo demon hunter": {
+      "key": "makaryuudo demon hunter",
+      "title": "Makaryuudo Demon Hunter",
+      "jtitle": "Makariudo: Demon Hunter",
+      "aliases": [
+        "Makariudo",
+        "Makaryuudo",
+        "Makariudo Demon Hunter",
+        "Makaryudo",
+        "Makariudo anime",
+        "Makaryuudo anime",
+        "Makariudo ita",
+        "Makaryuudo sub",
+        "Makariudo Demon Hunter ita",
+        "Makaryuudo Demon Hunter sub",
+        "Makaryudo Demon Hunter"
+      ],
+      "updatedAt": "2026-12-07T10:43:45.039Z"
     }
   },
   "searchIndex": {},
