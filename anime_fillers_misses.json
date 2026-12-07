@@ -156,12 +156,12 @@
   },
   "castlevania 2": {
     "title": "Castlevania 2",
-    "checkedAt": 1796648793205,
+    "checkedAt": 1796648805508,
     "attempts": 1
   },
   "carnival phantasm illya jou": {
     "title": "Carnival Phantasm: Illya-jou",
-    "checkedAt": 1796648813531,
+    "checkedAt": 1796648826701,
     "attempts": 1
   },
   "avatar la leggenda di aang": {
@@ -176,7 +176,7 @@
   },
   "la tartaruga rossa": {
     "title": "La tartaruga rossa",
-    "checkedAt": 1796649659769,
+    "checkedAt": 1796649669575,
     "attempts": 1
   },
   "rwby volume 02": {
@@ -196,42 +196,42 @@
   },
   "rwby volume 05": {
     "title": "RWBY - Volume 05",
-    "checkedAt": 1796649774654,
+    "checkedAt": 1796649871449,
     "attempts": 1
   },
   "rwby volume 06": {
     "title": "RWBY - Volume 06",
-    "checkedAt": 1796649775518,
+    "checkedAt": 1796649872315,
     "attempts": 1
   },
   "rwby volume 07": {
     "title": "RWBY - Volume 07",
-    "checkedAt": 1796649776376,
+    "checkedAt": 1796649873179,
     "attempts": 1
   },
   "castlevania 3": {
     "title": "Castlevania 3",
-    "checkedAt": 1796649860910,
+    "checkedAt": 1796649883853,
     "attempts": 1
   },
   "kakkoyoku naritai": {
     "title": "Kakkoyoku Naritai",
-    "checkedAt": 1796649930928,
+    "checkedAt": 1796649935204,
     "attempts": 1
   },
   "suiyoubi no yakusoku": {
     "title": "Suiyoubi no Yakusoku",
-    "checkedAt": 1796649931793,
+    "checkedAt": 1796649936066,
     "attempts": 1
   },
   "fansa": {
     "title": "Fansa",
-    "checkedAt": 1796649932658,
+    "checkedAt": 1796649936930,
     "attempts": 1
   },
   "kaikai kitan": {
     "title": "Kaikai Kitan",
-    "checkedAt": 1796649967648,
+    "checkedAt": 1796649973871,
     "attempts": 1
   },
   "castlevania 4": {
@@ -247,6 +247,81 @@
   "castlevania nocturne": {
     "title": "Castlevania: Nocturne",
     "checkedAt": 1796650762004,
+    "attempts": 1
+  },
+  "scott pilgrim takes off": {
+    "title": "Scott Pilgrim Takes Off (ITA)",
+    "checkedAt": 1796650764924,
+    "attempts": 1
+  },
+  "blue eye samurai": {
+    "title": "Blue Eye Samurai (ITA)",
+    "checkedAt": 1796650820064,
+    "attempts": 1
+  },
+  "hazbin hotel": {
+    "title": "Hazbin Hotel (ITA)",
+    "checkedAt": 1796650854421,
+    "attempts": 1
+  },
+  "wcdonald s": {
+    "title": "WcDonald's",
+    "checkedAt": 1796650965034,
+    "attempts": 1
+  },
+  "honkai star rail a flash": {
+    "title": "Honkai: Star Rail - A Flash",
+    "checkedAt": 1796651173826,
+    "attempts": 1
+  },
+  "honkai star rail ichor of two dragons": {
+    "title": "Honkai: Star Rail - Ichor of Two Dragons",
+    "checkedAt": 1796651177314,
+    "attempts": 1
+  },
+  "the lord of the rings the war of the rohirrim": {
+    "title": "The Lord of the Rings: The War of the Rohirrim",
+    "checkedAt": 1796651255339,
+    "attempts": 1
+  },
+  "castlevania nocturne 2": {
+    "title": "Castlevania: Nocturne 2",
+    "checkedAt": 1796651257091,
+    "attempts": 1
+  },
+  "demon slayer kimetsu no yaiba x mlb tokyo series presented by guggenheim": {
+    "title": "Demon Slayer: Kimetsu no Yaiba x MLB Tokyo Series presented by Guggenheim",
+    "checkedAt": 1796651264635,
+    "attempts": 1
+  },
+  "devil may cry 2025": {
+    "title": "Devil May Cry (2025)",
+    "checkedAt": 1796651285198,
+    "attempts": 1
+  },
+  "lord of mysteries chibi theatre": {
+    "title": "Lord of Mysteries: Chibi Theatre",
+    "checkedAt": 1796651641574,
+    "attempts": 1
+  },
+  "old neil s mysticism class": {
+    "title": "Old Neil's Mysticism Class",
+    "checkedAt": 1796651642450,
+    "attempts": 1
+  },
+  "helluva boss missione zero": {
+    "title": "Helluva Boss: Missione Zero (ITA)",
+    "checkedAt": 1796651683131,
+    "attempts": 1
+  },
+  "helluva boss": {
+    "title": "Helluva Boss (ITA)",
+    "checkedAt": 1796651684005,
+    "attempts": 1
+  },
+  "helluva boss 2": {
+    "title": "Helluva Boss 2 (ITA)",
+    "checkedAt": 1796651684884,
     "attempts": 1
   }
 }
