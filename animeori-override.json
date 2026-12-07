@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 98,
-  "updatedAt": "2026-12-07T09:58:26.869Z",
+  "version": 100,
+  "updatedAt": "2026-12-07T09:58:29.482Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -12176,9 +12176,10 @@
         "Karakai takagi san",
         "Karakai jouzu no takagisan",
         "Takagi-san",
-        "Teasing Master Takagi"
+        "Teasing Master Takagi",
+        "Karakai jouzu"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:24.349Z"
     },
     "25 sai no joshikousei": {
       "key": "25 sai no joshikousei",
@@ -12195,9 +12196,14 @@
         "Venticinque anni joshikousei",
         "Joshikousei 25 sai",
         "25 sai joshikousei",
-        "Venti cinque anni joshikousei"
+        "Venti cinque anni joshikousei",
+        "Joshikousei anime",
+        "25 sai no joshi kousei",
+        "25sai",
+        "25-sai",
+        "25 sai"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:24.349Z"
     },
     "pop team epic": {
       "key": "pop team epic",
@@ -12211,9 +12217,12 @@
         "Poptepiku",
         "Pop team epic comedy",
         "Pop team epic serie",
-        "Pop team epic anime ita"
+        "Pop team epic anime ita",
+        "Poptepipikku",
+        "Pop team",
+        "Pop epic"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:24.349Z"
     },
     "takunomi": {
       "key": "takunomi",
@@ -12228,9 +12237,12 @@
         "Takunomi anime ita",
         "Takunomi drinking",
         "Takunomi anime sub",
-        "Takunomi fansub"
+        "Takunomi fansub",
+        "Takunomi eng",
+        "Takunomi serie animata",
+        "Takunomi. anime"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:24.349Z"
     },
     "nekopara": {
       "key": "nekopara",
@@ -12246,9 +12258,13 @@
         "Nekopara gattine",
         "Nekopara catgirls",
         "Nekopara ep",
-        "Nekopara series"
+        "Nekopara series",
+        "Nekopara eng",
+        "Nekopara ova",
+        "Neko para anime",
+        "Nekopara serie animata"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:24.349Z"
     },
     "devilman crybaby": {
       "key": "devilman crybaby",
@@ -12264,9 +12280,18 @@
         "Devilman Crybaby serie",
         "Devilman crybaby netflix",
         "Devilman cry baby sub",
-        "Devilman"
+        "Devilman",
+        "Devil man Crybaby",
+        "DevilmanCraibaby",
+        "Devilman Creybaby",
+        "Devilmancry",
+        "Devil man Netflix",
+        "Devilman ONA",
+        "DevilmanCrybaby",
+        "Devilman Cry-baby",
+        "Devilman Craibebi"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "fate grand order himuro no tenchi 7 nin no saikyou ijin hen": {
       "key": "fate grand order himuro no tenchi 7 nin no saikyou ijin hen",
@@ -12283,9 +12308,16 @@
         "Himuro no tenchi saikyou ijin hen",
         "FGO Himuro",
         "Fate Grand Order Himuro",
-        "Himuro no tenchi anime"
+        "Himuro no tenchi anime",
+        "Fate 7 nin no saikyou",
+        "Fate Himuro no Tenchi 7nin",
+        "Himuro no Tenchi OVA",
+        "Himuro no Tenchi Ijin-hen",
+        "Himuno no Tenchi",
+        "Fate Himuro no Tenchi eng",
+        "Himuro no Tenchi sub"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "shinmai maou no testament departures": {
       "key": "shinmai maou no testament departures",
@@ -12299,9 +12331,14 @@
         "Shinmai maou departures sub",
         "Shinmai maou no testament ova",
         "Shinmai maou departures anime",
-        "Sister new devil departures"
+        "Sister new devil departures",
+        "Shinmai Maou Departures OVA",
+        "Shinmai Mao Departures",
+        "Shinmai Maou Testament",
+        "Shinmai Maou Depertures",
+        "ShinmaiMaou Departures"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "fate grand order moonlight lostroom": {
       "key": "fate grand order moonlight lostroom",
@@ -12318,9 +12355,14 @@
         "Moonlight Lostroom anime",
         "Fate Lostroom",
         "FGO Moonlight Lostroom ita",
-        "FGO Moonlight Lostroom sub"
+        "FGO Moonlight Lostroom sub",
+        "Fate Grand Order Lost Room",
+        "Moonlight Lostroom OVA",
+        "Fate Grand Order Lostroom ITA",
+        "Lostroom Fate",
+        "Moonlight Lostroom sub"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "shingetsutan tsukihime": {
       "key": "shingetsutan tsukihime",
@@ -12335,9 +12377,16 @@
         "Tsukihime serie",
         "Tsukihime anime ita",
         "Tsukihime 2003",
-        "Shingetsutan"
+        "Shingetsutan",
+        "Tsukihime J.C.Staff",
+        "Tsukihime serie tv",
+        "Shingetsu tan Tsukihime",
+        "Tsukihime ita",
+        "Tsukihime sub",
+        "Lunar Legend",
+        "Shingetsutan Tsuki hime"
       ],
-      "updatedAt": "2026-12-07T09:58:07.275Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "carnival phantasm": {
       "key": "carnival phantasm",
@@ -12352,9 +12401,17 @@
         "Karnival Phantasm",
         "Carnival Phantasm serie",
         "Carnival Fanthasm",
-        "Carnival Fantasm anime"
+        "Carnival Fantasm anime",
+        "Carnival Phantasm OVA",
+        "Fate Carnival Phantasm",
+        "CarnivalPhantasm",
+        "Carnival Phantasm sub",
+        "Type Moon Carnival",
+        "Carnival Phantasm special",
+        "Carnival Phantasm sub ita",
+        "Carnival Phantasm completa"
       ],
-      "updatedAt": "2026-12-07T09:58:15.731Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "pokemon movie 20 scelgo te": {
       "key": "pokemon movie 20 scelgo te",
@@ -12369,9 +12426,18 @@
         "Pokemon il film scelgo te",
         "Pokemon Kimi ni Kimeta ita",
         "Pokemon scelgote",
-        "Pokemon film 20 scelgo te"
+        "Pokemon film 20 scelgo te",
+        "Pokemon I Choose You",
+        "Pokemon Film 20",
+        "Pokemon Scelgo Te ITA",
+        "Pokemon 20",
+        "Pokemon Film Scelgo Te",
+        "Pokemon Scelgo Te movie",
+        "Pokemon Movie 20 ITA",
+        "Kimi ni Kimeta",
+        "Scelgo Te Pokemon"
       ],
-      "updatedAt": "2026-12-07T09:58:15.731Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "spirit pact": {
       "key": "spirit pact",
@@ -12385,9 +12451,14 @@
         "Ling Chi",
         "Spirith Pact",
         "Ling Qi anime",
-        "Spirit Pact sub"
+        "Spirit Pact sub",
+        "Spirit Pact serie",
+        "Spirit Pact season 1",
+        "SpiritPact",
+        "Spirit Pact 2",
+        "Spirit Pact sub ita"
       ],
-      "updatedAt": "2026-12-07T09:58:15.731Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "cupid s chocolates": {
       "key": "cupid s chocolates",
@@ -12402,9 +12473,17 @@
         "Aishen Qiaokeling",
         "Cupids Cioccolatini",
         "Cupid Chocolates ita",
-        "Cupid s Chocolate"
+        "Cupid s Chocolate",
+        "Cupid's Chocolates anime",
+        "Cupids Chocolates ITA",
+        "Cupid's Chocolates sub",
+        "Cupids Chocolates anime",
+        "Aishen Qiaokeli",
+        "Cupid's Chocolate",
+        "Cupid's Chocolates serie",
+        "Cupid's Chocolates ITA sub"
       ],
-      "updatedAt": "2026-12-07T09:58:15.731Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "nurarihyon no mago": {
       "key": "nurarihyon no mago",
@@ -12419,9 +12498,15 @@
         "Nurarihyon no Maggo",
         "Nura Rise of the Yokai Clan ita",
         "Nurarihyon mambo",
-        "Nurarihyon no Mago sub"
+        "Nurarihyon no Mago sub",
+        "Nura Rise of the Yokai",
+        "Nurarihyon no Mago serie",
+        "Nurarihyon no Mago season",
+        "Nura anime",
+        "Nurarihyon no Mago ita sub",
+        "Nurarihyon Mago"
       ],
-      "updatedAt": "2026-12-07T09:58:15.731Z"
+      "updatedAt": "2026-12-07T09:58:29.482Z"
     },
     "kimi ga aruji de shitsuji ga ore de": {
       "key": "kimi ga aruji de shitsuji ga ore de",
@@ -12672,6 +12757,261 @@
         "Ouran High School Host Club episode"
       ],
       "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "getbackers": {
+      "key": "getbackers",
+      "title": "GetBackers",
+      "jtitle": "Getbackers",
+      "aliases": [
+        "Get Backers",
+        "GetBakers",
+        "Getbacker",
+        "Getbekers",
+        "Getbackers anime",
+        "Getbackes",
+        "Getbaker",
+        "Ghetbackers",
+        "Get bakkers"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "koufuku graffiti": {
+      "key": "koufuku graffiti",
+      "title": "Koufuku Graffiti",
+      "jtitle": "Gourmet Girl Graffiti",
+      "aliases": [
+        "Koufuku grafiti",
+        "Kofuku graffiti",
+        "Koufuku graffity",
+        "Gourmet girl grafiti",
+        "Koufukugraffiti",
+        "Koufuku",
+        "Kufuku graffiti",
+        "Koufuku grafti",
+        "Gourmet girls graffiti"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "gj bu": {
+      "key": "gj bu",
+      "title": "GJ-bu",
+      "jtitle": "GJ Club",
+      "aliases": [
+        "GJ bu",
+        "Gjbu",
+        "GJ club anime",
+        "G j bu",
+        "GJ bu anime",
+        "Gjbu club"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "amaama to inazuma": {
+      "key": "amaama to inazuma",
+      "title": "Amaama to Inazuma",
+      "jtitle": "Sweetness & Lightning",
+      "aliases": [
+        "Sweetness and Lightning",
+        "Amaama to inazuma anime",
+        "Amaama to inazuma sub",
+        "Amaama inazuma",
+        "Amama to inazuma",
+        "Amaama to inazuma ita",
+        "Sweetness and lightning anime",
+        "Amaama to inazuma sub ita",
+        "Amama inazuma"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "k project": {
+      "key": "k project",
+      "title": "K: Project",
+      "jtitle": "K",
+      "aliases": [
+        "K Project",
+        "K Anime",
+        "K Project anime",
+        "K series",
+        "K project ita",
+        "K project sub",
+        "K project serie",
+        "K anime project",
+        "K-project",
+        "Kappa project"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "gekkan shoujo nozaki kun": {
+      "key": "gekkan shoujo nozaki kun",
+      "title": "Gekkan Shoujo Nozaki-kun",
+      "jtitle": "Monthly Girls' Nozaki-kun",
+      "aliases": [
+        "Monthly Girls Nozaki-kun",
+        "Nozaki-kun",
+        "Gekkan shoujo",
+        "Gekkan shojo nozaki kun",
+        "Nozaki kun",
+        "Monthly girls nozaki kun",
+        "Gekkan shoujo nozakikun",
+        "Gekkan shozo nozaki kun",
+        "Gekkan shoujo nozaki",
+        "Gekanshoujo nozaki kun"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "k return of kings": {
+      "key": "k return of kings",
+      "title": "K: Return of Kings",
+      "jtitle": "K: Return of Kings",
+      "aliases": [
+        "K Return of Kings",
+        "K Return of Kings anime",
+        "K Return of Kings sub",
+        "K Return of Kings ita",
+        "K season 2",
+        "K project return of kings",
+        "K return of king",
+        "K return of the kings",
+        "K return of kings serie",
+        "Return of kings",
+        "K return of kings sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "stella no mahou": {
+      "key": "stella no mahou",
+      "title": "Stella no Mahou",
+      "jtitle": "Magic of Stella",
+      "aliases": [
+        "Stella no maho",
+        "Stella no mahou anime",
+        "Stella no mahou ita",
+        "Stella no mahou sub",
+        "Stella magic",
+        "Stellano mahou",
+        "Stella mahou",
+        "Stella no mahou sub ita",
+        "Magic of stella anime"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "akuma no riddle": {
+      "key": "akuma no riddle",
+      "title": "Akuma no Riddle",
+      "jtitle": "Riddle Story of Devil",
+      "aliases": [
+        "Akuma no riddle anime",
+        "Akuma no riddle ita",
+        "Akuma no riddle sub",
+        "Akuma no ridle",
+        "Akumanoriddle",
+        "Akuma no riddle sub ita",
+        "Riddle story of devil anime",
+        "Akuma no riddle serie",
+        "Akuma ridle"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "inari konkon koi iroha": {
+      "key": "inari konkon koi iroha",
+      "title": "Inari, Konkon, Koi Iroha.",
+      "jtitle": "Inari Kon Kon",
+      "aliases": [
+        "Inari Konkon Koi Iroha",
+        "Inari konkon",
+        "Inari konkon koi iroha anime",
+        "Inari konkon koi iroha ita",
+        "Inari konkon koi iroha sub",
+        "Inari konkon koi",
+        "Inari kon kon koi iroha",
+        "Inarikonkon",
+        "Inari konkon koi iroha sub ita",
+        "Inari konkon koi iroha serie"
+      ],
+      "updatedAt": "2026-12-07T09:58:19.926Z"
+    },
+    "shinsekai yori": {
+      "key": "shinsekai yori",
+      "title": "Shinsekai yori",
+      "jtitle": "From the New World",
+      "aliases": [
+        "Dal nuovo mondo",
+        "Shinsekaiyori",
+        "Sinsekai yori",
+        "Shin sekai yori",
+        "Il nuovo mondo anime",
+        "Shinsekai iori",
+        "Shin sekai",
+        "Shinsekai"
+      ],
+      "updatedAt": "2026-12-07T09:58:24.349Z"
+    },
+    "vandread": {
+      "key": "vandread",
+      "title": "Vandread",
+      "jtitle": "Vandread",
+      "aliases": [
+        "Van dread",
+        "Vandred",
+        "Vandread anime",
+        "Vandread serie",
+        "Vandread ita",
+        "Vandread sub",
+        "Vandread eng",
+        "Vandread 1",
+        "Vandred anime"
+      ],
+      "updatedAt": "2026-12-07T09:58:24.349Z"
+    },
+    "namiuchigiwa no muromi san": {
+      "key": "namiuchigiwa no muromi san",
+      "title": "Namiuchigiwa no Muromi-san",
+      "jtitle": "Muromi-san",
+      "aliases": [
+        "Namiuchigiwa no Muromisan",
+        "Muromi san",
+        "Namiuchigiwa muromi san",
+        "Muromisan anime",
+        "Namiuchigiwa",
+        "Muromi san anime",
+        "Muromi-san ita",
+        "Muromisan"
+      ],
+      "updatedAt": "2026-12-07T09:58:24.349Z"
+    },
+    "yumekui merry": {
+      "key": "yumekui merry",
+      "title": "Yumekui Merry",
+      "jtitle": "Dream Eater Merry",
+      "aliases": [
+        "YumekuiMeri",
+        "Yume kui merry",
+        "Yumekui merry anime",
+        "Yumekui meri",
+        "Dream eater merry anime",
+        "Yumekui",
+        "Merry dream eater",
+        "Yumekui meri ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:24.349Z"
+    },
+    "yuuki yuuna wa yuusha de aru yuusha no shou": {
+      "key": "yuuki yuuna wa yuusha de aru yuusha no shou",
+      "title": "Yuuki Yuuna wa Yuusha de Aru: Yuusha no Shou",
+      "jtitle": "Yuki Yuna is a Hero: The Hero Chapter",
+      "aliases": [
+        "Yuuki Yuuna wa Yuusha de Aru",
+        "Yuki Yuna is a Hero",
+        "Yuuki yuuna",
+        "Yuki yuna",
+        "Yuusha no shou",
+        "Yuuki yuuna serie",
+        "Yuuki yuuna anime",
+        "Yuki yuna is a hero anime",
+        "Yuuki yuuna wa yuusha",
+        "Yuuki yuna"
+      ],
+      "updatedAt": "2026-12-07T09:58:24.349Z"
     }
   },
   "searchIndex": {},
@@ -12714,6 +13054,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637509488-dn4rf",
+      "timestamp": "2026-12-07T09:58:29.482Z",
+      "section": "anime",
+      "summary": "Indicizzate 598 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637506873-i5ash",
       "timestamp": "2026-12-07T09:58:26.869Z",
