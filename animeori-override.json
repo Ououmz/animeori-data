@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 281,
-  "updatedAt": "2026-12-07T10:30:56.371Z",
+  "version": 283,
+  "updatedAt": "2026-12-07T10:31:12.315Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -55424,6 +55424,347 @@
         "Gokujou seitokai sub ita"
       ],
       "updatedAt": "2026-12-07T10:30:56.371Z"
+    },
+    "oban star racers": {
+      "key": "oban star racers",
+      "title": "Oban Star-Racers",
+      "jtitle": "Oban Star-Racers",
+      "aliases": [
+        "Oban Star Racers",
+        "Oban StarRacers",
+        "Oban StarRacer",
+        "Oban Stars Racers",
+        "Oban Star Race",
+        "Oban Star Racers ita",
+        "Oban Staracer",
+        "Oban Star Racers serie"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "yuugo koushounin": {
+      "key": "yuugo koushounin",
+      "title": "Yuugo: Koushounin",
+      "jtitle": "Yugo The Negotiator",
+      "aliases": [
+        "Yuugo Koushounin",
+        "Yugo Negotiator",
+        "Yugo Kosciounin",
+        "Yuugo Cosciounin",
+        "Yugo Koshounin",
+        "Yugo Il Negoziatore",
+        "Yuugo Koushounin ita",
+        "Yugo anime",
+        "Yugo koushounin serie"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "angel densetsu": {
+      "key": "angel densetsu",
+      "title": "Angel Densetsu",
+      "jtitle": "Angel of Legend",
+      "aliases": [
+        "Angel Dencetsu",
+        "Angel Densetsu ita",
+        "Angel Densesu",
+        "Angelo Densetsu",
+        "Angel Densetu",
+        "Angel Densetsu serie",
+        "Angel Densetsu ova",
+        "Angel Densetsu sub"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "the many sides of voice actor radio": {
+      "key": "the many sides of voice actor radio",
+      "title": "The Many Sides of Voice Actor Radio",
+      "jtitle": "Seiyuu Radio no Uraomote",
+      "aliases": [
+        "Voice Actor Radio",
+        "Seiyuu Radio",
+        "Seiyu Radio no Uraomote",
+        "Many Sides of Voice Actor Radio",
+        "Seiyuu Radio no Uraomote ita",
+        "Seiyu Radio",
+        "Voice Actor Radio anime",
+        "Voice Actor Radio sub"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "ninja kamui": {
+      "key": "ninja kamui",
+      "title": "Ninja Kamui",
+      "jtitle": "Ninja Kamui",
+      "aliases": [
+        "Ninja Camui",
+        "Ninja Kamui ita",
+        "Ninja Kamui anime",
+        "Ninja Kamui sub",
+        "Ninja Kamui serie",
+        "Ninja Kamui hbo",
+        "Nija Kamui",
+        "Ninja Kamui ita sub",
+        "Ninja Kamui 2024"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "l invincibile ninja kamui": {
+      "key": "l invincibile ninja kamui",
+      "title": "L'invincibile ninja Kamui",
+      "jtitle": "Ninpuu Kamui Gaiden",
+      "aliases": [
+        "Invincibile Ninja Kamui",
+        "Ninja Kamui Gaiden",
+        "L invincibile ninja Kamui",
+        "Kamui Gaiden",
+        "Linvincibile ninja Kamui",
+        "Ninpu Kamui Gaiden",
+        "Ninja Kamui classico",
+        "Invincibile Kamui"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "record of lodoss war": {
+      "key": "record of lodoss war",
+      "title": "Record of Lodoss War",
+      "jtitle": "Lodoss-tou Senki",
+      "aliases": [
+        "Lodoss War",
+        "Cronache della guerra di Lodoss",
+        "Record of Lodoss",
+        "Lodoss Senki",
+        "Record of Lodoss War ita",
+        "Record of Lodoss War sub",
+        "Lodoss War serie",
+        "Lodoss OVA"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "long riders": {
+      "key": "long riders",
+      "title": "Long Riders",
+      "jtitle": "Long Riders",
+      "aliases": [
+        "Long Riders anime",
+        "Long Riders ita",
+        "Long Riders cycling",
+        "Long Riders sub",
+        "Long Riders ciclismo",
+        "Long Riders bike",
+        "Longriders",
+        "Long Riders serie",
+        "Long Riders eng"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "landlord is in puberty": {
+      "key": "landlord is in puberty",
+      "title": "Landlord is in Puberty",
+      "jtitle": "Ooya-san wa Shishunki",
+      "aliases": [
+        "Ooyasan wa Shishunki",
+        "Landlord in Puberty",
+        "Ooya san wa Shishunki",
+        "Landlord is in Puberty anime",
+        "Landlord is in Puberty sub",
+        "Ooya-san wa Shishunki ita",
+        "Landlord is in Puberty serie",
+        "Ooyasan Shishunki"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "mahou shoujo nante mouiidesukara": {
+      "key": "mahou shoujo nante mouiidesukara",
+      "title": "Mahou Shoujo Nante Mouiidesukara",
+      "jtitle": "Mahou Shoujo Nante Mou Ii desu kara.",
+      "aliases": [
+        "Mahou Shoujo Nante Mou Ii desu kara",
+        "Mahou Shoujo Nante",
+        "Mahou Shoujo Nante Mouiidesukara ita",
+        "Mahou Shoujo Nante Mouiidesukara sub",
+        "Mahou Shoujo Nante Mouiidesukara serie",
+        "Mahou Shoujo Nante Mouiidesukara anime",
+        "Mahou Shoujo Nante Mou Ii",
+        "Mahou Shoujo Nante anime",
+        "Mahou Shoujo Nante sub"
+      ],
+      "updatedAt": "2026-12-07T10:31:05.920Z"
+    },
+    "kagewani": {
+      "key": "kagewani",
+      "title": "Kagewani",
+      "jtitle": "Kagewani",
+      "aliases": [
+        "Kage wani",
+        "Kagewani anime",
+        "Cagewani",
+        "Kagewhani",
+        "Kagewani serie",
+        "Kagewanni",
+        "Kagevani",
+        "Kagewani sub ita",
+        "Kagewani streaming",
+        "Kagewani episodio"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "yatterman night": {
+      "key": "yatterman night",
+      "title": "Yatterman Night",
+      "jtitle": "Yoru no Yatterman",
+      "aliases": [
+        "Yatterman night anime",
+        "Yoru no yattaman",
+        "Yatterman notti",
+        "Yatterman night sub",
+        "Yoru no yaterman",
+        "Yattaman night",
+        "Yoru no yatterman ita",
+        "Yatterman night serie",
+        "Yoru no yatterman streaming"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "mangirl": {
+      "key": "mangirl",
+      "title": "Mangirl",
+      "jtitle": "Mangirl",
+      "aliases": [
+        "Man girl",
+        "Mangirl anime",
+        "Mangirl serie",
+        "Man garu",
+        "Mangirl sub",
+        "Mangirl ita",
+        "Mangirl streaming",
+        "Mangirl episodi",
+        "Mangirl serie completa"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "kamisama dolls": {
+      "key": "kamisama dolls",
+      "title": "Kamisama Dolls",
+      "jtitle": "Kamisama Dolls",
+      "aliases": [
+        "Kamisama dols",
+        "Kamisama dolz",
+        "Kamisama dolls anime",
+        "Kamisama dolls ita",
+        "Kamisama dolls sub",
+        "Kamisama dolls serie",
+        "Kamisama dolls streaming",
+        "Kamisama dols ita",
+        "Kamisama doll",
+        "Kamisama dolls episodi"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "blade": {
+      "key": "blade",
+      "title": "Blade",
+      "jtitle": "Blade",
+      "aliases": [
+        "Blade anime",
+        "Blade marvel anime",
+        "Marvel blade",
+        "Blade serie",
+        "Blade sub ita",
+        "Blade ita",
+        "Blade streaming",
+        "Blade marvel",
+        "Blade serie animata",
+        "Blade episodio"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "x men": {
+      "key": "x men",
+      "title": "X-Men",
+      "jtitle": "X-Men",
+      "aliases": [
+        "Xmen",
+        "X men anime",
+        "X men marvel",
+        "X men serie animata",
+        "X men ita",
+        "X men sub",
+        "X men streaming",
+        "X men episodi",
+        "X men serie",
+        "Marvel x men"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "wolverine": {
+      "key": "wolverine",
+      "title": "Wolverine",
+      "jtitle": "Wolverine",
+      "aliases": [
+        "Wolverine anime",
+        "Wolverine marvel",
+        "Wolverine serie",
+        "Wolverine ita",
+        "Wolverine sub",
+        "Wolverine streaming",
+        "Wolverin",
+        "Wolverine episodio",
+        "Wolverine marvel anime",
+        "Wolverine serie animata"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "iron man": {
+      "key": "iron man",
+      "title": "Iron Man",
+      "jtitle": "Iron Man",
+      "aliases": [
+        "Ironman",
+        "Iron man anime",
+        "Iron man marvel",
+        "Iron man serie",
+        "Iron man ita",
+        "Iron man sub",
+        "Iron man streaming",
+        "Iron man episodio",
+        "Iron man serie animata",
+        "Marvel iron man"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "mutafukaz": {
+      "key": "mutafukaz",
+      "title": "Mutafukaz",
+      "jtitle": "MFKZ",
+      "aliases": [
+        "Mutafukaz anime",
+        "Mutafukaz film",
+        "Mutafukaz ita",
+        "Mutafukaz sub",
+        "Mutafukaz streaming",
+        "Mutafukaz full movie",
+        "Mutafukaz serie",
+        "Mutafukaz film completo",
+        "MFKZ anime"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
+    },
+    "i m living with an otaku neet kunoichi": {
+      "key": "i m living with an otaku neet kunoichi",
+      "title": "I’m Living with an Otaku NEET Kunoichi!?",
+      "jtitle": "NEET Kunoichi to Nazeka Dousei Hajimemashita",
+      "aliases": [
+        "I'm Living with an Otaku NEET Kunoichi",
+        "Neet kunoichi",
+        "Neet kunoichi anime",
+        "Neet kunoichi nazeka dousei",
+        "Neet kunoichi streaming",
+        "Neet kunoichi sub",
+        "Neet kunoichi ita",
+        "I'm living with an otaku neet",
+        "Neet kunoichi serie",
+        "Neet kunoichi episodi"
+      ],
+      "updatedAt": "2026-12-07T10:31:12.315Z"
     }
   },
   "searchIndex": {},
