@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 146,
-  "updatedAt": "2026-12-07T10:06:30.243Z",
+  "version": 148,
+  "updatedAt": "2026-12-07T10:06:40.895Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -23886,6 +23886,548 @@
         "Shuangsheng Lingtan sub ita"
       ],
       "updatedAt": "2026-12-07T10:06:22.647Z"
+    },
+    "fight league gear gadget generators": {
+      "key": "fight league gear gadget generators",
+      "title": "Fight League: Gear Gadget Generators",
+      "jtitle": "Fight League: Gear Gadget Generators",
+      "aliases": [
+        "Fight League",
+        "Gear Gadget Generators",
+        "FightLeague GGG",
+        "Fait Lig",
+        "Fait Lig Gear Gadget",
+        "Fight League Gear Gadget",
+        "Fight Lig GGG",
+        "Fait League Gear Gadget",
+        "Fight League GearGadget",
+        "Fight League Gear GadgetGenerator",
+        "Fight Leage Gear Gadget"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "girlfriend kari": {
+      "key": "girlfriend kari",
+      "title": "Girlfriend (Kari)",
+      "jtitle": "Girl Friend Beta",
+      "aliases": [
+        "Girlfriend Beta",
+        "Girl Friend Kari",
+        "Girlfriend Kari",
+        "Girl Friend",
+        "Girlfriend",
+        "GirlfriendBeta",
+        "Girl Friend Beata",
+        "Girl Friend Betta",
+        "Girlfrend Kari",
+        "Garfriend Beta",
+        "Girlfriend Karin"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "fuuun ishin dai shogun": {
+      "key": "fuuun ishin dai shogun",
+      "title": "Fuuun Ishin Dai☆Shogun",
+      "jtitle": "Dai-Shogun: Great Revolution",
+      "aliases": [
+        "Fuuun Ishin Dai Shogun",
+        "Dai Shogun",
+        "Dai Shogun Great Revolution",
+        "Fun Ishin Dai Shogun",
+        "Dai Shogun Great Revo",
+        "Fuuun Ishin DaiShogun",
+        "Dai Shogun Great Revolution Anime",
+        "Fuun Ishin Daishogun",
+        "Fuuun Ishin Dai-Shogun"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "rainbow days": {
+      "key": "rainbow days",
+      "title": "Rainbow Days",
+      "jtitle": "Nijiiro Days",
+      "aliases": [
+        "Nijiiro Deis",
+        "Rainbo Days",
+        "Nijiro Days",
+        "Niji Iro Days",
+        "RainbowDays",
+        "Nijiiro Day",
+        "Rain bow Days",
+        "Rainbo Days anime",
+        "Nijiiro Days anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "trigun": {
+      "key": "trigun",
+      "title": "Trigun",
+      "jtitle": "Trigun",
+      "aliases": [
+        "Traigun",
+        "Trigon",
+        "Trigun Stampede",
+        "Trigun Serie",
+        "Trigun Anime",
+        "Trigun Classic",
+        "Trygun",
+        "Trijun",
+        "Trigun Vash",
+        "Trigun Italiano"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "saint seiya the lost canvas": {
+      "key": "saint seiya the lost canvas",
+      "title": "Saint Seiya: The Lost Canvas",
+      "jtitle": "Saint Seiya: The Lost Canvas - Meiou Shinwa",
+      "aliases": [
+        "Saint Seiya The Lost Canvas",
+        "The Lost Canvas",
+        "Saint Seiya Lost Canvas",
+        "Cavalieri dello Zodiaco Lost Canvas",
+        "Lost Canvas",
+        "Saint Seiya Meiou Shinwa",
+        "Saint Seya Lost Canvas",
+        "Saint Seiya Lost Canvas anime",
+        "Lost Canvas Saint Seiya",
+        "Seiya Lost Canvas"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "il castello errante di howl": {
+      "key": "il castello errante di howl",
+      "title": "Il castello errante di Howl",
+      "jtitle": "Howl no Ugoku Shiro",
+      "aliases": [
+        "Castello errante di Howl",
+        "Il castello di Howl",
+        "Howl Miyazaki",
+        "Castello Howl",
+        "Il castello errante di Hol",
+        "Il castello errante di Haul",
+        "Castello errante di Howl Ghibli",
+        "Howl Movie",
+        "Howl castello errante"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "naruto shippuden": {
+      "key": "naruto shippuden",
+      "title": "Naruto Shippuden Movie 04: La torre perduta",
+      "jtitle": "Naruto: Shippuuden Movie 4 - The Lost Tower",
+      "aliases": [
+        "Naruto Shippuden La torre perduta",
+        "La torre perduta",
+        "Naruto Shippuden Movie 4",
+        "Naruto Movie La torre perduta",
+        "Naruto Shippuuden The Lost Tower",
+        "Naruto Shippuden Lost Tower",
+        "Naruto La torre perduta",
+        "Naruto Shippuden Movie 04",
+        "Naruto Shippuden La torre per duta",
+        "Naruto Shippuden La torre perduta ITA",
+        "Naruto Lost Tower"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "sunday without god": {
+      "key": "sunday without god",
+      "title": "Sunday Without God",
+      "jtitle": "Kamisama no Inai Nichiyoubi",
+      "aliases": [
+        "Kamisama no Inai Nichiyobi",
+        "Sunday Without God anime",
+        "Kamisama no Inai",
+        "Sunday Without God ITA",
+        "Sandei Without God",
+        "Sunday Witout God",
+        "Kamisama Inai Nichiyoubi",
+        "Sunday Without Gods"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "penguin highway": {
+      "key": "penguin highway",
+      "title": "Penguin Highway",
+      "jtitle": "Penguin Highway",
+      "aliases": [
+        "Penguin Haiwei",
+        "Penguin High way",
+        "Pengin Highway",
+        "Penguin Highway Movie",
+        "Penguin Highway anime",
+        "Penguin Highway ITA",
+        "Pinguin Highway",
+        "Penguin Haighway",
+        "Penguin Highway film",
+        "Penguin Highway Studio Colorido"
+      ],
+      "updatedAt": "2026-12-07T10:06:29.709Z"
+    },
+    "kure nai": {
+      "key": "kure nai",
+      "title": "Kure-nai",
+      "jtitle": "Kurenai",
+      "aliases": [
+        "Kure Nai",
+        "Kure-nai anime",
+        "Kureni",
+        "Kurenay",
+        "Kure nai anime",
+        "Kure nai serie",
+        "Kurenai sub ita",
+        "Kure nai sub",
+        "Kure nai streaming",
+        "Kurenai anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "la citta incantata": {
+      "key": "la citta incantata",
+      "title": "La città incantata",
+      "jtitle": "Sen to Chihiro no Kamikakushi",
+      "aliases": [
+        "La citta incantata",
+        "La citta incantata film",
+        "Spirited Away",
+        "Sen e Chihiro",
+        "La citta incantata ita",
+        "Citta incantata",
+        "La citta incantata streaming",
+        "La citta incantata film completo",
+        "La citta incantata anime",
+        "Sen to chihiro"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "galaxy kickoff": {
+      "key": "galaxy kickoff",
+      "title": "Galaxy Kickoff",
+      "jtitle": "Ginga e Kickoff",
+      "aliases": [
+        "Galaxy Kick off",
+        "Galaxy Kickoff anime",
+        "Ginga e Kickoff anime",
+        "Galaxy Kickoff sub ita",
+        "Galaxy Kickoff ita",
+        "Ginga e Kickoff sub",
+        "Galaxy Kickoff serie",
+        "Galaxy Kickoff streaming",
+        "Galaxy Kickoff episori",
+        "Galaxy Kick off anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "final fantasy xv episode ardyn prologue": {
+      "key": "final fantasy xv episode ardyn prologue",
+      "title": "Final Fantasy XV: Episode Ardyn - Prologue",
+      "jtitle": "FINAL FANTASY XV: EPISODE ARDYN – PROLOGUE",
+      "aliases": [
+        "FFXV Episode Ardyn",
+        "Final Fantasy XV Ardyn",
+        "FFXV Ardyn Prologue",
+        "Final Fantasy XV Prologue",
+        "Episode Ardyn Prologue",
+        "FFXV Episode Ardyn Prologue",
+        "Ardyn Prologue",
+        "Final Fantasy Ardyn",
+        "FFXV Ardyn",
+        "Final Fantasy XV Ardyn Prologue",
+        "Episode Ardyn"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "the island of giant insects": {
+      "key": "the island of giant insects",
+      "title": "The Island of Giant Insects",
+      "jtitle": "Kyochuu Rettou",
+      "aliases": [
+        "Island of Giant Insects",
+        "L'isola degli insetti giganti",
+        "Kyochuu Rettou anime",
+        "Kyochu Rettou",
+        "The Island of Giant Insects sub ita",
+        "Island of Giant Insects anime",
+        "L'isola degli insetti",
+        "Island of Giant Insects streaming",
+        "Kyochu Rettou sub"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "nande koko ni sensei ga": {
+      "key": "nande koko ni sensei ga",
+      "title": "Nande Koko ni Sensei ga!?",
+      "jtitle": "Nande Koko ni Sensei ga!?",
+      "aliases": [
+        "Nande Koko ni Sensei ga",
+        "Nande Koko ni Sensei",
+        "Sensei ga",
+        "Nande Koko ni Sensei ga anime",
+        "Nande Koko ni Sensei ga sub ita",
+        "Nande koko ni senseiga",
+        "Nande Koko ni Sensei ga ita",
+        "Nande Koko ni Sensei ga streaming",
+        "Nande Koko ni Sensei ga serie"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "fairy gone": {
+      "key": "fairy gone",
+      "title": "Fairy Gone",
+      "jtitle": "Fairy Gone",
+      "aliases": [
+        "Fairy Gone anime",
+        "Fairy Gone sub ita",
+        "Fairy Gone ita",
+        "Fairy Gone serie",
+        "Fairy Gone streaming",
+        "Fairy Gon",
+        "Fairy Gonne",
+        "Fairy Gone sub",
+        "Fairy Gone episodi",
+        "Fairy Gone full"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "joshi kausei": {
+      "key": "joshi kausei",
+      "title": "Joshi Kausei",
+      "jtitle": "Joshikausei",
+      "aliases": [
+        "Joshi Kausei anime",
+        "Joshi Kausei sub ita",
+        "Joshi Kausei ita",
+        "Joshi Kausei streaming",
+        "Joshi Kausei serie",
+        "Joshi Kausei sub",
+        "Joshi Kausi",
+        "Joshi Kause",
+        "Joshikausei anime",
+        "Joshi Kausei episodi"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "hachigatsu no cinderella nine": {
+      "key": "hachigatsu no cinderella nine",
+      "title": "Hachigatsu no Cinderella Nine",
+      "jtitle": "Hachigatsu no Cinderella Nine",
+      "aliases": [
+        "Cinderella Nine",
+        "Hachigatsu no Cinderella",
+        "HachiNai",
+        "Hachigatsu no Cinderella Nine anime",
+        "Hachigatsu no Cinderella Nine sub ita",
+        "Hachigatsu no Cinderella Nine streaming",
+        "Hachigatsu no Cinderella Nine ita",
+        "Hachigatsu no Cinderella Nine serie",
+        "Cinderella Nine anime",
+        "Hachinai anime",
+        "Hachigatsu no Cinderella Nine episodi"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "namu amida butsu rendai utena": {
+      "key": "namu amida butsu rendai utena",
+      "title": "Namu Amida Butsu!: Rendai Utena",
+      "jtitle": "NAMUAMIDABUTSU! -UTENA",
+      "aliases": [
+        "Namu Amida Butsu Rendai Utena",
+        "Namu Amida Butsu",
+        "Rendai Utena",
+        "Namuamidabutsu Utena",
+        "Namu Amida Butsu anime",
+        "Namu Amida Butsu Rendai Utena anime",
+        "Namu Amida Butsu Rendai Utena sub ita",
+        "Namu Amida Butsu streaming",
+        "Namu Amida Butsu Rendai Utena ita",
+        "Namu Amida Butsu Rendai Utena sub",
+        "Namu Amida Butsu Rendai Utena serie",
+        "Namu Amida Butsu Rendai Utena streaming"
+      ],
+      "updatedAt": "2026-12-07T10:06:35.112Z"
+    },
+    "araiya san ore to aitsu ga onnayu de": {
+      "key": "araiya san ore to aitsu ga onnayu de",
+      "title": "Araiya-san!: Ore to Aitsu ga Onnayu de!?",
+      "jtitle": "Araiya-san!: Ore to Aitsu ga Onnayu de!?",
+      "aliases": [
+        "Araiya san",
+        "Araiyasan",
+        "Ore to aitsu ga onnayu de",
+        "Araiya san ore to aitsu",
+        "Araya san",
+        "Araiya-san",
+        "Ore to aitsu ga onayu de",
+        "Araiya san onnayu",
+        "Araiassan",
+        "Araiya san anime",
+        "Ore to aitsu ga onnayu"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "promare": {
+      "key": "promare",
+      "title": "Promare",
+      "jtitle": "Promare",
+      "aliases": [
+        "Pro mare",
+        "Promare film",
+        "Promare movie",
+        "Promare trigger",
+        "Promare ita",
+        "Promare streaming",
+        "Promare sub",
+        "Promare 2019",
+        "Promare anime",
+        "Promare completo"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "hibike euphonium": {
+      "key": "hibike euphonium",
+      "title": "Hibike! Euphonium",
+      "jtitle": "Sound! Euphonium",
+      "aliases": [
+        "Hibike Euphonium",
+        "Sound Euphonium",
+        "Hibike Eufonium",
+        "Hibike Eufoniam",
+        "Euphonium anime",
+        "Hibike euphonium ita",
+        "Hibike yuphonium",
+        "Hibike euphonium sub",
+        "Hibike efonium"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "hakubo": {
+      "key": "hakubo",
+      "title": "Hakubo",
+      "jtitle": "Twilight",
+      "aliases": [
+        "Hakubo anime",
+        "Hakubo twilight",
+        "Twilight anime",
+        "Hakubo ita",
+        "Hakubo sub",
+        "Hakubo film",
+        "Hacubo",
+        "Hakubo movie",
+        "Hakubo streaming",
+        "Hakubo twilight film"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "dr stone": {
+      "key": "dr stone",
+      "title": "Dr. Stone",
+      "jtitle": "Dr. Stone",
+      "aliases": [
+        "Dr Stone",
+        "Dottor Stone",
+        "Doctor Stone",
+        "Dr Stone anime",
+        "Dr Stone ita",
+        "Dr Stone sub",
+        "Dr.Stone",
+        "DrStone",
+        "Dr Stone streaming",
+        "Dr Stone episodi"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "ensemble stars": {
+      "key": "ensemble stars",
+      "title": "Ensemble Stars",
+      "jtitle": "Ensemble Stars",
+      "aliases": [
+        "Enstars",
+        "Ensemble Stars anime",
+        "Ensemble Stars ita",
+        "Ensemble Stars sub",
+        "Ensemble Stars idol",
+        "Ensemble Stars streaming",
+        "Ensemble Stars episodes",
+        "Ensemble Stars musical",
+        "Ensemble star",
+        "Ensemle stars"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "senki zesshou symphogear xv": {
+      "key": "senki zesshou symphogear xv",
+      "title": "Senki Zesshou Symphogear XV",
+      "jtitle": "Symphogear XV",
+      "aliases": [
+        "Senki Zesshou Symphogear",
+        "Symphogear 5",
+        "Symphogear xv ita",
+        "Symphogear xv sub",
+        "Senki Zesshou Symphogear 5",
+        "Symphogear serie",
+        "Symphogear 15",
+        "Symphogear xv streaming",
+        "Senki zesho symphogear",
+        "Symphogear xv anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "demon lord retry": {
+      "key": "demon lord retry",
+      "title": "Demon Lord, Retry",
+      "jtitle": "Maou-sama, Retry",
+      "aliases": [
+        "Demon Lord Retry",
+        "Maou-sama Retry",
+        "Demon Lord, Retry!",
+        "Demon Lord Retry anime",
+        "Maou sama retry",
+        "Demon lord retry ita",
+        "Demon lord retry sub",
+        "Demon lord retry streaming",
+        "Demon lord retry episodes",
+        "Maou sama retry anime",
+        "Demon lord retry sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "kochouki wakaki nobunaga": {
+      "key": "kochouki wakaki nobunaga",
+      "title": "Kochouki: Wakaki Nobunaga",
+      "jtitle": "Kochoki",
+      "aliases": [
+        "Kochouki Wakaki Nobunaga",
+        "Kochouki",
+        "Wakaki Nobunaga",
+        "Kochoki Wakaki Nobunaga",
+        "Kochouki anime",
+        "Kochouki ita",
+        "Kochouki sub",
+        "Kochouki streaming",
+        "Kocoki wakaki nobunaga",
+        "Kochouki wakaki nobunnaga"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
+    },
+    "saint seiya knights of the zodiac": {
+      "key": "saint seiya knights of the zodiac",
+      "title": "Saint Seiya: Knights of the Zodiac - Battle for Sanctuary",
+      "jtitle": "Knights of the Zodiac: Saint Seiya - Battle for Sanctuary",
+      "aliases": [
+        "Saint Seiya Knights of the Zodiac",
+        "Knights of the Zodiac",
+        "Saint Seiya Netflix",
+        "Saint Seiya Battle for Sanctuary",
+        "Saint seiya knights of the zodiac ita",
+        "Saint seiya 3d",
+        "Knights of the zodiac saint seiya",
+        "Saint seiya reboot",
+        "Saint seiya knights of the zodiac streaming",
+        "Saint seiya nuovi cavalieri",
+        "Saint seiya kotz"
+      ],
+      "updatedAt": "2026-12-07T10:06:40.895Z"
     }
   },
   "searchIndex": {},
@@ -23928,6 +24470,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638000903-zegq6",
+      "timestamp": "2026-12-07T10:06:40.895Z",
+      "section": "anime",
+      "summary": "Indicizzate 1207 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637990243-89j8o",
       "timestamp": "2026-12-07T10:06:30.243Z",
@@ -24219,12 +24767,6 @@
     {
       "id": "1796497942691-s5la3",
       "timestamp": "2026-12-05T19:12:22.691Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796497924986-97k0f",
-      "timestamp": "2026-12-05T19:12:04.986Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
