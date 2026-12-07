@@ -2204,6 +2204,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "fate kaleid liner prisma illya movie sekka no chikai",
+    "mal_id": 34100,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "fate stay night",
     "mal_id": 356,
     "fillerEpisodes": []
@@ -2419,6 +2424,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "giant killing",
+    "mal_id": 7661,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "gin no guardian 2",
     "mal_id": 35757,
     "fillerEpisodes": []
@@ -2586,6 +2596,11 @@
   {
     "normalizedTitle": "hetalia the beautiful world",
     "mal_id": 15195,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "higashi no eden",
+    "mal_id": 5630,
     "fillerEpisodes": []
   },
   {
@@ -3180,6 +3195,11 @@
   {
     "normalizedTitle": "l attacco dei giganti ragazze perdute",
     "mal_id": 36106,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "la corda d oro primo passo",
+    "mal_id": 1579,
     "fillerEpisodes": []
   },
   {
@@ -3845,6 +3865,11 @@
       482,
       483
     ]
+  },
+  {
+    "normalizedTitle": "nazo no kanojo x",
+    "mal_id": 12467,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "needless",
@@ -4612,6 +4637,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "shugo chara party",
+    "mal_id": 7082,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "shukufuku no campanella",
     "mal_id": 6979,
     "fillerEpisodes": []
@@ -5281,6 +5311,11 @@
   {
     "normalizedTitle": "zetsuen no tempest",
     "mal_id": 14075,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "zettai bouei leviathan",
+    "mal_id": 17681,
     "fillerEpisodes": []
   }
 ]
