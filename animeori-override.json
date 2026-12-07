@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 137,
-  "updatedAt": "2026-12-07T10:04:53.201Z",
+  "version": 138,
+  "updatedAt": "2026-12-07T10:05:01.497Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -22114,6 +22114,192 @@
         "Kono bijutsubu serie"
       ],
       "updatedAt": "2026-12-07T10:04:53.201Z"
+    },
+    "sailor moon": {
+      "key": "sailor moon",
+      "title": "Sailor Moon",
+      "jtitle": "Bishoujo Senshi Sailor Moon",
+      "aliases": [
+        "SailorMun",
+        "Sailor Moon serie",
+        "Sailor Mun",
+        "Sailormoon",
+        "Ragazza Sailor",
+        "Sailor Moon anime",
+        "Bishojo Senshi Sailor Moon",
+        "Sailor Moon ITA",
+        "Sailor Moon sub ita",
+        "Sailor Moon italia"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "petali di stelle per sailor moon": {
+      "key": "petali di stelle per sailor moon",
+      "title": "Petali Di Stelle Per Sailor Moon",
+      "jtitle": "Bishoujo Senshi Sailor Moon: Sailor Stars",
+      "aliases": [
+        "Sailor Stars",
+        "Sailor Moon Stars",
+        "Petali di stelle",
+        "Bishoujo Senshi Sailor Moon Sailor Stars",
+        "Petali di stelle per Sailormoon",
+        "Sailor Moon quinta serie",
+        "Petali di stelle anime",
+        "Sailor Stars ita",
+        "Petali di stelle per Sailor Moon sub",
+        "Sailor Moon Sailor Stars"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "the quintessential quintuplets": {
+      "key": "the quintessential quintuplets",
+      "title": "The Quintessential Quintuplets",
+      "jtitle": "5-toubun no Hanayome ∬",
+      "aliases": [
+        "5-toubun no Hanayome",
+        "Gotoubun no Hanayome",
+        "Le cinque gemelle",
+        "5 quintuplets",
+        "Go-toubun no Hanayome",
+        "The Quintessential Quintuplets anime",
+        "Quintuplets",
+        "5-toubun",
+        "Gotobun no Hanayome",
+        "Le 5 gemelle anime",
+        "Quintessential Quintuplets"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "i sospiri del mio cuore": {
+      "key": "i sospiri del mio cuore",
+      "title": "I Sospiri Del Mio Cuore",
+      "jtitle": "Mimi wo Sumaseba",
+      "aliases": [
+        "Whisper of the Heart",
+        "Whisper of heart",
+        "I sospiri del mio cuor",
+        "Sospiri del mio cuore",
+        "Mimi o sumaseba",
+        "Film Studio Ghibli I sospiri del mio cuore",
+        "I sospiri del mio cuore Ghibli",
+        "Whisper of the heart anime",
+        "I sospiri del mio cuore sub",
+        "Mimi wo sumaseba anime"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "oltre le nuvole il luogo promessoci": {
+      "key": "oltre le nuvole il luogo promessoci",
+      "title": "Oltre Le Nuvole, il Luogo Promessoci",
+      "jtitle": "Kumo no Mukou, Yakusoku no Basho",
+      "aliases": [
+        "Oltre le nuvole il luogo promessoci",
+        "Kumo no Mukou Yakusoku no Basho",
+        "Oltre le nuvole",
+        "Il luogo promessoci",
+        "Oltre le nuvole il luogo promesso",
+        "Kumo no Mukou",
+        "The Place Promised in Our Early Days",
+        "Oltre le nuvole Makoto Shinkai",
+        "Oltre le nuvole anime",
+        "Oltre le nuvole il luogo promessoci sub",
+        "Kumo no muko",
+        "Oltre le nuvole film"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "tayutama kiss on my deity": {
+      "key": "tayutama kiss on my deity",
+      "title": "Tayutama: Kiss on My Deity",
+      "jtitle": "Tayutama: Kiss on My Deity",
+      "aliases": [
+        "Tayutama Kiss on My Deity",
+        "Tayutama",
+        "Tayutama Kiss on My Deities",
+        "Tayutama anime",
+        "Tayutama Kiss on My Deity sub",
+        "Tayutma",
+        "Tayutama ita",
+        "Tayutama Kiss on My Deity serie",
+        "Tayutama kiss",
+        "Tayutame",
+        "Tayutama Kiss on My Deity eng",
+        "Tayutama kissonmydeity"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "kiki consegne a domicilio": {
+      "key": "kiki consegne a domicilio",
+      "title": "Kiki Consegne A Domicilio",
+      "jtitle": "Majo no Takkyuubin",
+      "aliases": [
+        "Kiki s delivery service",
+        "Kiki consegna a domicilio",
+        "Kiki consegne domicilio",
+        "Majo no Takkyubin",
+        "Kiki Ghibli",
+        "Kiki s delivery service anime",
+        "Kiki consegne a domicilio film",
+        "Majo no Takkyubinn",
+        "Kiki streghetta",
+        "Kiki consegne a domicilio ita"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "kenpuu denki berserk": {
+      "key": "kenpuu denki berserk",
+      "title": "Kenpuu Denki Berserk",
+      "jtitle": "Berserk",
+      "aliases": [
+        "Berserk 1997",
+        "Berserk anime",
+        "Kenpu Denki Berserk",
+        "Berserk serie classica",
+        "Kenpuu Denki Berserk sub",
+        "Berserk anime 97",
+        "Kenpuu Denki Berserk ita",
+        "Berzerk",
+        "Berserk serie tv",
+        "Kenpuu denki berserk completo"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "tsubasa to hotaru": {
+      "key": "tsubasa to hotaru",
+      "title": "Tsubasa to Hotaru",
+      "jtitle": "Tsubasa to Hotaru",
+      "aliases": [
+        "Tsubasa to Hotaru anime",
+        "Tsubasa e Hotaru",
+        "Tsubasa and Hotaru",
+        "Tsubasato Hotaru",
+        "Tsubasa to Hotaru manga",
+        "Tsubasa to Hotaru sub",
+        "Tsubasa to hotaro",
+        "Tsubasa e hotaru anime",
+        "Tsubasa to hotaru episodi",
+        "Tsubasa to hotaru ita",
+        "TsubasatoHotaru"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "una lettera per momo": {
+      "key": "una lettera per momo",
+      "title": "Una Lettera Per Momo",
+      "jtitle": "Momo e no Tegami",
+      "aliases": [
+        "A Letter to Momo",
+        "Lettera per Momo",
+        "Una lettera per Momo anime",
+        "Momo e no tegami film",
+        "Una lettera per Momo sub",
+        "Momo eno tegami",
+        "Una lettera per Momo film",
+        "Momo to lettera",
+        "Una lettera x Momo",
+        "Momo e no tegami ita"
+      ],
+      "updatedAt": "2026-12-07T10:05:01.497Z"
     }
   },
   "searchIndex": {},
