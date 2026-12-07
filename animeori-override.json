@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 175,
-  "updatedAt": "2026-12-07T10:11:13.725Z",
+  "version": 178,
+  "updatedAt": "2026-12-07T10:11:36.925Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -30492,6 +30492,542 @@
         "Bastard dark fantasy ita"
       ],
       "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "play it cool guys": {
+      "key": "play it cool guys",
+      "title": "Play It Cool, Guys",
+      "jtitle": "Cool Doji Danshi",
+      "aliases": [
+        "Play It Cool Guys",
+        "Cooldoji Danshi",
+        "Playitcoolguys",
+        "Play it cool gays",
+        "Col Doji Danshi",
+        "Cool Doshi Danshi",
+        "I ragazzi sbadati",
+        "Cool Dojo Danshi",
+        "Playitcool guys"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "vampire in the garden": {
+      "key": "vampire in the garden",
+      "title": "Vampire in the Garden",
+      "jtitle": "Vampire in the Garden",
+      "aliases": [
+        "Vampire inthe garden",
+        "Vampir in the garden",
+        "Vampire in garden",
+        "Vampaire in the garden",
+        "Vampire in the gardn",
+        "Vampire nel giardino",
+        "Vampire in the gardem",
+        "Vampireinthegarden",
+        "Vampire in the gardine"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "knights of sidonia love woven in the stars": {
+      "key": "knights of sidonia love woven in the stars",
+      "title": "Knights of Sidonia: Love Woven in the Stars",
+      "jtitle": "Sidonia no Kishi: Ai Tsumugu Hoshi",
+      "aliases": [
+        "Knights of Sidonia Love Woven in the Stars",
+        "Sidonia no Kishi Ai Tsumugu Hoshi",
+        "Knights of Sidonia film",
+        "Sidonia no Kishi film",
+        "Knights of Sidonia Ai Tsumugu",
+        "Knights of Sidonia love stars",
+        "Sidonia no Kishi movie",
+        "Knights of Sidonia love woven",
+        "Knights of Sidonia star",
+        "Knights of sidonia"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "mobile battleship nadesico": {
+      "key": "mobile battleship nadesico",
+      "title": "Mobile Battleship Nadesico - Il Principe delle Tenebre",
+      "jtitle": "Kidou Senkan Nadesico: The Prince of Darkness",
+      "aliases": [
+        "Mobile Battleship Nadesico",
+        "Nadesico",
+        "Il principe delle tenebre",
+        "Kidou Senkan Nadesico",
+        "Nadesico principe delle tenebre",
+        "Mobile Battleship Nadesiko",
+        "Nadesiko",
+        "Nadesico movie",
+        "Kidou Senkan Nadesiko",
+        "Nadesico il principe"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "bartender": {
+      "key": "bartender",
+      "title": "Bartender",
+      "jtitle": "Bartender",
+      "aliases": [
+        "Bar tender",
+        "Brtender",
+        "Bartendar",
+        "Bartender anime",
+        "Bartender serie",
+        "Bartender ita",
+        "Il bartender",
+        "Bartender 2006",
+        "Bartender 2024"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "fuuto pi": {
+      "key": "fuuto pi",
+      "title": "Fuuto PI",
+      "jtitle": "Fuuto Tantei",
+      "aliases": [
+        "Fuuto Pi anime",
+        "Fuuto detective",
+        "Futo PI",
+        "Fuuto P I",
+        "Fuuto Tantei anime",
+        "Fuuto detective anime",
+        "Futo Tantei",
+        "Fuuto Pi serie"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "isekai yakkyoku": {
+      "key": "isekai yakkyoku",
+      "title": "Isekai Yakkyoku",
+      "jtitle": "Parallel World Pharmacy",
+      "aliases": [
+        "Farmacia in un altro mondo",
+        "Isekai farmacia",
+        "Isekai yakyoku",
+        "Isekai jakkyoku",
+        "Isekai yakkuoku",
+        "Parallel World Farmacia",
+        "Pharmacy Isekai",
+        "Isekay Yakkyoku"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "suzume no tojimari": {
+      "key": "suzume no tojimari",
+      "title": "Suzume no Tojimari",
+      "jtitle": "Suzume",
+      "aliases": [
+        "Suzume no tajimari",
+        "Suzume movie",
+        "Suzume no tojimari film",
+        "Suzume tojimari",
+        "Suzume no tojimari ita",
+        "Suzume film shinkai",
+        "Suzume anime",
+        "Suzume tojimari film"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "power stone": {
+      "key": "power stone",
+      "title": "Power Stone",
+      "jtitle": "Power Stone",
+      "aliases": [
+        "Power Stone anime",
+        "Power Stone serie",
+        "Power Ston",
+        "Power Storn",
+        "Powerstone",
+        "Power stone capitcom",
+        "Power stone ita",
+        "Power stone anni 2000",
+        "Power stone serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "a silent voice": {
+      "key": "a silent voice",
+      "title": "A Silent Voice",
+      "jtitle": "Koe no Katachi",
+      "aliases": [
+        "La forma della voce",
+        "Silent Voice",
+        "A silent voic",
+        "A silent voise",
+        "Koe no kataci",
+        "Koe no katachi film",
+        "Silent voice film",
+        "La forma della voce anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:22.117Z"
+    },
+    "il giardino delle parole": {
+      "key": "il giardino delle parole",
+      "title": "Il Giardino delle Parole",
+      "jtitle": "Kotonoha no Niwa",
+      "aliases": [
+        "the garden of words",
+        "giardino delle parole",
+        "il giardiono delle parole",
+        "giardino parole",
+        "kotonohano niwa",
+        "kotonoha no niwa anime",
+        "il giardino dele parole",
+        "kotonoha no niwa eng",
+        "giardiono delle parole"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "haikyuu vs akaten": {
+      "key": "haikyuu vs akaten",
+      "title": "Haikyuu!! vs. \"Akaten\"",
+      "jtitle": "Haikyuu!! vs. \"Akaten\"",
+      "aliases": [
+        "haikyuu vs akaten",
+        "haikyuu vs. akaten",
+        "haikyu vs akaten",
+        "haikyuu akaten",
+        "haikyuu contro akaten",
+        "haikyu vs. akaten",
+        "haikyuu vs akaten ova",
+        "haikyuu vs akaten anime",
+        "haiku vs akaten",
+        "haikyuu vs akaten ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "yuri is my job": {
+      "key": "yuri is my job",
+      "title": "Yuri is My Job",
+      "jtitle": "Watashi no Yuri wa Oshigoto desu",
+      "aliases": [
+        "yuri is my job anime",
+        "yuri is my job ita",
+        "watashi no yuri",
+        "yuri is myjob",
+        "yuri is my job sub ita",
+        "watashino yuri wa oshigoto desu",
+        "yuri is my job serie",
+        "yuriis my job",
+        "yuri is my job romaji"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "binzume yousei": {
+      "key": "binzume yousei",
+      "title": "Binzume Yousei",
+      "jtitle": "Bottle Fairy",
+      "aliases": [
+        "binzume yosei",
+        "binzume yosay",
+        "binzumeyousei",
+        "bottle fairy anime",
+        "binzume yousei ita",
+        "binzume yousei sub",
+        "binzume yousei ep",
+        "binzume yousei eng",
+        "binzume yosay anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "saikin yatotta maid ga ayashii": {
+      "key": "saikin yatotta maid ga ayashii",
+      "title": "Saikin Yatotta Maid ga Ayashii",
+      "jtitle": "The Maid I Hired Recently is Mysterious",
+      "aliases": [
+        "saikin yatotta maid",
+        "saikin yatotta",
+        "maid ga ayashii",
+        "saikin yatotta maid ga ayashi",
+        "saikinyatotta maid ga ayashii",
+        "saikin yatota maid ga ayashii",
+        "la mia maid misteriosa",
+        "saikin yatotta maid ga ayashii ita",
+        "saikin yatotta maid ga ayashii sub"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "more than a married couple but not lovers": {
+      "key": "more than a married couple but not lovers",
+      "title": "More than a Married Couple, but Not Lovers.",
+      "jtitle": "Fuufu Ijou, Koibito Miman.",
+      "aliases": [
+        "more than a married couple but not lovers",
+        "fuufu ijou koibito miman",
+        "more than a married couple",
+        "fuufu ijou",
+        "fuufu ijo koibito miman",
+        "fuufu ijou koibito",
+        "more than married couple",
+        "more than a married couple anime",
+        "fuufu ijou koibito miman ita",
+        "fuufu ijou koibito miman sub",
+        "more than a married couple but not lovers anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "the angel next door spoils me rotten": {
+      "key": "the angel next door spoils me rotten",
+      "title": "The Angel Next Door Spoils Me Rotten",
+      "jtitle": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+      "aliases": [
+        "otonari no tenshi-sama",
+        "otonari no tenshi sama",
+        "the angel next door",
+        "otonari no tenshi sama ni itsunomanika",
+        "otonari no tenshi",
+        "l'angelo della porta accanto",
+        "the angel next door spoils me rotten anime",
+        "otonari no tenshisama",
+        "the angel next door spoils me rotten ita",
+        "otonari no tenshi sama sub"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "my unique skill makes me op even at level 1": {
+      "key": "my unique skill makes me op even at level 1",
+      "title": "My Unique Skill Makes Me OP Even at Level 1",
+      "jtitle": "Level 1 dakedo Unique Skill de Saikyou desu",
+      "aliases": [
+        "my unique skill makes me op",
+        "level 1 dakedo",
+        "my unique skill",
+        "unique skill level 1",
+        "my unique skill makes me op even at level 1 anime",
+        "my unique skill op level 1",
+        "my unique skill makes me op ita",
+        "level 1 dakedo unique skill",
+        "my unique skill makes me op level 1"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "management of a novice alchemist": {
+      "key": "management of a novice alchemist",
+      "title": "Management of a Novice Alchemist",
+      "jtitle": "Shinmai Renkinjutsushi no Tenpo Keiei",
+      "aliases": [
+        "novice alchemist",
+        "shinmai renkinjutsushi",
+        "management of a novice alchemist anime",
+        "shinmai renkinjutsushi no tenpo",
+        "novice alchemist management",
+        "management of a novice alchemist ita",
+        "shinmai renkinjutsushi no tenpo keiei anime",
+        "management of a novice alchemist sub",
+        "shinmai renkinjutsushi anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "musasi no": {
+      "key": "musasi no",
+      "title": "Musasi-no",
+      "jtitle": "Musashino",
+      "aliases": [
+        "musasi no",
+        "musasi no anime",
+        "musashino anime",
+        "musasi no ita",
+        "musashino ita",
+        "musasino",
+        "musasi no ova",
+        "musashino sub",
+        "musasi no serie",
+        "musashino film"
+      ],
+      "updatedAt": "2026-12-07T10:11:28.177Z"
+    },
+    "tales of demons and gods": {
+      "key": "tales of demons and gods",
+      "title": "Tales of Demons and Gods",
+      "jtitle": "Yao Shen Ji",
+      "aliases": [
+        "Tales of Demon and Gods",
+        "Tales of Demons and God",
+        "Yaoshenji",
+        "Yao Scen Gi",
+        "Yao Sen Ji",
+        "Tales of Demons and Gods anime",
+        "Tales of Demons and Gods sub ita",
+        "Tales od Demons and Gods",
+        "Tales of Demons end Gods",
+        "Yao Scien Gi"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "do it yourself": {
+      "key": "do it yourself",
+      "title": "Do It Yourself",
+      "jtitle": "Do It Yourself",
+      "aliases": [
+        "Do It Yourself anime",
+        "Do it yorself",
+        "Do it iourself",
+        "Do it your self",
+        "Doityourself",
+        "Doi tu yorself",
+        "Do it yoursel",
+        "Do it yourself ita",
+        "Do it yourself sub",
+        "Do it your self anime",
+        "Doy it yourself"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "sasaki to miyano koi ni kizuku mae no chotto shita hanashi": {
+      "key": "sasaki to miyano koi ni kizuku mae no chotto shita hanashi",
+      "title": "Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi.",
+      "jtitle": "Sasaki and Miyano: A Tiny Episode from Before He Realized His Feelings",
+      "aliases": [
+        "Sasaki to Miyano",
+        "Sasaki and Miyano",
+        "Sasaki to Miyano spin off",
+        "Sasaki to Miyano prequel",
+        "Sasaki e Miyano",
+        "Sasaki e Miyano storia",
+        "Sasaki to Miyano chotto shita",
+        "Sasaki to Miyano extra",
+        "Sasaki to Miyano koi ni kizuku",
+        "Sasaki to Miyano shita hanashi",
+        "Sasaki e miyano prequel",
+        "Sasaki to miyano episode"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "saint seiya knights of the zodiac battle for sanctuary": {
+      "key": "saint seiya knights of the zodiac battle for sanctuary",
+      "title": "Saint Seiya: Knights of the Zodiac - Battle for Sanctuary",
+      "jtitle": "Knights of the Zodiac: Saint Seiya - Battle for Sanctuary",
+      "aliases": [
+        "Saint Seiya Battle for Sanctuary",
+        "Knights of the Zodiac Battle for Sanctuary",
+        "Saint Seiya Netflix",
+        "Cavalieri dello Zodiaco Battle for Sanctuary",
+        "Saint Seiya 3D",
+        "Saint Seiya CGI",
+        "Battle for Sanctuary",
+        "Cavalieri dello zodiaco nuova serie",
+        "Saint seiya battle of sanctuary",
+        "Saint seia battle for sanctuary",
+        "Saint seiya batle for sanctuary",
+        "Knights of the zodiac sanctuary"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "cardfight vanguard will dress": {
+      "key": "cardfight vanguard will dress",
+      "title": "Cardfight!! Vanguard: will+Dress",
+      "jtitle": "Cardfight!! Vanguard: will+Dress",
+      "aliases": [
+        "Cardfight Vanguard will Dress",
+        "Cardfight Vanguard will+Dress",
+        "Cardfight Vanguard Dress",
+        "Vanguard will Dress",
+        "Cardfight Vanguard willdress",
+        "Cardfight Vanguard will dres",
+        "Cardfight Vanguard will dresse",
+        "Cardfight Vanguard nuova serie",
+        "Cardfight Vanguard serie",
+        "Cardfight Vangard will dress",
+        "Cardfight Vanguard will plus dress",
+        "Cardfight Vanguard willedress"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "handyman saitou in another world": {
+      "key": "handyman saitou in another world",
+      "title": "Handyman Saitou in Another World",
+      "jtitle": "Benriya Saitou-san, Isekai ni Iku",
+      "aliases": [
+        "Benriya Saitou-san",
+        "Handyman Saitou",
+        "Saitou in Another World",
+        "Benriya Saitou",
+        "Handyman Saito",
+        "Handyman Saitou in Isekai",
+        "Handyman Saitou anime",
+        "Handyman Saitu",
+        "Handyman Saito in another world",
+        "Benriya Saitou san",
+        "Handyman Saitou in other world"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "me roboco": {
+      "key": "me roboco",
+      "title": "Me & Roboco",
+      "jtitle": "Boku to Roboko",
+      "aliases": [
+        "Me and Roboco",
+        "Roboco",
+        "Me e Roboco",
+        "MeandRoboco",
+        "Me and Roboco anime",
+        "Boku to Roboko anime",
+        "Me e Roboco anime",
+        "Me and Roboco sub ita",
+        "Me and Roboko",
+        "Me and Roboco comedy"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "reborn to master the blade from hero king to extraordinary squire": {
+      "key": "reborn to master the blade from hero king to extraordinary squire",
+      "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire",
+      "jtitle": "Eiyuuou, Bu wo Kiwameru Tame Tenseisu: Soshite, Sekai Saikyou no Minarai Kishi♀",
+      "aliases": [
+        "Reborn to Master the Blade",
+        "Eiyuuou Bu wo Kiwameru Tame Tenseisu",
+        "Reborn to Master the Blade anime",
+        "The Hero King",
+        "Hero King to extraordinary squire",
+        "Reborn to master the blade ita",
+        "Eiyuuou",
+        "Eiyuuou anime",
+        "Reborn to master the blade anime sub",
+        "Reborn to master the blade 2023",
+        "Reborn to master the bladie",
+        "Reborn to master the blade eng"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "high card": {
+      "key": "high card",
+      "title": "High Card",
+      "jtitle": "High Card",
+      "aliases": [
+        "High Card anime",
+        "High Card sub ita",
+        "High Card serie",
+        "High Card poker",
+        "High Card card anime",
+        "High Card carti",
+        "High Card poker anime",
+        "High Card series",
+        "High Card ita",
+        "High Card 2023",
+        "High Card anime 2023"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "chillin in my 30s after getting fired from the demon king s army": {
+      "key": "chillin in my 30s after getting fired from the demon king s army",
+      "title": "Chillin’ in My 30s after Getting Fired from the Demon King’s Army",
+      "jtitle": "Kaiko sareta Ankoku Heishi (30-dai) no Slow na Second Life",
+      "aliases": [
+        "Chillin in My 30s",
+        "Kaiko sareta Ankoku Heishi",
+        "Chillin in my 30s after getting fired",
+        "Chillin in my 30s anime",
+        "Chillin in my 30s sub ita",
+        "Chillin in my 30s after getting fired from the demon kings army",
+        "Kaiko sareta Ankoku Heishi 30-dai",
+        "Chillin in my thirties",
+        "Chillin in my 30s anime 2023",
+        "Chillin in my 30s after fired",
+        "Chillin in my 30 s",
+        "Chillin in my 30s demon king"
+      ],
+      "updatedAt": "2026-12-07T10:11:36.925Z"
     }
   },
   "searchIndex": {},
@@ -30534,6 +31070,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638296936-49f79",
+      "timestamp": "2026-12-07T10:11:36.925Z",
+      "section": "anime",
+      "summary": "Indicizzate 1141 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638273740-n8e95",
       "timestamp": "2026-12-07T10:11:13.725Z",
@@ -30825,12 +31367,6 @@
     {
       "id": "1796558814134-pu3cf",
       "timestamp": "2026-12-06T12:06:54.131Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796557504722-d2kl3",
-      "timestamp": "2026-12-06T11:45:04.722Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
