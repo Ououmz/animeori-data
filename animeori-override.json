@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 261,
-  "updatedAt": "2026-12-07T10:24:01.230Z",
+  "version": 262,
+  "updatedAt": "2026-12-07T10:24:17.249Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -49832,6 +49832,545 @@
         "Sky Girls streaming ita"
       ],
       "updatedAt": "2026-12-07T10:24:01.230Z"
+    },
+    "rwby volume 09": {
+      "key": "rwby volume 09",
+      "title": "RWBY - Volume 09",
+      "jtitle": "RWBY - Volume 09",
+      "aliases": [
+        "RWBY",
+        "RWBY V9",
+        "RWBY 9",
+        "Rubi",
+        "Rubby",
+        "RWBY Volume 9",
+        "R W B Y",
+        "RWBY anime",
+        "RWBY stagioni",
+        "RWBY serie completa"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "chainsaw man": {
+      "key": "chainsaw man",
+      "title": "Chainsaw Man: The Compilation",
+      "jtitle": "Chainsaw Man",
+      "aliases": [
+        "Chainsawman",
+        "Chain saw man",
+        "Cainsaw man",
+        "Censomman",
+        "Censoman",
+        "Censaw man",
+        "L'uomo motosega",
+        "Uomo motosega",
+        "Chainsaw man anime",
+        "Chainsawman ita",
+        "Chinsaw man"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "the eminence in shadow": {
+      "key": "the eminence in shadow",
+      "title": "The Eminence in Shadow",
+      "jtitle": "Kage no Jitsuryokusha ni Naritakute",
+      "aliases": [
+        "Kage no Jitsuryokusha",
+        "Eminence in shadow",
+        "The eminence of shadow",
+        "Eminence in shadow ita",
+        "Kage no jitsuryokusha anime",
+        "Kageno jitsuryokusha",
+        "Eminence in scado",
+        "L'eminenza nell'ombra",
+        "Eminence in shadow sub",
+        "Kage no Jitsuryokusha ni Naritakute!"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "under ninja": {
+      "key": "under ninja",
+      "title": "Under Ninja",
+      "jtitle": "Under Ninja",
+      "aliases": [
+        "Underninja",
+        "Under ninja anime",
+        "Under ninja ita",
+        "Ander ninja",
+        "Under ninja sub",
+        "Under ninja serie",
+        "Under ninja manga",
+        "Under ninja ep",
+        "Ander ninjia",
+        "Under ninjia",
+        "Under ninja completa"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "the kingdoms of ruin": {
+      "key": "the kingdoms of ruin",
+      "title": "The Kingdoms of Ruin",
+      "jtitle": "Hametsu no Oukoku",
+      "aliases": [
+        "Kingdoms of ruin",
+        "Kingdom of ruin",
+        "Hametsu no okoku",
+        "Hametsu no oukoku anime",
+        "The kingdom of ruin",
+        "Hametsu no oukoku ita",
+        "Regno della rovina",
+        "Kingdoms of ruin sub",
+        "Hametsu no oukoku sub ita",
+        "Hametsu no oukoku completa"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "otaku elf": {
+      "key": "otaku elf",
+      "title": "Otaku Elf",
+      "jtitle": "Edomae Elf",
+      "aliases": [
+        "Otaku elf anime",
+        "Otaku elf ita",
+        "Otaku elfo",
+        "Edomae elf anime",
+        "Edomae elfo",
+        "Otaku elf sub",
+        "Edomae elf sub",
+        "Otaku elfu",
+        "Edomae elf completa",
+        "Otaku elf serie"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "kamikatsu working for god in a godless world": {
+      "key": "kamikatsu working for god in a godless world",
+      "title": "KamiKatsu: Working for God in a Godless World",
+      "jtitle": "Kaminaki Sekai no Kamisama Katsudou",
+      "aliases": [
+        "Kamikatsu",
+        "Kamikatsu anime",
+        "Kamikatsu ita",
+        "Working for god in a godless world",
+        "Kamikatsu sub",
+        "Kaminaki sekai",
+        "Kamikatsu serie",
+        "Kaminaki sekai no kamisama",
+        "Kamikatsu completa",
+        "Kami katsu"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "the masterful cat is depressed again today": {
+      "key": "the masterful cat is depressed again today",
+      "title": "The Masterful Cat Is Depressed Again Today",
+      "jtitle": "Dekiru Neko wa Kyou mo Yuuutsu",
+      "aliases": [
+        "Masterful cat",
+        "Il gatto magistrale è depresso",
+        "Dekiru neko",
+        "Dekiru neko wa kyou mo yuuutsu anime",
+        "The masterful cat",
+        "Masterful cat anime",
+        "Masterful cat ita",
+        "Dekiru neko ita",
+        "Dekiru neko sub",
+        "Dekiru neko wa kyou mo yuuutsu sub"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "macross delta movie gekijou no walkure": {
+      "key": "macross delta movie gekijou no walkure",
+      "title": "Macross Delta Movie: Gekijou no Walküre",
+      "jtitle": "Macross Δ Movie: Gekijou no Walküre",
+      "aliases": [
+        "Macross Delta Movie",
+        "Gekijou no Walkure",
+        "Macross Delta Gekijou no Walkure",
+        "Macross Delta movie ita",
+        "Macross Delta film",
+        "Macross delta walkure",
+        "Macross delta film walkure",
+        "Gekijo no walkure",
+        "Macross delta movie sub",
+        "Macross delta gekijou no walkure ita",
+        "Macross Delta gekijo no walkure"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "isekai ojisan": {
+      "key": "isekai ojisan",
+      "title": "Isekai Ojisan",
+      "jtitle": "Uncle from Another World",
+      "aliases": [
+        "Isekai ojisan anime",
+        "Isekai ojisan ita",
+        "Isekai ojisan sub",
+        "Ojisan isekai",
+        "Isekai oji-san",
+        "Isekai ojisan completa",
+        "Isekai ojisan serie",
+        "Zio da un altro mondo",
+        "Isekai ojisan sub ita",
+        "Isekai ojisann"
+      ],
+      "updatedAt": "2026-12-07T10:24:00.902Z"
+    },
+    "classroom for heroes": {
+      "key": "classroom for heroes",
+      "title": "Classroom for Heroes",
+      "jtitle": "Eiyuu Kyoushitsu",
+      "aliases": [
+        "Hero Classroom",
+        "Eiyu Kyoshitsu",
+        "Classroom of Heroes",
+        "Eiyuu Kioshitsu",
+        "Eiyu Kioshitsu",
+        "Classe degli eroi",
+        "Classroom for Heros",
+        "Eiyuu Kyuushitsu"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "my tiny senpai": {
+      "key": "my tiny senpai",
+      "title": "My Tiny Senpai",
+      "jtitle": "Uchi no Kaisha no Chiisai Senpai no Hanashi",
+      "aliases": [
+        "Uchi no Kaisha no Chiisai Senpai",
+        "La mia piccola senpai",
+        "Uchi no Kaisha no Chisai Senpai",
+        "My Tiny Senpai Hanashi",
+        "My Tini Senpai",
+        "Piccola senpai",
+        "Uchino Kaisha no Chiisai Senpai",
+        "My Tiny Sempai"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "helck": {
+      "key": "helck",
+      "title": "Helck",
+      "jtitle": "Helck",
+      "aliases": [
+        "Helk",
+        "Elck",
+        "Helck anime",
+        "Helck il cavaliere",
+        "Helck serie",
+        "Heklc",
+        "Helck sub ita",
+        "Helck ita",
+        "Helck eng"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "atelier ryza ever darkness the secret hideout": {
+      "key": "atelier ryza ever darkness the secret hideout",
+      "title": "Atelier Ryza: Ever Darkness & the Secret Hideout",
+      "jtitle": "Ryza no Atelier: Tokoyami no Joou to Himitsu no Kakurega",
+      "aliases": [
+        "Atelier Ryza",
+        "Ryza no Atelier",
+        "Atelier Ryza anime",
+        "Ryza Ever Darkness",
+        "Atelier Ryza Secret Hideout",
+        "Atelier Riza",
+        "Ryza no Atelie",
+        "Atelier Ryza Tokoyami",
+        "Atelier Ryza ita",
+        "Atelier Ryza sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "undead murder farce": {
+      "key": "undead murder farce",
+      "title": "Undead Murder Farce",
+      "jtitle": "Undead Girl Murder Farce",
+      "aliases": [
+        "Murder Farce",
+        "Undead Murder Farse",
+        "Undead Girl Murder Farse",
+        "Undead Murder Farce anime",
+        "Undead Girl Murder Farce anime",
+        "Murder Farce anime",
+        "Undead Murder Farce sub ita",
+        "Undead Murder Farce ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "shadowverse flame seven shadows hen": {
+      "key": "shadowverse flame seven shadows hen",
+      "title": "Shadowverse Flame: Seven Shadows-hen",
+      "jtitle": "Shadowverse Flame: Seven Shadows-hen",
+      "aliases": [
+        "Shadowverse Flame",
+        "Shadowverse Flame Seven Shadows",
+        "Shadowverse Seven Shadows",
+        "Shadowverse Flame Seven Shadows Hen",
+        "Shadowverse Flame Seven Shadowshen",
+        "Shadowverse Fureimu",
+        "Shadowverse Flame 7 Shadows",
+        "Shadowverse Flame serie",
+        "Shadowverse Flame anime",
+        "Shadowverse Flame ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "the girl i like forgot her glasses": {
+      "key": "the girl i like forgot her glasses",
+      "title": "The Girl I Like Forgot Her Glasses",
+      "jtitle": "Suki na Ko ga Megane wo Wasureta",
+      "aliases": [
+        "Sukimega",
+        "La ragazza che ha dimenticato gli occhiali",
+        "Suki na Ko ga Megane o Wasureta",
+        "Suki na Ko ga Megane wo Wasureru",
+        "Suki na Ko ga Megane wo Wasureta anime",
+        "La ragazza con gli occhiali",
+        "Suki na Ko ga Megane Wasureta",
+        "Suki na Ko ga Megane wo Wasureta ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "hataraku maou sama": {
+      "key": "hataraku maou sama",
+      "title": "Hataraku Maou-sama",
+      "jtitle": "The Devil is a Part-Timer",
+      "aliases": [
+        "Maou-sama",
+        "Hataraku Maousama",
+        "Hataraku Maou Sama",
+        "Hataraku Mao-sama",
+        "Il diavolo part time",
+        "The Devil is a Part Timer",
+        "Hataraku Maou-sama anime",
+        "Hataraku Maousama sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "my life as inukai san s dog": {
+      "key": "my life as inukai san s dog",
+      "title": "My Life as Inukai-san’s Dog.",
+      "jtitle": "Inu ni Nattara Suki na Hito ni Hirowareta.",
+      "aliases": [
+        "My Life as Inukai-san's Dog",
+        "Inu ni Nattara Suki na Hito ni Hirowareta",
+        "Inukai-san no Inu",
+        "Inu ni Nattara",
+        "My Life as Inukai-san Dog",
+        "Inu ni Nattara Suki na Hito ni Hirowareta anime",
+        "La mia vita da cane di Inukai-san",
+        "Inu ni Nattara Suki na Hito",
+        "Inukai-san Dog",
+        "Inu ni Nattara ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "kaguya sama wa kokurasetai first kiss wa owaranai": {
+      "key": "kaguya sama wa kokurasetai first kiss wa owaranai",
+      "title": "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai",
+      "jtitle": "Kaguya-sama: Love is War - The First Kiss That Never Ends",
+      "aliases": [
+        "Kaguya-sama wa Kokurasetai First Kiss wa Owaranai",
+        "Kaguya-sama Love is War First Kiss",
+        "Kaguya-sama First Kiss",
+        "Kaguya-sama wa Kokurasetai: First Kiss",
+        "Kaguya-sama wa Kokurasetai First Kiss wa Owaranai anime",
+        "Kaguya-sama First Kiss wa Owaranai",
+        "Kaguya-sama Love is War The First Kiss",
+        "Kaguya-sama First Kiss sub ita",
+        "Kaguya-sama wa Kokurasetai First Kiss",
+        "Kaguya-sama First Kiss ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:06.813Z"
+    },
+    "scar on the praeter": {
+      "key": "scar on the praeter",
+      "title": "Scar on the Praeter",
+      "jtitle": "Project Scard: Praeter no Kizu",
+      "aliases": [
+        "Project Scard",
+        "Praeter no Kizu",
+        "Scar on the Prater",
+        "Scaron the Praeter",
+        "Project Scard Praeter no Kizu",
+        "Scar on the Preter",
+        "Scar on the Praiter",
+        "Scar of the Praeter",
+        "Project Scard Praeter",
+        "Scaron the Preter",
+        "Scar on praeter"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "world witches hasshin shimasu": {
+      "key": "world witches hasshin shimasu",
+      "title": "World Witches Hasshin Shimasu",
+      "jtitle": "World Witches Take Off",
+      "aliases": [
+        "World Witches Hasshin",
+        "World Witches Hashin Shimasu",
+        "World Witches TakeOff",
+        "World Witches Hassin Shimasu",
+        "World Witches HasshinSimasu",
+        "World Witches Hasshin Shimashu",
+        "World Witches Hashin",
+        "World Witches Takeoff anime",
+        "World Witches Hascin Shimasu"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "umayuru": {
+      "key": "umayuru",
+      "title": "Umayuru",
+      "jtitle": "Umayuru",
+      "aliases": [
+        "Uma Yuru",
+        "Umayuro",
+        "Umayurru",
+        "Uma Iuru",
+        "Uma Yuru anime",
+        "Umuyuru",
+        "Umayuru net anime",
+        "Umayur",
+        "Umaiuru",
+        "Umayuru spin off",
+        "Uma yuru chibi"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "rurouni kenshin meiji kenkaku romantan": {
+      "key": "rurouni kenshin meiji kenkaku romantan",
+      "title": "Rurouni Kenshin: Meiji Kenkaku Romantan",
+      "jtitle": "Rurouni Kenshin",
+      "aliases": [
+        "Kenshin Samurai Vagabondo",
+        "Meiji Kenkaku Romantan",
+        "Rurouni Kenshin Meiji Kenkaku",
+        "Samurai X",
+        "Ruroni Kenshin",
+        "Rurouni Kensin",
+        "Kenshin Vagabondo",
+        "Ruroni Kensin",
+        "Rurouni Kenshin Romantan",
+        "Rurouni Kenshin 2023",
+        "Rurouni Kenshin Remake"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "mobile suit gundam cucuruz doan s island": {
+      "key": "mobile suit gundam cucuruz doan s island",
+      "title": "Mobile Suit Gundam: Cucuruz Doan's Island",
+      "jtitle": "Kidou Senshi Gundam: Cucuruz Doan no Shima",
+      "aliases": [
+        "Cucuruz Doan s Island",
+        "Gundam Cucuruz Doan",
+        "Mobile Suit Gundam Cucuruz Doan",
+        "Cucuruz Doans Island",
+        "Kidou Senshi Gundam Cucuruz Doan",
+        "Gundam Doan Island",
+        "Cucuruz Doan",
+        "Cucuruz Doan no Shima",
+        "Kukuruz Doan Island",
+        "Gundam Cucuruz Doans Island",
+        "Cucuru Doan Island",
+        "Cucuruz Doan film"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "bartender glass of god": {
+      "key": "bartender glass of god",
+      "title": "Bartender Glass of God",
+      "jtitle": "Bartender: Kami no Glass",
+      "aliases": [
+        "Bartender Kami no Glass",
+        "Bartender 2024",
+        "Bartender Anime",
+        "Bartender Glass of God anime",
+        "Bartender Kami no Gurasu",
+        "Bartender Glass of Gods",
+        "Bartender glass",
+        "Bartender remake",
+        "Bartender anime 2024",
+        "Bartender Glass of God sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "yakitori soldiers of misfortune": {
+      "key": "yakitori soldiers of misfortune",
+      "title": "Yakitori: Soldiers of Misfortune",
+      "jtitle": "Yakitori",
+      "aliases": [
+        "Yakitori Soldiers of Misfortune",
+        "Yakitori Soldiers of Misfortune anime",
+        "Yakitori anime",
+        "Yakitori Netflix",
+        "Yakitori Misfortune",
+        "Yakitori Soldiers of Misfortune sub",
+        "Yakitori Soldiers of Misfortun",
+        "Yakitori netflix anime",
+        "Yyakitori",
+        "Yakitori Soldiers Misfortune",
+        "Yakitori Sci-fi"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "the girl downstairs": {
+      "key": "the girl downstairs",
+      "title": "The Girl Downstairs",
+      "jtitle": "Aishang Ta de Liyou",
+      "aliases": [
+        "Girl Downstairs",
+        "The Girl Downstairs anime",
+        "Girl Downstairs Donghua",
+        "The Girl Downstair",
+        "The Girl Downstairs netflix",
+        "Girl Downstairs sub ita",
+        "Aishang Ta de Liyou anime",
+        "The Girl Downstares",
+        "Girl Downstairs streaming",
+        "The Girl Downstairs romanza"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "am i actually the strongest": {
+      "key": "am i actually the strongest",
+      "title": "Am I Actually the Strongest?",
+      "jtitle": "Jitsu wa Ore, Saikyou deshita?",
+      "aliases": [
+        "Am I Actually the Strongest",
+        "Jitsu wa Ore Saikyou deshita",
+        "Jitsu wa Ore Saikyou",
+        "Am I the Strongest",
+        "Am I Actually the Strongest anime",
+        "Jitsu wa Ore Saikyou deshita anime",
+        "Jitsuwa Ore Saikyou",
+        "Am I Actually Strongest",
+        "Jitsu wa Ore Saikyou deshita sub",
+        "Am I Actually the Strongest 2023",
+        "Jitsu wa Ore"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
+    },
+    "akira": {
+      "key": "akira",
+      "title": "Akira",
+      "jtitle": "Akira",
+      "aliases": [
+        "Akira film",
+        "Akira anime",
+        "Akira movie",
+        "Akira 1988",
+        "Akira film culto",
+        "Akira katsuhiro otomo",
+        "Akira italiano",
+        "Akkira",
+        "Akira sub ita",
+        "Akira movie ita",
+        "Akira film completo"
+      ],
+      "updatedAt": "2026-12-07T10:24:17.249Z"
     }
   },
   "searchIndex": {},
@@ -49874,6 +50413,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639057262-sfijz",
+      "timestamp": "2026-12-07T10:24:17.249Z",
+      "section": "anime",
+      "summary": "Indicizzate 2546 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639041260-w7f1v",
       "timestamp": "2026-12-07T10:24:01.230Z",
@@ -50167,12 +50712,6 @@
       "timestamp": "2026-12-07T10:04:53.201Z",
       "section": "anime",
       "summary": "Indicizzate 1096 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637792011-fpebs",
-      "timestamp": "2026-12-07T10:03:11.997Z",
-      "section": "anime",
-      "summary": "Indicizzate 1037 serie uniche con alias ed errori AI"
     }
   ]
 }
