@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 289,
-  "updatedAt": "2026-12-07T10:33:39.485Z",
+  "version": 292,
+  "updatedAt": "2026-12-07T10:35:04.665Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -56817,6 +56817,544 @@
         "Haigakura official"
       ],
       "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "loner life in another world": {
+      "key": "loner life in another world",
+      "title": "Loner Life in Another World",
+      "jtitle": "Hitoribocchi no Isekai Kouryaku",
+      "aliases": [
+        "Loner Life",
+        "Hitoribocchi Isekai",
+        "LonerLife",
+        "Vita da solitario in un altro mondo",
+        "Hitoriboci Isekai",
+        "Hitoribocchi no Isekai",
+        "Loner Life In Another World anime",
+        "Isekai Kouryaku",
+        "Vita da solitario"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "nina the starry bride": {
+      "key": "nina the starry bride",
+      "title": "Nina the Starry Bride",
+      "jtitle": "Hoshifuru Oukoku no Nina",
+      "aliases": [
+        "Hoshifuru Nina",
+        "Nina Starry Bride",
+        "La sposa stellata di Nina",
+        "Hoshifuru Oukoku no Nini",
+        "Nina the Starry Bride anime",
+        "Hoshifuru Oukoku",
+        "Nina sposa stellata",
+        "Hoshifuru Nina anime",
+        "Nina Starry"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "you are ms servant": {
+      "key": "you are ms servant",
+      "title": "You Are Ms. Servant",
+      "jtitle": "Kimi wa Meido-sama.",
+      "aliases": [
+        "Kimi wa Meidosama",
+        "Tu sei la mia cameriera",
+        "Kimi wa Meido sama",
+        "You Are Miss Servant",
+        "Meido-sama",
+        "Kimi wa Meido",
+        "Tu sei Ms Servant",
+        "Kimiwa Meidosama",
+        "You Are Ms Servant"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "demon lord 2099": {
+      "key": "demon lord 2099",
+      "title": "Demon Lord 2099",
+      "jtitle": "Maou 2099",
+      "aliases": [
+        "Maou ventinove novantanove",
+        "Demon Lord duemilanovantanove",
+        "Maou 20 99",
+        "Demon Lord 20-99",
+        "Maou 2099 anime",
+        "Demon Lord 2099 ita",
+        "Il signore dei demoni 2099",
+        "Maou ventinovenovantanove"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "negative positive angler": {
+      "key": "negative positive angler",
+      "title": "Negative Positive Angler",
+      "jtitle": "NegaPosi Angler",
+      "aliases": [
+        "Nega Posi Angler",
+        "Negaposi",
+        "Negative Positive",
+        "NegaPosi Angler anime",
+        "Nega Posi Angler ita",
+        "NegaPosi pesca",
+        "NegaPosi Angler sub",
+        "Negative Positive Angler serie",
+        "NegaPosiAngler"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "murai in love": {
+      "key": "murai in love",
+      "title": "Murai in Love",
+      "jtitle": "Murai no Koi",
+      "aliases": [
+        "Murai in Love anime",
+        "Murai no Koi ita",
+        "L'amore di Murai",
+        "Murai no Koi sub",
+        "Murai in Love sub",
+        "Murai Love",
+        "Murai no Koi serie",
+        "Murai no koi anime"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "hamidashi creative": {
+      "key": "hamidashi creative",
+      "title": "Hamidashi Creative",
+      "jtitle": "Hamidashi Creative",
+      "aliases": [
+        "Hamidashi Creative anime",
+        "Hamidashi Creative ita",
+        "HamidashiCreative",
+        "Hamidashi Creativ",
+        "Hamidashi Creative sub",
+        "Hamidashi Creative serie",
+        "Hamidashi Creative visual novel",
+        "Hamidashi Creative ova",
+        "Hamidashi Creative ep",
+        "HamidashiCreative anime"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "sailor moon cosmos": {
+      "key": "sailor moon cosmos",
+      "title": "Sailor Moon Cosmos",
+      "jtitle": "Bishoujo Senshi Sailor Moon Cosmos",
+      "aliases": [
+        "Sailor Moon Cosmos film",
+        "Sailor Moon Cosmos ita",
+        "Sailor Moon Cosmos anime",
+        "Sailor Moon Cosmos parte 1",
+        "Sailor Moon Cosmos parte 2",
+        "Sailor Moon Cosmos sub",
+        "Sailor Moon Cosmos film serie",
+        "Sailor Moon Cosmos movie",
+        "Bishoujo Senshi Sailor Moon"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "terminator zero": {
+      "key": "terminator zero",
+      "title": "Terminator Zero",
+      "jtitle": "Terminator 0",
+      "aliases": [
+        "Terminator Zero anime",
+        "Terminator Zero Netflix",
+        "Terminator Zero serie",
+        "Terminator Zero sub",
+        "Terminator Zero ita",
+        "TerminatorZero",
+        "TerminatorZero anime",
+        "Terminator Zero ep"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "kinokoinu mushroom pup": {
+      "key": "kinokoinu mushroom pup",
+      "title": "Kinokoinu Mushroom Pup",
+      "jtitle": "Kinokoinu",
+      "aliases": [
+        "Kinokoinu anime",
+        "Kinokoinu Mushroom Pup ita",
+        "Mushroom Pup",
+        "Kinokoinu Mushroom Pup sub",
+        "Kinokoinu serie",
+        "Kinokoinu sub",
+        "Kinokoinu ita",
+        "Kinokoinu mushroom",
+        "Kinokoinu MushroomPup"
+      ],
+      "updatedAt": "2026-12-07T10:34:52.790Z"
+    },
+    "the stories of girls who couldn t be magicians": {
+      "key": "the stories of girls who couldn t be magicians",
+      "title": "The Stories of Girls Who Couldn't Be Magicians",
+      "jtitle": "Mahoutsukai ni Narenakatta Onnanoko no Hanashi",
+      "aliases": [
+        "The Stories of Girls Who Couldnt Be Magicians",
+        "Mahotsukai ni Narenakatta",
+        "Storia di ragazze che non sono maghe",
+        "Storie di ragazze non maghe",
+        "Mahoutsukai Onnanoko no Hanashi",
+        "Le storie delle ragazze non maghe",
+        "Mahotsukai ni Narenakatta Onnanoko",
+        "The stories of girls who couldnt",
+        "Mahoutsukai narenakatta",
+        "Storie ragazze non maghe"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "i left my a rank party to help my former students reach the dungeon depths": {
+      "key": "i left my a rank party to help my former students reach the dungeon depths",
+      "title": "I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths",
+      "jtitle": "A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",
+      "aliases": [
+        "A-Rank Party wo Ridatsu shita Ore wa",
+        "I Left My A-Rank Party",
+        "Moto Oshiego-tachi to Meikyuu Shinbu",
+        "I left my A rank party former students",
+        "Dungeon depths former students",
+        "A Rank Party Ridatsu",
+        "Lasciato il party A per aiutare studenti",
+        "A Rank Party ex studenti",
+        "I left my a rank party dungeon",
+        "Meikyuu Shinbu wo Mezasu",
+        "A-Rank Party o Ridatsu shita Ore"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "hell s paradise": {
+      "key": "hell s paradise",
+      "title": "Hell's Paradise",
+      "jtitle": "Jigokuraku",
+      "aliases": [
+        "Hells Paradise",
+        "Jigoku Raku",
+        "El paradiso dell inferno",
+        "Jigokuaku",
+        "Hell paradise",
+        "Jigokuracu",
+        "Hell s paradise anime",
+        "Gigokuraku",
+        "Hells paradis",
+        "Jigokura ku",
+        "Il paradiso dell'inferno"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "c era una volta pollon": {
+      "key": "c era una volta pollon",
+      "title": "C'era una volta Pollon",
+      "jtitle": "Ochamegami Monogatari: Korokoro Pollon",
+      "aliases": [
+        "Ochamegami Monogatari Korokoro Pollon",
+        "Cera una volta Pollon",
+        "Pollon",
+        "C era volta Pollon",
+        "Cera una volta Polon",
+        "Ochamegami Monogatari",
+        "Korokoro Pollon",
+        "Cerauna volta Pollon",
+        "Pollon anime",
+        "C'era una volta Polon",
+        "C era una volta Polon",
+        "Ochamegami Pollon"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "tekkon kinkreet": {
+      "key": "tekkon kinkreet",
+      "title": "Tekkon Kinkreet",
+      "jtitle": "Tekkonkinkreet",
+      "aliases": [
+        "Tekkon kinkrete",
+        "Tekkon kinkret",
+        "Tekon Kinkreet",
+        "Tekkon kincreet",
+        "Tekkon Kinkreet movie",
+        "Teccon Kinkreet",
+        "Teckon Kinkreet",
+        "Tekon Kinkret",
+        "Tekkon Kinkreet anime",
+        "Tekkon kincret"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "evelyn e la magia di un sogno d amore": {
+      "key": "evelyn e la magia di un sogno d amore",
+      "title": "Evelyn e la magia di un sogno d'amore",
+      "jtitle": "Mahou no Yousei Persia",
+      "aliases": [
+        "Evelyn e la magia",
+        "Magia di un sogno d'amore",
+        "Evelyn e la magia di un sogno",
+        "Mahou no Yousei",
+        "Persia anime",
+        "Evelyn magia sogno amore",
+        "Eveline e la magia di un sogno",
+        "Evelyn e la magia d amore",
+        "Mahou no Yosei Persia",
+        "Evelyn anime",
+        "Magia di un sogno"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "shibuya hachi": {
+      "key": "shibuya hachi",
+      "title": "Shibuya♡Hachi",
+      "jtitle": "Shibuya♡Hachi",
+      "aliases": [
+        "Shibuya Hachi",
+        "ShibuyaHachi",
+        "Shibuya Hachi anime",
+        "Hachi Shibuya",
+        "Shibua Hachi",
+        "Scibuya Hachi",
+        "Shibuya Hacci",
+        "Shibuyahaci",
+        "Hachi anime",
+        "Shibuya Hachi series",
+        "Shibuia Hachi"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "honkai star rail a flash": {
+      "key": "honkai star rail a flash",
+      "title": "Honkai: Star Rail - A Flash",
+      "jtitle": "Benghuai: Xing Qiong Tiedao - Fei Guang",
+      "aliases": [
+        "Honkai Star Rail A Flash",
+        "Benghuai Xing Qiong Tiedao Fei Guang",
+        "Honkai A Flash",
+        "Star Rail A Flash",
+        "Honkai star rail flash",
+        "Honkai Star Rail corto",
+        "Honkai Star Rail animazione",
+        "Honkai Star Rail aflash",
+        "Honkai Star Rail A-Flash",
+        "Xing Qiong Tiedao Fei Guang",
+        "Honkai star rail",
+        "Honkai star rail corto anime"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "blue giant": {
+      "key": "blue giant",
+      "title": "Blue Giant",
+      "jtitle": "Blue Giant",
+      "aliases": [
+        "Blue Giant movie",
+        "Blue Giant anime",
+        "Blu Giant",
+        "Blue Giante",
+        "BlueGaiant",
+        "Blue Jiant",
+        "Blue Jiant anime",
+        "Blu Giante",
+        "Blue Giante anime",
+        "Il Blue Giant",
+        "Blue Giant film",
+        "Blue Giaint"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "bananya around the world": {
+      "key": "bananya around the world",
+      "title": "Bananya Around the World",
+      "jtitle": "Bananya Around the World",
+      "aliases": [
+        "Bananya",
+        "Bananya intorno al mondo",
+        "Bananya around the world anime",
+        "Banania Around the World",
+        "Bananya world",
+        "Bananya around world",
+        "Bananya 2",
+        "Banania",
+        "Bananya series",
+        "Bananya Around TheWorld",
+        "Banania mondo"
+      ],
+      "updatedAt": "2026-12-07T10:34:59.193Z"
+    },
+    "another journey to the west": {
+      "key": "another journey to the west",
+      "title": "Another Journey to the West",
+      "jtitle": "Wu Chengen Ji Yao Lu",
+      "aliases": [
+        "Another Journei to the West",
+        "Anather Journey",
+        "Viaggio in Occidente",
+        "Another Jurney to the West",
+        "Wu Chengen",
+        "Another Journy to the West",
+        "Viaggio in Occidente Anime",
+        "Wuchengen Ji Yaolu",
+        "Another Journey to West"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "honkai star rail ichor of two dragons": {
+      "key": "honkai star rail ichor of two dragons",
+      "title": "Honkai: Star Rail - Ichor of Two Dragons",
+      "jtitle": "Benghuai: Xing Qiong Tiedao - Xuanhuang",
+      "aliases": [
+        "Honkai Star Rail Ichor of Two Dragons",
+        "Ichor of Two Dragons",
+        "Benghuai Xing Qiong Tiedao",
+        "Honkai Star Rail Xuanhuang",
+        "Honkai Ichor",
+        "Honkai Star Rail Dragons",
+        "Honkai Star Rail Icor",
+        "Icor of Two Dragons",
+        "Honkai Star Rail Due Draghi",
+        "Honkai Star Rail Xuan Huang",
+        "Honkai Anime",
+        "Star Rail Ichor"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "ameku m d doctor detective": {
+      "key": "ameku m d doctor detective",
+      "title": "Ameku M.D.: Doctor Detective",
+      "jtitle": "Ameku Takao no Suiri Karte",
+      "aliases": [
+        "Ameku MD Doctor Detective",
+        "Ameku Detective",
+        "Ameku Takao",
+        "Ameku MD",
+        "Ameku M D",
+        "Ameku Dottor Detective",
+        "Ameku Suiri Karte",
+        "Ameku Detective Anime",
+        "Ameku MD Doctor",
+        "Ameku Takao Detective"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "baban baban ban vampire": {
+      "key": "baban baban ban vampire",
+      "title": "Baban Baban Ban Vampire",
+      "jtitle": "Babanbabanban Vampire",
+      "aliases": [
+        "Baban Baban",
+        "Baban Vampire",
+        "Baban Baban Ban",
+        "Baban Babanban",
+        "Baban Vampire Anime",
+        "Baban Baban Ban Vanpire",
+        "Babanban Vampire",
+        "Baban Baban Ban Vampire Anime"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "i m a noble on the brink of ruin so i might as well try mastering magic": {
+      "key": "i m a noble on the brink of ruin so i might as well try mastering magic",
+      "title": "I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic",
+      "jtitle": "Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",
+      "aliases": [
+        "I'm a Noble on the Brink of Ruin",
+        "Botsuraku Yotei no Kizoku",
+        "Mastering Magic Noble",
+        "Noble on the Brink of Ruin",
+        "Kizoku dakedo Mahou",
+        "I'm a Noble",
+        "Noble Brinc of Ruin",
+        "Noble Mastering Magic",
+        "Botsuraku Yotei",
+        "Noble on the Brink",
+        "Noble Rovina Magia"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "i m getting married to a girl i hate in my class": {
+      "key": "i m getting married to a girl i hate in my class",
+      "title": "I'm Getting Married to a Girl I Hate in My Class",
+      "jtitle": "Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.",
+      "aliases": [
+        "I'm Getting Married to a Girl I Hate",
+        "Class no Daikirai na Joshi",
+        "Married to a Girl I Hate",
+        "Getting Married to a Girl I Hate",
+        "Class no Daikirai",
+        "Sposato con la ragazza che odio",
+        "Married to a Girl I Hate in my Class",
+        "I'm Getting Married",
+        "Class no Daikirai na Joshi to Kekkon",
+        "Married Girl Hate Class"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "anyway i m falling in love with you": {
+      "key": "anyway i m falling in love with you",
+      "title": "Anyway, I'm Falling in Love with You.",
+      "jtitle": "Douse, Koishite Shimaunda.",
+      "aliases": [
+        "Anyway I'm Falling in Love with You",
+        "Douse Koishite Shimaunda",
+        "Anyway Falling in Love",
+        "Douse Koishite",
+        "Anyway I am Falling in Love",
+        "Falling in Love with You Anime",
+        "Douse Koishite Shimaunda Anime",
+        "Anyway Falling Love",
+        "Anyway I'm Falling in Love"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "even given the worthless appraiser class i m actually the strongest": {
+      "key": "even given the worthless appraiser class i m actually the strongest",
+      "title": "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest",
+      "jtitle": "Fuguushoku \"Kanteishi\" ga Jitsu wa Saikyou Datta",
+      "aliases": [
+        "Even Given the Worthless Appraiser Class",
+        "Fuguushoku Kanteishi",
+        "Appraiser Class Strongest",
+        "Worthless Appraiser Class",
+        "Fuguushoku Kanteishi ga Jitsu wa Saikyou",
+        "Kanteishi Saikyou",
+        "Appraiser Class",
+        "Even Given the Worthless Appraiser",
+        "L'appraiser più forte",
+        "Fuguushoku Kanteishi Anime"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "grisaia phantom trigger": {
+      "key": "grisaia phantom trigger",
+      "title": "Grisaia: Phantom Trigger",
+      "jtitle": "Grisaia: Phantom Trigger",
+      "aliases": [
+        "Grisaia Phantom Trigger",
+        "Phantom Trigger",
+        "Grisaia Trigger",
+        "Grisaya Phantom Trigger",
+        "Fantom Trigger",
+        "Grisaia Phantom",
+        "Grisaia PT",
+        "Grisaia Phantom Trigger Anime",
+        "Grisaia Fandom Trigger",
+        "Grisaia Phantom Trigger Series"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "i may be a guild receptionist but i ll solo any boss to clock out on time": {
+      "key": "i may be a guild receptionist but i ll solo any boss to clock out on time",
+      "title": "I May Be a Guild Receptionist, but I'll Solo Any Boss to Clock Out on Time",
+      "jtitle": "Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",
+      "aliases": [
+        "I May Be a Guild Receptionist",
+        "Guild no Uketsukejou desu ga",
+        "Guild Receptionist Solo Boss",
+        "Guild Receptionist Anime",
+        "Guild Receptionist Solo",
+        "I May Be a Guild",
+        "Uketsukejou desu ga",
+        "Guild Receptionist Clock Out",
+        "Guild Receptionist Solo Boss Anime",
+        "I May Be Guild Receptionist"
+      ],
+      "updatedAt": "2026-12-07T10:35:04.665Z"
     }
   },
   "searchIndex": {},
@@ -56859,6 +57397,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639704681-6mevg",
+      "timestamp": "2026-12-07T10:35:04.665Z",
+      "section": "anime",
+      "summary": "Indicizzate 2876 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639610961-tmvvw",
       "timestamp": "2026-12-07T10:33:30.938Z",
@@ -57152,12 +57696,6 @@
       "timestamp": "2026-12-07T10:07:56.860Z",
       "section": "anime",
       "summary": "Indicizzate 964 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638054939-tg07m",
-      "timestamp": "2026-12-07T10:07:34.930Z",
-      "section": "anime",
-      "summary": "Indicizzate 932 serie uniche con alias ed errori AI"
     }
   ]
 }
