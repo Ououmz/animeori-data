@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 307,
-  "updatedAt": "2026-12-07T10:40:18.026Z",
+  "version": 310,
+  "updatedAt": "2026-12-07T10:41:03.117Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -59529,6 +59529,553 @@
         "Alma-chan wa Kazoku ni Naritai ita"
       ],
       "updatedAt": "2026-12-07T10:40:18.026Z"
+    },
+    "sanda": {
+      "key": "sanda",
+      "title": "Sanda",
+      "jtitle": "Sanda",
+      "aliases": [
+        "Sanda manga",
+        "Sanda anime",
+        "Sanda serie",
+        "Sanda itabashi",
+        "Sanda parako",
+        "Sand",
+        "Sanda manga italiano",
+        "Sanda kyosuke",
+        "Sanda itabashi serie"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "shiro the giant and the castle of ice": {
+      "key": "shiro the giant and the castle of ice",
+      "title": "Shiro, the Giant, and the Castle of Ice",
+      "jtitle": "Kyoshin to Hyouka no Shiro",
+      "aliases": [
+        "Shiro the giant",
+        "Shiro and the castle of ice",
+        "Shiro il gigante",
+        "Castello di ghiaccio anime",
+        "Shiro giant ice castle",
+        "Kyoshin to hyoka no shiro",
+        "Sciro il gigante",
+        "Shiro castello ghiaccio",
+        "Kyoshin castle",
+        "Il castello di ghiaccio di shiro"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "brave story": {
+      "key": "brave story",
+      "title": "Brave Story",
+      "jtitle": "Brave Story",
+      "aliases": [
+        "Brave Story film",
+        "Brave Story ita",
+        "Brave Story anime",
+        "Brave Stori",
+        "Breiv Stori",
+        "Brave story movie",
+        "Storia coraggiosa",
+        "Brave Story sottotitolato",
+        "BraveStory",
+        "Brave story wataru"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "ar tonelico sekai no owari de utai tsuzukeru shoujo": {
+      "key": "ar tonelico sekai no owari de utai tsuzukeru shoujo",
+      "title": "Ar Tonelico: Sekai no Owari de Utai Tsuzukeru Shoujo",
+      "jtitle": "Ar Tonelico: Sekai no Owari de Utai Tsuzukeru Shoujo",
+      "aliases": [
+        "Ar Tonelico",
+        "Ar Tonelico OVA",
+        "Ar Tonelico anime",
+        "Ar Tonelico OAV",
+        "Ar Tonelico sekai no owari",
+        "Ar Tonelico ragazza che canta",
+        "Ar Tonelico ita",
+        "ArTonelico",
+        "Ar tonelico serie",
+        "Ar Tonelico sub ita",
+        "Ar Tonelico fonetica"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "machine robo rescue": {
+      "key": "machine robo rescue",
+      "title": "Machine Robo Rescue",
+      "jtitle": "Shutsugeki! Machine Robo Rescue",
+      "aliases": [
+        "Shutsugeki Machine Robo Rescue",
+        "Machine Robo",
+        "Machine Robo Rescue ita",
+        "Machine Robo Rescu",
+        "Machine Robo rescue anime",
+        "Mascine robo rescue",
+        "Robo rescue",
+        "Machine Robo serie",
+        "Machine Robo rescue sub ita",
+        "Macine robo rescue"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "hello spank": {
+      "key": "hello spank",
+      "title": "Hello! Spank",
+      "jtitle": "Ohayou! Spank",
+      "aliases": [
+        "Hello Spank",
+        "Ohayou Spank",
+        "Spank",
+        "Hello Spank ita",
+        "Il cane Spank",
+        "Hello Spank anime",
+        "Hello Spank cartone",
+        "Elo Spank",
+        "Hello Spank serie",
+        "Spank il cane",
+        "Ohayo Spank"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "i saved myself with a potion life in another world": {
+      "key": "i saved myself with a potion life in another world",
+      "title": "I Saved Myself with a Potion!: Life in Another World",
+      "jtitle": "Potion, Wagami wo Tasukeru",
+      "aliases": [
+        "I Saved Myself with a Potion",
+        "Potion life in another world",
+        "Potion Wagami wo Tasukeru",
+        "I saved myself with a potion anime",
+        "Potion anime",
+        "I saved myself with a potion ita",
+        "Potion life in another world sub ita",
+        "I saved myself with a potion serie",
+        "Potion wa gami wo tasukeru",
+        "I saved myself with a potion ita sub",
+        "Potion"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "waza no tabibito": {
+      "key": "waza no tabibito",
+      "title": "Waza no Tabibito",
+      "jtitle": "Waza no Tabibito",
+      "aliases": [
+        "Waza no tabibito anime",
+        "Waza no tabibito ita",
+        "Waza no tabibito oav",
+        "Waza no tabibito sub ita",
+        "Waza no tabibito serie",
+        "Waza no tabibito corto",
+        "Waza no tabibito watch",
+        "Waza no tabibito streaming",
+        "Waza no tabibito film",
+        "Waza no tabibito zan"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "aladino e la lampada meravigliosa": {
+      "key": "aladino e la lampada meravigliosa",
+      "title": "Aladino e la lampada meravigliosa",
+      "jtitle": "Sekai Meisaku Douwa: Aladdin to Mahou no Lamp",
+      "aliases": [
+        "Aladdin anime",
+        "Aladdin Sekai Meisaku Douwa",
+        "Aladino e la lampada",
+        "Sekai Meisaku Douwa Aladdin",
+        "Aladino anime",
+        "Aladino e la lampada meravigliosa ita",
+        "Aladin anime",
+        "Aladino cartone",
+        "Aladino e la lampada magica",
+        "Aladino anni 80"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "chocotan": {
+      "key": "chocotan",
+      "title": "Chocotan",
+      "jtitle": "Chocotan",
+      "aliases": [
+        "Chocotan anime",
+        "Chocotan ita",
+        "Chocotan OAV",
+        "Chocotan manga",
+        "Chocotan sub ita",
+        "Chocotan serie",
+        "Ciochotan",
+        "Choco tan",
+        "Chocotan streaming",
+        "Chocotan watch",
+        "Chocotan anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:40:26.926Z"
+    },
+    "i am yingtai": {
+      "key": "i am yingtai",
+      "title": "I am \"Yingtai\"",
+      "jtitle": "Zaixia \"Yingtai\"",
+      "aliases": [
+        "Zaixia Yingtai",
+        "I am Yingtai",
+        "Sono Yingtai",
+        "Yingtai",
+        "Zaixia Yintai",
+        "Zaisa Yingtai",
+        "Iamyingtai",
+        "Zaixia Yngtai",
+        "Ying tai",
+        "Zaisa Yintai"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "variable geo": {
+      "key": "variable geo",
+      "title": "Variable Geo",
+      "jtitle": "Variable Geo",
+      "aliases": [
+        "Variavel Geo",
+        "Varieble Geo",
+        "Vagiable Geo",
+        "Variabel Geo",
+        "VariableGeo",
+        "Varia bile Geo",
+        "Barieble Geo",
+        "Variebel Geo",
+        "Variavele Geo",
+        "Vareable Geo"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "ganglion": {
+      "key": "ganglion",
+      "title": "Ganglion",
+      "jtitle": "Ganglion",
+      "aliases": [
+        "Ganglion Anime",
+        "Ghanglion",
+        "Ganggliom",
+        "Gangliom",
+        "Gancglion",
+        "Ganglione",
+        "Ghanglion anime",
+        "Gang lio",
+        "Ganglion series"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "donyatsu": {
+      "key": "donyatsu",
+      "title": "Donyatsu",
+      "jtitle": "Donyatsu",
+      "aliases": [
+        "Donyazu",
+        "Doniatsu",
+        "Donyazzu",
+        "Donyatu",
+        "Dognatsu",
+        "Donyatso",
+        "Doniattu",
+        "Donyatsu anime",
+        "Donyatsu series",
+        "Donatsu"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "ijime ikenie no kyoushitsu": {
+      "key": "ijime ikenie no kyoushitsu",
+      "title": "Ijime: Ikenie no Kyoushitsu",
+      "jtitle": "Ijime: Ikenie no Kyoushitsu",
+      "aliases": [
+        "Ijime Ikenie",
+        "Ikenie no Kyoushitsu",
+        "Ijime",
+        "Ijime Ikenie no Kyoshitsu",
+        "Ijime Ikenie no Kioishitsu",
+        "Ijime Ikeni no Kyoushitsu",
+        "Ijime Ikenie no Choushitsu",
+        "Ijime Ikenie Kyoushitsu",
+        "Ijime Ikenie no Kyushitsu",
+        "Ijime Ikenie no Kioshitsu"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "let s nupu nupu": {
+      "key": "let s nupu nupu",
+      "title": "Let's Nupu Nupu",
+      "jtitle": "Let's Nupu Nupu",
+      "aliases": [
+        "Lets Nupu Nupu",
+        "Nupu Nupu",
+        "Lets Nupu",
+        "Let s Nupu Nupu",
+        "Let s Nupunupu",
+        "Nupunupu",
+        "Lets NupuNupu",
+        "Letz Nupu Nupu",
+        "Let s Nupnu"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "tatsuki fujimoto 17 26": {
+      "key": "tatsuki fujimoto 17 26",
+      "title": "Tatsuki Fujimoto 17-26",
+      "jtitle": "Fujimoto Tatsuki 17-26",
+      "aliases": [
+        "Fujimoto 17 26",
+        "Fujimoto Short Stories",
+        "Tatsuki Fujimoto Short Stories",
+        "Fujimoto 1726",
+        "Tatsuki Fujimoto 17 26",
+        "Fugimoto 17 26",
+        "Tatsuki Fujimoto 17-26 anime",
+        "Tatsuky Fujimoto 17 26",
+        "Fujimoto 17-26"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "the fated magical princess who made me a princess": {
+      "key": "the fated magical princess who made me a princess",
+      "title": "The Fated Magical Princess: Who Made Me a Princess",
+      "jtitle": "Mofa Gongzhu de Xiao Fannao",
+      "aliases": [
+        "Who Made Me a Princess",
+        "The Fated Magical Princess",
+        "Who Made Me a Princess Anime",
+        "Mofa Gongzhu",
+        "Fated Magical Princess",
+        "Who Made Me Princess",
+        "The Fated Princess",
+        "Who Made Mea Princess",
+        "Who Made Me a Princness"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "evangelion 1 0 you are not alone": {
+      "key": "evangelion 1 0 you are not alone",
+      "title": "Evangelion: 1.0 You Are (Not) Alone",
+      "jtitle": "Evangelion Movie 1: Jo",
+      "aliases": [
+        "Evangelion 1.0",
+        "Evangelion Movie 1",
+        "Evangelion Jo",
+        "Eva 1.0",
+        "Evangelion 1.0 You Are Not Alone",
+        "Evangelion Jo Not Alone",
+        "Eva 1.0 You Are Not Alone",
+        "Evangelion 1.0 ITA",
+        "Evangelion 1.0 You Are Not Alone ITA",
+        "Evangelion 1.0 Jo",
+        "Eva 1.0 Jo"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "evangelion 2 0 you can not advance": {
+      "key": "evangelion 2 0 you can not advance",
+      "title": "Evangelion: 2.0 You Can (Not) Advance",
+      "jtitle": "Evangelion Movie 2: Ha",
+      "aliases": [
+        "Evangelion 2.0",
+        "Evangelion Movie 2",
+        "Evangelion Ha",
+        "Eva 2.0",
+        "Evangelion 2.0 You Can Not Advance",
+        "Evangelion Ha Not Advance",
+        "Eva 2.0 You Can Not Advance",
+        "Evangelion 2.0 ITA",
+        "Evangelion 2.0 You Can Not Advance ITA",
+        "Evangelion 2.0 Ha",
+        "Eva 2.0 Ha"
+      ],
+      "updatedAt": "2026-12-07T10:40:32.106Z"
+    },
+    "evangelion 3 0 you can not redo": {
+      "key": "evangelion 3 0 you can not redo",
+      "title": "Evangelion: 3.0 You Can (Not) Redo",
+      "jtitle": "Evangelion Movie 3: Q",
+      "aliases": [
+        "Evangelion 3.0",
+        "Evangelion Q",
+        "Eva 3.0",
+        "Evangelion You Can Not Redo",
+        "Evangelion 3.0 You Can Not Redo",
+        "Eva 3.0 You Can Not Redo",
+        "Evangelion Tre Punto Zero",
+        "Evangelion Tre Q",
+        "Evangelion 3 Q",
+        "Evanjelion 3.0",
+        "Evangelion 3 0",
+        "Eva tre punto zero"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "forget that night your majesty": {
+      "key": "forget that night your majesty",
+      "title": "Forget That Night, Your Majesty",
+      "jtitle": "Heika Watashi wo Wasurete Kudasai",
+      "aliases": [
+        "Forget That Night Your Majesty",
+        "Forget That Night Majesty",
+        "Dimentica quella notte maestà",
+        "Heika dimentica quella notte",
+        "Forget That Night Your Majestie",
+        "ForgetThatNightYourMajesty",
+        "Forget That Night Your Majesty anime",
+        "Heika Watashi wo Wasurete",
+        "Forget That Night Your Majesty sub",
+        "Heika Wasurete Kudasai",
+        "Dimentica quella notte vostra maestà"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "married couple swap": {
+      "key": "married couple swap",
+      "title": "Married Couple Swap",
+      "jtitle": "Fuufu Koukan: Modorenai Yoru",
+      "aliases": [
+        "Fuufu Koukan",
+        "Fuufu Koukan Modorenai Yoru",
+        "Scambio di coppia",
+        "Married Couple Swap anime",
+        "Fufu Koukan",
+        "Married Couple Swap sub",
+        "Modorenai Yoru",
+        "Scambio di coppie",
+        "Married Couple Swap ITA",
+        "Fufu Kukan",
+        "FuufuKoukan"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "swallowed star": {
+      "key": "swallowed star",
+      "title": "Swallowed Star",
+      "jtitle": "Tunshi Xingkong",
+      "aliases": [
+        "Swallowed Star anime",
+        "Swallowed Star sub",
+        "Swalowed Star",
+        "Swallowed Star ITA",
+        "Stella inghiottita",
+        "SwallowedStar",
+        "Swallowed Star Donghua",
+        "Swalowed Star anime",
+        "Swallowed Star serie",
+        "Tunshi Xingkong anime"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "helluva boss": {
+      "key": "helluva boss",
+      "title": "Helluva Boss",
+      "jtitle": "Helluva Boss",
+      "aliases": [
+        "Helleuva Boss",
+        "Helluva Boss anime",
+        "Helluva Boss ITA",
+        "Heluva Boss",
+        "HelluvaBoss",
+        "Helluva Boss sub",
+        "Helluva Boss serie",
+        "Helluva Boss episodi",
+        "Helaova Boss",
+        "Helluva Boss streaming"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "a star brighter than the sun": {
+      "key": "a star brighter than the sun",
+      "title": "A Star Brighter Than the Sun",
+      "jtitle": "Taiyou yori mo Mabushii Hoshi",
+      "aliases": [
+        "Una stella più luminosa del sole",
+        "Taiyou yori mo Mabushii",
+        "A Star Brighter Than the Sun anime",
+        "Taiyo yorimo Mabushii Hoshi",
+        "A Star Brighter Than the Sun sub",
+        "Star Brighter Than the Sun",
+        "Taiyou yori mo Mabushii Hoshi ita",
+        "A Star Brighter Than the Sun manga",
+        "Taiyo yorimo Mabushii",
+        "Taiyou yorimo Mabushii Hoshi"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "ninja vs gokudo": {
+      "key": "ninja vs gokudo",
+      "title": "Ninja vs. Gokudo",
+      "jtitle": "Ninja to Gokudou",
+      "aliases": [
+        "Ninja vs Gokudo",
+        "Ninja vs Gokudou",
+        "Ninja contro Gokudo",
+        "Ninja vs Gokudo anime",
+        "Ninja vs Gokudo sub",
+        "Ninja vs Gokudo ITA",
+        "Ninja to Gokudo",
+        "Ninja vs Gocudo",
+        "NinjavsGokudo",
+        "Ninja vs Gokudo serie"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "baan the boundary of adulthood": {
+      "key": "baan the boundary of adulthood",
+      "title": "Bâan: The Boundary of Adulthood",
+      "jtitle": "Bâan: Otona no Kyoukai",
+      "aliases": [
+        "Baan The Boundary of Adulthood",
+        "Bâan Otona no Kyoukai",
+        "Baan Otona no Kyoukai",
+        "Baan Boundary of Adulthood",
+        "Baan anime",
+        "Baan sub",
+        "Baan the boundary",
+        "Baan ITA",
+        "Baan",
+        "Baan Otona no Kiokai",
+        "Baan Boundary of Adulthood anime",
+        "Baan the boundary of adulthood sub"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "one piece in love": {
+      "key": "one piece in love",
+      "title": "One Piece in Love Festival Eve",
+      "jtitle": "Koisuru One Piece Zenyasai Tokubetsu-hen",
+      "aliases": [
+        "One Piece in Love",
+        "One Piece in Love sub",
+        "One Piece in Love anime",
+        "Koisuru One Piece",
+        "One Piece in Love ITA",
+        "One Piece in Love Zenyasai",
+        "One Piece Koisuru",
+        "One Piece in Love speciale",
+        "One Piece in Love Tokubetsu-hen",
+        "OnePieceInLove"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
+    },
+    "ganbare chrome": {
+      "key": "ganbare chrome",
+      "title": "Ganbare! Chrome",
+      "jtitle": "Ganbare! Chrome",
+      "aliases": [
+        "Ganbare Chrome",
+        "Forza Chrome",
+        "Ganbare Chrome anime",
+        "Ganbare Chrome ITA",
+        "Ganbare Chrome sub",
+        "Ganbare Chrome serie",
+        "Ganbare Chrome episodi",
+        "GanbareCrome",
+        "Ganbare Krome",
+        "Ganbare Chrome streaming"
+      ],
+      "updatedAt": "2026-12-07T10:41:03.117Z"
     }
   },
   "searchIndex": {},
@@ -59571,6 +60118,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796640063156-cjwfz",
+      "timestamp": "2026-12-07T10:41:03.117Z",
+      "section": "anime",
+      "summary": "Indicizzate 3024 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796640018048-3043o",
       "timestamp": "2026-12-07T10:40:18.026Z",
@@ -59864,12 +60417,6 @@
       "timestamp": "2026-12-07T10:12:58.163Z",
       "section": "anime",
       "summary": "Indicizzate 1232 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638358444-bxd5l",
-      "timestamp": "2026-12-07T10:12:38.428Z",
-      "section": "anime",
-      "summary": "Indicizzate 1629 serie uniche con alias ed errori AI"
     }
   ]
 }
