@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 100,
-  "updatedAt": "2026-12-07T09:58:29.482Z",
+  "version": 103,
+  "updatedAt": "2026-12-07T09:58:53.032Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -13012,6 +13012,556 @@
         "Yuuki yuna"
       ],
       "updatedAt": "2026-12-07T09:58:24.349Z"
+    },
+    "chuunibyou demo koi ga shitai lite": {
+      "key": "chuunibyou demo koi ga shitai lite",
+      "title": "Chuunibyou demo Koi ga Shitai! Lite",
+      "jtitle": "Love, Chunibyo & Other Delusions!: Chuni-Shorts",
+      "aliases": [
+        "Chuunibyou Lite",
+        "Love Chunibyo and Other Delusions Shorts",
+        "Cunibio demo koi ga shitai",
+        "Ciunibio",
+        "Chuunibyou demo koi ga shitai lite sub",
+        "Cuniubio lite",
+        "Love Chunibyo Shorts",
+        "Ciuunibio",
+        "Chuunibyo lite",
+        "Chunibyo demo koi ga shitai",
+        "Ciu nibyo",
+        "Chuunibyou Lite ITA"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "tonari no seki kun": {
+      "key": "tonari no seki kun",
+      "title": "Tonari no Seki-kun",
+      "jtitle": "Tonari no Seki-kun: The Master of Killing Time",
+      "aliases": [
+        "Tonari no Seki kun",
+        "The Master of Killing Time",
+        "Seki kun",
+        "Tonari no Seki kun anime",
+        "Tonarino Sekikun",
+        "Tonari no Seki kun ita",
+        "Tonari no Seki",
+        "Tonari no Seki kun sub",
+        "Tonari no Sekikun"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "young black jack": {
+      "key": "young black jack",
+      "title": "Young Black Jack",
+      "jtitle": "Young Black Jack",
+      "aliases": [
+        "YBJ",
+        "Jang Burakku Jakku",
+        "Young Blackjack",
+        "Yung Black Jack",
+        "Young Black Jack anime",
+        "Young Blac Jack",
+        "Young Blak Jack",
+        "Young Black Jack sub ita",
+        "Iang Blac Iac",
+        "Young Black Jack ita",
+        "YoungBlackJack"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "godzilla 1 kaijuu wakusei": {
+      "key": "godzilla 1 kaijuu wakusei",
+      "title": "Godzilla 1: Kaijuu Wakusei",
+      "jtitle": "Godzilla: Planet of the Monsters",
+      "aliases": [
+        "Godzilla Planet of the Monsters",
+        "Godzilla 1 Kaiju Wakusei",
+        "Godzilla film 1",
+        "Godzilla Kaijuu Wakusei",
+        "Godzilla 1",
+        "Godzilla Kaiju Wakusei",
+        "Godzilla Pianeta dei mostri",
+        "Godzilla 1 Kaijuu",
+        "Godzilla 1 ita",
+        "Godzilla planet of the monsters ita",
+        "Godzilla film"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "acca 13 ku kansatsu ka": {
+      "key": "acca 13 ku kansatsu ka",
+      "title": "ACCA: 13-ku Kansatsu-ka",
+      "jtitle": "ACCA: 13-Territory Inspection Dept.",
+      "aliases": [
+        "ACCA 13",
+        "ACCA 13 Territory Inspection Dept",
+        "ACCA 13 ku Kansatsu ka",
+        "ACCA 13 anime",
+        "ACCA 13 ku",
+        "Acca 13 kansatsu ka",
+        "ACCA 13 ita",
+        "Acca 13 sub ita",
+        "ACCA tredici",
+        "Acca 13ku",
+        "Acca 13-ku"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "wolf s rain": {
+      "key": "wolf s rain",
+      "title": "Wolf's Rain",
+      "jtitle": "Wolf's Rain",
+      "aliases": [
+        "Wolfs Rain",
+        "Wolf Rain",
+        "Wolf s Rain anime",
+        "Wolfs Rain ita",
+        "WolfsRain",
+        "Wolfs Rein",
+        "Lupi Wolfs Rain",
+        "Wolf s Rain sub",
+        "Wolfs Rain serie",
+        "Wolf s Rain integrale",
+        "WolfsRain ita",
+        "Wolfs Rayn"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "majimoji rurumo": {
+      "key": "majimoji rurumo",
+      "title": "Majimoji Rurumo",
+      "jtitle": "Magimoji Rurumo",
+      "aliases": [
+        "Majimoji Rurumo anime",
+        "Majimoji Rurumo ita",
+        "Majimoji Rurumo sub",
+        "Magimoji Rurumo ita",
+        "Majimoji Rurumo sub ita",
+        "Majimoji Rurumo serie",
+        "Magimoji",
+        "Majimoji",
+        "Majimoji Rurumo ep",
+        "Majimoji Rurumo episodio",
+        "Rurumo"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "hamatora": {
+      "key": "hamatora",
+      "title": "Hamatora",
+      "jtitle": "Hamatora",
+      "aliases": [
+        "Hamatora the Animation",
+        "Hamatora anime",
+        "Hamatora ita",
+        "Hamatora sub",
+        "Hamatora serie",
+        "Hamatora sub ita",
+        "Hamatora stagioni",
+        "Hamatora episodio",
+        "Hamatora watch",
+        "Hamatora streaming",
+        "Hamatora anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "makai ouji devils and realist": {
+      "key": "makai ouji devils and realist",
+      "title": "Makai Ouji: Devils and Realist",
+      "jtitle": "Devils and Realist",
+      "aliases": [
+        "Makai Ouji",
+        "Makai Ouji Devils and Realist",
+        "Makai Ouji anime",
+        "Devils and Realist ita",
+        "Devils and Realist sub",
+        "Makai Ouji sub ita",
+        "Makai Ouji ita",
+        "Makai Ouji Devils and Realist ita",
+        "Makai Ouji Devils and Realist sub",
+        "Devils and Realist anime",
+        "Makai Ouji streaming"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "minami ke": {
+      "key": "minami ke",
+      "title": "Minami-ke",
+      "jtitle": "Minami-ke",
+      "aliases": [
+        "Minamike",
+        "Minami ke anime",
+        "Minami ke serie",
+        "Minami ke ita",
+        "Minami ke sub",
+        "Minami ke sub ita",
+        "Minami ke streaming",
+        "Minami ke episodi",
+        "Minamike serie",
+        "Minami ke tutte le stagioni",
+        "Minami ke watch"
+      ],
+      "updatedAt": "2026-12-07T09:58:38.806Z"
+    },
+    "bayonetta bloody fate": {
+      "key": "bayonetta bloody fate",
+      "title": "Bayonetta: Bloody Fate",
+      "jtitle": "Bayonetta: Bloody Fate",
+      "aliases": [
+        "Bayonetta Bloody Fate",
+        "Bayonetta Film",
+        "Baionetta Bloody Fate",
+        "Bayonetta Bloodi Feit",
+        "Bayonetta anime",
+        "Baionetta anime",
+        "Bayonetta Bloodifate",
+        "Bayonetta BloodyFate",
+        "Baioneta Bloody Fate",
+        "Bayoneta Bloody Fate",
+        "Bayonetta Movie",
+        "Baionetta film"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "plastic nee san": {
+      "key": "plastic nee san",
+      "title": "Plastic Nee-san",
+      "jtitle": "Plastic Elder Sister",
+      "aliases": [
+        "Plastic Nee san",
+        "Plastic Nesan",
+        "Plastik Nee san",
+        "Plastic Nesan anime",
+        "Plastic Neesan",
+        "Plastic Nee-san anime",
+        "Plastic Nii san",
+        "Plastik Nesan",
+        "Plastic Ne san"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "shukufuku no campanella": {
+      "key": "shukufuku no campanella",
+      "title": "Shukufuku no Campanella",
+      "jtitle": "Blessing of the Campanella",
+      "aliases": [
+        "Shukufuku no Campanela",
+        "Shukufuku Campanella",
+        "Shukufuku no Kanpanella",
+        "Scukufuku no Campanella",
+        "Campanella anime",
+        "Shukufuku no Campanella ITA",
+        "Shukufuku no Campanella sub",
+        "Blessing of Campanella",
+        "Shukufuku no Canpanella"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "ragnarok": {
+      "key": "ragnarok",
+      "title": "Ragnarök",
+      "jtitle": "Ragnarok",
+      "aliases": [
+        "Ragnarok anime",
+        "Ragnarock",
+        "Ragnarok online anime",
+        "Ragnaroq",
+        "Ragnarok the animation",
+        "Ragnarok serie",
+        "Ragnorok",
+        "Ragnarok animazione",
+        "Ragnarok saga",
+        "Ragnorock"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "matantei loki ragnarok": {
+      "key": "matantei loki ragnarok",
+      "title": "Matantei Loki Ragnarok",
+      "jtitle": "Mythical Detective Loki Ragnarok",
+      "aliases": [
+        "Matantei Loki",
+        "Detective Loki",
+        "Matantei Loki Ragnarock",
+        "Mythical Detective Loki",
+        "Loki Ragnarok anime",
+        "Matantei Loki Ragnarok sub",
+        "Matantei Loki Ragnaroq",
+        "Matantei Loki ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "kampfer": {
+      "key": "kampfer",
+      "title": "Kampfer",
+      "jtitle": "Kämpfer",
+      "aliases": [
+        "Kaempfer",
+        "Kampfer anime",
+        "Kampfer serie",
+        "Kanpfer",
+        "Kempfer",
+        "Kampfer ita",
+        "Kaempfer anime",
+        "Kampfer sub",
+        "Kämpfer anime",
+        "Kampfer full"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "rokujouma no shinryakusha": {
+      "key": "rokujouma no shinryakusha",
+      "title": "Rokujouma no Shinryakusha!?",
+      "jtitle": "Invaders of the Rokujyoma!?",
+      "aliases": [
+        "Rokujouma no Shinryakusha",
+        "Invaders of the Rokujyoma",
+        "Rokujouma no Shinryakusha!",
+        "Rokujouma",
+        "Rokujoma no Shinryakusha",
+        "Invaders of the Rokujoma",
+        "Rokujouma no Shinryakusha anime",
+        "Rokujouma no Shinryakusya",
+        "Rokujouma no Shinryakusha ita",
+        "Rokujoma no Shinryakusya",
+        "Rokujouma anime"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "getsuyoubi no tawawa": {
+      "key": "getsuyoubi no tawawa",
+      "title": "Getsuyoubi no Tawawa",
+      "jtitle": "Tawawa on Monday",
+      "aliases": [
+        "Getsuyobi no Tawawa",
+        "Getsuyoubi Tawawa",
+        "Tawawa anime",
+        "Getsuyoubi no Tawawa anime",
+        "Getsuyobi no Tawawa sub",
+        "Getsuyoubi no Tawawa ita",
+        "Tawawa on Monday anime",
+        "Getsuyoubi no Tawawa full",
+        "Getsuobi no Tawawa",
+        "Tawawa"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "mahou sensei negima": {
+      "key": "mahou sensei negima",
+      "title": "Mahou Sensei Negima",
+      "jtitle": "Negima",
+      "aliases": [
+        "Mahou Sensei Negima!",
+        "Mahou Sensei Negima anime",
+        "Negima anime",
+        "Negima serie",
+        "Maho Sensei Negima",
+        "Mahousensei Negima",
+        "Negima sensei",
+        "Mahou Sensei Negima ita",
+        "Negima sub",
+        "Mahosensei Negima"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "hitsugi no chaika": {
+      "key": "hitsugi no chaika",
+      "title": "Hitsugi no Chaika",
+      "jtitle": "Chaika -The Coffin Princess",
+      "aliases": [
+        "Chaika - The Coffin Princess",
+        "Chaika The Coffin Princess",
+        "Hitsugi no Chaika anime",
+        "Chaika anime",
+        "Hitsugi no Chaika ita",
+        "Hitsugi no Chaika sub",
+        "Hitsugi no Chaika stagione",
+        "Hitsugi no Chaika serie",
+        "Chaika",
+        "Hitsugi no Chaika full",
+        "Chaika Coffin Princess"
+      ],
+      "updatedAt": "2026-12-07T09:58:45.746Z"
+    },
+    "nazo no kanojo": {
+      "key": "nazo no kanojo",
+      "title": "Nazo no Kanojo",
+      "jtitle": "Mysterious Girlfriend",
+      "aliases": [
+        "Nazo no Kanojo X",
+        "Mysterious Girlfriend X",
+        "Ragazza misteriosa",
+        "Nazono kanojo",
+        "Naso no kanojo",
+        "Nazo no canojo",
+        "Naso no ganojo",
+        "Nazo no kanoio",
+        "Nazo no kanojio",
+        "Mysterious Girl Friend"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "giant killing": {
+      "key": "giant killing",
+      "title": "Giant Killing",
+      "jtitle": "Giant Killing",
+      "aliases": [
+        "Gaiant Killing",
+        "Giantic Killing",
+        "Gaiant Kiling",
+        "GaiantKiling",
+        "Gianc Killing",
+        "Jiant Killing",
+        "Jiant Kiling",
+        "Calcio anime",
+        "Giant Kiling",
+        "Gaiant Chilling"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "fate kaleid liner prisma illya": {
+      "key": "fate kaleid liner prisma illya",
+      "title": "Fate/kaleid liner Prisma Illya",
+      "jtitle": "Fate/kaleid liner Prisma☆Illya",
+      "aliases": [
+        "Fate Kaleid",
+        "Prisma Illya",
+        "Fate Prisma Illya",
+        "Fate kaleid liner",
+        "Fate kaleid prisma ilia",
+        "Fate kaleid liner prisma ilia",
+        "Fate kaleid illya",
+        "Fate kaleid prisma illya",
+        "Prisma Ilya",
+        "Prisma Ilia",
+        "Fate kaleid prisma",
+        "Fate prisma"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "higashi no eden": {
+      "key": "higashi no eden",
+      "title": "Higashi no Eden",
+      "jtitle": "Eden of The East",
+      "aliases": [
+        "Eden of East",
+        "Eden of the Eeast",
+        "Higashi no Eeden",
+        "Igashi no Eden",
+        "Higasci no Eden",
+        "Eden of the East anime",
+        "Higashinoeden",
+        "Higashi no eden anime",
+        "Higgashi no Eden"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "la corda d oro primo passo": {
+      "key": "la corda d oro primo passo",
+      "title": "La Corda D'Oro: Primo Passo",
+      "jtitle": "Kiniro no Corda: Primo Passo",
+      "aliases": [
+        "La Corda D'Oro",
+        "Kiniro no Corda",
+        "La Corda doro",
+        "La Corda doro primo passo",
+        "La corda doro 1",
+        "La corda doro primo",
+        "Corda doro anime",
+        "La corda di oro",
+        "Kiniro no Korda",
+        "La cordad oro"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "zettai bouei leviathan": {
+      "key": "zettai bouei leviathan",
+      "title": "Zettai Bouei Leviathan",
+      "jtitle": "Leviathan: The Last Defense",
+      "aliases": [
+        "Leviathan The Last Defense",
+        "Zettai Bouei",
+        "Leviathan anime",
+        "Zettai buey leviathan",
+        "Zettai boui leviathan",
+        "Zettai boei leviathan",
+        "Zettai Bouei Leviafan",
+        "Zettai bouei leviatano",
+        "Zettai buey",
+        "Zettai bouei levianthan"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "shugo chara party": {
+      "key": "shugo chara party",
+      "title": "Shugo Chara! Party",
+      "jtitle": "Shugo Chara! Party",
+      "aliases": [
+        "Shugo Chara Party",
+        "Shugo Chara",
+        "Shugo Chara Party anime",
+        "Shugo Ciara",
+        "Shugo Chara Parti",
+        "Shugo chara parte",
+        "Shugo chara partì",
+        "Shugo chara party 3",
+        "Shugo chara 3",
+        "Shugo ciara parti"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "rokka no yuusha": {
+      "key": "rokka no yuusha",
+      "title": "Rokka no Yuusha",
+      "jtitle": "Rokka: Braves of the Six Flowers",
+      "aliases": [
+        "Rokka Braves of the Six Flowers",
+        "Braves of the Six Flowers",
+        "Rokka no Yusha",
+        "Rokka no Jusha",
+        "Roka no yuusha",
+        "Rokka no yusa",
+        "Rokka yuusha",
+        "Rokka no iuusha",
+        "Rokka no yousha",
+        "Rokka no yussa"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "la corda d oro secondo passo": {
+      "key": "la corda d oro secondo passo",
+      "title": "La Corda D'Oro: Secondo Passo",
+      "jtitle": "Kiniro no Corda: Secondo Passo",
+      "aliases": [
+        "La Corda D'Oro Secondo Passo",
+        "La Corda doro 2",
+        "La Corda doro secondo",
+        "Kiniro no Corda Secondo Passo",
+        "La corda d oro secondo passo",
+        "La corda doro secon do passo",
+        "La corda doro 2 passo",
+        "La corda doro secondo passo anime",
+        "La corda di oro secondo passo",
+        "Corda doro 2"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
+    },
+    "kotoura san": {
+      "key": "kotoura san",
+      "title": "Kotoura-san",
+      "jtitle": "The Troubled Life of Miss Kotoura",
+      "aliases": [
+        "Kotoura san",
+        "Kotoura",
+        "Kotoura chan",
+        "Kotoura san anime",
+        "Kotuora san",
+        "Kotora san",
+        "Kotoura sa",
+        "Kotoura san 1",
+        "Kotuora"
+      ],
+      "updatedAt": "2026-12-07T09:58:53.032Z"
     }
   },
   "searchIndex": {},
@@ -13054,6 +13604,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637533036-q5cy4",
+      "timestamp": "2026-12-07T09:58:53.032Z",
+      "section": "anime",
+      "summary": "Indicizzate 642 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637509488-dn4rf",
       "timestamp": "2026-12-07T09:58:29.482Z",
