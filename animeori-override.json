@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 164,
-  "updatedAt": "2026-12-07T10:09:02.073Z",
+  "version": 165,
+  "updatedAt": "2026-12-07T10:09:15.562Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -28166,6 +28166,190 @@
         "Somali to Mori no Kamisama sub ita"
       ],
       "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "welcome to demon school iruma kun": {
+      "key": "welcome to demon school iruma kun",
+      "title": "Welcome to Demon School! Iruma-kun",
+      "jtitle": "Mairimashita! Iruma-kun",
+      "aliases": [
+        "Mairimashita Iruma kun",
+        "Welcome to Demon School Iruma kun",
+        "Iruma kun",
+        "Iruma scuola demoni",
+        "Iruma kun anime",
+        "Mairimashita Irumakun",
+        "Iruma-kun",
+        "Welcome to demon school",
+        "Iruma scuola dei demoni",
+        "Maierimashita Iruma kun",
+        "Iruma kun sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "stand my heroes piece of truth": {
+      "key": "stand my heroes piece of truth",
+      "title": "Stand My Heroes: Piece of Truth",
+      "jtitle": "Stand My Heroes: Piece of Truth",
+      "aliases": [
+        "Stand My Heroes",
+        "Stand My Heroes Piece of Truth",
+        "Stand My Heroes anime",
+        "Stand My Heroes sub ita",
+        "Stand My Heroes Piece of Truth ita",
+        "Stand My Heroes ita",
+        "StandMyHeroes",
+        "Stando My Heroes",
+        "Stand My Heroes Piece of Tru",
+        "Stand My Heroes serie",
+        "Stand My Heroes Piece of Truth anime"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "actors songs connection": {
+      "key": "actors songs connection",
+      "title": "Actors: Songs Connection",
+      "jtitle": "Actors: Songs Connection",
+      "aliases": [
+        "Actors Songs Connection",
+        "Actors anime",
+        "Actors Songs Connection ita",
+        "Actors Connection",
+        "Actors Song Connection",
+        "Actors Songs Connection sub ita",
+        "Actors Songs",
+        "Actors connection anime",
+        "Actors songs conection",
+        "Actors song connection anime"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "alice in deadly school": {
+      "key": "alice in deadly school",
+      "title": "Alice in Deadly School",
+      "jtitle": "Alice in Deadly School",
+      "aliases": [
+        "Alice in Deadly School anime",
+        "Alice in Deadly School sub ita",
+        "Alice in Deadly School ita",
+        "Alice in Deadly School film",
+        "Alice in Dedly School",
+        "Alice in Deadly Scool",
+        "Alice in Deadly School ova",
+        "Alice in Deadly School serie",
+        "Alice in Deadly School sub"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "keishichou tokumubu tokushu kyouakuhan taisakushitsu dainanaka tokunana": {
+      "key": "keishichou tokumubu tokushu kyouakuhan taisakushitsu dainanaka tokunana",
+      "title": "Keishichou Tokumubu Tokushu Kyouakuhan Taisakushitsu Dainanaka: Tokunana",
+      "jtitle": "Keishichou Tokumubu Tokushu Kyouakuhan Taisakushitsu Dainanaka: Tokunana",
+      "aliases": [
+        "Tokunana",
+        "Keishichou Tokumubu",
+        "Tokunana anime",
+        "Tokunana sub ita",
+        "Tokunana ita",
+        "Tokunana serie",
+        "Keishicho Tokumubu Tokushu Kyouakuhan",
+        "Tokunana Dainanaka",
+        "Tokunana serie anime",
+        "Tokunana Keishichou",
+        "Tokunana sub",
+        "Tokunana anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "sora no aosa wo shiru hito yo": {
+      "key": "sora no aosa wo shiru hito yo",
+      "title": "Sora no Aosa wo Shiru Hito yo",
+      "jtitle": "Her Blue Sky",
+      "aliases": [
+        "Sora no Aosa",
+        "Her Blue Sky anime",
+        "Her Blue Sky film",
+        "Sora no Aosa wo Shiru Hitoyo",
+        "Sora no Aosa wo Shiru Hito yo ita",
+        "Her Blue Sky sub ita",
+        "Sora no Aosa sub ita",
+        "Sora no Aosa film",
+        "Sora no Aosa wo Shiru Hito yo movie"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "darwin s game": {
+      "key": "darwin s game",
+      "title": "Darwin's Game",
+      "jtitle": "Darwin's Game",
+      "aliases": [
+        "Darwins Game",
+        "Darwin Game",
+        "Darwins Game anime",
+        "Darwin's Game sub ita",
+        "Darwin's Game ita",
+        "Darwin's Game serie",
+        "Darwins Game anime ita",
+        "Darwin s Game",
+        "Darvin's Game",
+        "Darwin Game anime",
+        "Darwin's Game sub"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "pet": {
+      "key": "pet",
+      "title": "Pet",
+      "jtitle": "Pet",
+      "aliases": [
+        "Pet anime",
+        "Pet sub ita",
+        "Pet serie",
+        "Pet ita",
+        "Pet anime ita",
+        "Pet serie anime",
+        "Pet anime sub",
+        "Pet 2020",
+        "Pet serie tv",
+        "Pet anime serie"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "kurokami": {
+      "key": "kurokami",
+      "title": "Kurokami",
+      "jtitle": "Kurokami",
+      "aliases": [
+        "Kuro Kami",
+        "Kurokami The Animation",
+        "Kurokami anime",
+        "Kurokami sub ita",
+        "Kurokami ita",
+        "Kurokami serie",
+        "Kuro Kami anime",
+        "Kurokami serie anime",
+        "Kuro Kami sub ita",
+        "Kurokami anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
+    },
+    "trickster": {
+      "key": "trickster",
+      "title": "Trickster",
+      "jtitle": "Trickster: Edogawa Ranpo \"Shounen Tanteidan\" yori",
+      "aliases": [
+        "Trickster anime",
+        "Trickster sub ita",
+        "Trickster Edogawa Ranpo",
+        "Shounen Tanteidan",
+        "Trickster ita",
+        "Trickster serie",
+        "Trickster anime ita",
+        "Trickster Edogawa Ranpo Shounen Tanteidan",
+        "Trickster Edogawa",
+        "Trickster anime sub",
+        "Trickster serie anime"
+      ],
+      "updatedAt": "2026-12-07T10:09:15.562Z"
     }
   },
   "searchIndex": {},
