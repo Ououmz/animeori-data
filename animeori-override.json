@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 132,
-  "updatedAt": "2026-12-07T10:03:11.997Z",
+  "updatedAt": "2026-12-07T10:03:13.391Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -20878,6 +20878,375 @@
         "Sekaiichi Hatsukoi sub"
       ],
       "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "inazuma eleven go": {
+      "key": "inazuma eleven go",
+      "title": "Inazuma Eleven Go: Galaxy",
+      "jtitle": "Inazuma Eleven Go: Galaxy",
+      "aliases": [
+        "Inazuma Eleven",
+        "Inazuma 11",
+        "Inazuma Eleven Galaxy",
+        "Inazuma Eleven Go Galaxy",
+        "Inazuma Eleven GoSerie",
+        "Inazuma ElevenGo",
+        "Inazuma ElevenGo Galaxy",
+        "Inazuma ElevenG",
+        "Inazuma Eleven 11",
+        "Inazuma Eleve",
+        "Inazuma ElevenGo ITA"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "kingdom": {
+      "key": "kingdom",
+      "title": "Kingdom",
+      "jtitle": "Kingdom",
+      "aliases": [
+        "Kingdom anime",
+        "Kingdom serie",
+        "Kingdom serie anime",
+        "Kindom",
+        "Kingdom ita",
+        "Kingdom anime ita",
+        "King dom",
+        "Kingdom serie tv",
+        "Kingdom storia",
+        "Kingdon",
+        "Kingdom sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "zoku touken ranbu hanamaru": {
+      "key": "zoku touken ranbu hanamaru",
+      "title": "Zoku Touken Ranbu: Hanamaru",
+      "jtitle": "Touken Ranbu - Hanamaru",
+      "aliases": [
+        "Touken Ranbu",
+        "Zoku Touken Ranbu",
+        "Touken Ranbu Hanamaru",
+        "Touken Ranbu Hanamaru ITA",
+        "Tocken Ranbu",
+        "Token Ranbu",
+        "Touken Ranbu Hanamaru Serie",
+        "Zoku Touken Ranbu Hanamaru",
+        "Touken Ranbu sub ita",
+        "Touken Ranbu Hanamaru Anime",
+        "Tokem Ranbu"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "kidou senshi gundam the origin zenya akai suisei": {
+      "key": "kidou senshi gundam the origin zenya akai suisei",
+      "title": "Kidou Senshi Gundam: The Origin - Zenya Akai Suisei",
+      "jtitle": "Kidou Senshi Gundam: The Origin - Zenya Akai Suisei",
+      "aliases": [
+        "Gundam The Origin",
+        "Kidou Senshi Gundam The Origin",
+        "Gundam Origin",
+        "Zenya Akai Suisei",
+        "Gundam The Origin Akai Suisei",
+        "Gundam The Origin ITA",
+        "Gundam Origin ITA",
+        "Kidou Senshi Gundam",
+        "Gundam The Origin serie",
+        "Akai Suisei",
+        "Gundam The Origin sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "cinderella chef": {
+      "key": "cinderella chef",
+      "title": "Cinderella Chef",
+      "jtitle": "Meng Qi Shi Shen",
+      "aliases": [
+        "Cinderella Chef anime",
+        "Cinderella Chef ITA",
+        "Cinderellachef",
+        "Cinderella Chef sub ita",
+        "Meng Qi Shi Shen anime",
+        "Cinderella Chef serie",
+        "Cindarella Chef",
+        "Cinderela Chef",
+        "Meng Qi Shi Shen ITA",
+        "Cinderella Chef anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "king of prism shiny seven stars": {
+      "key": "king of prism shiny seven stars",
+      "title": "King of Prism: Shiny Seven Stars",
+      "jtitle": "King of Prism: Shiny Seven Stars",
+      "aliases": [
+        "King of Prism",
+        "Shiny Seven Stars",
+        "King of Prism Shiny Seven Stars",
+        "King of Prism ITA",
+        "King of Prism serie",
+        "King of Prism Shiny Seven Stars ITA",
+        "King of Prism Seven Stars",
+        "Kingofprism",
+        "King of Prism sub ita",
+        "Shiny Seven Stars anime",
+        "King of Prism shiny"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "mirai no mirai": {
+      "key": "mirai no mirai",
+      "title": "Mirai no Mirai",
+      "jtitle": "Mirai no Mirai",
+      "aliases": [
+        "Mirai",
+        "Mirai no Mirai anime",
+        "Mirai no Mirai ITA",
+        "Mirai no Mirai movie",
+        "Mirai movie",
+        "MirainoMirai",
+        "Mirai no Mirai sub ita",
+        "Mirai no Mirai film",
+        "Mirai no Mirai serie",
+        "Mirai no Mira"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "non non biyori movie vacation": {
+      "key": "non non biyori movie vacation",
+      "title": "Non Non Biyori Movie: Vacation",
+      "jtitle": "Non Non Biyori Movie: Vacation",
+      "aliases": [
+        "Non Non Biyori",
+        "Non Non Biyori Vacation",
+        "Non Non Biyori Movie",
+        "Non Non Biyori Vacation ITA",
+        "Non Non Biyori Movie ITA",
+        "NonNonBiyori",
+        "Non Non Biyori Vacation sub ita",
+        "Non Non Biyori film",
+        "Non Non Biyori anime",
+        "Non Non Biyori Vacation movie",
+        "Non Non Biyori vication"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "boku wa imouto ni koi wo suru": {
+      "key": "boku wa imouto ni koi wo suru",
+      "title": "Boku wa Imouto ni Koi wo Suru",
+      "jtitle": "Boku wa Imouto ni Koi wo Suru",
+      "aliases": [
+        "Boku wa Imouto",
+        "Boku wa Imouto ni Koi wo Suru anime",
+        "Boku wa Imouto ni Koi wo Suru ITA",
+        "Boku wa Imouto ITA",
+        "Boku wa Imouto ni Koi wo Suru sub ita",
+        "Boku wa Imouto ni Koi wo Suru movie",
+        "Boku wa Imouto ni Koi wo Suru serie",
+        "Bokuwa Imouto",
+        "Boku wa Imouto ni koi"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "ex arm": {
+      "key": "ex arm",
+      "title": "Ex-Arm",
+      "jtitle": "EX-ARM",
+      "aliases": [
+        "Ex Arm",
+        "EX-ARM anime",
+        "EX-ARM ITA",
+        "Exarm",
+        "Ex-Arm serie",
+        "EX-ARM sub ita",
+        "Ex Arm serie",
+        "Exarm anime",
+        "Exarm ita"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.868Z"
+    },
+    "oshi ga budoukan ittekuretara shinu": {
+      "key": "oshi ga budoukan ittekuretara shinu",
+      "title": "Oshi ga Budoukan Ittekuretara Shinu",
+      "jtitle": "If My Favorite Pop Idol Made It to the Budokan, I Would Die",
+      "aliases": [
+        "If My Favorite Pop Idol Made It to the Budokan I Would Die",
+        "Oshi ga Budokan",
+        "Oshi ga Budoukan",
+        "Oshigabudokan",
+        "Oshi ga Budokan Ittekuretara Shinu",
+        "If My Favorite Pop Idol",
+        "Oshi ga Budokan I Would Die",
+        "Oshi ga Budoukan Ittekuretara",
+        "Oshi ga Budokan anime",
+        "Oshi ga Budoukan Shinu",
+        "Oshi ga Budoukan I Would Die"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "rifle is beautiful": {
+      "key": "rifle is beautiful",
+      "title": "Rifle Is Beautiful",
+      "jtitle": "Chidori RSC",
+      "aliases": [
+        "Rifle is Beautiful anime",
+        "Rifleisbeautiful",
+        "Rifle Is Bautiful",
+        "Rifle is Bitiful",
+        "Rifle is Beatiful",
+        "Chidori R.S.C.",
+        "Chidori RSC anime",
+        "Rifle is Beautiful ita",
+        "Rifle is Beutiful",
+        "Rifle is Beautiful sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "asteroid in love": {
+      "key": "asteroid in love",
+      "title": "Asteroid in Love",
+      "jtitle": "Koisuru Asteroid",
+      "aliases": [
+        "Asteroid in Love anime",
+        "Koisuru Asteroid anime",
+        "Koi suru Asteroid",
+        "Asteroidinlove",
+        "Koisuru Astaroid",
+        "Koisuru Asteroide",
+        "Asteroid in Love sub",
+        "Koisuru Asteroid ita",
+        "Koisuru Asteroid sub",
+        "Asteroidinlove anime"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "dropout idol fruit tart": {
+      "key": "dropout idol fruit tart",
+      "title": "Dropout Idol Fruit Tart",
+      "jtitle": "Ochikobore Fruit Tart",
+      "aliases": [
+        "Ochikobore Fruit Tart anime",
+        "Fruit Tart",
+        "Dropout Idol Fruit Tart anime",
+        "Ochikobore Fruittart",
+        "Dropout Idol Fruittart",
+        "Ochikobore Fruit Tart ita",
+        "Ochikobore Fruit Tart sub",
+        "Dropout Idol Fruit Tart sub",
+        "Ochikobore Fruittart anime"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "ahiru no sora": {
+      "key": "ahiru no sora",
+      "title": "Ahiru no Sora",
+      "jtitle": "Ahiru no Sora",
+      "aliases": [
+        "Ahiru no Sora anime",
+        "Ahirunosora",
+        "Ahiru no Sora ita",
+        "Ahiru no Sora sub",
+        "Ahiru no Sora streaming",
+        "Airo no Sora",
+        "Ahiru no Sora sub ita",
+        "Ahiru no Sora serie",
+        "Ahiru no Sora completo",
+        "Ahiru no Sora eng",
+        "Ahiru no Sora sub ita streaming"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "acchi kocchi": {
+      "key": "acchi kocchi",
+      "title": "Acchi Kocchi",
+      "jtitle": "Place to Place",
+      "aliases": [
+        "Acchi Kocchi anime",
+        "Acchikocchi",
+        "Achi Kochi",
+        "Achi Kocchi",
+        "Acchi Kochi",
+        "Place to Place anime",
+        "Acchi Kocchi ita",
+        "Acchi Kocchi sub",
+        "Acchi Kocchi sub ita",
+        "Acchi Kocchi streaming"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "yu degli spettri": {
+      "key": "yu degli spettri",
+      "title": "Yu Degli Spettri",
+      "jtitle": "Yuu☆Yuu☆Hakusho",
+      "aliases": [
+        "Yuu Yuu Hakusho",
+        "Yu Yu Hakusho",
+        "Yu Yu Hakusho anime",
+        "Yu degli spettri anime",
+        "Yudeglispettri",
+        "Yu Yu Hakusho sub",
+        "Yu Yu Hakusho ita",
+        "Yu Yu Hakusho streaming",
+        "Yu degli spettri streaming",
+        "Yu Yu Hakusho serie",
+        "Yu Yu Hakusho completo"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "tokyo godfathers": {
+      "key": "tokyo godfathers",
+      "title": "Tokyo Godfathers",
+      "jtitle": "Tokyo Godfathers",
+      "aliases": [
+        "Tokyo Godfathers anime",
+        "Tokyo Godfathers film",
+        "Tokyo Godfathers ita",
+        "Tokyo Godfathers sub",
+        "Tokyo Godfathers movie",
+        "Tokyo Godfathers streaming",
+        "TokyoGodfathers",
+        "Tokio Godfathers",
+        "Tokyo Godfathers sub ita",
+        "Tokyo Godfathers completo",
+        "Tokyo Godfathers film completo"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "dragonaut the resonance": {
+      "key": "dragonaut the resonance",
+      "title": "Dragonaut: The Resonance",
+      "jtitle": "Dragonaut - The Resonance",
+      "aliases": [
+        "Dragonaut The Resonance",
+        "Dragonaut",
+        "Dragonaut The Resonance anime",
+        "Dragonaut The Resonance ita",
+        "Dragonaut The Resonance sub",
+        "Dragonaut The Resonance streaming",
+        "Dragonaut TheResonance",
+        "Dragonaut The Resonance serie",
+        "Dragonaut Resonance",
+        "Dragonaut The Resonance sub ita",
+        "Dragonaut The Resonance completo"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "sengoku basara": {
+      "key": "sengoku basara",
+      "title": "Sengoku Basara",
+      "jtitle": "Sengoku Basara: Samurai Kings",
+      "aliases": [
+        "Sengoku Basara Samurai Kings",
+        "Sengoku Basara anime",
+        "Sengoku Basara ita",
+        "Sengoku Basara sub",
+        "Sengoku Basara streaming",
+        "Sengokubasara",
+        "Sengoku Basara Samurai Kings anime",
+        "Sengoku Basara serie",
+        "Sengoku Basara sub ita",
+        "Sengoku Basara completo",
+        "Sengoku Basara Samurai Kings sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:13.391Z"
     }
   },
   "searchIndex": {},
