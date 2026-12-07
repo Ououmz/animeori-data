@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 255,
-  "updatedAt": "2026-12-07T10:23:24.222Z",
+  "version": 258,
+  "updatedAt": "2026-12-07T10:23:42.740Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -48778,6 +48778,509 @@
         "Tenkou saki no bishoujo"
       ],
       "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "art of fighting l occhio di sirio": {
+      "key": "art of fighting l occhio di sirio",
+      "title": "Art of Fighting - L'occhio di Sirio",
+      "jtitle": "Battle Spirits: Ryuuko no Ken",
+      "aliases": [
+        "Art of Fighting",
+        "Locchio di Sirio",
+        "Battle Spirits Ryuuko no Ken",
+        "Ryuuko no Ken",
+        "Art of Fighting Sirio",
+        "Arte of Fighting",
+        "Locchio di Sirio anime",
+        "Art of Fighting locchiodisirio",
+        "Art of Faiting",
+        "Battle Spirits Art of Fighting"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "questa allegra gioventu": {
+      "key": "questa allegra gioventu",
+      "title": "Questa allegra gioventù",
+      "jtitle": "Hiatari Ryoukou",
+      "aliases": [
+        "Questa allegra gioventu",
+        "Questa allegra gioventu anime",
+        "Allegra gioventu",
+        "Hiatari Ryoko",
+        "Hiatari Rioukou",
+        "Questa allegra gioventù anime",
+        "Hiatary Ryoukou",
+        "Questaallegra gioventu"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "tenchi in tokyo": {
+      "key": "tenchi in tokyo",
+      "title": "Tenchi in Tokyo",
+      "jtitle": "Shin Tenchi Muyou",
+      "aliases": [
+        "Tenchi Muyo in Tokyo",
+        "Tenchi in Tokio",
+        "Tenchi Tokyo",
+        "Shin Tenchi Muyo",
+        "Tenchy in Tokyo",
+        "Tenchi in Tokio anime",
+        "Tenchi in Tokyo serie",
+        "Tenchi inTokio"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "calendar men": {
+      "key": "calendar men",
+      "title": "Calendar Men",
+      "jtitle": "Time Bokan Series: Yattodetaman",
+      "aliases": [
+        "Time Bokan Yattodetaman",
+        "Yattodetaman",
+        "Calendarmen",
+        "Calendar Man",
+        "Calendar men anime",
+        "Yatodetaman",
+        "Calendar men serie",
+        "Calendarmen anime",
+        "Time Bokan Series Yattodetaman"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "muteking": {
+      "key": "muteking",
+      "title": "Muteking",
+      "jtitle": "Tondemo Senshi Muteking",
+      "aliases": [
+        "Muteking il magnifico",
+        "Muteking anime",
+        "Tondemo Senshi Muteking anime",
+        "Mutekyng",
+        "Muteking the glorious warrior",
+        "Muteking series",
+        "Mutekinge",
+        "Muteking it"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "karna the guardian": {
+      "key": "karna the guardian",
+      "title": "Karna the Guardian",
+      "jtitle": "Karna the Guardian",
+      "aliases": [
+        "Karna Guardian",
+        "Karna the guardian anime",
+        "Karna il guardiano",
+        "Karna guardiano",
+        "Karna the gardian",
+        "Karna the guardian serie",
+        "Karna the guardian italiano",
+        "Karna",
+        "Karna theguardian"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "wandance": {
+      "key": "wandance",
+      "title": "Wandance",
+      "jtitle": "Wandance",
+      "aliases": [
+        "Wan Dance",
+        "Wandance anime",
+        "Wandance manga",
+        "Wandance serie",
+        "Wandans",
+        "Wan dance anime",
+        "Wandance italia",
+        "Wandance ita",
+        "Wandance sub"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "jaadugar a witch in mongolia": {
+      "key": "jaadugar a witch in mongolia",
+      "title": "Jaadugar: A Witch in Mongolia",
+      "jtitle": "Tenmaku no Jaadugar",
+      "aliases": [
+        "Jaadugar A Witch in Mongolia",
+        "Jaadugar",
+        "Witch in Mongolia",
+        "Tenmaku no Jadugar",
+        "Jaadugar anime",
+        "Jaadugar mongolia",
+        "Jadugar a witch in mongolia",
+        "Jaadugar a witch in mongolia anime",
+        "Jaadugar manga"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "thunder": {
+      "key": "thunder",
+      "title": "Thunder",
+      "jtitle": "Thunder",
+      "aliases": [
+        "Thunder anime",
+        "Thunder serie",
+        "Thunder italia",
+        "Thunder cartone",
+        "Thunder film",
+        "Thundere",
+        "Thunder ita",
+        "Thunder anime serie",
+        "Thunder serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "kamui he s behind you": {
+      "key": "kamui he s behind you",
+      "title": "KAMUI: He's Behind You",
+      "jtitle": "Ushiro no Shoumen Kamui-san",
+      "aliases": [
+        "KAMUI He's Behind You",
+        "Kamui Hes Behind You",
+        "Kamui He is Behind You",
+        "Ushiro no Shomen Kamui-san",
+        "Kamui dietro di te",
+        "Kamui",
+        "Kamui Hes Behind You anime",
+        "Kamui hesbehindyou",
+        "Ushiro no Shoumen Kamuisan"
+      ],
+      "updatedAt": "2026-12-07T10:23:32.648Z"
+    },
+    "the world is dancing": {
+      "key": "the world is dancing",
+      "title": "The World Is Dancing",
+      "jtitle": "World Is Dancing",
+      "aliases": [
+        "The WorldIsDancing",
+        "The World Iz Dancing",
+        "WorldIsDancing",
+        "Il mondo che danza",
+        "The Worldis Dancin",
+        "TheWorlIsDancing",
+        "The World Eis Dancing",
+        "The Worldy Is Dancing"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "chainsmoker cat": {
+      "key": "chainsmoker cat",
+      "title": "Chainsmoker Cat",
+      "jtitle": "Yani Neko",
+      "aliases": [
+        "Yanineko",
+        "Censmoker Cat",
+        "Chain Smoker Cat",
+        "Gatto fumatore",
+        "ChainsmokerKat",
+        "YaniNeko anime",
+        "ChainSmokerCat"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "yoroi shinden samurai troopers": {
+      "key": "yoroi shinden samurai troopers",
+      "title": "Yoroi-Shinden Samurai Troopers",
+      "jtitle": "Yoroi Shin Den Samurai Troopers",
+      "aliases": [
+        "Yoroi Shinden Samurai Troopers",
+        "Samurai Troopers",
+        "YoroiShinDen",
+        "Yoroi Shinden",
+        "Yoroi Shindhen Samurai Troopers",
+        "Yoroi Sciinden",
+        "Samurai Troopers Yoroi",
+        "Yoroi Shinden Samurai",
+        "YoroiScinden",
+        "Yoroi Shin Den"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "the ribbon hero": {
+      "key": "the ribbon hero",
+      "title": "The Ribbon Hero",
+      "jtitle": "The Ribbon Hero",
+      "aliases": [
+        "Ribbon Hero",
+        "L'eroe col nastro",
+        "TheRibbonHero",
+        "The Rhibbon Hero",
+        "RibbonHero",
+        "The Ribon Hero",
+        "The RibonHero",
+        "The RibbonEro",
+        "The Ribbon Hero anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "kill blue": {
+      "key": "kill blue",
+      "title": "Kill Blue",
+      "jtitle": "Kill Ao",
+      "aliases": [
+        "Kil Blue",
+        "KillBlu",
+        "Kill Blu",
+        "Kill Blue anime",
+        "KilBlu",
+        "KillBlue",
+        "Killu Blue",
+        "KilluBlu"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "you and i are polar opposites": {
+      "key": "you and i are polar opposites",
+      "title": "You and I Are Polar Opposites",
+      "jtitle": "Seihantai na Kimi to Boku",
+      "aliases": [
+        "Polar Opposites",
+        "Seihantai",
+        "You and I Polar Opposites",
+        "Siamo opposti",
+        "Seihantai na Kimi",
+        "You and I Are PolarOpposites",
+        "Seihantai na Kimi toBoku",
+        "You and I PolarOpposites"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "il fantastico mondo di paul": {
+      "key": "il fantastico mondo di paul",
+      "title": "Il fantastico mondo di Paul",
+      "jtitle": "Paul no Miracle Daisakusen",
+      "aliases": [
+        "Il mondo di Paul",
+        "Paul mondo",
+        "Il fantastico mondo",
+        "Paul no Miracle",
+        "Il fantastico mondo diPaul",
+        "Fantastico mondo di Paul",
+        "PaulMiracleDaisakusen",
+        "Il mondo di paul anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "iron wok jan": {
+      "key": "iron wok jan",
+      "title": "Iron Wok Jan",
+      "jtitle": "Tetsunabe no Jan",
+      "aliases": [
+        "Iron Wok Yan",
+        "Tetsunabe no Yan",
+        "IronWokJan",
+        "Iron WokJyan",
+        "Iron Wok Gia",
+        "Tetsunabe Jan",
+        "IronWokYan",
+        "Iron Wok Jian"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "mebius dust": {
+      "key": "mebius dust",
+      "title": "Mebius Dust",
+      "jtitle": "Mebius Dust",
+      "aliases": [
+        "Mobius Dust",
+        "MebiusDust",
+        "MobiusDust",
+        "Mebius Dast",
+        "Mebius Dust anime",
+        "MebiusDas",
+        "MebiusDusto",
+        "Mebius Dast anime",
+        "MebiusDast"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "bite the bullet": {
+      "key": "bite the bullet",
+      "title": "Bite the Bullet",
+      "jtitle": "Bite the Bullet",
+      "aliases": [
+        "Bite theBullet",
+        "Bit the Bullet",
+        "Bait the Bullet",
+        "Bite theBullett",
+        "Bite the Bullet anime",
+        "Bite the Bulletta",
+        "Bite the Bulete",
+        "Bite theBulit",
+        "Byte the Bullet"
+      ],
+      "updatedAt": "2026-12-07T10:23:37.505Z"
+    },
+    "bongchon bride": {
+      "key": "bongchon bride",
+      "title": "Bongchon Bride",
+      "jtitle": "Bongchon Gaksi",
+      "aliases": [
+        "Bong-chon Bride",
+        "Bongchong Bride",
+        "Boncion Bride",
+        "Bongchon Gaxi",
+        "Bongchon Bride anime",
+        "Bong chong bride",
+        "Bongchong Gaksi",
+        "Bongion Bride",
+        "Sposa di Bongchon"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "dragonite and the special delivery": {
+      "key": "dragonite and the special delivery",
+      "title": "Dragonite and the Special Delivery",
+      "jtitle": "Kairyuu to Yuubinyasan",
+      "aliases": [
+        "Dragonite special delivery",
+        "Dragonite postino",
+        "Kairyu to Yubinyasan",
+        "Dragonite e la consegna speciale",
+        "Dregonite special delivery",
+        "Dragonite special delivey",
+        "Pokemon Kairyuu",
+        "Dragonite il postino"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "shurato l epica degli dei celesti": {
+      "key": "shurato l epica degli dei celesti",
+      "title": "Shurato - L'epica degli dei celesti",
+      "jtitle": "Tenkuu Senki Shurato",
+      "aliases": [
+        "Shurato",
+        "L'epica degli dei celesti",
+        "Shurato epica degli dei",
+        "Shurato anime",
+        "Surato",
+        "Scurato",
+        "Tenku Senki Shurato",
+        "Shurato epica dei celesti",
+        "Shurato serie"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "aooni the blue monster": {
+      "key": "aooni the blue monster",
+      "title": "Aooni The Blue Monster",
+      "jtitle": "Ao Oni",
+      "aliases": [
+        "Aooni",
+        "Blue Monster",
+        "Aooni anime",
+        "Ao oni blue monster",
+        "Ao onii",
+        "Auo oni",
+        "Aooni mostro blu",
+        "Ao-oni"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "aooni": {
+      "key": "aooni",
+      "title": "Aooni",
+      "jtitle": "Ao Oni",
+      "aliases": [
+        "Aooni anime",
+        "Ao oni horror",
+        "Ao oni serie",
+        "Aooni film",
+        "Aooni gacha",
+        "Aooni game anime",
+        "Ao-oni",
+        "Auo oni",
+        "Ao onii"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "il magico mondo di gigi": {
+      "key": "il magico mondo di gigi",
+      "title": "Il magico mondo di Gigì",
+      "jtitle": "Mahou no Princess Minky Momo",
+      "aliases": [
+        "Gigi",
+        "Magico mondo di Gigi",
+        "Minky Momo",
+        "Principessa Gigi",
+        "Gigi anime",
+        "Il mondo di Gigi",
+        "Minki Momo",
+        "Mahou no Princess",
+        "Gigi la principessa"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "tanto tempo fa gigi": {
+      "key": "tanto tempo fa gigi",
+      "title": "Tanto tempo fa… Gigì",
+      "jtitle": "Mahou no Princess Minky Momo: Yume wo Dakishimete",
+      "aliases": [
+        "Tanto tempo fa Gigi",
+        "Mahou no Princess Minky Momo Yume",
+        "Gigi seconda serie",
+        "Minky Momo seconda serie",
+        "Gigi anni 90",
+        "Tanto tempo fa Gigì",
+        "Minky Momo Yume wo Dakishimete",
+        "Gigi nuove avventure",
+        "Minki Momo Yume",
+        "Gigi seconda serie anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "hajime no ippo boxer no kobushi": {
+      "key": "hajime no ippo boxer no kobushi",
+      "title": "Hajime no Ippo: Boxer no Kobushi",
+      "jtitle": "Fighting Spirit",
+      "aliases": [
+        "Hajime no Ippo",
+        "Ippo",
+        "Boxer no Kobushi",
+        "Hajime no Ippo Boxer no Kobushi",
+        "Ippo boxer",
+        "Hajime no Ipo",
+        "Hajime no Ippo OAV",
+        "Fighting Spirit OAV",
+        "Ippo pugno del pugile"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "hajime no ippo champion road": {
+      "key": "hajime no ippo champion road",
+      "title": "Hajime no Ippo: Champion Road",
+      "jtitle": "Fighting Spirit: Champion Road",
+      "aliases": [
+        "Ippo Champion Road",
+        "Hajime no Ippo Champion Road",
+        "Fighting Spirit Champion Road",
+        "Champion Road",
+        "Ippo film",
+        "Hajime no Ippo film",
+        "Ippo speciale",
+        "Ippo campione",
+        "Hajime no Ippo Road",
+        "Fighting Spirit Special"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
+    },
+    "hajime no ippo mashiba vs kimura": {
+      "key": "hajime no ippo mashiba vs kimura",
+      "title": "Hajime no Ippo: Mashiba vs. Kimura",
+      "jtitle": "Fighting Spirit: Mashiba vs. Kimura",
+      "aliases": [
+        "Mashiba vs Kimura",
+        "Hajime no Ippo Mashiba vs Kimura",
+        "Ippo Mashiba Kimura",
+        "Fighting Spirit Mashiba vs Kimura",
+        "Mashiba Kimura",
+        "Ippo speciale Mashiba",
+        "Hajime no Ippo OVA",
+        "Mashiba contro Kimura",
+        "Hajime no Ipo Mashiba",
+        "Ippo Mashiba vs Kimura anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:42.740Z"
     }
   },
   "searchIndex": {},
@@ -48820,6 +49323,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639022769-xtkqu",
+      "timestamp": "2026-12-07T10:23:42.740Z",
+      "section": "anime",
+      "summary": "Indicizzate 1762 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639004252-pdxpy",
       "timestamp": "2026-12-07T10:23:24.222Z",
@@ -49113,12 +49622,6 @@
       "timestamp": "2026-12-07T10:02:58.452Z",
       "section": "anime",
       "summary": "Indicizzate 742 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637764520-izzmw",
-      "timestamp": "2026-12-07T10:02:44.511Z",
-      "section": "anime",
-      "summary": "Indicizzate 977 serie uniche con alias ed errori AI"
     }
   ]
 }
