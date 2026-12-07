@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 336,
-  "updatedAt": "2026-12-07T14:09:14.465Z",
+  "version": 337,
+  "updatedAt": "2026-12-07T14:10:53.000Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -63836,6 +63836,176 @@
         "Hayate no gotku"
       ],
       "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "hundred": {
+      "key": "hundred",
+      "title": "Hundred",
+      "jtitle": "Hundred",
+      "aliases": [
+        "Hundread",
+        "Handred",
+        "Hundre",
+        "Hunderd",
+        "Serie Hundred",
+        "Anime Hundred",
+        "Hundred ita",
+        "Hundrerd",
+        "Hunded"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "danshi koukousei no nichijou": {
+      "key": "danshi koukousei no nichijou",
+      "title": "Danshi Koukousei no Nichijou",
+      "jtitle": "Daily Lives of High School Boys",
+      "aliases": [
+        "Danshi Koukosei",
+        "Danshi Nichijou",
+        "Daily Lives High School Boys",
+        "Danskikoukousei",
+        "Danshi Koukousei no Nichijo",
+        "Danshi Koukosei no Nichijou",
+        "Nichijou dei ragazzi",
+        "Daily Lives",
+        "Danshi koukusei"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "seitokai no ichizon": {
+      "key": "seitokai no ichizon",
+      "title": "Seitokai no Ichizon",
+      "jtitle": "Student Council's Discretion",
+      "aliases": [
+        "Student Councils Discretion",
+        "Seitokai Ichizon",
+        "Seitokainoiichizon",
+        "Seitokai no ichizon ita",
+        "Student Council Discretion",
+        "Seitokai",
+        "Seitokai no ichison",
+        "Seitokai no ichijon"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "kami nomi zo shiru sekai": {
+      "key": "kami nomi zo shiru sekai",
+      "title": "Kami nomi zo Shiru Sekai",
+      "jtitle": "The World God Only Knows",
+      "aliases": [
+        "Kaminomi",
+        "Kami nomi zo shiru sekai ita",
+        "The World God Only Knows anime",
+        "Kaminomizoshirusekai",
+        "Kami nomi",
+        "Kaminomi zo shiru sekai",
+        "Kami nomi zo shiru sekai anime",
+        "World God Only Knows"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "boku wa tomodachi ga sukunai": {
+      "key": "boku wa tomodachi ga sukunai",
+      "title": "Boku wa Tomodachi ga Sukunai",
+      "jtitle": "Haganai: I don't have many friends",
+      "aliases": [
+        "Haganai",
+        "Boku wa tomodachi",
+        "Bokuwa tomodachi ga sukunai",
+        "Tomodachi ga sukunai",
+        "Haganai anime",
+        "Bokuwa tomodachi",
+        "Boku wa tomodachi ga sukunai ita",
+        "Haganai ita",
+        "Boku wa tomodachi ga sukuna",
+        "Haganay"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "angel beats": {
+      "key": "angel beats",
+      "title": "Angel Beats",
+      "jtitle": "Angel Beats",
+      "aliases": [
+        "Angelbeats",
+        "Angel beat",
+        "Anjel beats",
+        "Angel biits",
+        "Angel beats ita",
+        "Angel beats serie",
+        "Angel beats anime",
+        "Anjel biits",
+        "Angel beatz"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "nourin": {
+      "key": "nourin",
+      "title": "Nourin",
+      "jtitle": "No-Rin",
+      "aliases": [
+        "Norin",
+        "Nourin anime",
+        "Nourin ita",
+        "No rin",
+        "Nourinn",
+        "Norin anime",
+        "Nourin serie",
+        "No-Rin anime"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "uta no prince sama maji love 1000": {
+      "key": "uta no prince sama maji love 1000",
+      "title": "Uta no Prince-sama: Maji Love 1000%",
+      "jtitle": "Uta no Prince Sama",
+      "aliases": [
+        "Uta no Prince-sama",
+        "Uta no Prince Sama Maji Love",
+        "UtanoPrinceSama",
+        "Uta no prince",
+        "Uta no prince sama 1000",
+        "Maji Love 1000",
+        "Utapri",
+        "Uta no prince sama ita",
+        "Uta no prine sama",
+        "Uta no prince sama majilove"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "uta no prince sama maji love 2000": {
+      "key": "uta no prince sama maji love 2000",
+      "title": "Uta no Prince-Sama: Maji Love 2000%",
+      "jtitle": "Uta no Prince Sama",
+      "aliases": [
+        "Uta no Prince-sama",
+        "Uta no Prince Sama Maji Love",
+        "UtanoPrinceSama",
+        "Uta no prince",
+        "Uta no prince sama 2000",
+        "Maji Love 2000",
+        "Utapri",
+        "Uta no prince sama ita",
+        "Uta no prine sama",
+        "Uta no prince sama majilove"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "uta no prince sama maji love revolutions": {
+      "key": "uta no prince sama maji love revolutions",
+      "title": "Uta no Prince-sama: Maji Love Revolutions",
+      "jtitle": "Uta no Prince Sama Revolutions",
+      "aliases": [
+        "Uta no Prince-sama Revolutions",
+        "Uta no Prince Sama Maji Love Revolutions",
+        "Utapri Revolutions",
+        "Uta no prince revolutions",
+        "Uta no prince sama maji love revolution",
+        "UtanoPrinceSama Revolutions",
+        "Uta no prince sama maji love revolutions ita",
+        "Utapri revolution",
+        "Uta no prince sama revoluctions"
+      ],
+      "updatedAt": "2026-12-07T14:10:53.000Z"
     }
   },
   "searchIndex": {},
