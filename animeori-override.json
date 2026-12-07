@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 180,
-  "updatedAt": "2026-12-07T10:11:51.648Z",
+  "version": 181,
+  "updatedAt": "2026-12-07T10:12:05.326Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -31375,6 +31375,542 @@
         "Red Garden serie tv"
       ],
       "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "mou ippon": {
+      "key": "mou ippon",
+      "title": "Mou Ippon",
+      "jtitle": "\"Ippon\" again",
+      "aliases": [
+        "Ippon Again",
+        "Mou Ippon Judo",
+        "Mo Ippon",
+        "Mu Ippon",
+        "Mou Ipon",
+        "Ippon",
+        "Mou Ippon Anime",
+        "Mo Ipon",
+        "Moippon",
+        "Ippon Again Anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "kaina of the great snow sea": {
+      "key": "kaina of the great snow sea",
+      "title": "Kaina of the Great Snow Sea",
+      "jtitle": "Ooyukiumi no Kaina",
+      "aliases": [
+        "Kaina of the Great Snow",
+        "Kaina Great Snow Sea",
+        "Oyukiumi no Kaina",
+        "Kaina Snow Sea",
+        "Kaina di Great Snow Sea",
+        "Kaina Grande Mare di Neve",
+        "Kaina Anime",
+        "Kaina del Grande Mare di Neve",
+        "Kaina Great Snow"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "the reincarnation of the strongest exorcist in another world": {
+      "key": "the reincarnation of the strongest exorcist in another world",
+      "title": "The Reincarnation of the Strongest Exorcist in Another World",
+      "jtitle": "Saikyou Onmyouji no Isekai Tenseiki",
+      "aliases": [
+        "The Reincarnation of the Strongest Exorcist",
+        "Strongest Exorcist in Another World",
+        "Saikyo Onmyoji",
+        "Exorcist in Another World",
+        "Reincarnazione Esorcista",
+        "Saikyou Onmyouji",
+        "Isekai Tenseiki",
+        "Strongest Exorcist Anime",
+        "Esorcista in un altro mondo",
+        "Saikyo Onmyouji"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "tomo chan wa onnanoko": {
+      "key": "tomo chan wa onnanoko",
+      "title": "Tomo-chan wa Onnanoko",
+      "jtitle": "Tomo-chan Is a Girl",
+      "aliases": [
+        "Tomo Chan",
+        "Tomo Chan Wa Onna no ko",
+        "Tomochan",
+        "Tomo chan Onnanoko",
+        "Tomo chan Girl",
+        "Tomo chan wa Onano ko",
+        "Tomochanwaonnanoko",
+        "Tomo-chan wa Onnanoko Anime",
+        "Tomochan Is a Girl"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "tsundere akuyaku reijou liselotte to jikkyou no endou kun to kaisetsu no kobayashi san": {
+      "key": "tsundere akuyaku reijou liselotte to jikkyou no endou kun to kaisetsu no kobayashi san",
+      "title": "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endou-kun to Kaisetsu no Kobayashi-san",
+      "jtitle": "Endo and Kobayashi Live! The Latest on Tsundere Villainess Lieselotte",
+      "aliases": [
+        "Tsundere Akuyaku Reijou Liselotte",
+        "Endo and Kobayashi Live",
+        "Tsundere Villainess Lieselotte",
+        "Tsundere Akuyaku",
+        "Endou to Kobayashi",
+        "Liselotte Anime",
+        "Endo Kobayashi Live",
+        "Tsundere Liselotte",
+        "Endo e Kobayashi",
+        "Tsundere Akuyaku Reijou",
+        "Endou-kun to Kobayashi-san"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "don t toy with me miss nagatoro 2nd attack": {
+      "key": "don t toy with me miss nagatoro 2nd attack",
+      "title": "Don't Toy with Me, Miss Nagatoro 2nd Attack",
+      "jtitle": "Ijiranaide, Nagatoro-san 2nd Attack",
+      "aliases": [
+        "Don't Toy with Me Miss Nagatoro",
+        "Ijiranaide Nagatoro-san",
+        "Nagatoro 2nd Attack",
+        "Nagatoro Second Attack",
+        "Don't Toy with Me Nagatoro",
+        "Nagatoro Anime",
+        "Ijiranaide Nagatoro",
+        "Non scherzare con me Nagatoro",
+        "Nagatoro-san",
+        "Nagatoro 2",
+        "Dont Toy with Me Nagatoro"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "renai flops": {
+      "key": "renai flops",
+      "title": "Renai Flops",
+      "jtitle": "Love Flops",
+      "aliases": [
+        "Renai Flop",
+        "Flops Anime",
+        "Renai Flops Anime",
+        "Renai Furoppu",
+        "Love Flops Anime",
+        "Renai",
+        "Renai Flops Sub",
+        "Renai Flops ITA",
+        "Flops"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "a herbivorous dragon of 5 000 years gets unfairly villainized": {
+      "key": "a herbivorous dragon of 5 000 years gets unfairly villainized",
+      "title": "A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized",
+      "jtitle": "Yowai 5000-nen no Soushoku Dragon, Iwarenaki Jaryuu Nintei",
+      "aliases": [
+        "Herbivorous Dragon of 5000 Years",
+        "Yowai 5000-nen no Soushoku Dragon",
+        "5000 Year Herbivorous Dragon",
+        "A Herbivorous Dragon",
+        "Soushoku Dragon",
+        "Drago erbivoro 5000 anni",
+        "Herbivorous Dragon Anime",
+        "Yowai 5000-nen",
+        "Drago erbivoro anime",
+        "5000 anni drago erbivoro",
+        "Herbivorous Dragon Villainized"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "nights with a cat": {
+      "key": "nights with a cat",
+      "title": "Nights with a Cat",
+      "jtitle": "Yoru wa Neko to Issho",
+      "aliases": [
+        "Nights with Cat",
+        "Yoru wa Neko",
+        "Notte con un gatto",
+        "Yoru wa Neko to Isho",
+        "Anime gatto",
+        "Nights with a Cat Anime",
+        "Yoruwa Nekotoissho",
+        "Gatto anime",
+        "Yoru wa Neko to Issho Anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "the aristocrat s otherworldly adventure serving gods who go too far": {
+      "key": "the aristocrat s otherworldly adventure serving gods who go too far",
+      "title": "The Aristocrat’s Otherworldly Adventure: Serving Gods Who Go Too Far",
+      "jtitle": "Tensei Kizoku no Isekai Boukenroku: Jichou wo Shiranai Kamigami no Shito",
+      "aliases": [
+        "The Aristocrat’s Otherworldly Adventure",
+        "Tensei Kizoku no Isekai Boukenroku",
+        "Aristocrat's Otherworldly Adventure",
+        "Aristocrat Adventure",
+        "Tensei Kizoku",
+        "Aristocrat Isekai",
+        "Avventura di un aristocratico",
+        "Tensei Kizoku no Isekai",
+        "Aristocrat in another world",
+        "Aristocrat's Adventure",
+        "Tensei Kizoku no Isekai Boukenroku Anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:50.094Z"
+    },
+    "the rising of the shield hero": {
+      "key": "the rising of the shield hero",
+      "title": "The Rising of the Shield Hero",
+      "jtitle": "Tate no Yuusha no Nariagari",
+      "aliases": [
+        "Shield Hero",
+        "L'eroe dello scudo",
+        "Tatenoyuusha",
+        "Tate no Yusha",
+        "Rising of the Shield Hero",
+        "L eroe dello scudo",
+        "ShieldHero",
+        "Tate no Yusha no Nariagari",
+        "The Rising of Shield Hero"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "the tale of outcasts": {
+      "key": "the tale of outcasts",
+      "title": "The Tale of Outcasts",
+      "jtitle": "Nokemono-tachi no Yoru",
+      "aliases": [
+        "Nokemono Tachi no Yoru",
+        "La storia degli emarginati",
+        "Nokemono tachi",
+        "The Tale of the Outcasts",
+        "Nokemonotachi no Yoru",
+        "Tale of Outcasts",
+        "Nokemono tachi no ioru",
+        "La storia degli emarginati anime",
+        "Nokemono tachi no yoru anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "saving 80 000 gold in another world for my retirement": {
+      "key": "saving 80 000 gold in another world for my retirement",
+      "title": "Saving 80,000 Gold in Another World for My Retirement",
+      "jtitle": "Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu",
+      "aliases": [
+        "Saving 80000 Gold",
+        "Rougo ni Sonaete Isekai de",
+        "Risparmio 80000 monete d'oro",
+        "Saving 80 mila monete d'oro",
+        "Rougo ni Sonaete",
+        "Saving 80k gold",
+        "Saving 80000 gold in another world",
+        "Salvare 80000 monete d'oro",
+        "80000 monete d'oro",
+        "Rougo ni Sonaete Isekai",
+        "Saving 80000 gold retirement",
+        "Saving 80 000 gold"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "tekken bloodline": {
+      "key": "tekken bloodline",
+      "title": "Tekken: Bloodline",
+      "jtitle": "Tekken: Bloodline",
+      "aliases": [
+        "Tekken Bloodline",
+        "Tekken",
+        "Tekken Blood line",
+        "Tekken Bloodline anime",
+        "Tekken blood line serie",
+        "Tekken bloodline netflix",
+        "Tekken serie",
+        "Tekken sangue",
+        "Tekken bloodline ita",
+        "Tekken blood line ita",
+        "Tekken bloode line",
+        "Tekken bloodline serie"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "yojouhan shinwa taikei": {
+      "key": "yojouhan shinwa taikei",
+      "title": "Yojouhan Shinwa Taikei",
+      "jtitle": "The Tatami Galaxy",
+      "aliases": [
+        "Tatami Galaxy",
+        "Yojohan Shinwa Taikei",
+        "Yojoan Shinwa Taikei",
+        "La galassia dei tatami",
+        "Tatami Galaxi",
+        "Yojouhan",
+        "Shinwa Taikei",
+        "Tatami galaxy anime",
+        "Yojouhan shinwa",
+        "Yojouhan shinwa taikei ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "i got a cheat skill in another world and became unrivaled in the real world too": {
+      "key": "i got a cheat skill in another world and became unrivaled in the real world too",
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+      "jtitle": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+      "aliases": [
+        "I Got a Cheat Skill",
+        "Isekai de Cheat Skill",
+        "Cheat Skill in Another World",
+        "I Got a Cheat Skill anime",
+        "Cheat Skill real world",
+        "Isekai de Cheat Skill wo Te ni Shita",
+        "I got a cheat skill ita",
+        "Cheat skill another world",
+        "I Got a Cheat Skill in another world",
+        "Igot a cheat skill",
+        "Isekai de cheat skill ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "onimai i m now your sister": {
+      "key": "onimai i m now your sister",
+      "title": "Onimai: I'm Now Your Sister",
+      "jtitle": "Onii-chan wa Oshimai",
+      "aliases": [
+        "Onimai",
+        "Onimai I'm Now Your Sister",
+        "Oniichan wa Oshimai",
+        "Onimai anime",
+        "Onimai im now your sister",
+        "Oni chan wa oshimai",
+        "Onimai ita",
+        "Oni chan oshimai",
+        "Onimai sono ora tua sorella",
+        "Onimai i am now your sister",
+        "Onii chan wa oshimai anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "the fruit of evolution 2 before i knew it my life had it made": {
+      "key": "the fruit of evolution 2 before i knew it my life had it made",
+      "title": "The Fruit of Evolution 2: Before I Knew It, My Life Had It Made",
+      "jtitle": "Shin Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei",
+      "aliases": [
+        "The Fruit of Evolution 2",
+        "Shin Shinka no Mi",
+        "Fruit of Evolution 2",
+        "Shin Shinka no Mi 2",
+        "Il frutto dell'evoluzione 2",
+        "The fruit of evolution stagione 2",
+        "Shin Shinka no Mi stagione 2",
+        "Fruit of evolution secondo stagione",
+        "Shin shinka no mi shiranai",
+        "Evolution 2 anime",
+        "Il frutto dell'evoluzione",
+        "Shin Shinka no Mi 2 ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "tsurune tsunagari no issha": {
+      "key": "tsurune tsunagari no issha",
+      "title": "Tsurune: Tsunagari no Issha",
+      "jtitle": "Tsurune: Tsunagari no Issha",
+      "aliases": [
+        "Tsurune",
+        "Tsurune Tsunagari no Issha",
+        "Tsurune stagione 2",
+        "Tsurune il legame",
+        "Tsurune tsunagari no issha anime",
+        "Tsurune 2",
+        "Tsurune serie 2",
+        "Tsurune tsunagari no issha ita",
+        "Tsurune tsunagari",
+        "Tsurune issha",
+        "Tsurune legame di un colpo"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "sacrificial princess and the king of beasts": {
+      "key": "sacrificial princess and the king of beasts",
+      "title": "Sacrificial Princess and the King of Beasts",
+      "jtitle": "Niehime to Kemono no Ou",
+      "aliases": [
+        "Sacrificial Princess",
+        "La principessa sacrificale",
+        "Sacrificial princess and the king",
+        "Niehime to kemono",
+        "Principessa sacrificale e re bestia",
+        "Niehime to kemono no ou anime",
+        "Sacrificial princess anime",
+        "Niehime to kemono no ou ita",
+        "Principessa sacrificale",
+        "Sacrificial princess king of beasts"
+      ],
+      "updatedAt": "2026-12-07T10:11:57.718Z"
+    },
+    "romantic killer": {
+      "key": "romantic killer",
+      "title": "Romantic Killer",
+      "jtitle": "Romantic Killer",
+      "aliases": [
+        "RomanticKiller",
+        "Romantic Kiler",
+        "RomanticChiller",
+        "Romantikiller",
+        "Romantic Killer Anime",
+        "Romantic Killer Netflix",
+        "Romantich Killer",
+        "RomanticKiler",
+        "Romantic Killa"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "kaze no yukue": {
+      "key": "kaze no yukue",
+      "title": "Kaze no Yukue",
+      "jtitle": "The Wind's Whereabouts",
+      "aliases": [
+        "Kazenoyukue",
+        "Kaze no Iukue",
+        "Kaze no Jukue",
+        "The Winds Whereabouts",
+        "Kase no Yukue",
+        "Kaze no Yuku",
+        "Kaze no Youkue",
+        "Kazeno Yukue",
+        "Kaze no Yuckue"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "getter robo arc": {
+      "key": "getter robo arc",
+      "title": "Getter Robo Arc",
+      "jtitle": "Getter Robo Arc",
+      "aliases": [
+        "GetterRoboArc",
+        "Getter Robo Ark",
+        "Geta Robo Arc",
+        "Getter Robo Arch",
+        "Getter Robo A",
+        "Getter Arc",
+        "Geta Robo Ark",
+        "Getter Robo Ark Anime",
+        "Ghetero Robo Arc"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "akiba maid war": {
+      "key": "akiba maid war",
+      "title": "Akiba Maid War",
+      "jtitle": "Akiba Maid Sensou",
+      "aliases": [
+        "Akiba Maid War Anime",
+        "Akibamaidwar",
+        "Akiba Maid Sensu",
+        "Akiba Meid War",
+        "Akiba Maid Wars",
+        "Akiba Maid Senso",
+        "Akiba Maid Scenou",
+        "Akiba Meido War"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "farming life in another world": {
+      "key": "farming life in another world",
+      "title": "Farming Life in Another World",
+      "jtitle": "Isekai Nonbiri Nouka",
+      "aliases": [
+        "Farming Life",
+        "Farming Life In Another World Anime",
+        "Nonbiri Nouka",
+        "Farming Life Isekai",
+        "Farming Life Anoter World",
+        "Farming Life In An Other World",
+        "Farming Live In Another World",
+        "Isekai Nonbiri No Noka"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "undead unluck": {
+      "key": "undead unluck",
+      "title": "Undead Unluck",
+      "jtitle": "Undead Unluck",
+      "aliases": [
+        "UndeadUnluck",
+        "Undead Anluck",
+        "Unded Unluck",
+        "Undead Unlock",
+        "Unded Anlak",
+        "Undead Unluk",
+        "Undead Unluck Anime",
+        "Andead Unluck",
+        "Undead Unluck Series"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "cyberpunk edgerunners": {
+      "key": "cyberpunk edgerunners",
+      "title": "Cyberpunk: Edgerunners",
+      "jtitle": "Cyberpunk: Edgerunners",
+      "aliases": [
+        "Cyberpunk Edgerunners",
+        "Cyberpunk Edgerunner",
+        "CyberpunkEdgerunners",
+        "Cyberpunk Edge Runners",
+        "Saiberpunk Edgerunners",
+        "Cyberpunk Edgeruner",
+        "Edgerunners",
+        "Cyberpunk Anime",
+        "Cyberpunk Edgrunners",
+        "Cyberpunk Edgerunner Anime"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "ayakashi triangle": {
+      "key": "ayakashi triangle",
+      "title": "Ayakashi Triangle",
+      "jtitle": "Ayakashi Triangle",
+      "aliases": [
+        "AyakashiToraiangol",
+        "Ayakashi Toraianguru",
+        "Ayakashi Traiangle",
+        "Ayakashi Triangolo",
+        "Ayakashi Triangle Anime",
+        "AyakashiTri",
+        "Ayakashi Traingol",
+        "Ayakasci Triangle",
+        "Ayakashi Traiangolo"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "halo legends": {
+      "key": "halo legends",
+      "title": "Halo Legends",
+      "jtitle": "Halo Legends",
+      "aliases": [
+        "HaloLegends",
+        "Halo Legend",
+        "Halo Anime",
+        "Halo Legendes",
+        "Halo Ledgens",
+        "Halo Legend Anime",
+        "Halo Leggends",
+        "Halo Legends Serie",
+        "Halo OAV"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
+    },
+    "harem camp": {
+      "key": "harem camp",
+      "title": "Harem Camp",
+      "jtitle": "Harem Camp",
+      "aliases": [
+        "HaremCamp",
+        "Harem Kemp",
+        "Harem Champ",
+        "Harem Camp Anime",
+        "Harem Kamp",
+        "Harem Campi",
+        "Haren Camp",
+        "Harem Canp",
+        "Harem Camp H"
+      ],
+      "updatedAt": "2026-12-07T10:12:05.326Z"
     }
   },
   "searchIndex": {},
@@ -31417,6 +31953,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638325346-azth6",
+      "timestamp": "2026-12-07T10:12:05.326Z",
+      "section": "anime",
+      "summary": "Indicizzate 1171 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638296936-49f79",
       "timestamp": "2026-12-07T10:11:36.925Z",
@@ -31708,12 +32250,6 @@
     {
       "id": "1796558822261-cphpx",
       "timestamp": "2026-12-06T12:07:02.259Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796558814134-pu3cf",
-      "timestamp": "2026-12-06T12:06:54.131Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
