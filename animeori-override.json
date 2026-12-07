@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 95,
-  "updatedAt": "2026-12-07T09:57:59.786Z",
+  "version": 97,
+  "updatedAt": "2026-12-07T09:58:11.009Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -11631,6 +11631,530 @@
         "Hakumei to Mikotchi"
       ],
       "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "inazuma eleven": {
+      "key": "inazuma eleven",
+      "title": "Inazuma Eleven: Outer Code",
+      "jtitle": "Inazuma Eleven: Outer Code",
+      "aliases": [
+        "Inazuma Eleven",
+        "Inazuma 11",
+        "InazumaEleven",
+        "Inazuma Illevern",
+        "Inazuma Elevel",
+        "Inazuma Eleven Outer Code",
+        "Inazuma Eleven OuterCode",
+        "InazumaEleven OuterCode",
+        "Inazuma 11 Outer Code",
+        "Inazuma Illeven"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "violet evergarden": {
+      "key": "violet evergarden",
+      "title": "Violet Evergarden",
+      "jtitle": "Violet Evergarden",
+      "aliases": [
+        "VioletEvergarden",
+        "Violet Ever Garde",
+        "Violet Evergardener",
+        "Violet Evergarden ITA",
+        "Violet Evergarden Sub",
+        "Violet Evergarden Anime",
+        "Violet Evergarden Serie",
+        "Violet Ever Gardin"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "gugure kokkuri san": {
+      "key": "gugure kokkuri san",
+      "title": "Gugure! Kokkuri-san",
+      "jtitle": "GUGURE! KOKKURI-SAN",
+      "aliases": [
+        "Gugure Kokkuri san",
+        "Gugure Kokkuri-san",
+        "Gugure Kokkurisan",
+        "Kokkuri san",
+        "Kokkurisan",
+        "Gugure Kokkuri",
+        "Gugure Kokkuri san Anime",
+        "Gugure Kokkurisan Anime",
+        "Gugure Kokkurisan ITA"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "sailor moon crystal": {
+      "key": "sailor moon crystal",
+      "title": "Sailor Moon Crystal",
+      "jtitle": "Pretty Guardian Sailor Moon Crystal",
+      "aliases": [
+        "SailorMoon Crystal",
+        "Sailor Moon Crystal ITA",
+        "Sailor Moon Crystal Sub",
+        "Sailor Moon Cristal",
+        "Sailor Moon Cristall",
+        "Sailor Moon Crystal Anime",
+        "Sailor Moon Crystal Serie",
+        "Pretty Guardian Sailor Moon"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "c3 cube x cursed x curious": {
+      "key": "c3 cube x cursed x curious",
+      "title": "C3 - Cube x Cursed x Curious",
+      "jtitle": "C³ - CubexCursedxCurious",
+      "aliases": [
+        "C3 Cube x Cursed x Curious",
+        "C3 CubexCursedxCurious",
+        "C3 Cursed Curious",
+        "Cube x Cursed x Curious",
+        "C3 Anime",
+        "C-cubed",
+        "C3 Cube Cursed Curious",
+        "C3 CubexCursedxCurious ITA",
+        "C3 Cursed x Curious"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "inou battle wa nichijou kei no naka de": {
+      "key": "inou battle wa nichijou kei no naka de",
+      "title": "Inou-Battle wa Nichijou-kei no Naka de",
+      "jtitle": "When Supernatural Battles Became Commonplace",
+      "aliases": [
+        "Inou Battle",
+        "Inou-Battle",
+        "Inou Battle wa Nichijou-kei no Naka de",
+        "Inou Battle wa Nichijoukei",
+        "InouBattle",
+        "Inou Battle Nichijou",
+        "Inou Battle wa Nichijou",
+        "Inou Battle Ita",
+        "Inou Battle Sub",
+        "Inou Batte"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "hidan no aria": {
+      "key": "hidan no aria",
+      "title": "Hidan no Aria",
+      "jtitle": "Aria the Scarlet Ammo",
+      "aliases": [
+        "Hidan no Aria ITA",
+        "Hidan no Aria Sub",
+        "Hidan Aria",
+        "Aria Scarlet Ammo",
+        "Hidan no Aria Anime",
+        "Hidan Noaria",
+        "Hidan no Aria Serie",
+        "Aria the Scarlet Ammo ITA"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "gochuumon wa usagi desu ka": {
+      "key": "gochuumon wa usagi desu ka",
+      "title": "Gochuumon wa Usagi Desu ka?",
+      "jtitle": "Is the Order a Rabbit?",
+      "aliases": [
+        "Gochuumon wa Usagi desu ka",
+        "Is the Order a Rabbit",
+        "GochiUsa",
+        "Gochuumon wa Usagi",
+        "Is the Order a Rabbit ITA",
+        "Gochuumon wa Usagi desu ka ITA",
+        "Gochuumon wa Usagi desu ka Sub",
+        "Gochumon wa Usagi",
+        "Gochuumon",
+        "GochiUsa Anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "brave witches": {
+      "key": "brave witches",
+      "title": "Brave Witches",
+      "jtitle": "Brave Witches",
+      "aliases": [
+        "BraveWitches",
+        "Brave Witches ITA",
+        "Brave Witches Sub",
+        "Brave Witches Anime",
+        "Brave Witches Serie",
+        "Brave Witches 1",
+        "Brave Witch",
+        "Brave Witches Sub ITA"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "strike witches": {
+      "key": "strike witches",
+      "title": "Strike Witches",
+      "jtitle": "Strike Witches",
+      "aliases": [
+        "StrikeWitches",
+        "Strike Witches ITA",
+        "Strike Witches Sub",
+        "Strike Witches Anime",
+        "Strike Witches Serie",
+        "Strike Witch",
+        "Strike Witches Sub ITA",
+        "Strike Witches 1"
+      ],
+      "updatedAt": "2026-12-07T09:57:57.781Z"
+    },
+    "fruits basket": {
+      "key": "fruits basket",
+      "title": "Fruits Basket",
+      "jtitle": "Fruits Basket",
+      "aliases": [
+        "Furuba",
+        "Fruba",
+        "Fruit Basket",
+        "Fruts Basket",
+        "Frutts Basket",
+        "Fruits Baskett",
+        "Fruits Basker",
+        "Furutsu Basuketto",
+        "FruitsBasket"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "sasami san ganbaranai": {
+      "key": "sasami san ganbaranai",
+      "title": "Sasami-san@Ganbaranai",
+      "jtitle": "Sasami-san@Ganbaranai",
+      "aliases": [
+        "Sasami san Ganbaranai",
+        "Sasami san",
+        "Sasami san Ganbarani",
+        "Sasami san Ganbaranay",
+        "Sasami-san Ganbaranai",
+        "Sasami san Ganbarana",
+        "Sasami-san@Ganbaranay",
+        "Sasami san Ganberanai",
+        "SasamiSanGanbaranai"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "full metal panic": {
+      "key": "full metal panic",
+      "title": "Full Metal Panic! Invisible Victory",
+      "jtitle": "Full Metal Panic! Invisible Victory",
+      "aliases": [
+        "Full Metal Panic",
+        "FMP",
+        "Full Metal Panic Invisible Victory",
+        "Full Metal Panik",
+        "Full Metal Panic Invisible Victrory",
+        "Full Metal Panico",
+        "Ful Metal Panic",
+        "Full Metal Panich",
+        "FullMetalPanic",
+        "FMP Invisible Victory"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "saga of tanya the evil": {
+      "key": "saga of tanya the evil",
+      "title": "Saga of Tanya the Evil",
+      "jtitle": "Youjo Senki",
+      "aliases": [
+        "Tanya the Evil",
+        "The Saga of Tanya the Evil",
+        "Yojo Senki",
+        "Yoojo Senki",
+        "Saga of Tania the Evil",
+        "Saga of Tanya the Ivyl",
+        "Saga of Tanya the Eevil",
+        "SagaofTanyaTheEvil"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "chain chronicle haecceitas no hikari": {
+      "key": "chain chronicle haecceitas no hikari",
+      "title": "Chain Chronicle: Haecceitas no Hikari",
+      "jtitle": "Chain Chronicle: The Light of Haecceitas",
+      "aliases": [
+        "Chain Chronicle",
+        "Chain Chronicle Haecceitas no Hikari",
+        "The Light of Haecceitas",
+        "Chain Chronicle The Light of Haecceitas",
+        "Chain Cronicle",
+        "Chein Chronicle",
+        "Haecceitas no Hikari",
+        "Chain Chronicle Haecitas no Hikari",
+        "Chain Cronicle Haecceitas",
+        "ChainChronicle"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "finder series": {
+      "key": "finder series",
+      "title": "Finder Series",
+      "jtitle": "You're My Love Prize",
+      "aliases": [
+        "Finder",
+        "Finder Serie",
+        "Finder Seris",
+        "Fainder Series",
+        "You Are My Love Prize",
+        "Finder Series Anime",
+        "FinderSeries",
+        "Finder Love Prize"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "strawberry panic": {
+      "key": "strawberry panic",
+      "title": "Strawberry Panic",
+      "jtitle": "Strawberry Panic",
+      "aliases": [
+        "Strawberry Panik",
+        "Strawberi Panic",
+        "Strawbery Panic",
+        "Strawberry Panic Anime",
+        "Strawberry Panich",
+        "Stroberry Panic",
+        "Strawberri Panic",
+        "StrawberryPanick",
+        "StrawberryPanic"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "kuusen madoushi kouhosei no kyoukan": {
+      "key": "kuusen madoushi kouhosei no kyoukan",
+      "title": "Kuusen Madoushi Kouhosei no Kyoukan",
+      "jtitle": "Sky Wizards Academy",
+      "aliases": [
+        "Kuusen Madoushi",
+        "Kousen Madoushi Kouhosei no Kyoukan",
+        "Kuusen Madoushi Kouhosei",
+        "Kusen Madoushi Kouhosei no Kyoukan",
+        "Kuusen Madoushi Kyoukan",
+        "Sky Wizards Academi",
+        "Kusen Madoushi",
+        "KuusenMadoushi"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "armed blue gunvolt": {
+      "key": "armed blue gunvolt",
+      "title": "Armed Blue Gunvolt",
+      "jtitle": "Azure Striker Gunvolt",
+      "aliases": [
+        "Gunvolt",
+        "Armed Blue Ganvolt",
+        "Azure Striker Ganvolt",
+        "Armed Blue Gunvolt Anime",
+        "Armored Blue Gunvolt",
+        "Armed Blu Gunvolt",
+        "AzureStrikerGunvolt",
+        "Gunvolt Anime"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "death parade": {
+      "key": "death parade",
+      "title": "Death Parade",
+      "jtitle": "Death Parade",
+      "aliases": [
+        "Desu Pareedo",
+        "Death Parada",
+        "Det Parade",
+        "Death Parate",
+        "Death Parade Anime",
+        "Desu Parade",
+        "Death Parde",
+        "DeathParade",
+        "Death Parade ITA"
+      ],
+      "updatedAt": "2026-12-07T09:58:04.419Z"
+    },
+    "cowboy bebop": {
+      "key": "cowboy bebop",
+      "title": "Cowboy Bebop",
+      "jtitle": "Cowboy Bebop",
+      "aliases": [
+        "Kauboi Bibop",
+        "CowboyBepop",
+        "Cowboy Bebop anime",
+        "Kauboi Bebop",
+        "Cb Bebop",
+        "Cow boy bebop",
+        "Cowboy bebop ita",
+        "Cowboi bebop",
+        "Bebop",
+        "Cow boy bebop anime",
+        "Cowboy bebop serie"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "asobi ni iku yo": {
+      "key": "asobi ni iku yo",
+      "title": "Asobi ni Iku yo",
+      "jtitle": "Cat Planet Cuties",
+      "aliases": [
+        "Asobi ni ikuyo",
+        "Asobinikuyo",
+        "Cat Planet Cuties ita",
+        "Asobi ni ikuio",
+        "Asobi ni iku jo",
+        "Cat Planet Cuties anime",
+        "Asobi ni iku yo anime",
+        "Asobi ni ikuyo ita",
+        "Gattine spaziali",
+        "Asobi ni iku yo ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "tight rope": {
+      "key": "tight rope",
+      "title": "Tight-rope",
+      "jtitle": "Tight-rope",
+      "aliases": [
+        "Tight rope",
+        "Tightrope",
+        "Tight rope anime",
+        "Tait rope",
+        "Taitrop",
+        "Tight rope yaoi",
+        "Tight rope ita",
+        "Tightrope anime",
+        "Tight rope bl",
+        "Tight rop",
+        "Tight rope serie"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "sex pistols": {
+      "key": "sex pistols",
+      "title": "Sex Pistols",
+      "jtitle": "Sex Pistols",
+      "aliases": [
+        "Sex Pistols anime",
+        "Sex Pistols yaoi",
+        "Sex Pistols bl",
+        "Sexpistols",
+        "Sex pistols ita",
+        "Seksu pistoru",
+        "Sex pistol",
+        "Sex pistols serie",
+        "Sex pistols manga anime",
+        "Seks pistols",
+        "Sex pistols sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "shikabane hime aka": {
+      "key": "shikabane hime aka",
+      "title": "Shikabane Hime: Aka",
+      "jtitle": "Corpse Princess: Aka",
+      "aliases": [
+        "Corpse Princess Aka",
+        "Shikabane Hime Aka",
+        "Shikabanehime Aka",
+        "Shikabane hime",
+        "Corpse princess",
+        "Shikabane ime aka",
+        "Shikabane hime rossa",
+        "Shikabane hime aka ita",
+        "Shikabane hime aka anime",
+        "Sicabane hime",
+        "Corpse princess rossa"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "shikabane hime kuro": {
+      "key": "shikabane hime kuro",
+      "title": "Shikabane Hime: Kuro",
+      "jtitle": "Corpse Princess: Kuro",
+      "aliases": [
+        "Corpse Princess Kuro",
+        "Shikabane Hime Kuro",
+        "Shikabanehime Kuro",
+        "Shikabane hime 2",
+        "Shikabane ime kuro",
+        "Shikabane hime nera",
+        "Shikabane hime kuro ita",
+        "Shikabane hime kuro anime",
+        "Sicabane hime kuro",
+        "Corpse princess nera"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "binan koukou chikyuu boueibu love love": {
+      "key": "binan koukou chikyuu boueibu love love",
+      "title": "Binan Koukou Chikyuu Boueibu LOVE! LOVE",
+      "jtitle": "Cute High Earth Defense Club LOVE! LOVE",
+      "aliases": [
+        "Binan Koukou Chikyuu Boueibu LOVE! LOVE!",
+        "Cute High Earth Defense Club LOVE LOVE",
+        "Binan Koukou",
+        "Earth Defense Club",
+        "Binan koukou love love",
+        "Cute high earth defense club",
+        "Binan koukou chikyuu boueibu",
+        "Binan koukou 2",
+        "Binan koukou love love ita",
+        "Binan koukou anime",
+        "Binan koukou boueibu",
+        "Cute high earth defense"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "space dandy": {
+      "key": "space dandy",
+      "title": "Space Dandy",
+      "jtitle": "Space☆Dandy",
+      "aliases": [
+        "Space Dandy anime",
+        "Spacedandy",
+        "Space dandy ita",
+        "Space dandi",
+        "Space dandy serie",
+        "Space dandy sub ita",
+        "Spazio dandy",
+        "Space dandy shinichiro watanabe",
+        "Space dandy sub",
+        "Space dandy hd"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "needless": {
+      "key": "needless",
+      "title": "Needless",
+      "jtitle": "Needless",
+      "aliases": [
+        "Needless anime",
+        "Needless ita",
+        "Nidles",
+        "Need less",
+        "Needless serie",
+        "Needless sub ita",
+        "Needles anime",
+        "Needless complete",
+        "Needless episodes",
+        "Needless manga anime",
+        "Needless eng"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "manyuu hikenchou": {
+      "key": "manyuu hikenchou",
+      "title": "Manyuu Hikenchou",
+      "jtitle": "Manyuu Hikenchou",
+      "aliases": [
+        "Manyuu hikencho",
+        "Manyu hikenchou",
+        "Manyu hikencho",
+        "Manyuu hikenchou anime",
+        "Manyuu hikenchou ita",
+        "Manyuu hikencho ita",
+        "Manyu hikencho anime",
+        "Manyu hikenchou sub",
+        "Manyuu hikenchou sub ita",
+        "Manyuu hikenchou serie",
+        "Manyu hikenchou uncensored"
+      ],
+      "updatedAt": "2026-12-07T09:58:11.009Z"
     }
   },
   "searchIndex": {},
@@ -11673,6 +12197,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637491015-96d1v",
+      "timestamp": "2026-12-07T09:58:11.009Z",
+      "section": "anime",
+      "summary": "Indicizzate 568 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637479788-eliy4",
       "timestamp": "2026-12-07T09:57:59.786Z",
