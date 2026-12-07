@@ -95,6 +95,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "a channel",
+    "mal_id": 9776,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "a channel a channel",
     "mal_id": 10737,
     "fillerEpisodes": []
@@ -1070,6 +1075,11 @@
   {
     "normalizedTitle": "beyblade",
     "mal_id": 288,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "beyblade burst",
+    "mal_id": 31049,
     "fillerEpisodes": []
   },
   {
@@ -2114,6 +2124,11 @@
   {
     "normalizedTitle": "cop craft",
     "mal_id": 38940,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "coppelion",
+    "mal_id": 9479,
     "fillerEpisodes": []
   },
   {
@@ -4045,6 +4060,26 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "durarara",
+    "mal_id": 6746,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "durarara x2 ketsu",
+    "mal_id": 27833,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "durarara x2 shou",
+    "mal_id": 23199,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "durarara x2 ten",
+    "mal_id": 27831,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "dynamic chord",
     "mal_id": 34771,
     "fillerEpisodes": []
@@ -4215,6 +4250,32 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "fairy tail 2",
+    "mal_id": 22043,
+    "fillerEpisodes": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      46,
+      48,
+      49,
+      50,
+      93
+    ]
+  },
+  {
     "normalizedTitle": "fairy tail final series",
     "mal_id": 35972,
     "fillerEpisodes": []
@@ -4382,6 +4443,11 @@
   {
     "normalizedTitle": "flowers of evil",
     "mal_id": 16201,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "flying witch",
+    "mal_id": 31376,
     "fillerEpisodes": []
   },
   {
@@ -5117,6 +5183,11 @@
   {
     "normalizedTitle": "haiyore nyaruko san yasashii teki no shitome kata",
     "mal_id": 18713,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hajime no ippo",
+    "mal_id": 263,
     "fillerEpisodes": []
   },
   {
@@ -9712,6 +9783,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "persona 4 the animation",
+    "mal_id": 10588,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "persona 5 the animation",
     "mal_id": 36023,
     "fillerEpisodes": []
@@ -10899,6 +10975,11 @@
   {
     "normalizedTitle": "shigofumi sore kara",
     "mal_id": 4715,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "shijou saikyou no deshi kenichi",
+    "mal_id": 1559,
     "fillerEpisodes": []
   },
   {
@@ -13383,8 +13464,107 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "yu gi oh duel monsters",
+    "mal_id": 481,
+    "fillerEpisodes": [
+      13,
+      25,
+      33,
+      41,
+      42,
+      43,
+      44,
+      45,
+      80,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      136,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198
+    ]
+  },
+  {
     "normalizedTitle": "yu gi oh vrains",
     "mal_id": 34866,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yu gi oh zexal",
+    "mal_id": 10015,
     "fillerEpisodes": []
   },
   {
@@ -13470,6 +13650,11 @@
   {
     "normalizedTitle": "yuuki yuuna wa yuusha de aru yuusha no shou",
     "mal_id": 34445,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yuusha ni narenakatta ore wa shibushibu shuushoku wo ketsui shimashita",
+    "mal_id": 18677,
     "fillerEpisodes": []
   },
   {
