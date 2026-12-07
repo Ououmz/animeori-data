@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 141,
-  "updatedAt": "2026-12-07T10:05:55.830Z",
+  "version": 144,
+  "updatedAt": "2026-12-07T10:06:13.870Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -23152,6 +23152,544 @@
         "Mai hime hime"
       ],
       "updatedAt": "2026-12-07T10:05:55.830Z"
+    },
+    "assassins pride": {
+      "key": "assassins pride",
+      "title": "Assassins Pride",
+      "jtitle": "Assassins Pride",
+      "aliases": [
+        "AssassinsPride",
+        "Assassin Pride",
+        "Asasins Pride",
+        "Assasin Pride",
+        "Assassins Praide",
+        "Pride of Assassins",
+        "Asassin Praid",
+        "Assassins Pride anime",
+        "Assassins Pride sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "dragon drive": {
+      "key": "dragon drive",
+      "title": "Dragon Drive",
+      "jtitle": "Dragon Drive",
+      "aliases": [
+        "Dragondrive",
+        "Dragon Draiv",
+        "DragonDraive",
+        "Dragon Driv",
+        "Dragon Drave",
+        "Drago Drive",
+        "Dragon Drive anime",
+        "Dragon Drive serie",
+        "Dragon Drive ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "the twelve kingdoms": {
+      "key": "the twelve kingdoms",
+      "title": "The Twelve Kingdoms",
+      "jtitle": "Juuni Kokuki",
+      "aliases": [
+        "Twelve Kingdoms",
+        "Juni Kokuki",
+        "12 Kingdoms",
+        "Dodici Regni",
+        "I Dodici Regni",
+        "Jyuuni Kokuki",
+        "Juuni Kokki",
+        "Juuni Kokuki anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "attouteki vivid days": {
+      "key": "attouteki vivid days",
+      "title": "Attouteki Vivid Days",
+      "jtitle": "Attouteki Vivid Days",
+      "aliases": [
+        "Attouteki VividDeys",
+        "Atoteki Vivid Days",
+        "Attouteki Vivid",
+        "Atooteki Vivid Days",
+        "Attuteki Vivid Days",
+        "Attouteki Vived Days",
+        "Attouteki VividDays",
+        "Attouteki Vivid Days anime",
+        "Attouteki Vivid Days ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "xam d lost": {
+      "key": "xam d lost",
+      "title": "Xam'd: Lost",
+      "jtitle": "Bounen no Xamdou",
+      "aliases": [
+        "Xamd Lost",
+        "Xam'd Lost",
+        "Bounen no Xamd",
+        "Xam d Lost Memories",
+        "Xamd Lost Memories",
+        "Xamdo Lost",
+        "Xamd Lost anime",
+        "Xam d Lost sub",
+        "Xam d Lost ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "groove adventure rave": {
+      "key": "groove adventure rave",
+      "title": "Groove Adventure Rave",
+      "jtitle": "Rave Master",
+      "aliases": [
+        "Groove Adventure Reiv",
+        "Grov Adventure Rave",
+        "Rave Master anime",
+        "Groove Adventure Rave Master",
+        "Rave Master ita",
+        "Groove Adventure Rave serie",
+        "Groove Adventure Rave sub",
+        "Rav Master"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "shouwa genroku rakugo shinjuu": {
+      "key": "shouwa genroku rakugo shinjuu",
+      "title": "Shouwa Genroku Rakugo Shinjuu",
+      "jtitle": "Showa Genroku Rakugo Shinju",
+      "aliases": [
+        "Rakugo Shinjuu",
+        "Showwa Genroku Rakugo",
+        "Showa Genroku Rakugo Shinjuu",
+        "Showa Genroku Rakugo Shinjo",
+        "Shuwa Genroku Rakugo",
+        "Shouwa Genroku Rakugo",
+        "Rakugo Shinjuu anime",
+        "Shouwa Genroku Rakugo Shinjuu sub"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "baka to test to shoukanjuu": {
+      "key": "baka to test to shoukanjuu",
+      "title": "Baka to Test to Shoukanjuu",
+      "jtitle": "Baka and Test - Summon the Beasts",
+      "aliases": [
+        "Baka and Test",
+        "Baka to Test",
+        "Baka test",
+        "Baka to Test to Shokanju",
+        "Baka to Test Shoukanjuu",
+        "Baka Test Summon the Beasts",
+        "Baka to Test anime",
+        "Baka to Test sub",
+        "Baka to Test ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "soba e": {
+      "key": "soba e",
+      "title": "Soba e",
+      "jtitle": "Soba e",
+      "aliases": [
+        "Sobahe",
+        "Soba-e",
+        "Soba e anime",
+        "Soba e ita",
+        "Soba e sub",
+        "Soba e film",
+        "Soba e serie",
+        "Soba e vederlo",
+        "Soba e streaming"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "temi d amore fra i banchi di scuola": {
+      "key": "temi d amore fra i banchi di scuola",
+      "title": "Temi d'amore fra i banchi di scuola",
+      "jtitle": "Mizuiro Jidai",
+      "aliases": [
+        "Temi d amore banchi di scuola",
+        "Temi d'amore",
+        "Mizuiro Jidai anime",
+        "Temi d amore fra i banchi",
+        "Temi d'amore fra i banchi",
+        "Mizuiro Jidai ita",
+        "Temi d'amore fra i banchi di scuola sub",
+        "Temi d'amore fra i banchi di scuola serie"
+      ],
+      "updatedAt": "2026-12-07T10:06:02.853Z"
+    },
+    "grenadier hohoemi no senshi": {
+      "key": "grenadier hohoemi no senshi",
+      "title": "Grenadier: Hohoemi no Senshi",
+      "jtitle": "Grenadier: The Beautiful Warrior",
+      "aliases": [
+        "Grenadier",
+        "Grenadier The Beautiful Warrior",
+        "Grenadier Hohoemi no Senshi",
+        "Grenadier anime",
+        "Grenadier hoemi",
+        "Grenadier ohomi no senshi",
+        "Grenadier hoemino",
+        "Grenadier serie",
+        "Grenadier rush",
+        "Grenadier combatente",
+        "Grenadier hohoemi",
+        "Grenadier senshi"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "mugyutto black clover": {
+      "key": "mugyutto black clover",
+      "title": "Mugyutto! Black Clover",
+      "jtitle": "Squishy! Black Clover",
+      "aliases": [
+        "Mugyutto Black Clover",
+        "Squishy Black Clover",
+        "Mugyutto!",
+        "Mugitto Black Clover",
+        "Mugyutto Blac Clover",
+        "Mugyutto BlackClover",
+        "Black Clover chibi",
+        "Mugyutto Black Clover ita",
+        "Mugyutto serie",
+        "Mugyutto anime",
+        "Mugyutto Black Clover sub",
+        "Mugyutto Black Claver"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "koi kaze": {
+      "key": "koi kaze",
+      "title": "Koi Kaze",
+      "jtitle": "Koi Kaze",
+      "aliases": [
+        "Koi Kase",
+        "Coi Kaze",
+        "Koi Kaze anime",
+        "Koi Kaze serie",
+        "Koi Kaze sub ita",
+        "Koy Kaze",
+        "KoiKaze",
+        "Koi Kaze romance",
+        "Koi Kaze dramma",
+        "Koi Kaze episodi",
+        "Koi Kaze completo"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "fate stay night movie heaven s feel ii lost butterfly": {
+      "key": "fate stay night movie heaven s feel ii lost butterfly",
+      "title": "Fate/Stay Night Movie: Heaven's Feel - II. Lost Butterfly",
+      "jtitle": "Fate/stay night: Heaven's Feel - II. Lost Butterfly",
+      "aliases": [
+        "Fate Heaven's Feel 2",
+        "Fate Lost Butterfly",
+        "Fate Stay Night Lost Butterfly",
+        "Fate Heaven's Feel II",
+        "Fate Lost Butterfly movie",
+        "Fate Hevens Feel",
+        "Fate Stay Night 2",
+        "Fate Lost Battefly",
+        "Fate Stay Night LostButterfly",
+        "Fate Lost Butterfly ita",
+        "Heaven's Feel 2",
+        "Fate movie 2"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "beryl and sapphire": {
+      "key": "beryl and sapphire",
+      "title": "Beryl and Sapphire",
+      "jtitle": "Xiao Lu He Xiao Lan",
+      "aliases": [
+        "Beryl & Sapphire",
+        "Beryl and Safire",
+        "Beryl Sapphire",
+        "Beryl and Sapphire anime",
+        "Beryl e Sapphire",
+        "Beryl and Sapphire sub",
+        "Xiao Lu Xiao Lan",
+        "Beryl and Saphire",
+        "Beryl and Sapphire serie",
+        "Beryl and Sapphire ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "pokemon movie 22 mewtwo colpisce ancora l evoluzione": {
+      "key": "pokemon movie 22 mewtwo colpisce ancora l evoluzione",
+      "title": "Pokemon Movie 22: Mewtwo Colpisce Ancora - L’evoluzione",
+      "jtitle": "Pokemon Movie 22: Mewtwo no Gyakushuu Evolution",
+      "aliases": [
+        "Mewtwo Colpisce Ancora L'evoluzione",
+        "Pokemon Mewtwo Strikes Back Evolution",
+        "Pokemon movie 22",
+        "Mewtwo Colpisce Ancora",
+        "Pokemon Mewtwo Evolution",
+        "Mewtwo Colpisce Ancora Evoluzione",
+        "Pokemon movie Mewtwo",
+        "Mewtwo Colpisce Ancora ITA",
+        "Pokemon 22",
+        "Mewtwo Colpisce Ancora L evoluzione",
+        "Pokemon movie 22 ita",
+        "Mewtwo colpisce ancora 3d"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "orphen": {
+      "key": "orphen",
+      "title": "Orphen 2: Revenge",
+      "jtitle": "Majutsushi Orphen: Revenge",
+      "aliases": [
+        "Orphen",
+        "Majutsushi Orphen",
+        "Orphen Revenge",
+        "Orphen 2",
+        "Orfen",
+        "Orphen anime",
+        "Orphen Revenge ita",
+        "Orphen serie",
+        "Orphen majutsushi",
+        "Orphen rivincita",
+        "Orfen Revenge",
+        "Orphen revenge sub"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "kuma kuma kuma bear": {
+      "key": "kuma kuma kuma bear",
+      "title": "Kuma Kuma Kuma Bear",
+      "jtitle": "Kuma Kuma Kuma Bear",
+      "aliases": [
+        "Kuma Kuma Bear",
+        "Kuma Kuma Kuma",
+        "Kuma Kuma Bear anime",
+        "Kuma Kuma Bear sub",
+        "Kuma Kuma Bear serie",
+        "KumaKumaKumaBear",
+        "Kuma Kuma Kuma Ber",
+        "Kuma Kuma Kuma Bear ita",
+        "Kuma Bear",
+        "Kuma Kuma Bear episodi",
+        "Kuma Kuma Kuma Bear sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "higurashi no naku koro ni gou": {
+      "key": "higurashi no naku koro ni gou",
+      "title": "Higurashi no Naku Koro ni Gou",
+      "jtitle": "Higurashi: When They Cry – GOU",
+      "aliases": [
+        "Higurashi Gou",
+        "Higurashi When They Cry Gou",
+        "Higurashi 2020",
+        "Higurashi Gou ita",
+        "Higurashi Gou sub",
+        "Higurashi no Naku Koro ni Go",
+        "Higurashi Gou anime",
+        "Higurashi Gou serie",
+        "Higurashi Ghou",
+        "Higurashi Gou sub ita",
+        "Higurashi naku koro ni gou"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "naisho no tsubomi": {
+      "key": "naisho no tsubomi",
+      "title": "Naisho no Tsubomi",
+      "jtitle": "Naisho no Tsubomi",
+      "aliases": [
+        "Naisho Tsubomi",
+        "Naisho no Tsubomi anime",
+        "Naisho no Tsubomi sub",
+        "Naisho no Tsubomi ita",
+        "Naisho no Tsubomi serie",
+        "Naisho no Tsubomi OVA",
+        "Naisho no Tsubomi completa",
+        "Naisho no Tsubomi episodi",
+        "Naisho no Tsubome",
+        "Naisho no Tsubomi sub ita",
+        "Naisho no Tsubomi recensione"
+      ],
+      "updatedAt": "2026-12-07T10:06:08.966Z"
+    },
+    "rio rainbow gate": {
+      "key": "rio rainbow gate",
+      "title": "Rio: Rainbow Gate",
+      "jtitle": "Rio - Rainbow Gate!: Reshuffle",
+      "aliases": [
+        "Rio Rainbow Gate",
+        "Rio RainbowGate",
+        "Rio Rainbow",
+        "Rio Gate",
+        "Rio Rainbo Gate",
+        "Rio Reinbo Gate",
+        "Rio Reimbou Gate",
+        "Rio Raibow Gate",
+        "Rio Ryainbo Gate",
+        "Rio RainbowGate anime",
+        "Rio RainbowGate ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "appare ranman": {
+      "key": "appare ranman",
+      "title": "Appare-Ranman",
+      "jtitle": "APPARE-RANMAN",
+      "aliases": [
+        "Appare Ranman",
+        "Appare Ranman anime",
+        "AppareRanman",
+        "Appare Rannam",
+        "Appare Ranmann",
+        "Apere Ranman",
+        "Appare Runman",
+        "Appare Ranmon",
+        "Appare Ramnan",
+        "Apare Ranman",
+        "Appare Ranman ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "kobayashi ga kawai sugite tsurai": {
+      "key": "kobayashi ga kawai sugite tsurai",
+      "title": "Kobayashi ga Kawai sugite Tsurai",
+      "jtitle": "So Cute It Hurts",
+      "aliases": [
+        "Kobayashi ga Kawai",
+        "Kobayashi Kawai sugite",
+        "Kobayashi ga Kawaisugite",
+        "Kobaiashi ga Kawai sugite",
+        "Kobayashi ga Cavai sugite",
+        "Kobayasi ga Kawai sugite",
+        "Kobayashi ga Kawayi sugite",
+        "Kobayashi ga Kawai sugite Tsurai anime",
+        "So Cute It Hurts anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "to your eternity": {
+      "key": "to your eternity",
+      "title": "To Your Eternity",
+      "jtitle": "Fumetsu no Anata e",
+      "aliases": [
+        "Fumetsu no Anata",
+        "To Your Eterniti",
+        "To Yor Eternity",
+        "Tu Your Eternity",
+        "Fumetsu no Anatae",
+        "Fumetsu no Anatahe",
+        "To Your Eternity ita",
+        "Fumetsu no Anata e anime",
+        "To Your Eternity sub"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "bubuki buranki hoshi no kyojin": {
+      "key": "bubuki buranki hoshi no kyojin",
+      "title": "Bubuki Buranki: Hoshi no Kyojin",
+      "jtitle": "BBK/BRNK: The Gentle Giants of the Galaxy",
+      "aliases": [
+        "Bubuki Buranki Hoshi no Kyojin",
+        "BBK BRNK",
+        "Bubuki Buranki",
+        "Hoshi no Kyojin",
+        "Bubuki Buranki 2",
+        "Bubuki Buranki Hoshi no Kiojin",
+        "Bubuki Buranki Hoshi no Kyogin",
+        "Bubuki Buranki Hoshi no Kyojien",
+        "Bubuki Buranki Hoshi no Kiojain",
+        "Bubuki Buranki Hoshi no Kyojin anime",
+        "BBK BRNK Hoshi no Kyojin"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "toshokan sensou": {
+      "key": "toshokan sensou",
+      "title": "Toshokan Sensou",
+      "jtitle": "Library Wars",
+      "aliases": [
+        "Toshokan Senso",
+        "Toshokan Sensoo",
+        "Toscokan Sensou",
+        "Toshokan Sensus",
+        "Toshokan Senzu",
+        "Toshokan Sensoo anime",
+        "Library Wars anime",
+        "Toshokan Sensou ita",
+        "Toshokan Senso ITA"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "aquarion": {
+      "key": "aquarion",
+      "title": "Aquarion: Myth of Emotions",
+      "jtitle": "Sousei no Aquarion: Myth of Emotions",
+      "aliases": [
+        "Aquarion",
+        "Sousei no Aquarion",
+        "Aquarion Myth of Emotions",
+        "Aquarion Myth",
+        "Aquarion Myth of Emocions",
+        "Aquarion Myth of Emotions anime",
+        "Aquarion ita",
+        "Akwarion",
+        "Aquarion Myth Emotions",
+        "Aquarion Myth of Emocion",
+        "Sousei no Aquarion Myth"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "chou yuu sekai being the reality": {
+      "key": "chou yuu sekai being the reality",
+      "title": "Chou Yuu Sekai: Being the Reality",
+      "jtitle": "Chou Yuu Sekai: Being the Reality",
+      "aliases": [
+        "Chou Yuu Sekai",
+        "Being the Reality",
+        "Chou Yuu Sekai Being the Reality",
+        "Chou Yu Sekai",
+        "Cho Yuu Sekai",
+        "Chou Yuu Sekai Being the Reality anime",
+        "Chou Yuu Sekai ita",
+        "Chou Yuu Sekai Being Reality",
+        "Chou Yuu Sekkai",
+        "Chou Yuu Sekai Reality"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "starship girl yamamoto yohko": {
+      "key": "starship girl yamamoto yohko",
+      "title": "Starship Girl Yamamoto Yohko",
+      "jtitle": "Soreyuke! Uchuu Senkan Yamamoto Yohko",
+      "aliases": [
+        "Yamamoto Yohko",
+        "Soreyuke Uchuu Senkan Yamamoto Yohko",
+        "Starship Girl Yamamoto Yoko",
+        "Starship Girl Yamamoto Ioko",
+        "Starship Girl Iamamoto Yohko",
+        "Starship Girl Yamamoto Yohko anime",
+        "Yamamoto Yohko anime",
+        "Starship Girl Yamamoto Yoko ita"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
+    },
+    "bakugan battle brawlers": {
+      "key": "bakugan battle brawlers",
+      "title": "Bakugan Battle Brawlers",
+      "jtitle": "Bakugan Battle Brawlers",
+      "aliases": [
+        "Bakugan",
+        "Bakugan Battle Brawler",
+        "Bakugan Battle Brawlers anime",
+        "Bakugan Battle Brawlers ita",
+        "Bakugan Brawlers",
+        "Bacugan",
+        "Bakugan Battel Brawlers",
+        "Bakugan Battle Brolers",
+        "Bakugan Battle"
+      ],
+      "updatedAt": "2026-12-07T10:06:13.870Z"
     }
   },
   "searchIndex": {},
@@ -23194,6 +23732,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637973892-a4h7y",
+      "timestamp": "2026-12-07T10:06:13.870Z",
+      "section": "anime",
+      "summary": "Indicizzate 838 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637955837-paegp",
       "timestamp": "2026-12-07T10:05:55.830Z",
@@ -23485,12 +24029,6 @@
     {
       "id": "1796497902227-0r4z0",
       "timestamp": "2026-12-05T19:11:42.227Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796497857820-n48dd",
-      "timestamp": "2026-12-05T19:10:57.820Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
