@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 223,
-  "updatedAt": "2026-12-07T10:18:34.106Z",
+  "version": 226,
+  "updatedAt": "2026-12-07T10:18:55.352Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -41652,6 +41652,535 @@
         "Atelier Meister sub"
       ],
       "updatedAt": "2026-12-07T10:18:20.817Z"
+    },
+    "hametsu no mars": {
+      "key": "hametsu no mars",
+      "title": "Hametsu no Mars",
+      "jtitle": "Mars of Destruction",
+      "aliases": [
+        "Hametsu no Marz",
+        "Hametsunomars",
+        "Mars of Destrution",
+        "Ametsu no Mars",
+        "Mars of Distruction",
+        "Hametsu no Maz",
+        "Hametsu Mars",
+        "Mars of Destruction Anime"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "tokyo mew mew amiche vincenti": {
+      "key": "tokyo mew mew amiche vincenti",
+      "title": "Tokyo Mew Mew - Amiche vincenti",
+      "jtitle": "Mew Mew Power",
+      "aliases": [
+        "Tokyo Mew Mew",
+        "Amiche Vincenti",
+        "Tokyo Miu Miu",
+        "Tokyo Mew Mew Amiche Vincenti",
+        "Tokio Mew Mew",
+        "Mew Mew Amiche Vincenti",
+        "TokyoMewMew",
+        "Mew Mew Powah",
+        "Tokyo Mew Mew Ita"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "arp backstage pass": {
+      "key": "arp backstage pass",
+      "title": "ARP Backstage Pass",
+      "jtitle": "ARP Backstage Pass",
+      "aliases": [
+        "ARP",
+        "Arp Backstage",
+        "Backstage Pass",
+        "Arp Backstage Pas",
+        "Arp BackstagePass",
+        "Arp Backstagepas",
+        "ArpBackstagePass",
+        "ARP Anime"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "rail romanesque": {
+      "key": "rail romanesque",
+      "title": "Rail Romanesque",
+      "jtitle": "Rail Romanesque",
+      "aliases": [
+        "Rail Romanesk",
+        "Rail Romanesq",
+        "RailRomanesque",
+        "Reil Romanesque",
+        "Rail Romanesche",
+        "Rail Romanes",
+        "Rail Romanesque Anime",
+        "Rail Romaneque",
+        "Rail Romaneske"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "the beauty blogger": {
+      "key": "the beauty blogger",
+      "title": "The Beauty Blogger",
+      "jtitle": "Sheng Shi Zhuang Niang",
+      "aliases": [
+        "Beauty Blogger",
+        "Sheng Shi Zhuangniang",
+        "The BeautyBloger",
+        "The Beauty Blogger Anime",
+        "Shengshi Zhuang Niang",
+        "The Beauty Bloger",
+        "Sheng Shi Zhuang Niang Chinese",
+        "Beauty Blogger Anime"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "serial experiments lain": {
+      "key": "serial experiments lain",
+      "title": "Serial Experiments Lain",
+      "jtitle": "Serial Experiments Lain",
+      "aliases": [
+        "Lain",
+        "Serial Experiment Lain",
+        "Serial Experimente Lain",
+        "Serial Experiment Lainn",
+        "SerialExperimensLain",
+        "Lain Anime",
+        "Serial Eksperiments Lain",
+        "Serial Experiments Layn",
+        "Serial Experiment Lain Italiano"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "inuyasha": {
+      "key": "inuyasha",
+      "title": "InuYasha",
+      "jtitle": "InuYasha",
+      "aliases": [
+        "Inu Yasha",
+        "Inu Yasa",
+        "Inuyasa",
+        "Inuasha",
+        "InuJasha",
+        "Inuyasha Anime",
+        "Inuyasha ITA",
+        "Inu Yasha Italiano"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "don t toy with me miss nagatoro": {
+      "key": "don t toy with me miss nagatoro",
+      "title": "Don't Toy with Me, Miss Nagatoro",
+      "jtitle": "Ijiranaide, Nagatoro San",
+      "aliases": [
+        "Don't Toy with Me Miss Nagatoro",
+        "Ijiranaide Nagatoro San",
+        "Nagatoro",
+        "Don't Toy with Me Nagatoro",
+        "Miss Nagatoro",
+        "Ijiranaide Nagatoro",
+        "Nagatoro San",
+        "Dont Toy with Me Miss Nagatoro",
+        "Nagatoro Anime",
+        "Don t Toy with Me Miss Nagatoro"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "d4dj first mix": {
+      "key": "d4dj first mix",
+      "title": "D4DJ: First Mix",
+      "jtitle": "D4DJ: First Mix",
+      "aliases": [
+        "D4DJ First Mix",
+        "D4DJ",
+        "D4DJ FirstMix",
+        "D4DJ First Miks",
+        "D4DJ Mix",
+        "D4DJ First Mix Anime",
+        "D4DJ FirstMix Ita",
+        "D4DJ Anime",
+        "D4 DJ First Mix"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "dogeza de tanondemita": {
+      "key": "dogeza de tanondemita",
+      "title": "Dogeza de Tanondemita",
+      "jtitle": "<DOGEZA> I Tried Asking While Kowtowing.",
+      "aliases": [
+        "Dogeza",
+        "Dogeza de Tanon Demita",
+        "Dogeza I Tried Asking While Kowtowing",
+        "Dogeza de Tanondemita Anime",
+        "Dogeza de Tanondemit",
+        "Dogeza de Tanondemita Ita",
+        "Dogeza Anime",
+        "Dogeza Tanondemita"
+      ],
+      "updatedAt": "2026-12-07T10:18:42.333Z"
+    },
+    "yakunara mug cup mo": {
+      "key": "yakunara mug cup mo",
+      "title": "Yakunara Mug Cup mo",
+      "jtitle": "Let's Make a Mug Too",
+      "aliases": [
+        "Yakunara Mug Cup",
+        "Yakunara Mug Cap",
+        "Iakunara Mug Cup mo",
+        "Iakunara Mug Cappo",
+        "Yakunara mugcupmo",
+        "Let Make a Mug Too",
+        "Yacunara Mug Cup mo",
+        "Let's make a mug"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "mashiro no oto": {
+      "key": "mashiro no oto",
+      "title": "Mashiro no Oto",
+      "jtitle": "Those Snow White Notes",
+      "aliases": [
+        "Mashirono Oto",
+        "Masciro no Oto",
+        "Mashiro no Otto",
+        "Mashiro no Otho",
+        "Snow White Notes",
+        "Mashiro no Oto anime",
+        "Mashiro no Oto ita",
+        "Mashiro no Od",
+        "Masciro no Oddo"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "mon soni senritsu no lucifer tada hitotsu no hajimari no uta": {
+      "key": "mon soni senritsu no lucifer tada hitotsu no hajimari no uta",
+      "title": "Mon-Soni!: Senritsu no Lucifer, Tada Hitotsu no Hajimari no Uta",
+      "jtitle": "A Rhapsody Called Lucy -The Very First Song",
+      "aliases": [
+        "Mon-Soni Senritsu no Lucifer",
+        "A Rhapsody Called Lucy",
+        "Mon Soni",
+        "Senritsu no Lucifer",
+        "Tada Hitotsu no Hajimari no Uta",
+        "Monsoni",
+        "Mon Soni anime",
+        "Rhapsody Called Lucy",
+        "Senritsu no Lucifer anime",
+        "Mon-Soni Senritsu",
+        "Mon Soni Lucifer"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "yu gi oh zexal": {
+      "key": "yu gi oh zexal",
+      "title": "Yu-Gi-Oh! Zexal",
+      "jtitle": "Yu☆Gi☆Oh! Zexal Second",
+      "aliases": [
+        "Yugioh Zexal",
+        "Yu Gi Oh Zexal",
+        "Yugi Oh Zexal",
+        "Yu Gi Oh!",
+        "Zexal",
+        "Yugioh Zexall",
+        "Yugioh Jesal",
+        "Yu Gi Oh Gexal",
+        "Yu-Gi-Oh Zexal",
+        "Yughioh Zexal"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "recorder to randoseru re": {
+      "key": "recorder to randoseru re",
+      "title": "Recorder to Randoseru Re♪",
+      "jtitle": "Recorder and Randsell Re",
+      "aliases": [
+        "Recorder to Randoseru Re",
+        "Recorder to Randoseru",
+        "Recorder and Randsell",
+        "Rekorder to Randoseru",
+        "Recorder to Randosel Re",
+        "Recorder to Randsell Re",
+        "Recorder to randoseru re anime",
+        "Recorder e Randsell",
+        "Recorder to Randoseru Re Re",
+        "Recoder to randoseru"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "recorder to randoseru mi": {
+      "key": "recorder to randoseru mi",
+      "title": "Recorder to Randoseru Mi☆",
+      "jtitle": "Recorder and Randsell Mi",
+      "aliases": [
+        "Recorder to Randoseru Mi",
+        "Recorder to Randoseru",
+        "Recorder and Randsell",
+        "Rekorder to Randoseru Mi",
+        "Recorder to Randosel Mi",
+        "Recorder to Randsell Mi",
+        "Recorder to randoseru mi anime",
+        "Recorder e Randsell Mi",
+        "Recorder to Randoseru Mi Mi",
+        "Recoder to randoseru mi"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "ookami san wa taberaretai": {
+      "key": "ookami san wa taberaretai",
+      "title": "Ookami-san wa Taberaretai",
+      "jtitle": "Ookami-san wa Taberaretai",
+      "aliases": [
+        "Ookami san wa Taberaretai",
+        "Okami san wa Taberaretai",
+        "Ookami san wa",
+        "Ookamisan wa Taberaretai",
+        "Ookami san",
+        "Okami-san",
+        "Ookami san wa taberare tai",
+        "Ookami san wa taberaretay",
+        "Ookami san wa taberaretai anime",
+        "Oocami san wa taberaretai"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "tenshi kinryouku": {
+      "key": "tenshi kinryouku",
+      "title": "Tenshi Kinryouku",
+      "jtitle": "Angel Sanctuary",
+      "aliases": [
+        "Tenshi Kinryoku",
+        "Tenshi Kinrioku",
+        "Tenci Kinryouku",
+        "Angel Sanctuary anime",
+        "Tenshi Kinryuoku",
+        "Tenshi Kinryouko",
+        "Tenshi Kinryouku ova",
+        "Tenshi Kinryouku ita",
+        "Kinryouku"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "peach boy riverside": {
+      "key": "peach boy riverside",
+      "title": "Peach Boy Riverside",
+      "jtitle": "Peach Boy Riverside",
+      "aliases": [
+        "Peach Boy Riversaid",
+        "Picch Boy Riverside",
+        "Peach Boy",
+        "Riverside anime",
+        "Peach Boy Riverside anime",
+        "Peach Boi Riverside",
+        "Peci Boy Riverside",
+        "Peach Boy Riverside ita",
+        "Peachboy Riverside"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "hortensia saga": {
+      "key": "hortensia saga",
+      "title": "Hortensia Saga",
+      "jtitle": "Hortensia Saga",
+      "aliases": [
+        "Hortensia",
+        "Hortensia Saga anime",
+        "Hortensia Saga ita",
+        "Hortensia Sanga",
+        "Ortensia Saga",
+        "Hortensia Saga serie",
+        "Hortenzia Saga",
+        "Hortensia Saga sub",
+        "Hortensia Saga completo",
+        "Hortensia saga tv"
+      ],
+      "updatedAt": "2026-12-07T10:18:48.557Z"
+    },
+    "date a bullet nightmare or queen": {
+      "key": "date a bullet nightmare or queen",
+      "title": "Date A Bullet: Nightmare or Queen",
+      "jtitle": "Date A Bullet: Nightmare or Queen",
+      "aliases": [
+        "Date A Bullet",
+        "Date A Live Bullet",
+        "Date a bullet nightmare or queen",
+        "Date a bulet",
+        "Date a bullet nightmare or queen ita",
+        "Date a bullet sub",
+        "Date a live spinoff",
+        "Tokisaki Kurumi spinoff",
+        "Date a bullet anime",
+        "Date a bullet film",
+        "Data a bullet",
+        "Date a bullet nightmar or queen"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "ninja scroll": {
+      "key": "ninja scroll",
+      "title": "Ninja Scroll",
+      "jtitle": "Juubee Ninpuuchou",
+      "aliases": [
+        "Ninja Scrol",
+        "Ninia Scroll",
+        "Ninja Skroll",
+        "Ninja Scroll movie",
+        "Ninja Scroll serie",
+        "Jubei Ninpucho",
+        "Ninjascroll",
+        "Ninja scroll ita",
+        "Ninja scroll sub",
+        "Ninia scrol"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "guraburu": {
+      "key": "guraburu",
+      "title": "Guraburu",
+      "jtitle": "Grand Blues",
+      "aliases": [
+        "Guraburu anime",
+        "Granblue Fantasy short",
+        "Guraburu sub",
+        "Guraburu ita",
+        "Guraburu ep",
+        "Grand blue anime",
+        "Gran blue fantasy shorts",
+        "Gurabulu",
+        "Gura buru",
+        "Guraburu serie"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "cosi parlo rohan kishibe": {
+      "key": "cosi parlo rohan kishibe",
+      "title": "Così parlò Rohan Kishibe",
+      "jtitle": "Kishibe Rohan wa Ugokanai",
+      "aliases": [
+        "Cosi parlo Rohan Kishibe",
+        "Thus Spoke Kishibe Rohan",
+        "Rohan Kishibe anime",
+        "Rohan Kishibe",
+        "JoJo spinoff",
+        "Cosi parlo rohan",
+        "Kishibe rohan anime",
+        "Cosi parlo rohan kishibe ita",
+        "Cosi parlo rohan kishibe sub",
+        "Kishibe rohan wa ugokanai ita"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "il mago pancione etci": {
+      "key": "il mago pancione etci",
+      "title": "Il mago pancione Etcì",
+      "jtitle": "Bob in the Bottle",
+      "aliases": [
+        "Il mago pancione Etci",
+        "Mago pancione",
+        "Mago pancione etcì",
+        "Il mago pancione etchi",
+        "Mago pancione anime",
+        "Bob in the bottle anime",
+        "Mago pancione etci ita",
+        "Il mago pancione etci streaming",
+        "Il mago pancione etci serie"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "x 1999": {
+      "key": "x 1999",
+      "title": "X/1999",
+      "jtitle": "X",
+      "aliases": [
+        "X 1999",
+        "X 1999 movie",
+        "X 1999 serie",
+        "X 1999 clamp",
+        "X 1999 ita",
+        "X 1999 sub",
+        "X 99",
+        "X 1999 anime",
+        "X 1999 film",
+        "X millenovecentonovantanove",
+        "X clamp 1999",
+        "X 1999 episodio"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "x": {
+      "key": "x",
+      "title": "X",
+      "jtitle": "X: An Omen",
+      "aliases": [
+        "X Clamp",
+        "X anime",
+        "X series",
+        "X 1999",
+        "X Omen",
+        "X clamp anime",
+        "X ita",
+        "X sub",
+        "X anime serie",
+        "X serie tv",
+        "X 2001"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "2 43 seiin koukou danshi volley bu": {
+      "key": "2 43 seiin koukou danshi volley bu",
+      "title": "2.43: Seiin Koukou Danshi Volley-bu",
+      "jtitle": "2.43: Seiin Koukou Danshi Volley-bu",
+      "aliases": [
+        "2 43 Seiin Koukou Danshi Volley Bu",
+        "2 43",
+        "Seiin Koukou Danshi Volley bu",
+        "243 Seiin Koukou",
+        "2 43 anime",
+        "2 43 volley",
+        "Seiin High School Boys Volleyball Club",
+        "2 43 volleyball anime",
+        "2 43 seiin koukou",
+        "2 43 seiin koukou danshi",
+        "2 43 ita",
+        "2 43 sub"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "cross road": {
+      "key": "cross road",
+      "title": "Cross Road",
+      "jtitle": "Cross Road",
+      "aliases": [
+        "Cross Road anime",
+        "Cross road makoto shinkai",
+        "Cross road shinkai",
+        "Cross road film",
+        "Cross road corto",
+        "Cross road short",
+        "Cross road ita",
+        "Cross road sub",
+        "Crossroad anime",
+        "Cross road streaming",
+        "Cross road ep"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
+    },
+    "anima yell": {
+      "key": "anima yell",
+      "title": "Anima Yell",
+      "jtitle": "Anima Yell",
+      "aliases": [
+        "Anima Yell anime",
+        "Anima Yell cheerleading",
+        "Anima Yell ita",
+        "Anima Yell sub",
+        "Anima yell serie",
+        "Anima yel",
+        "Anima yell cheer",
+        "Anima yell sub ita",
+        "Anima yell episodi",
+        "Anima yell streaming"
+      ],
+      "updatedAt": "2026-12-07T10:18:55.352Z"
     }
   },
   "searchIndex": {},
@@ -41694,6 +42223,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638735365-ny69c",
+      "timestamp": "2026-12-07T10:18:55.352Z",
+      "section": "anime",
+      "summary": "Indicizzate 2145 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638714122-xa30y",
       "timestamp": "2026-12-07T10:18:34.106Z",
@@ -41987,12 +42522,6 @@
       "timestamp": "2026-12-07T09:58:53.032Z",
       "section": "anime",
       "summary": "Indicizzate 642 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637509488-dn4rf",
-      "timestamp": "2026-12-07T09:58:29.482Z",
-      "section": "anime",
-      "summary": "Indicizzate 598 serie uniche con alias ed errori AI"
     }
   ]
 }
