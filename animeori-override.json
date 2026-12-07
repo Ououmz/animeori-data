@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 161,
-  "updatedAt": "2026-12-07T10:08:27.893Z",
+  "updatedAt": "2026-12-07T10:08:31.122Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -27106,6 +27106,526 @@
         "Mini yuri shorts"
       ],
       "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "valkyria chronicles": {
+      "key": "valkyria chronicles",
+      "title": "Valkyria Chronicles",
+      "jtitle": "Senjou no Valkyria",
+      "aliases": [
+        "Valkiria Chronicles",
+        "Valchiria Cronicles",
+        "Valkiria Cronichles",
+        "Senjo no Valkiria",
+        "Valkyria Cronache",
+        "Valkiria",
+        "Valkiria Cronicols",
+        "Valkyria Chronikles",
+        "Senjou no Valkiria"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "shelter": {
+      "key": "shelter",
+      "title": "Shelter",
+      "jtitle": "Shelter",
+      "aliases": [
+        "Shelter anime",
+        "Porter Robinson Shelter",
+        "Shelter short film",
+        "Shelter anime video",
+        "Shelter Porter Robinson",
+        "Shelter anime serie",
+        "Shelter video",
+        "Shelter animazione",
+        "Shelter A-1 Pictures"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "joshiraku": {
+      "key": "joshiraku",
+      "title": "Joshiraku",
+      "jtitle": "Joshiraku",
+      "aliases": [
+        "Yoshiraku",
+        "Joschiraku",
+        "Gioshiraku",
+        "Joshirak",
+        "Joshiraku anime",
+        "Joshi raku",
+        "Joshiraku sub ita",
+        "Joshiraku serie",
+        "Josci raku"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "devil survivor": {
+      "key": "devil survivor",
+      "title": "Devil Survivor",
+      "jtitle": "Devil Survivor",
+      "aliases": [
+        "Shin Megami Tensei Devil Survivor",
+        "Devils Survivor",
+        "Devil Surviver",
+        "Devil Surviror",
+        "Devil Survivor anime",
+        "Devil Survivir",
+        "Devilsurvivor",
+        "Devil Survaiver",
+        "Devil Survivor sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "hand shakers": {
+      "key": "hand shakers",
+      "title": "Hand Shakers",
+      "jtitle": "Hand Shakers",
+      "aliases": [
+        "Handshakers",
+        "Hand Shaker",
+        "Hand Scakers",
+        "Hand Sakers",
+        "Hand Scaker",
+        "Hand Shakers anime",
+        "Han Shakers",
+        "Hand Shaker anime",
+        "Hand Scakers anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "hey class president": {
+      "key": "hey class president",
+      "title": "Hey, Class President",
+      "jtitle": "Seitokaichou ni Chuukoku",
+      "aliases": [
+        "Hey Class President",
+        "Hey Class Preesident",
+        "Hey Class Presidnt",
+        "Hey Class Presidante",
+        "Seitokaichou",
+        "Hey Class President anime",
+        "Hey Class President sub ita",
+        "Ehi Class President",
+        "Seitokaicho ni Chukoku"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "girls bravo": {
+      "key": "girls bravo",
+      "title": "Girls Bravo",
+      "jtitle": "Girls Bravo",
+      "aliases": [
+        "Girls Bravo anime",
+        "Girls Bravo serie",
+        "Girl Bravo",
+        "Girls Brao",
+        "Girls Bravo sub ita",
+        "Girls Bravo ita",
+        "Girls Braavo",
+        "Girls Bravo prima serie",
+        "Girls Bravo seconda serie"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "pokemon movie 01 mew contro mewtwo": {
+      "key": "pokemon movie 01 mew contro mewtwo",
+      "title": "Pokemon Movie 01: Mew contro Mewtwo",
+      "jtitle": "Pokemon Movie 01: Mewtwo no Gyakushuu",
+      "aliases": [
+        "Pokemon Movie 01",
+        "Mew contro Mewtwo",
+        "Pokemon il primo film",
+        "Pokemon Mewtwo no Gyakushuu",
+        "Pokemon Mew vs Mewtwo",
+        "Pokemon primo film",
+        "Mew contro Mewtwo ita",
+        "Pokemon movie 1",
+        "Pokemon 01",
+        "Pokemon Mewtwo strikes back"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "la storia della principessa splendente": {
+      "key": "la storia della principessa splendente",
+      "title": "La Storia Della Principessa Splendente",
+      "jtitle": "Kaguya-hime no Monogatari",
+      "aliases": [
+        "Principessa Splendente",
+        "La Principessa Splendente",
+        "Storia della principessa splendente",
+        "Kaguya hime",
+        "La storia della principessa splendente film",
+        "Kaguyahime no Monogatari",
+        "La storia della principessa splendente Ghibli",
+        "La principessa splendente anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "cicala d inverno": {
+      "key": "cicala d inverno",
+      "title": "Cicala d'inverno",
+      "jtitle": "Fuyu no Semi",
+      "aliases": [
+        "Cicala d inverno",
+        "Cicala d'inverno anime",
+        "Fuyu no Semi anime",
+        "Cicala d'inverno sub ita",
+        "Cicala d inverno anime",
+        "Cicala di inverno",
+        "Fuyuno Semi",
+        "Cicalad'inverno"
+      ],
+      "updatedAt": "2026-12-07T10:08:10.532Z"
+    },
+    "haru wo daite ita": {
+      "key": "haru wo daite ita",
+      "title": "Haru wo Daite Ita",
+      "jtitle": "Embracing Love",
+      "aliases": [
+        "Haru o Daite Ita",
+        "Haruwodaiteita",
+        "Haru wo Daiteita",
+        "Haru wo Daite",
+        "Haruo Daite Ita",
+        "Haru wo Daite Iita",
+        "Haru wodaiteita",
+        "EmbracingLove",
+        "Amore abbracciato"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "inukami": {
+      "key": "inukami",
+      "title": "Inukami",
+      "jtitle": "Inukami",
+      "aliases": [
+        "Inukami!",
+        "Inukami anime",
+        "Inucami",
+        "Inu kami",
+        "Inukami serie",
+        "Inukami ita",
+        "Inukamy",
+        "Inucamy",
+        "Inukami fan",
+        "Inukami sub"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "how to steal 55 kisses": {
+      "key": "how to steal 55 kisses",
+      "title": "How to Steal 55 Kisses",
+      "jtitle": "Guomin Laogong Dai Huijia",
+      "aliases": [
+        "55 Kisses",
+        "How to steal 55 kisses anime",
+        "Come rubare 55 baci",
+        "Howtosteal55kisses",
+        "Guomin Laogong",
+        "55 Kisses anime",
+        "How to steal 55 kises",
+        "Guomin laogong daihuijia",
+        "How to steal 55 baci"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "shinkyoku soukai polyphonica": {
+      "key": "shinkyoku soukai polyphonica",
+      "title": "Shinkyoku Soukai Polyphonica",
+      "jtitle": "Polyphonica",
+      "aliases": [
+        "Shinkyoku Soukai",
+        "Polyfonica",
+        "Scinkyoku soukai polyphonica",
+        "Shinkyoku soukai polifonica",
+        "Shinkioku soukai polyphonica",
+        "Polyphonica anime",
+        "Polifonica anime",
+        "Shinkyokusoukai",
+        "Shinkyoku soukai polyfonica",
+        "Polyphonica serie"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "zoku owarimonogatari": {
+      "key": "zoku owarimonogatari",
+      "title": "Zoku Owarimonogatari",
+      "jtitle": "Zoku Owarimonogatari",
+      "aliases": [
+        "Zokuowarimonogatari",
+        "Owarimonogatari Zoku",
+        "Zoku owari monogatari",
+        "Zoku owarimonogatary",
+        "Zokuowarimonogatary",
+        "Zoku owari monogatary",
+        "Zokuowari monogatari",
+        "Zoku owari",
+        "Zoku owari monogatari anime",
+        "Zokuowari",
+        "Owarimonogatari sequel"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "wandering son": {
+      "key": "wandering son",
+      "title": "Wandering Son",
+      "jtitle": "Hourou Musuko",
+      "aliases": [
+        "Hourou musuco",
+        "Wandering son anime",
+        "Horou musuko",
+        "Wandering son ita",
+        "Wandering son sub",
+        "Hourou musuko anime",
+        "Wandering song",
+        "Wandering son serie",
+        "Hourumusuko",
+        "Wanderingson"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "kanon": {
+      "key": "kanon",
+      "title": "Kanon",
+      "jtitle": "Kanon",
+      "aliases": [
+        "Kanon anime",
+        "Canon",
+        "Kanon series",
+        "Kanon 2006",
+        "Kanon 2002",
+        "Kanon ita",
+        "Kanon sub",
+        "Kanon key",
+        "Kanon v",
+        "Kanon visual novel anime",
+        "Kannon"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "oruchuban ebichu": {
+      "key": "oruchuban ebichu",
+      "title": "Oruchuban Ebichu",
+      "jtitle": "Oruchuban Ebichu",
+      "aliases": [
+        "Ebichu",
+        "Oruchuban",
+        "Oruchuban ebichu anime",
+        "Oruchuban ebichu ita",
+        "Oruchuban ebichu sub",
+        "Orchuban ebichu",
+        "Oruchuban ebichu serie",
+        "Ebichu housekeeer",
+        "Ebichu hamster",
+        "Oruchuban ebichu eng",
+        "Ebichu anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "clannad mou hitotsu no sekai tomoyo hen": {
+      "key": "clannad mou hitotsu no sekai tomoyo hen",
+      "title": "Clannad: Mou Hitotsu no Sekai, Tomoyo-hen",
+      "jtitle": "Clannad: Another World, Tomoyo Chapter",
+      "aliases": [
+        "Clannad Tomoyo Chapter",
+        "Clannad Another World Tomoyo",
+        "Clannad Tomoyo Hen",
+        "Clannad Mou Hitotsu no Sekai",
+        "Clannad Tomoyo OAV",
+        "Clannad Tomoyo Special",
+        "Clannad Tomoyohen",
+        "Clannad Tomoyo capitolo",
+        "Clannad tomoyo",
+        "Clannad mou hitotsu no sekai tomoyohen",
+        "Clannad special tomoyo"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "girlish number": {
+      "key": "girlish number",
+      "title": "Girlish Number",
+      "jtitle": "Gi(a)rlish Number",
+      "aliases": [
+        "Girlish number anime",
+        "Girlish number ita",
+        "Girlish number sub",
+        "Giarlish number",
+        "Girlishn umber",
+        "Girlish number serie",
+        "Girlish number fan",
+        "Girlish number 2016",
+        "Girlishnumber",
+        "Giarlishnumber"
+      ],
+      "updatedAt": "2026-12-07T10:08:23.003Z"
+    },
+    "idol jihen": {
+      "key": "idol jihen",
+      "title": "Idol Jihen",
+      "jtitle": "Idol Jihen",
+      "aliases": [
+        "Idol Jichen",
+        "Idol Ihen",
+        "Idol Jihen anime",
+        "Idol Jihien",
+        "Idol Jihenn",
+        "Idol Gihen",
+        "Idol Jihen sub ita",
+        "Idol Jihen serie",
+        "Idol Jihen completi"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "lostorage incited wixoss": {
+      "key": "lostorage incited wixoss",
+      "title": "Lostorage Incited WIXOSS",
+      "jtitle": "Lostorage incited WIXOSS",
+      "aliases": [
+        "Lostorage WIXOSS",
+        "Lostorage Incited Wixos",
+        "Lostorage Incieted Wixoss",
+        "Wixoss Lostorage",
+        "Lostorage Insited Wixoss",
+        "Lostorage Wikoss",
+        "Lostorage Incited Wixoss sub ita",
+        "Lostorage Incited WIXOSS serie",
+        "Lostorage Wixoss ita"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "love lab": {
+      "key": "love lab",
+      "title": "Love Lab",
+      "jtitle": "Love Lab",
+      "aliases": [
+        "Love Lab anime",
+        "Love Lab sub ita",
+        "LoveLab",
+        "Love Rab",
+        "Love Lab serie",
+        "Love Lap",
+        "Love Lab completo",
+        "Love Lab ita",
+        "Love Lab episodio"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "luger code 1951": {
+      "key": "luger code 1951",
+      "title": "Luger Code 1951",
+      "jtitle": "Luger Code 1951",
+      "aliases": [
+        "Luger Code",
+        "Luger Code 1951 sub ita",
+        "Luger Code 1951 anime",
+        "Luger Kode 1951",
+        "Luger Code nineteen fifty one",
+        "Luger Code 1951 ita",
+        "Luger Coded 1951",
+        "Luger Code 1951 completo",
+        "Luger Code 1951 streaming"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "ginga kikoutai majestic prince": {
+      "key": "ginga kikoutai majestic prince",
+      "title": "Ginga Kikoutai Majestic Prince",
+      "jtitle": "Majestic Prince",
+      "aliases": [
+        "Majestic Prince anime",
+        "Ginga Kikoutai",
+        "Ginga Kikoutai Majestic Prince sub ita",
+        "Majestic Prince sub ita",
+        "Ginga Kikoutai Majestic Printz",
+        "Majestic Prince ita",
+        "Ginga Kikotai Majestic Prince",
+        "Majestic Prince serie"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "perfect blue": {
+      "key": "perfect blue",
+      "title": "Perfect Blue",
+      "jtitle": "Perfect Blue",
+      "aliases": [
+        "Perfect Blue film",
+        "Perfect Blue ita",
+        "Perfect Blu",
+        "Perfect Blue anime",
+        "Perfect Blue streaming",
+        "Perfect Blue sub ita",
+        "Prefect Blue",
+        "Perfect Blue completo",
+        "Perfect Blue film completo"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "military": {
+      "key": "military",
+      "title": "Military",
+      "jtitle": "Military",
+      "aliases": [
+        "Military anime",
+        "Military sub ita",
+        "Military! anime",
+        "Military serie",
+        "Military ita",
+        "Militari anime",
+        "Military anime sub",
+        "Military streaming",
+        "Military completi"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "miss monochrome": {
+      "key": "miss monochrome",
+      "title": "Miss Monochrome",
+      "jtitle": "Miss Monochrome",
+      "aliases": [
+        "Miss Monochrome anime",
+        "Miss Monokrome",
+        "Miss Monocrome",
+        "Miss Monochrome sub ita",
+        "Miss Monochrome ita",
+        "Miss Monochrome serie",
+        "Miss Monochrome completa",
+        "Miss Monocroom",
+        "Miss Monochrome episodio"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "divine gate": {
+      "key": "divine gate",
+      "title": "Divine Gate",
+      "jtitle": "Divine Gate",
+      "aliases": [
+        "Divine Gate anime",
+        "Divine Gate sub ita",
+        "Divine Gate ita",
+        "Divine Geit",
+        "Divine Gate serie",
+        "Divine Gate streaming",
+        "Divine Gate completo",
+        "Devine Gate",
+        "Divine Gate sub"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "sugar sugar rune": {
+      "key": "sugar sugar rune",
+      "title": "Sugar Sugar Rune",
+      "jtitle": "Sugar Sugar Rune",
+      "aliases": [
+        "Sugar Sugar Run",
+        "Sugar Sugar Rune ita",
+        "Sugar Sugar Rune anime",
+        "Sugar Sugar Rune sub ita",
+        "Sugar Sugar Rune serie",
+        "Sugar Sugar Rune completa",
+        "Suga Suga Rune",
+        "Sugar Sugar Rune streaming",
+        "Sugar Sugar Rune episodio"
+      ],
+      "updatedAt": "2026-12-07T10:08:31.122Z"
     }
   },
   "searchIndex": {},
@@ -27148,6 +27668,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638111130-cea90",
+      "timestamp": "2026-12-07T10:08:31.122Z",
+      "section": "anime",
+      "summary": "Indicizzate 1351 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638107908-wieiq",
       "timestamp": "2026-12-07T10:08:27.893Z",
@@ -27441,12 +27967,6 @@
       "timestamp": "2026-12-06T01:55:39.012Z",
       "section": "anime",
       "summary": "Auto-memorizzati 31 alias AI per \"Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!\""
-    },
-    {
-      "id": "1796499631806-at3zl",
-      "timestamp": "2026-12-05T19:40:31.806Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
     }
   ]
 }
