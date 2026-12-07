@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 172,
-  "updatedAt": "2026-12-07T10:10:51.443Z",
+  "version": 175,
+  "updatedAt": "2026-12-07T10:11:13.725Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -29934,6 +29934,564 @@
         "Psychic Princes"
       ],
       "updatedAt": "2026-12-07T10:10:29.389Z"
+    },
+    "shenmue": {
+      "key": "shenmue",
+      "title": "Shenmue",
+      "jtitle": "Shenmue",
+      "aliases": [
+        "Shenmue The Animation",
+        "Senmue",
+        "Schenmue",
+        "Shen mue",
+        "Shenmue anime",
+        "Shenme",
+        "Shenmueu",
+        "Shenmu",
+        "Serie Shenmue"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "tales of luminaria the fateful crossroad": {
+      "key": "tales of luminaria the fateful crossroad",
+      "title": "Tales of Luminaria: The Fateful Crossroad",
+      "jtitle": "Tales of Luminaria: The Fateful Crossroad",
+      "aliases": [
+        "Tales of Luminaria",
+        "Tales of Luminaria The Fateful Crossroad",
+        "Tales of Luminaria anime",
+        "Tales of Luminaria ita",
+        "Tales of Luminaria sub",
+        "Tales of Luminaria il destino",
+        "Tales of Luminaria fateful",
+        "Tales of Luminaria film",
+        "Tales of Luminarie",
+        "Tales of Luminaria crossing",
+        "Tales of Luminaria fate"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "estab life great escape": {
+      "key": "estab life great escape",
+      "title": "Estab-Life: Great Escape",
+      "jtitle": "Establishment in Life",
+      "aliases": [
+        "Estab-Life",
+        "Estab Life",
+        "Estab Life Great Escape",
+        "EstabLife",
+        "Estab Life anime",
+        "Estab Life fuga",
+        "Estab Life estap",
+        "Estab Life grande fuga",
+        "Estab Life escape",
+        "Estab Life sub"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "gosenzo sama banbanzai": {
+      "key": "gosenzo sama banbanzai",
+      "title": "Gosenzo-sama Banbanzai",
+      "jtitle": "Gosenzo-sama Banbanzai",
+      "aliases": [
+        "Gosenzo sama Banbanzai",
+        "Gosenzo sama",
+        "Gosenzo sama Banban",
+        "Gosenzo sama Banzai",
+        "Gosenzo-sama",
+        "Gosenzo sama banzai anime",
+        "Gosenzosama Banbanzai",
+        "Gosenzo sama sub",
+        "Gosenzo sama ita",
+        "Gosenzo sama Oshii Mamoru"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "the orbital children": {
+      "key": "the orbital children",
+      "title": "The Orbital Children",
+      "jtitle": "Chikyuugai Shounen Shoujo",
+      "aliases": [
+        "Chikyugai Shonen Shojo",
+        "Orbital Children",
+        "The Orbital Children anime",
+        "Chikyugai Shonen",
+        "Chikyuugai Shounen",
+        "Orbital Children sub",
+        "The Orbital Children ita",
+        "Chikyugai Shounen Shoujo",
+        "Orbital children Netflix"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "xue ying ling zhu": {
+      "key": "xue ying ling zhu",
+      "title": "Xue Ying Ling Zhu",
+      "jtitle": "Xue Ying Lingzhu",
+      "aliases": [
+        "Snow Eagle Lord",
+        "Xue Ying Ling Zhu anime",
+        "Xue Ying Lingzhu sub",
+        "Xue Ying",
+        "Xueying Lingzhu",
+        "Xue Ying Ling Zhu donghua",
+        "Xue Ying Ling Zhu ita",
+        "Xue Ying Lingzhu chinese",
+        "Xueying"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "deaimon recipe for happiness": {
+      "key": "deaimon recipe for happiness",
+      "title": "Deaimon: Recipe for Happiness",
+      "jtitle": "Deaimon",
+      "aliases": [
+        "Deaimon Recipe for Happiness",
+        "Deaimon anime",
+        "Deaimon sub",
+        "Deaimon ita",
+        "Deaimon dolce",
+        "Deaimon ricetta",
+        "Deaimon recipe",
+        "Deaimon happiness",
+        "Deaimon store",
+        "Deaimon bakery"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "shachiku san wa youjo yuurei ni iyasaretai": {
+      "key": "shachiku san wa youjo yuurei ni iyasaretai",
+      "title": "Shachiku-san wa Youjo Yuurei ni Iyasaretai.",
+      "jtitle": "Miss Shachiku and the Little Baby Ghost",
+      "aliases": [
+        "Shachiku-san wa Youjo Yuurei ni Iyasaretai",
+        "Shachiku san",
+        "Shachiku-san",
+        "Shachiku san anime",
+        "Shachiku san baby ghost",
+        "Shachiku san iyasaretai",
+        "Shachiku san sub",
+        "Shachikusann",
+        "Shachiku san fantasma",
+        "Shachiku san bambina"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "rpg real estate": {
+      "key": "rpg real estate",
+      "title": "RPG Real Estate",
+      "jtitle": "RPG Fudousan",
+      "aliases": [
+        "RPG Fudosan",
+        "RPG Real Estate anime",
+        "RPG Real Estate sub",
+        "RPG Real Estate ita",
+        "RPG Real Estate agenzia",
+        "RPG Fudousan anime",
+        "RPG Real State",
+        "RPG Real Estate fantasy",
+        "RPG Estate"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "onipan": {
+      "key": "onipan",
+      "title": "Onipan",
+      "jtitle": "Onipan",
+      "aliases": [
+        "Onipan!",
+        "Onipan anime",
+        "Onipan sub",
+        "Onipan ita",
+        "Onipan ragazze",
+        "Onipan oni",
+        "Onipan pantaloncini",
+        "Onipan panty",
+        "Onipan wit studio",
+        "Onipan cartone"
+      ],
+      "updatedAt": "2026-12-07T10:10:59.116Z"
+    },
+    "magia record mahou shoujo madoka magica gaiden tv final season asaki yume no akatsuki": {
+      "key": "magia record mahou shoujo madoka magica gaiden tv final season asaki yume no akatsuki",
+      "title": "Magia Record: Mahou Shoujo Madoka★Magica Gaiden (TV) Final Season - Asaki Yume no Akatsuki",
+      "jtitle": "Magia Record: Puella Magi Madoka Magica Side Story",
+      "aliases": [
+        "Magia Record",
+        "Puella Magi Madoka Magica Side Story",
+        "Magia Record Final Season",
+        "Madoka Magica Gaiden",
+        "Mahou Shoujo Madoka Magica Gaiden",
+        "Asaki Yume no Akatsuki",
+        "Magia Record Anime",
+        "Magia Record Asaki Yume",
+        "Magia Record Terza Stagione",
+        "Magia Record Ita",
+        "Madoka Magica Spinoff",
+        "MagiaRecord"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "delicious party pretty cure": {
+      "key": "delicious party pretty cure",
+      "title": "Delicious Party Pretty Cure",
+      "jtitle": "Delicious Party Precure",
+      "aliases": [
+        "DeliPre",
+        "Deli Party Precure",
+        "Delishas Party Precure",
+        "Pretty Cure Delicious",
+        "Delicious Party",
+        "Precure Delicious Party",
+        "DeliPa",
+        "Delishasu Pati Purikyua",
+        "Delicious Party Pretty Cure Ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "child of kamiari month": {
+      "key": "child of kamiari month",
+      "title": "Child of Kamiari Month",
+      "jtitle": "Kamiarizuki no Kodomo",
+      "aliases": [
+        "Il mese di Kamiari",
+        "Kamiari no Kodomo",
+        "Kamiarizuki Kodomo",
+        "Figlio del mese di Kamiari",
+        "Child of Kamiari",
+        "Kamiari Month",
+        "Kamiari Zuki no Kodomo",
+        "Kamiari no Kodomo Anime",
+        "Child of Kamiyari Month",
+        "Kamiari Kodomo"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "shoot goal to the future": {
+      "key": "shoot goal to the future",
+      "title": "Shoot! Goal to the Future",
+      "jtitle": "Shoot! Goal to the Future",
+      "aliases": [
+        "Shoot Goal to the Future",
+        "Shoot Anime",
+        "Shoot calcio",
+        "Shoot Goal Future",
+        "Shoot Goal to the Future Ita",
+        "Shoot Goal",
+        "Shuto Goal to the Future",
+        "Shoot Nuova Serie",
+        "Shoot Calcio Anime",
+        "Shoot Goal to Future",
+        "Shoot! Anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "fate grand order shuukyoku tokuiten kani jikan shinden solomon": {
+      "key": "fate grand order shuukyoku tokuiten kani jikan shinden solomon",
+      "title": "Fate/Grand Order: Shuukyoku Tokuiten - Kani Jikan Shinden Solomon",
+      "jtitle": "Fate/Grand Order: Shuukyoku Tokuiten - Kani Jikan Shinden Solomon",
+      "aliases": [
+        "Fate Grand Order Solomon",
+        "FGO Solomon",
+        "Fate Grand Order Shuukyoku Tokuiten",
+        "Fate Grand Order Kani Jikan Shinden",
+        "Fate Solomon",
+        "FGO Solomon Movie",
+        "Fate Grand Order Solomon Ita",
+        "Solomon Fate",
+        "Fate Gran Order Solomon",
+        "Fate Grand Order Solomon Film",
+        "FGO Solomon Arc",
+        "Fate Shinden Solomon"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "hoshi no samidare": {
+      "key": "hoshi no samidare",
+      "title": "Hoshi no Samidare",
+      "jtitle": "Lucifer and the Biscuit Hammer",
+      "aliases": [
+        "Biscuit Hammer",
+        "Hoshi no Samidare Anime",
+        "Lucifer and Biscuit Hammer",
+        "Hoshi no Samidare Ita",
+        "Hoshi no Samidare Lucifer",
+        "Hoshi no Samidare Biscuit Hammer",
+        "Lucifer e il martello dei biscotti",
+        "Hoshi no Samidare Sub",
+        "Hoshi no Samidare Anime Ita",
+        "Biscuit Hammer Anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "build divide code white": {
+      "key": "build divide code white",
+      "title": "Build Divide: Code White",
+      "jtitle": "BUILD-DIVIDE -#FFFFFF- CODE WHITE",
+      "aliases": [
+        "Build Divide Code White",
+        "Build Divide White",
+        "Build Divide Stagione 2",
+        "Build Divide Code White Ita",
+        "Build Divide",
+        "Build Divide Anime",
+        "Code White",
+        "Build Divide White Code",
+        "Build Divide Seconda Stagione",
+        "Build Divide Serie",
+        "Build Divide Bianco"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "shadowverse flame": {
+      "key": "shadowverse flame",
+      "title": "Shadowverse Flame",
+      "jtitle": "Shadowverse Flame",
+      "aliases": [
+        "Shadowverse Anime",
+        "Shadowverse Flame Ita",
+        "Shadowverse Flame Stagione 2",
+        "Shadowverse Fureimu",
+        "Shadowverse Flame Anime",
+        "Shadowverse Nuova Serie",
+        "Shadowverse Flame Sub",
+        "Shadowverse Flame Episodi",
+        "Shadowverse Flame Serie",
+        "Shadowverse Flame S2",
+        "Shadowverse Flame Watch"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "fire x fire": {
+      "key": "fire x fire",
+      "title": "Fire X Fire",
+      "jtitle": "Rang Wo Men Shao Ba",
+      "aliases": [
+        "Fire X Fire Anime",
+        "Fire Fire",
+        "Rang Wo Men Shao Ba Anime",
+        "Fire X Fire Ita",
+        "Fire X Fire Serie",
+        "Fire x Fire Cinese",
+        "Fire X Fire Sub",
+        "Fire X Fire Watch",
+        "Rang Wo Men",
+        "Fire X Fire Anime Ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "made in abyss movie 3 fukaki tamashii no reimei": {
+      "key": "made in abyss movie 3 fukaki tamashii no reimei",
+      "title": "Made in Abyss Movie 3: Fukaki Tamashii no Reimei",
+      "jtitle": "Made in Abyss: Dawn of the Deep Soul",
+      "aliases": [
+        "Made in Abyss Dawn of the Deep Soul",
+        "Made in Abyss Movie 3",
+        "Fukaki Tamashii no Reimei",
+        "Made in Abyss Film 3",
+        "Made in Abyss Dawn of Deep Soul",
+        "Made in Abyss Fukaki Tamashii",
+        "Made in Abyss Movie 3 Ita",
+        "Made in Abyss Dawn of the Deep Soul Ita",
+        "Made in Abyss Film",
+        "Dawn of the Deep Soul",
+        "Made in Abyss Movie Fukaki Tamashii",
+        "Made in Abyss Movie"
+      ],
+      "updatedAt": "2026-12-07T10:11:05.522Z"
+    },
+    "tensei kenja no isekai life dai 2 no shokugyou wo ete sekai saikyou ni narimashita": {
+      "key": "tensei kenja no isekai life dai 2 no shokugyou wo ete sekai saikyou ni narimashita",
+      "title": "Tensei Kenja no Isekai Life: Dai-2 no Shokugyou wo Ete, Sekai Saikyou ni Narimashita",
+      "jtitle": "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World",
+      "aliases": [
+        "My Isekai Life",
+        "Tensei Kenja",
+        "Tensei Kenja no Isekai Life",
+        "Isekai Life",
+        "Tensei Kenja no Isekai",
+        "My Isekai Life anime",
+        "Tensei kenya no isekai life",
+        "Tenseikenja no isekai",
+        "Maikai Isekai Life",
+        "Tensei kenja life",
+        "Isekai life anime",
+        "Tensei kenja no isekai raifu"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "tokyo mew mew new": {
+      "key": "tokyo mew mew new",
+      "title": "Tokyo Mew Mew New ♡",
+      "jtitle": "Tokyo Mew Mew New ♡",
+      "aliases": [
+        "Tokyo Mew Mew New",
+        "Tokyo Mew Mew",
+        "Tokyo Mew Mew New anime",
+        "Mew Mew New",
+        "Tokio Mew Mew",
+        "Tokio miu miu new",
+        "Tokyo mew mew niu",
+        "Tokeo mew mew",
+        "Mew mew new anime",
+        "Tokyo mewmew new",
+        "Tokyo mew mew reboot",
+        "Tokyo mew mew 2022"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "thermae romae novae": {
+      "key": "thermae romae novae",
+      "title": "Thermae Romae Novae",
+      "jtitle": "Thermae Romae Novae",
+      "aliases": [
+        "Thermae Romae",
+        "Terme Romae Novae",
+        "Termae Romae Novae",
+        "Thermae Romae Novae anime",
+        "Thermae romae netflix",
+        "Terme romane novae",
+        "Therme romae novae",
+        "Thermae romae novae ita",
+        "Thermae roma novae",
+        "Thermae romae novae sub",
+        "Terme romae"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "kotarou wa hitorigurashi": {
+      "key": "kotarou wa hitorigurashi",
+      "title": "Kotarou wa Hitorigurashi",
+      "jtitle": "Kotaro Lives Alone",
+      "aliases": [
+        "Kotarou wa Hitorigurashi anime",
+        "Kotaro lives alone anime",
+        "Kotaro hitorigurashi",
+        "Kotarou hitorigurashi",
+        "Kotarou wa hitorigurasci",
+        "Kotaro lives alone ita",
+        "Kotarou da solo",
+        "Kotarou vive solo",
+        "Kotaro hitorigurashi anime",
+        "Kotaro lives alone sub"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "vermeil in gold": {
+      "key": "vermeil in gold",
+      "title": "Vermeil in Gold",
+      "jtitle": "Kinsou no Vermeil: Gakeppuchi Majutsushi wa Saikyou no Yakusai to Mahou Sekai wo Tsukisusumu",
+      "aliases": [
+        "Kinsou no Vermeil",
+        "Vermeil in Gold anime",
+        "Kinsou no Vermeil anime",
+        "Vermeil in gold ita",
+        "Vermei in gold",
+        "Vermeil in gol",
+        "Vermeil ingold",
+        "Kinsou no vermeil sub",
+        "Kinsou no vermeil ita",
+        "Vermeil gold",
+        "Kinsou no bermeil"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "love live superstar": {
+      "key": "love live superstar",
+      "title": "Love Live! Superstar",
+      "jtitle": "Love Live! Superstar",
+      "aliases": [
+        "Love Live Superstar",
+        "Love Live! Superstar!!",
+        "Love Live Superstar anime",
+        "Love live superstar ita",
+        "Love live superstar sub",
+        "Love live super star",
+        "Love live superstar 2",
+        "Lovelive superstar",
+        "Love live superstar liella",
+        "Love live superstarr",
+        "Love live superstarl",
+        "Love live superstar s2"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "technoroid overmind": {
+      "key": "technoroid overmind",
+      "title": "Technoroid OVERMIND",
+      "jtitle": "Technoroid: Overmind",
+      "aliases": [
+        "Technoroid",
+        "Technoroid Overmind anime",
+        "Technoroid over mind",
+        "Teknoroid overmind",
+        "Technoroid overmind ita",
+        "Technoroid overmind sub",
+        "Technoroid anime",
+        "Tecnoroid overmind",
+        "Technoroid overmaynd",
+        "Technoroid overmind ep",
+        "Technoroid overmind serie"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "extreme hearts": {
+      "key": "extreme hearts",
+      "title": "Extreme Hearts",
+      "jtitle": "Extreme Hearts",
+      "aliases": [
+        "Extreme Hearts anime",
+        "Extreme hearts ita",
+        "Extreme hearts sub",
+        "Extreme hearts serie",
+        "Extreme hearts ep",
+        "Extreme heart",
+        "Extreme hearts streaming",
+        "Extrime hearts",
+        "Extreme harts",
+        "Extreme hearts anime ita",
+        "Exstreme hearts"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "shine post": {
+      "key": "shine post",
+      "title": "Shine Post",
+      "jtitle": "Shine Post",
+      "aliases": [
+        "Shine Post anime",
+        "Shine post ita",
+        "Shine post sub",
+        "Shine post serie",
+        "Shine post ep",
+        "Shinepost",
+        "Shaine post",
+        "Shine post anime ita",
+        "Shine post streaming",
+        "Shine post music",
+        "Shine post idol"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
+    },
+    "bastard ankoku no hakaishin": {
+      "key": "bastard ankoku no hakaishin",
+      "title": "Bastard!! Ankoku no Hakaishin",
+      "jtitle": "BASTARD‼ Heavy Metal, Dark Fantasy",
+      "aliases": [
+        "Bastard!!",
+        "Bastard Ankoku no Hakaishin",
+        "Bastard Heavy Metal Dark Fantasy",
+        "Bastard anime",
+        "Bastard netflix",
+        "Bastard ankoku no hakaishin anime",
+        "Bastard dark fantasy",
+        "Bastard dark fantasy anime",
+        "Bastard ankoku no hakaishin ita",
+        "Bastard ankoku no hakaishin sub",
+        "Bastard anime ita",
+        "Bastard dark fantasy ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:13.725Z"
     }
   },
   "searchIndex": {},
@@ -29976,6 +30534,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638273740-n8e95",
+      "timestamp": "2026-12-07T10:11:13.725Z",
+      "section": "anime",
+      "summary": "Indicizzate 1111 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638251452-qo98j",
       "timestamp": "2026-12-07T10:10:51.443Z",
@@ -30267,12 +30831,6 @@
     {
       "id": "1796557504722-d2kl3",
       "timestamp": "2026-12-06T11:45:04.722Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796557424730-pb9rb",
-      "timestamp": "2026-12-06T11:43:44.730Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
