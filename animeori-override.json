@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 128,
-  "updatedAt": "2026-12-07T10:02:44.511Z",
+  "version": 130,
+  "updatedAt": "2026-12-07T10:02:58.452Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -19783,6 +19783,549 @@
         "Otona no Bouguya-san ita"
       ],
       "updatedAt": "2026-12-07T10:02:44.511Z"
+    },
+    "mila e shiro il sogno continua": {
+      "key": "mila e shiro il sogno continua",
+      "title": "Mila e Shiro: il Sogno Continua",
+      "jtitle": "Zoku Attacker You! Kin Medal e no Michi",
+      "aliases": [
+        "Mila e Shiro il sogno continua",
+        "Zoku Attacker You",
+        "Mila e Shiro 2",
+        "Mila e Shiro il sogno",
+        "Mila e Shiro nuova serie",
+        "Mila e Shiro Kin Medal",
+        "Mila e Shiro continuo",
+        "Mila e Shiro 2 serie",
+        "Mila e Shiro il sogno continuo",
+        "Zoku Attacker You Kin Medal"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "time travel shoujo": {
+      "key": "time travel shoujo",
+      "title": "Time Travel Shoujo",
+      "jtitle": "Time Travel Shoujo: Mari Waka to 8-nin no Kagakusha-tachi",
+      "aliases": [
+        "Time Travel Scienza",
+        "Mari Waka to 8-nin",
+        "Time Travel Shojo",
+        "Time Travel Sciogio",
+        "Time Travel Sciojo",
+        "Timetravel Shoujo",
+        "Time Travel Shoujo anime",
+        "Time Travel Mari Waka",
+        "Time Travel Kagakusha"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "true tears": {
+      "key": "true tears",
+      "title": "True Tears",
+      "jtitle": "True Tears",
+      "aliases": [
+        "True Tiers",
+        "Tru Tiers",
+        "True Tear",
+        "True Tirs",
+        "True Teers",
+        "Anime True Tears",
+        "True Tears serie",
+        "True Tears sub ita",
+        "True Tears sub",
+        "Tru Tiers anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "ushinawareta mirai wo motomete": {
+      "key": "ushinawareta mirai wo motomete",
+      "title": "Ushinawareta Mirai wo Motomete",
+      "jtitle": "In Search of the Lost Future",
+      "aliases": [
+        "Ushinawareta Mirai",
+        "Lost Future",
+        "Ushinawareta Mirai wo Motomete anime",
+        "Ushinawareta mirai wo motomet",
+        "Ushinawareta Mirai wo Motomete sub",
+        "Lost Future anime",
+        "Ushinawareta mira"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "antique bakery": {
+      "key": "antique bakery",
+      "title": "Antique Bakery",
+      "jtitle": "Seiyou Kottou Yougashiten: Antique",
+      "aliases": [
+        "Seiyou Kottou Yougashiten",
+        "Antique Bakery anime",
+        "Antique Bakry",
+        "Antik Bakery",
+        "Antique Bakary",
+        "Seiyou Kottou",
+        "Antique Bakery sub ita",
+        "Antique Bakery sub",
+        "Antique Bakery serie",
+        "Antich Bakery"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "marginal prince": {
+      "key": "marginal prince",
+      "title": "Marginal Prince",
+      "jtitle": "Marginal Prince: Gekkeiju no Ouji-tachi",
+      "aliases": [
+        "Gekkeiju no Ouji-tachi",
+        "Marginal Prince Gekkeiju",
+        "Marginal Prints",
+        "Marginal Prins",
+        "Marginal Prince anime",
+        "Marginal Prince sub ita",
+        "Marginal Prince serie",
+        "Marginal Pince",
+        "Marginal Prince sub",
+        "Gekkeiju no Ouji"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "monochrome factor": {
+      "key": "monochrome factor",
+      "title": "Monochrome Factor",
+      "jtitle": "Monochrome Factor",
+      "aliases": [
+        "Monocrom Factor",
+        "Monochrome Facto",
+        "Monocrome Factor",
+        "Monochrome Factor anime",
+        "Monochrome Factor sub ita",
+        "Monochrome Factor sub",
+        "Monochrome Factor serie",
+        "Monochrome Factor manga",
+        "Monochrome Fact",
+        "Monocrome Facto"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "street football la compagnia dei celestini": {
+      "key": "street football la compagnia dei celestini",
+      "title": "Street Football: La compagnia dei Celestini",
+      "jtitle": "Street Football – La compagnia dei Celestini",
+      "aliases": [
+        "Street Football",
+        "La compagnia dei Celestini",
+        "Street Football Celestini",
+        "Street Football La compagnia",
+        "Street Football ITA",
+        "Street Football Italia",
+        "Street Football anime",
+        "Street Football cartone",
+        "Street Football serie",
+        "Compagnia dei Celestini",
+        "Street Football la compagnia dei celestini"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "toaru kagaku no accelerator": {
+      "key": "toaru kagaku no accelerator",
+      "title": "Toaru Kagaku no Accelerator",
+      "jtitle": "A Certain Scientific Accelerator",
+      "aliases": [
+        "Toaru Accelerator",
+        "Accelerator anime",
+        "Toaru kagaku accelerator",
+        "Toaru Kagaku no Acelerator",
+        "Accelerator sub ita",
+        "Accelerator sub",
+        "Accelerator serie",
+        "Toaru Kagaku no Accel"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "do you love your mom and her two hit multi target attacks": {
+      "key": "do you love your mom and her two hit multi target attacks",
+      "title": "Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?",
+      "jtitle": "Tsuujou Kougeki ga Zentai Kougeki de Ni-kai Kougeki no Okaasan wa Suki desu ka?",
+      "aliases": [
+        "Do You Love Your Mom",
+        "Okaasan Online",
+        "Tsuujou Kougeki",
+        "Okaasan wa Suki desu ka",
+        "Do You Love Your Mom anime",
+        "Okaasan anime",
+        "Okaasan wa Suki",
+        "Do You Love Your Mom ITA",
+        "Do You Love Your Mom serie",
+        "Two-Hit Multi-Target Attacks",
+        "Tsuujou Kougeki ga Zentai Kougeki"
+      ],
+      "updatedAt": "2026-12-07T10:02:46.495Z"
+    },
+    "kawaikereba hentai demo suki ni natte kuremasu ka": {
+      "key": "kawaikereba hentai demo suki ni natte kuremasu ka",
+      "title": "Kawaikereba Hentai demo Suki ni Natte Kuremasu ka?",
+      "jtitle": "Hensuki: Are you willing to fall in love with a pervert, as long as she's a cutie?",
+      "aliases": [
+        "Hensuki",
+        "Kawaikereba Hentai",
+        "Are you willing to fall in love with a pervert",
+        "Hensuki Are you willing to fall in love",
+        "Kawaikereba Hentai demo Suki",
+        "Hensuki anime",
+        "Kawaikereba Hentai demo suki ni natte kuremasuka",
+        "Hensuki ita",
+        "Kawaikereba Hentai sub",
+        "Hensuchi",
+        "Henski",
+        "Kawaikereba Hentai demo suki ni natte"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "granbelm": {
+      "key": "granbelm",
+      "title": "Granbelm",
+      "jtitle": "Granbelm",
+      "aliases": [
+        "Granbelm anime",
+        "Granbelm ita",
+        "Granbelm sub",
+        "Gran belm",
+        "Granbelm sub ita",
+        "Granbel",
+        "Granberm",
+        "Granbelm serie",
+        "Granbelm streaming",
+        "Granbelm completo"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "given": {
+      "key": "given",
+      "title": "Given",
+      "jtitle": "Given",
+      "aliases": [
+        "Given anime",
+        "Given ita",
+        "Given sub",
+        "Given serie",
+        "Given sub ita",
+        "Given streaming",
+        "Given completo",
+        "Given manga anime",
+        "Given jap",
+        "Givven",
+        "Gven"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "re stage dream days": {
+      "key": "re stage dream days",
+      "title": "Re:Stage! Dream Days♪",
+      "jtitle": "Re:Stage! Dream Days♪",
+      "aliases": [
+        "Re Stage Dream Days",
+        "ReStage Dream Days",
+        "Re Stage",
+        "ReStage",
+        "Re Stage Dream Days anime",
+        "Re Stage Dream Days ita",
+        "Re stage dream days sub",
+        "Re Stage Dream Days sub ita",
+        "Re Stage anime",
+        "Restage anime",
+        "Re Stage Dream Days completo"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "yuri kuma arashi": {
+      "key": "yuri kuma arashi",
+      "title": "Yuri Kuma Arashi",
+      "jtitle": "Yurikuma Arashi",
+      "aliases": [
+        "Yurikuma",
+        "Yuri Kuma",
+        "Yuri Kuma Arashi anime",
+        "Yurikuma Arashi ita",
+        "Yuri Kuma Arashi sub",
+        "Yuri Kuma Arashi sub ita",
+        "Yuri Kuma Arashi streaming",
+        "Yuri Kuma Arashi completo",
+        "Yuri Kuma Arasci",
+        "Yuri Cuma Arashi"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "initial d first stage": {
+      "key": "initial d first stage",
+      "title": "Initial D First Stage",
+      "jtitle": "Initial D First Stage",
+      "aliases": [
+        "Initial D 1",
+        "Initial D prima serie",
+        "Initial D prima stagione",
+        "Initial D First Stage ita",
+        "Initial D First Stage sub",
+        "Initial D First Stage sub ita",
+        "Initial D prima",
+        "Initial D 1st stage",
+        "Initial D First Stage streaming",
+        "Initial D prima stagione ita",
+        "Inizial D First Stage"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "initial d second stage": {
+      "key": "initial d second stage",
+      "title": "Initial D Second Stage",
+      "jtitle": "Initial D Second Stage",
+      "aliases": [
+        "Initial D 2",
+        "Initial D seconda serie",
+        "Initial D seconda stagione",
+        "Initial D Second Stage ita",
+        "Initial D Second Stage sub",
+        "Initial D Second Stage sub ita",
+        "Initial D seconda",
+        "Initial D 2nd stage",
+        "Initial D Second Stage streaming",
+        "Initial D seconda stagione ita",
+        "Inizial D Second Stage"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "initial d third stage": {
+      "key": "initial d third stage",
+      "title": "Initial D Third Stage",
+      "jtitle": "Initial D Third Stage",
+      "aliases": [
+        "Initial D 3",
+        "Initial D film",
+        "Initial D terza serie",
+        "Initial D terza stagione",
+        "Initial D Third Stage ita",
+        "Initial D Third Stage sub",
+        "Initial D Third Stage sub ita",
+        "Initial D 3rd stage",
+        "Initial D Third Stage streaming",
+        "Initial D terza stagione ita",
+        "Initial D Movie"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "initial d fourth stage": {
+      "key": "initial d fourth stage",
+      "title": "Initial D Fourth Stage",
+      "jtitle": "Initial D Fourth Stage",
+      "aliases": [
+        "Initial D 4",
+        "Initial D quarta serie",
+        "Initial D quarta stagione",
+        "Initial D Fourth Stage ita",
+        "Initial D Fourth Stage sub",
+        "Initial D Fourth Stage sub ita",
+        "Initial D 4th stage",
+        "Initial D Fourth Stage streaming",
+        "Initial D quarta stagione ita",
+        "Initial D quarto stage",
+        "Initial D 4 serie"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "initial d fifth stage": {
+      "key": "initial d fifth stage",
+      "title": "Initial D Fifth Stage",
+      "jtitle": "Initial D Fifth Stage",
+      "aliases": [
+        "Initial D 5",
+        "Initial D quinta serie",
+        "Initial D quinta stagione",
+        "Initial D Fifth Stage ita",
+        "Initial D Fifth Stage sub",
+        "Initial D Fifth Stage sub ita",
+        "Initial D 5th stage",
+        "Initial D Fifth Stage streaming",
+        "Initial D quinta stagione ita",
+        "Initial D quinto stage",
+        "Initial D 5 serie"
+      ],
+      "updatedAt": "2026-12-07T10:02:53.108Z"
+    },
+    "initial d final stage": {
+      "key": "initial d final stage",
+      "title": "Initial D Final Stage",
+      "jtitle": "Initial D Final Stage",
+      "aliases": [
+        "Initial D Final",
+        "Inizial D Final Stage",
+        "Initiald Final Stage",
+        "Initial D Finale",
+        "Initial D ultima stagione",
+        "Initial D Fainal Stage",
+        "Inizialdi Final Stage",
+        "Initial D 5",
+        "Initial D Final Stage sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "new initial d movie legend 1 kakusei": {
+      "key": "new initial d movie legend 1 kakusei",
+      "title": "New Initial D Movie: Legend 1 - Kakusei",
+      "jtitle": "Initial D Legend 1 Awakening",
+      "aliases": [
+        "New Initial D Legend 1",
+        "Initial D Legend 1 Kakusei",
+        "Initial D Legend 1",
+        "Initial D film 1",
+        "Nuovo Initial D Legend 1",
+        "Initial D Kakusei",
+        "Initial D Legend 1 sub ita",
+        "Inizial D Legend 1",
+        "Initiald Legend 1",
+        "Initial D Legend One"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "new initial d movie legend 2 tousou": {
+      "key": "new initial d movie legend 2 tousou",
+      "title": "New Initial D Movie: Legend 2 - Tousou",
+      "jtitle": "Initial D Legend 2 Racer",
+      "aliases": [
+        "New Initial D Legend 2",
+        "Initial D Legend 2 Tousou",
+        "Initial D Legend 2",
+        "Initial D film 2",
+        "Nuovo Initial D Legend 2",
+        "Initial D Tousou",
+        "Initial D Legend 2 sub ita",
+        "Inizial D Legend 2",
+        "Initiald Legend 2",
+        "Initial D Legend Two"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "new initial d movie legend 3 mugen": {
+      "key": "new initial d movie legend 3 mugen",
+      "title": "New Initial D Movie: Legend 3 - Mugen",
+      "jtitle": "New Initial D Movie: Legend 3 - Mugen",
+      "aliases": [
+        "New Initial D Legend 3",
+        "Initial D Legend 3 Mugen",
+        "Initial D Legend 3",
+        "Initial D film 3",
+        "Nuovo Initial D Legend 3",
+        "Initial D Mugen",
+        "Initial D Legend 3 sub ita",
+        "Inizial D Legend 3",
+        "Initiald Legend 3",
+        "Initial D Legend Three",
+        "Initial D ultimo film"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "this boy is a professional wizard": {
+      "key": "this boy is a professional wizard",
+      "title": "This Boy is a Professional Wizard",
+      "jtitle": "Kono Danshi, Mahou ga Oshigoto Desu.",
+      "aliases": [
+        "Kono Danshi Mahou ga Oshigoto Desu",
+        "Kono Danshi",
+        "This Boy is a Wizard",
+        "This Boy Wizard",
+        "This Boy Professional Wizard",
+        "Kono Danshi Maho ga Oshigoto",
+        "This Boy is a Professional Wizzard",
+        "This Boy Wizard ita",
+        "Kono Danshi Professional Wizard",
+        "This Boy is a Wizard anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "initial d extra stage": {
+      "key": "initial d extra stage",
+      "title": "Initial D Extra Stage",
+      "jtitle": "Initial D Extra Stage",
+      "aliases": [
+        "Initial D Extra",
+        "Initial D Extra Stagg",
+        "Inizial D Extra Stage",
+        "Initiald Extra Stage",
+        "Initial D OVA",
+        "Initial D storie extra",
+        "Initial D Extra Stage sub ita",
+        "Initial D spin off",
+        "Initial D Extra Staje"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "peace maker kurogane movie 1 omou michi": {
+      "key": "peace maker kurogane movie 1 omou michi",
+      "title": "Peace Maker Kurogane Movie 1: Omou Michi",
+      "jtitle": "PEACE MAKER KUROGANE – Belief & Friend",
+      "aliases": [
+        "Peace Maker Kurogane Movie 1",
+        "Peace Maker Kurogane Omou Michi",
+        "Peace Maker Kurogane Belief and Friend",
+        "Peace Maker Kurogane film 1",
+        "Peacemaker Kurogane Movie 1",
+        "Peace Maker Omou Michi",
+        "Peace Maker Kurogane 1",
+        "Peacemaker Kurogane 1",
+        "Peace Maker Kurogane Movie",
+        "Peace Maker Kurogane film",
+        "Peace Maker Kurogane sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "domestic na kanojo": {
+      "key": "domestic na kanojo",
+      "title": "Domestic na Kanojo",
+      "jtitle": "Domestic na Kanojo",
+      "aliases": [
+        "Dome x Kano",
+        "Domestic Girlfriend",
+        "Domestik na Kanojo",
+        "Domestic na Kanjo",
+        "Domestic na Kanojo anime",
+        "Domekano",
+        "Domestic na Kanojo sub ita",
+        "Domestic Girlfriend anime",
+        "Domesticna Kanojo",
+        "Domestic na Kanojo ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "initial d battle stage": {
+      "key": "initial d battle stage",
+      "title": "Initial D Battle Stage",
+      "jtitle": "Initial D Battle Stage",
+      "aliases": [
+        "Initial D Battle",
+        "Inizial D Battle Stage",
+        "Initiald Battle Stage",
+        "Initial D Battle Stage 1",
+        "Initial D Battle Stage 2",
+        "Initial D video musicali",
+        "Initial D Battle Stage sub ita",
+        "Initial D scene di gara",
+        "Initial D Battle Staje"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "the promised neverland": {
+      "key": "the promised neverland",
+      "title": "The Promised Neverland",
+      "jtitle": "Yakusoku no Neverland",
+      "aliases": [
+        "Promised Neverland",
+        "The Promised Neverland anime",
+        "Neverland anime",
+        "Yakusoku no Neverland sub ita",
+        "Promised Neverland sub ita",
+        "The Promised Neverland ita",
+        "Neverland",
+        "The Promised Neverland prima stagione",
+        "Promised Neverland serie"
+      ],
+      "updatedAt": "2026-12-07T10:02:58.451Z"
     }
   },
   "searchIndex": {},
@@ -19825,6 +20368,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637778469-0ze5w",
+      "timestamp": "2026-12-07T10:02:58.452Z",
+      "section": "anime",
+      "summary": "Indicizzate 742 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637764520-izzmw",
       "timestamp": "2026-12-07T10:02:44.511Z",
@@ -20118,12 +20667,6 @@
       "timestamp": "2026-12-05T18:45:57.201Z",
       "section": "json",
       "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796496351325-8vucx",
-      "timestamp": "2026-12-05T18:45:51.325Z",
-      "section": "json",
-      "summary": "Ripristinata configurazione JSON predefinita"
     }
   ]
 }
