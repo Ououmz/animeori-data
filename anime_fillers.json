@@ -601,6 +601,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "death note",
+    "mal_id": 1535,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "demi chan wa kataritai",
     "mal_id": 33988,
     "fillerEpisodes": []
@@ -1789,6 +1794,26 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "fate stay night",
+    "mal_id": 356,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "fate stay night unlimited blade works",
+    "mal_id": 22297,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "fate stay night unlimited blade works 2",
+    "mal_id": 28701,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "fate zero",
+    "mal_id": 10087,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "firefly wedding",
     "mal_id": 63293,
     "fillerEpisodes": []
@@ -2342,6 +2367,16 @@
   {
     "normalizedTitle": "monster musume no iru nichijou",
     "mal_id": 30307,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "monster strike",
+    "mal_id": 30757,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "monster strike 2",
+    "mal_id": 34670,
     "fillerEpisodes": []
   },
   {
@@ -3157,8 +3192,18 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "the king s avatar",
+    "mal_id": 33926,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "the ramparts of ice 2",
     "mal_id": 64534,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "the seven deadly sins",
+    "mal_id": 23755,
     "fillerEpisodes": []
   },
   {
@@ -3209,6 +3254,16 @@
     ]
   },
   {
+    "normalizedTitle": "to love ru darkness",
+    "mal_id": 13663,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "to love ru darkness 2",
+    "mal_id": 28979,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "to love ru motto",
     "mal_id": 9181,
     "fillerEpisodes": []
@@ -3241,6 +3296,11 @@
   {
     "normalizedTitle": "trinity seven",
     "mal_id": 25157,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "tsugumomo",
+    "mal_id": 34019,
     "fillerEpisodes": []
   },
   {
@@ -3301,6 +3361,21 @@
   {
     "normalizedTitle": "xxxholic kei",
     "mal_id": 3091,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yowamushi pedal",
+    "mal_id": 18179,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yowamushi pedal grande road",
+    "mal_id": 24277,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yowamushi pedal new generation",
+    "mal_id": 31783,
     "fillerEpisodes": []
   },
   {
