@@ -503,6 +503,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "chocotto sister",
+    "mal_id": 1219,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "chuunibyou demo koi ga shitai",
     "mal_id": 14741,
     "fillerEpisodes": []
@@ -643,6 +648,11 @@
   {
     "normalizedTitle": "demi chan wa kataritai",
     "mal_id": 33988,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "denpa kyoushi",
+    "mal_id": 29589,
     "fillerEpisodes": []
   },
   {
@@ -2084,6 +2094,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "honobono log",
+    "mal_id": 33241,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "horror collector",
     "mal_id": 63053,
     "fillerEpisodes": []
@@ -2398,8 +2413,23 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "mahouka koukou no rettousei",
+    "mal_id": 20785,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "maji de watashi ni koi shinasai",
     "mal_id": 10213,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "maken ki",
+    "mal_id": 9936,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "maken ki two",
+    "mal_id": 15565,
     "fillerEpisodes": []
   },
   {
@@ -2797,6 +2827,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "new game",
+    "mal_id": 31953,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "nichijou",
     "mal_id": 10165,
     "fillerEpisodes": []
@@ -3047,6 +3082,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "overlord",
+    "mal_id": 29803,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "owari no seraph",
     "mal_id": 26243,
     "fillerEpisodes": []
@@ -3282,6 +3322,21 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "sora no otoshimono",
+    "mal_id": 5958,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "sora no otoshimono forte",
+    "mal_id": 8407,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "soul eater",
+    "mal_id": 3588,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "souryo to majiwaru shikiyoku no yoru ni",
     "mal_id": 34823,
     "fillerEpisodes": []
@@ -3309,6 +3364,11 @@
   {
     "normalizedTitle": "steins gate",
     "mal_id": 9253,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "steins gate movie fuka ryouiki no deja vu",
+    "mal_id": 11577,
     "fillerEpisodes": []
   },
   {
@@ -3446,6 +3506,16 @@
   {
     "normalizedTitle": "to love ru motto",
     "mal_id": 9181,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "toaru majutsu no index",
+    "mal_id": 4654,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "toaru majutsu no index 2",
+    "mal_id": 8937,
     "fillerEpisodes": []
   },
   {
