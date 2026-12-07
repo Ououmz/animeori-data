@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 209,
-  "updatedAt": "2026-12-07T10:16:26.302Z",
+  "version": 211,
+  "updatedAt": "2026-12-07T10:16:41.096Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -38650,6 +38650,544 @@
         "Blulock"
       ],
       "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "touhai densetsu akagi yami ni maiorita tensai": {
+      "key": "touhai densetsu akagi yami ni maiorita tensai",
+      "title": "Touhai Densetsu Akagi: Yami ni Maiorita Tensai",
+      "jtitle": "Akagi",
+      "aliases": [
+        "Touhai Densetsu Akagi",
+        "Akagi Yami ni Maiorita Tensai",
+        "Akagi il genio",
+        "Akagi anime",
+        "Touhai Densetsu",
+        "Akagi serie",
+        "Akgai",
+        "Akagi mahjong",
+        "Akagi yami",
+        "Akagui",
+        "Akagi sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "chiisana eiyuu kani to tamago to toumei ningen": {
+      "key": "chiisana eiyuu kani to tamago to toumei ningen",
+      "title": "Chiisana Eiyuu: Kani to Tamago to Toumei Ningen",
+      "jtitle": "Modest Heroes",
+      "aliases": [
+        "Chiisana Eiyuu",
+        "Kani to Tamago to Toumei Ningen",
+        "Studio Ponoc Modest Heroes",
+        "Chiisana Eiyu",
+        "Modest Heroes anime",
+        "Piccoli eroi",
+        "Chiisana Eiyuu sub ita",
+        "Modest Heroes film",
+        "Kani Tamago Toumei Ningen",
+        "Chisana Eiyuu",
+        "ChiisanaEiyuu"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "pokemon diamond pearl": {
+      "key": "pokemon diamond pearl",
+      "title": "Pokemon Diamond & Pearl",
+      "jtitle": "Pokemon Diamond & Pearl",
+      "aliases": [
+        "Pokemon Diamante e Perla",
+        "Pokemon DP",
+        "Pokemon Diamante Perla",
+        "Pokemon serie diamante",
+        "Pokemon quarta generazione",
+        "Pokemon D P",
+        "Pokemon diamante perla sub ita",
+        "Pokemon diamante e perla anime",
+        "Pokemon Diamante",
+        "Pokemon Perla",
+        "Pokemon Diamond Pearl",
+        "Pokemom diamante"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "magic kaito 1412": {
+      "key": "magic kaito 1412",
+      "title": "Magic Kaito 1412",
+      "jtitle": "Magic Kaito 1412",
+      "aliases": [
+        "Magic Kaito",
+        "Kaito 1412",
+        "Magic Kaito 1412 sub ita",
+        "Magic Kaito anime",
+        "Kaito Kid 1412",
+        "Magic Kaito 1412 streaming",
+        "Magic Kaito 1412 ita",
+        "MagicKaito1412",
+        "Magik Kaito",
+        "Kaito Kid anime",
+        "Magic Kaito 1412 serie",
+        "Kaito 1412 anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "yamato nadeshiko shichihenge": {
+      "key": "yamato nadeshiko shichihenge",
+      "title": "Yamato Nadeshiko Shichihenge♥",
+      "jtitle": "The Seven Metamorphoses of Yamato Nadeshiko",
+      "aliases": [
+        "Yamato Nadeshiko Shichihenge",
+        "Yamato Nadeshiko",
+        "Sette metamorfosi di Yamato Nadeshiko",
+        "Yamato Nadeshiko Shichihenge anime",
+        "Yamato Nadeshiko sub ita",
+        "Yamato Nadeshiko 7 metamorfosi",
+        "Yamato Nadeshiko anime",
+        "Yamato Nadeshiko Shichihenge ita",
+        "Yamato Nadeshiko Shichi henge",
+        "Yamato Nadeshiko sette",
+        "Yamato Nadeshiko 7"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "you and me": {
+      "key": "you and me",
+      "title": "You and Me.",
+      "jtitle": "Kimi to Boku.",
+      "aliases": [
+        "You and Me",
+        "Kimi to Boku",
+        "You and Me anime",
+        "Kimi to Boku anime",
+        "You and Me sub ita",
+        "Kimi to Boku sub ita",
+        "You and Me. anime",
+        "You and Me serie",
+        "Kimitoboku",
+        "You and Me ita",
+        "You and Me streaming"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "kannagi crazy shrine maidens": {
+      "key": "kannagi crazy shrine maidens",
+      "title": "Kannagi: Crazy Shrine Maidens",
+      "jtitle": "Kannagi",
+      "aliases": [
+        "Kannagi Crazy Shrine Maidens",
+        "Kannagi anime",
+        "Kannagi sub ita",
+        "Kannagi shrine maidens",
+        "Kannagi streaming",
+        "Kannagi ita",
+        "Kannagi serie",
+        "Kannagi serie anime",
+        "Kannagi Crazy Shrine",
+        "Kannagi maidens",
+        "Kanagi"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "kannagi moshimo kannagi ga attara": {
+      "key": "kannagi moshimo kannagi ga attara",
+      "title": "Kannagi: Moshimo Kannagi ga Attara...",
+      "jtitle": "Kannagi: Moshimo Kannagi ga Attara...",
+      "aliases": [
+        "Moshimo Kannagi ga Attara",
+        "Kannagi Moshimo",
+        "Kannagi OAV",
+        "Kannagi extra",
+        "Moshimo Kannagi",
+        "Kannagi Moshimo Kannagi",
+        "Kannagi ga attara",
+        "Kannagi speciale",
+        "Kannagi Moshimo Kannagi ga Attara sub ita",
+        "Kannagi Moshimo sub ita",
+        "Moshimo Kannagi ga Attara anime",
+        "Kannagi ga attara anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "the emperor s strategy": {
+      "key": "the emperor s strategy",
+      "title": "The Emperor's Strategy",
+      "jtitle": "Di Wang Gong Lue",
+      "aliases": [
+        "Emperor's Strategy",
+        "Di Wang Gong Lue anime",
+        "The Emperor's Strategy sub ita",
+        "Emperor's Strategy sub ita",
+        "Di Wang Gong Lue streaming",
+        "The Emperor Strategy",
+        "Emperors Strategy",
+        "Di Wang Gong Lue ita",
+        "The Emperors Strategy anime",
+        "DiWangGongLue"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "nagasarete airantou": {
+      "key": "nagasarete airantou",
+      "title": "Nagasarete Airantou",
+      "jtitle": "Nagasarete Airantou",
+      "aliases": [
+        "Nagasarete Airanto",
+        "Nagasarete Airantou sub ita",
+        "Nagasarete Airantou anime",
+        "Nagasarete Airantou streaming",
+        "Nagasarete Airantou ita",
+        "Nagasarete Airantou serie",
+        "Nagasarete",
+        "Airantou anime",
+        "Nagasarete Airantou 1",
+        "Nagasarete Airanto anime",
+        "Nagasarete Airantou subs"
+      ],
+      "updatedAt": "2026-12-07T10:16:28.785Z"
+    },
+    "vividred operation": {
+      "key": "vividred operation",
+      "title": "Vividred Operation",
+      "jtitle": "Vividred Operation",
+      "aliases": [
+        "Vivid Red Operation",
+        "Vividred",
+        "Vivired operation",
+        "Vivid red op",
+        "Vividred operescion",
+        "Vividred op",
+        "Vividredoperation",
+        "Vividred operazion",
+        "Vivid red"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "bananya": {
+      "key": "bananya",
+      "title": "Bananya",
+      "jtitle": "Bananya",
+      "aliases": [
+        "Banania",
+        "Bananya anime",
+        "Banagna",
+        "Banania anime",
+        "Banagna anime",
+        "Banana cat",
+        "Bananya serie",
+        "Banania serie",
+        "Bananyaa",
+        "Banagna serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "demon slayer movie mugen train": {
+      "key": "demon slayer movie mugen train",
+      "title": "Demon Slayer Movie: Mugen Train",
+      "jtitle": "Kimetsu no Yaiba Movie: Mugen Ressha-hen",
+      "aliases": [
+        "Demon Slayer Mugen Train",
+        "Kimetsu no Yaiba Mugen Ressha",
+        "Mugen Train",
+        "Demon Slayer film",
+        "Kimetsu no yaiba film",
+        "Demon slayer mughen train",
+        "Demonslayer mugen train",
+        "Mugen ressha hen",
+        "Demon slayer treno infinito",
+        "Kimetsu film mugen"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "planetes": {
+      "key": "planetes",
+      "title": "Planetes",
+      "jtitle": "Planetes",
+      "aliases": [
+        "Planetes anime",
+        "Planetes series",
+        "Planetes ita",
+        "Planetes serie",
+        "Planete",
+        "Planettes",
+        "Plannetes",
+        "Planetes sci-fi",
+        "Planetes sub",
+        "Planetes completo"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "knights of sidonia": {
+      "key": "knights of sidonia",
+      "title": "Knights of Sidonia",
+      "jtitle": "Sidonia no Kishi",
+      "aliases": [
+        "Knights of Sidonia anime",
+        "Sidonia no kishi anime",
+        "Knights of sidonia ita",
+        "Knights of sidonia sub",
+        "Sidonia no kishi sub",
+        "Knights of sidonia serie",
+        "Sidonia no kishi serie",
+        "Knight of sidonia",
+        "Sidonia kishi"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "fighter of the destiny": {
+      "key": "fighter of the destiny",
+      "title": "Fighter of the Destiny",
+      "jtitle": "Ze Tian Ji",
+      "aliases": [
+        "Fighter of the destiny anime",
+        "Ze tian ji anime",
+        "Fighter of the destiny sub",
+        "Ze tian ji sub",
+        "Fighter of the destiny serie",
+        "Fighter of the destiny ita",
+        "Zetianji",
+        "Fighter of the destiny donghua",
+        "Ze tian ji donghua"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "carole tuesday": {
+      "key": "carole tuesday",
+      "title": "Carole & Tuesday",
+      "jtitle": "Carole & Tuesday",
+      "aliases": [
+        "Carole and Tuesday",
+        "Carole & Tuesday anime",
+        "Carole and tuesday anime",
+        "Carole tuesday sub",
+        "Carole tuesday ita",
+        "Carole tuesday serie",
+        "Carole e tuesday",
+        "Carole tuseday",
+        "Carol and tuesday",
+        "Carole and tuseday"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "gyakkyou burai kaiji ultimate survivor": {
+      "key": "gyakkyou burai kaiji ultimate survivor",
+      "title": "Gyakkyou Burai Kaiji: Ultimate Survivor",
+      "jtitle": "Kaiji: Ultimate Survivor",
+      "aliases": [
+        "Kaiji Ultimate Survivor",
+        "Kaiji",
+        "Gyakkyou burai kaiji",
+        "Kaiji anime",
+        "Kaiji ultimate survivor anime",
+        "Gyakkyo burai kaiji",
+        "Kaiji sub",
+        "Kaiji ita",
+        "Kaiji serie",
+        "Gyakkyou burai kaiji sub",
+        "Kaiji ultimate survivor sub"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "sola": {
+      "key": "sola",
+      "title": "Sola",
+      "jtitle": "Sola",
+      "aliases": [
+        "Sola anime",
+        "Sola serie",
+        "Sola sub",
+        "Sola ita",
+        "Sola visual novel anime",
+        "Sola completo",
+        "Sola episodi",
+        "Sola serie anime",
+        "Sola eng sub",
+        "Sola serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "ssss dynazenon": {
+      "key": "ssss dynazenon",
+      "title": "SSSS.Dynazenon",
+      "jtitle": "SSSS.Dynazenon",
+      "aliases": [
+        "SSSS Dynazenon",
+        "Dynazenon",
+        "SSSS dynazenon anime",
+        "SSSS dynazenon sub",
+        "SSSS dynazenon ita",
+        "SSSS dynazenon serie",
+        "Ssss dynazenon episodio",
+        "Dynazenon anime",
+        "Dynazenon serie",
+        "Ssssdynazenon"
+      ],
+      "updatedAt": "2026-12-07T10:16:34.621Z"
+    },
+    "lapis re lights": {
+      "key": "lapis re lights",
+      "title": "Lapis Re:LiGHTs",
+      "jtitle": "Lapis Re:LiGHTs",
+      "aliases": [
+        "Lapis ReLights",
+        "Lapis Re LiGHTs",
+        "Lapis ReLights anime",
+        "Lapis ReLight",
+        "Lapis Re-Lights",
+        "Lapis Re Ligths",
+        "Lapis Re-Light",
+        "Lapis Re Light"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "sorcerer hunters": {
+      "key": "sorcerer hunters",
+      "title": "Sorcerer Hunters",
+      "jtitle": "Bakuretsu Hunters",
+      "aliases": [
+        "Sorcerer Hunter",
+        "Sorserer Hunters",
+        "Bakuretsu Hantazu",
+        "Sorcerer Hanters",
+        "Sorcerers Hunters",
+        "Bakuetsu Hunters",
+        "SorcererHunters",
+        "Sorcerer Hunter anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "mujin wakusei survive": {
+      "key": "mujin wakusei survive",
+      "title": "Mujin Wakusei Survive",
+      "jtitle": "Mujin Wakusei Survive",
+      "aliases": [
+        "Mujin Wakusei",
+        "Mujin Wakusei Survaiv",
+        "Mujin Wakuusei Survive",
+        "Mujin Waksei Survive",
+        "Mujin Wakusei Surviva",
+        "Mujin Wakusei Survive anime",
+        "Mujin WakuseiSurvive",
+        "Mujin Wakusei Survive ita",
+        "Mujin Wakusei Surviv"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "shining tears x wind": {
+      "key": "shining tears x wind",
+      "title": "Shining Tears X Wind",
+      "jtitle": "Shining Tears X Wind",
+      "aliases": [
+        "Shining Tears and Wind",
+        "Shining Tears XWind",
+        "Shining Tears Wind",
+        "Shining Tear X Wind",
+        "Shining Tiers X Wind",
+        "Shining Tears XWindo",
+        "Shining Tears X Wind anime",
+        "Shining Tearx Wind",
+        "Shining Tear XWind"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "hanayaka nari waga ichizoku kinetograph": {
+      "key": "hanayaka nari waga ichizoku kinetograph",
+      "title": "Hanayaka Nari, Waga Ichizoku: Kinetograph",
+      "jtitle": "Hanayaka Nari, Waga Ichizoku: Kinetograph",
+      "aliases": [
+        "Hanayaka Nari Waga Ichizoku",
+        "Hanayaka Nari Waga Ichizoku Kinetograph",
+        "Hanayaka Nari Kinetograph",
+        "Hanayaka Nari Waga Ichizoku OAV",
+        "Hanayaka Nari Waga Ichizoku Kinetografo",
+        "Hanayaka Nari Waga Ichizoku Kinetograf",
+        "Hanayaka Nari Waga Ichizoku Anime",
+        "Hanayaka Nari Kinetograph anime",
+        "Hanayaka Nari Waga Ichizoku Kinematograph",
+        "Hanayaka Nari"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "natsu iro kiseki": {
+      "key": "natsu iro kiseki",
+      "title": "Natsu-iro Kiseki",
+      "jtitle": "Natsu-iro Kiseki",
+      "aliases": [
+        "Natsu Iro Kiseki",
+        "Natsuiro Kiseki",
+        "Natsu Iro Kiseky",
+        "Natsu Iro Kiseki anime",
+        "Natsuiro Kiseky",
+        "Natsuiro Kiseki anime",
+        "Natsu IroKiseki",
+        "Natzu Iro Kiseki",
+        "Natsu Iro Kisseki"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "levius": {
+      "key": "levius",
+      "title": "Levius",
+      "jtitle": "Levius",
+      "aliases": [
+        "Levius anime",
+        "Leviusu",
+        "Levius Netflix",
+        "Levius Ita",
+        "Leviusu anime",
+        "Levius serie",
+        "Levius sub",
+        "Leviusu sub",
+        "Leviusu ita"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "tutor hitman reborn": {
+      "key": "tutor hitman reborn",
+      "title": "Tutor Hitman Reborn",
+      "jtitle": "Katekyo Hitman Reborn",
+      "aliases": [
+        "Hitman Reborn",
+        "Katekyou Hitman Reborn",
+        "KHR",
+        "Katekyo Hitman Reborn anime",
+        "Tutor Hitman Reborn anime",
+        "Katekyo Hitman Reborn ita",
+        "Tutor Hitman Reborn ita",
+        "Katekyu Hitman Reborn",
+        "Reborn anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "dino girl gauko": {
+      "key": "dino girl gauko",
+      "title": "Dino Girl Gauko",
+      "jtitle": "Kyouryuu Shoujo Gauko",
+      "aliases": [
+        "Dino Girl Gauk",
+        "Dino Girl Gauco",
+        "Dino Girl Gauko anime",
+        "Kyouryu Shoujo Gauko",
+        "Dino Girl Gauko ita",
+        "Kyoru Shojo Gauko",
+        "Dino Girl Gaukko",
+        "Dino Girl Gauko sub"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "chouyaku hyakuninisshu uta koi": {
+      "key": "chouyaku hyakuninisshu uta koi",
+      "title": "Chouyaku Hyakuninisshu: Uta Koi.",
+      "jtitle": "Utakoi",
+      "aliases": [
+        "Chouyaku Hyakuninisshu Uta Koi",
+        "Chouyaku Hyakuninisshu Uta Koi anime",
+        "Utakoi anime",
+        "Chouyaku Hyakuninisshu Uta Koi ita",
+        "Uta Koi",
+        "Choyaku Hyakuninisshu Uta Koi",
+        "Chouyaku Hyakunin Isshu Uta Koi",
+        "Utakoi ita",
+        "Choyaku Hyakuninisshu Utakoi"
+      ],
+      "updatedAt": "2026-12-07T10:16:41.096Z"
     }
   },
   "searchIndex": {},
@@ -38692,6 +39230,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638601109-qplup",
+      "timestamp": "2026-12-07T10:16:41.096Z",
+      "section": "anime",
+      "summary": "Indicizzate 1996 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638586324-jwwfb",
       "timestamp": "2026-12-07T10:16:26.302Z",
@@ -38985,12 +39529,6 @@
       "timestamp": "2026-12-07T09:57:51.134Z",
       "section": "anime",
       "summary": "Indicizzate 509 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637462184-cg1le",
-      "timestamp": "2026-12-07T09:57:42.175Z",
-      "section": "anime",
-      "summary": "Indicizzate 420 serie uniche con alias ed errori AI"
     }
   ]
 }
