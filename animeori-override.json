@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 298,
-  "updatedAt": "2026-12-07T10:38:05.035Z",
+  "version": 299,
+  "updatedAt": "2026-12-07T10:38:34.592Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -58214,6 +58214,172 @@
         "Asura sub ita"
       ],
       "updatedAt": "2026-12-07T10:38:05.035Z"
+    },
+    "roar of the machine god demonbane": {
+      "key": "roar of the machine god demonbane",
+      "title": "Roar of the Machine God Demonbane",
+      "jtitle": "Kishin Houkou Demonbane",
+      "aliases": [
+        "Demonbane",
+        "Kishin Hoko Demonbane",
+        "Demon bane",
+        "Roar of the Machine God",
+        "Kishinhoukou",
+        "Machine God Demonbane",
+        "Kishin Houkou",
+        "Demonbane anime",
+        "Demon-bane"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "double circle": {
+      "key": "double circle",
+      "title": "Double Circle",
+      "jtitle": "Double Circle",
+      "aliases": [
+        "DoubleCircle",
+        "Dabbl Circul",
+        "Double Circle anime",
+        "Dabbol Circle",
+        "DoubleCircle anime",
+        "Double Circul",
+        "Dabol Circle",
+        "Doppio Cerchio",
+        "Double Circle official"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "megane bu": {
+      "key": "megane bu",
+      "title": "Megane-bu",
+      "jtitle": "Meganebu",
+      "aliases": [
+        "Megane bu",
+        "Megane bu anime",
+        "Megane buu",
+        "Club degli occhiali",
+        "Meganebuu",
+        "Meganebu anime",
+        "Club Occhiali",
+        "Megane-buu"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "samurai flamenco": {
+      "key": "samurai flamenco",
+      "title": "Samurai Flamenco",
+      "jtitle": "Samurai Flamenco",
+      "aliases": [
+        "SamuraiFlamenco",
+        "Samurai Flamenko",
+        "Samurai Flamenço",
+        "Samurai Flamenco anime",
+        "Samurai Flamencco",
+        "Samurai Flamengho",
+        "Samurai Flamenko anime",
+        "Samurai Flamenco series",
+        "Samurai Flamengho anime"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "licensed by royalty": {
+      "key": "licensed by royalty",
+      "title": "Licensed by Royalty",
+      "jtitle": "L/R: Licensed by Royal",
+      "aliases": [
+        "L R Licensed by Royal",
+        "Licensed by Royal",
+        "L R",
+        "LR Licensed by Royalty",
+        "Licensed By Royalty anime",
+        "L R Licensed by Royalty anime",
+        "L and R Licensed by Royalty",
+        "Licensed by Royalti",
+        "LR anime"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "metal skin panic madox 01": {
+      "key": "metal skin panic madox 01",
+      "title": "Metal Skin Panic MADOX-01",
+      "jtitle": "Metal Skin Panic MADOX-01",
+      "aliases": [
+        "Madox 01",
+        "Metal Skin Panic",
+        "Madox01",
+        "Metal Skin Panic Madox",
+        "Madox zero uno",
+        "Metal Skin Panic Madox 01 anime",
+        "Madox 01 anime"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "spelunker is a teacher": {
+      "key": "spelunker is a teacher",
+      "title": "Spelunker Is a Teacher",
+      "jtitle": "Spelunker Sensei",
+      "aliases": [
+        "Spelunker is a Teacher anime",
+        "Spelunker Sensei anime",
+        "Spelunker Teacher",
+        "Spelunker Sensei manga",
+        "Spelunker Sensei series",
+        "Spelunker Is a Teacer",
+        "Spelunker Is a Teacher ITA",
+        "Spelunker Sensei ita"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "semantic error": {
+      "key": "semantic error",
+      "title": "Semantic Error",
+      "jtitle": "Semantic Error",
+      "aliases": [
+        "Semantic Error anime",
+        "Semantic Error bl",
+        "Semantic Error serie",
+        "Semantik Error",
+        "Semantic Error manhwa",
+        "Semantic Error drama",
+        "SemanticError",
+        "Semantic Error sub",
+        "Semantic Error subs"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "the dangerous convenience store": {
+      "key": "the dangerous convenience store",
+      "title": "The Dangerous Convenience Store",
+      "jtitle": "Wiheomhan Pyeonuijeom",
+      "aliases": [
+        "Dangerous Convenience Store",
+        "Dangerous Convenience Store anime",
+        "Dangerous Convenience Store bl",
+        "The Dangerous Convenience Store manhwa",
+        "Dangerous Convenience Store manhwa",
+        "Dangerous Convenienc Store",
+        "The Dangerous Convenience Store sub",
+        "Wiheomhan Pyeonuijeom anime"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
+    },
+    "seven cities story arctic front": {
+      "key": "seven cities story arctic front",
+      "title": "Seven Cities Story: Arctic Front",
+      "jtitle": "Nana Toshi Monogatari: Hokkyokukai Sensen",
+      "aliases": [
+        "Seven Cities Story Arctic Front",
+        "Nana Toshi Monogatari Hokkyokukai Sensen",
+        "Seven Cities Story",
+        "Arctic Front",
+        "Nana Toshi Monogatari",
+        "Seven Cities Story Arctic Front anime",
+        "Seven Cities Story Arctic Front series",
+        "Seven Cities Story Arctic",
+        "Seven Cities Story Arctic Front ITA",
+        "Nana Toshi Monogatari Arctic Front"
+      ],
+      "updatedAt": "2026-12-07T10:38:34.592Z"
     }
   },
   "searchIndex": {},
