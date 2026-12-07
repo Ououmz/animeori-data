@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 288,
-  "updatedAt": "2026-12-07T10:33:30.938Z",
+  "version": 289,
+  "updatedAt": "2026-12-07T10:33:39.485Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -56658,6 +56658,165 @@
         "Dendoh sub ita"
       ],
       "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "kaitouranma": {
+      "key": "kaitouranma",
+      "title": "Kaitouranma",
+      "jtitle": "Samurai: Hunt for the Sword",
+      "aliases": [
+        "Samurai Hunt for the Sword",
+        "Kaitou Ranma",
+        "Kaito Ranma",
+        "Kaitouranma anime",
+        "Kaituranma",
+        "Samurai hunt for sword",
+        "Caitouranma",
+        "Kaitoranma"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "the concierge": {
+      "key": "the concierge",
+      "title": "The Concierge",
+      "jtitle": "Hokkyoku Hyakkaten no Concierge-san",
+      "aliases": [
+        "Concierge",
+        "Hokkyoku Hyakkaten",
+        "The Concierge anime",
+        "Concierge san",
+        "Hokkyoku hyakaten",
+        "The Concierje",
+        "Il Concierge",
+        "Hokkyoku Hyakkaten no Conciergesan"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "flying phantom ship": {
+      "key": "flying phantom ship",
+      "title": "Flying Phantom Ship",
+      "jtitle": "Soratobu Yuureisen",
+      "aliases": [
+        "La nave fantasma volante",
+        "Nave fantasma",
+        "Flying phantom",
+        "Soratobu Yureisen",
+        "Flying phantomship",
+        "Soratobuureisen",
+        "Nave fantasma volante",
+        "Ghost ship anime"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "kosuke sama rikimaru sama konpeitou no ryuu": {
+      "key": "kosuke sama rikimaru sama konpeitou no ryuu",
+      "title": "Kosuke-sama Rikimaru-sama: Konpeitou no Ryuu",
+      "jtitle": "Kosuke-sama Rikimaru-sama: Konpeitou no Ryuu",
+      "aliases": [
+        "Kosuke-sama Rikimaru-sama",
+        "Konpeitou no Ryuu",
+        "Kosuke sama Rikimaru sama",
+        "Konpeito no Ryu",
+        "Kosuke e Rikimaru",
+        "Kosukesama Rikimarusama",
+        "Konpeitou no Ryu",
+        "Koske sama Rikimaru sama",
+        "Konpeito no Ryuu"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "ima wa shourai ni hairimasu ka": {
+      "key": "ima wa shourai ni hairimasu ka",
+      "title": "Ima wa Shourai ni Hairimasu ka.",
+      "jtitle": "Ima wa Shourai ni Hairimasu ka.",
+      "aliases": [
+        "Ima wa Shourai ni Hairimasu ka",
+        "Ima wa Shorai ni Hairimasu ka",
+        "Ima wa Shourai",
+        "Ima wa shorai",
+        "Ima wa shoorai ni hairimasu ka",
+        "Ima wa shourai ni harimasu ka",
+        "Ima wa shurai ni hairimasu ka",
+        "Imawa shourai",
+        "Ima wa shourai ni hairimasuka"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "one pound gospel": {
+      "key": "one pound gospel",
+      "title": "One Pound Gospel",
+      "jtitle": "1 Pound no Fukuin",
+      "aliases": [
+        "One Pound no Fukuin",
+        "1 Pound Gospel",
+        "One pound gospel anime",
+        "One pound fukuin",
+        "One pound gosper",
+        "One pand gospel",
+        "1pound no fukuin"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "acro trip": {
+      "key": "acro trip",
+      "title": "Acro Trip",
+      "jtitle": "Acro Trip",
+      "aliases": [
+        "Acrotrip",
+        "Akuro Trip",
+        "Akurotrip",
+        "Acro Trip anime",
+        "Acro tripp",
+        "Acro trip ita",
+        "Acro tripe",
+        "Acrotrip anime",
+        "Acrotrip official"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "the blue wolves of mibu": {
+      "key": "the blue wolves of mibu",
+      "title": "The Blue Wolves of Mibu",
+      "jtitle": "Ao no Miburo",
+      "aliases": [
+        "Blue Wolves of Mibu",
+        "Ao no Miburo anime",
+        "I lupi blu di Mibu",
+        "Aonomiburo",
+        "The blue wolves",
+        "Mibu no ookami"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "how i attended an all guy s mixer": {
+      "key": "how i attended an all guy s mixer",
+      "title": "How I Attended an All-Guy's Mixer",
+      "jtitle": "Goukon ni Ittara Onna ga Inakatta Hanashi",
+      "aliases": [
+        "Goukon ni Ittara",
+        "Gokon ni Ittara Onna ga Inakatta",
+        "All Guy's Mixer",
+        "How I attended all guys mixer",
+        "Mixer anime",
+        "Gokon ni ittara"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
+    },
+    "haigakura": {
+      "key": "haigakura",
+      "title": "Haigakura",
+      "jtitle": "Haigakura",
+      "aliases": [
+        "Haigakura anime",
+        "Haigakira",
+        "Haigakura ita",
+        "Haigakurra",
+        "Haigakura sub",
+        "Haigakara",
+        "Haygakura",
+        "Haigakura series",
+        "Haigakura official"
+      ],
+      "updatedAt": "2026-12-07T10:33:39.485Z"
     }
   },
   "searchIndex": {},
