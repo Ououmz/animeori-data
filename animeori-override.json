@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 158,
-  "updatedAt": "2026-12-07T10:07:56.860Z",
+  "version": 161,
+  "updatedAt": "2026-12-07T10:08:27.893Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -26560,6 +26560,552 @@
         "Japan sinks 2020 ita"
       ],
       "updatedAt": "2026-12-07T10:07:56.860Z"
+    },
+    "peach girl super pop love hurricane": {
+      "key": "peach girl super pop love hurricane",
+      "title": "Peach Girl: Super Pop Love Hurricane",
+      "jtitle": "Peach Girl",
+      "aliases": [
+        "Peci Girl",
+        "Peach Girl Super Pop",
+        "Pech Girl",
+        "Peach Girl Love Hurricane",
+        "PeachGirl",
+        "Picigirl",
+        "Peach Girl anime",
+        "Peach Girl serie",
+        "Pecigirl Super Pop",
+        "Peach Girl Sub Ita"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "cardfight vanguard gaiden if": {
+      "key": "cardfight vanguard gaiden if",
+      "title": "Cardfight!! Vanguard Gaiden: If",
+      "jtitle": "Cardfight!! Vanguard Gaiden: If",
+      "aliases": [
+        "Cardfight Vanguard If",
+        "Cardfight Vanguard Gaiden",
+        "Vanguard If",
+        "Cardfayt Vanguard",
+        "Cardfight Vanguard",
+        "Vanguard Gaiden",
+        "Cardfight Vanguard If anime",
+        "Cardfight Vanguard If serie",
+        "Cardfayt Vanguard If",
+        "CardfightVanguard",
+        "Vanguard If Ita",
+        "Cardfight Vanguard If sub"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "tenchi muyou ryououki": {
+      "key": "tenchi muyou ryououki",
+      "title": "Tenchi Muyou! Ryououki",
+      "jtitle": "Tenchi Muyo! Ryo-Ohki",
+      "aliases": [
+        "Tenchi Muyo",
+        "Tenchi Muyo Ryo Ohki",
+        "Tenchi Muyo Ryouoki",
+        "Tenchi Muyou",
+        "Tenchi Muyo OAV",
+        "Tenchi Muyo serie",
+        "Tenchi Muio",
+        "Tenchi Muyo Ryoohki",
+        "Tenchi Muyo Ryo-Ohki",
+        "Tenchi Muyo ita",
+        "Tenchimuyo",
+        "Tenchi Muyo sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "supernatural": {
+      "key": "supernatural",
+      "title": "Supernatural",
+      "jtitle": "Supernatural",
+      "aliases": [
+        "Supernatural The Animation",
+        "Supernatural anime",
+        "Supernatural serie",
+        "Supernatural animazione",
+        "Supernatural giapponese",
+        "Supernatural serie animata",
+        "Supernatural sub ita",
+        "Supernatural ita",
+        "Supernatural anime ita",
+        "Supernatural anime serie",
+        "Supernatural 2011",
+        "Supernatural animu"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "beyblade metal fusion": {
+      "key": "beyblade metal fusion",
+      "title": "Beyblade Metal Fusion",
+      "jtitle": "Metal Fight Beyblade",
+      "aliases": [
+        "Beyblade Metal",
+        "Metal Fusion",
+        "Beyblade Metal Fusion ita",
+        "Beyblade Metal Fusion sub",
+        "Beybleid Metal Fusion",
+        "Beyblade Metal Fusion serie",
+        "Beyblade Metal Fushion",
+        "Metal Fight",
+        "Beyblade M F",
+        "Beyblade serie metal"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "beyblade": {
+      "key": "beyblade",
+      "title": "Beyblade",
+      "jtitle": "Bakuten Shoot Beyblade",
+      "aliases": [
+        "Beyblade serie classica",
+        "Beybleid",
+        "Beyblade 1999",
+        "Beyblade prima serie",
+        "Beyblade prima stagione",
+        "Bey blade",
+        "Beyblade ita",
+        "Beyblade originale",
+        "Beyblade anime",
+        "Beyblade sub"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "beyblade v force": {
+      "key": "beyblade v force",
+      "title": "Beyblade V-Force",
+      "jtitle": "Bakuten Shoot Beyblade 2002",
+      "aliases": [
+        "Beyblade V Force",
+        "Beyblade VForce",
+        "Beyblade seconda serie",
+        "Beyblade seconda stagione",
+        "Beyblade V Force ita",
+        "Beybleid V Force",
+        "Beyblade V Force sub",
+        "Beyblade V Force anime",
+        "Beyblade VForce ita",
+        "V Force Beyblade"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "beyblade g revolution": {
+      "key": "beyblade g revolution",
+      "title": "Beyblade G-Revolution",
+      "jtitle": "Bakuten Shoot Beyblade G Revolution",
+      "aliases": [
+        "Beyblade G Revolution",
+        "Beyblade G Revolution serie",
+        "Beyblade G Revolution ita",
+        "Beyblade G Revolution sub",
+        "Beyblade G Revolution terza serie",
+        "Beybleid G Revolution",
+        "Beyblade G Revolution anime",
+        "Beyblade GRevolution",
+        "Beyblade G Revolution finale",
+        "G Revolution Beyblade"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "beyblade metal masters": {
+      "key": "beyblade metal masters",
+      "title": "Beyblade Metal Masters",
+      "jtitle": "Metal Fight Beyblade: Baku",
+      "aliases": [
+        "Metal Fight Beyblade Baku",
+        "Beyblade Metal Masters ita",
+        "Beyblade Metal Masters sub",
+        "Beyblade Metal Masters anime",
+        "Beyblade Metal Masters serie",
+        "Beybleid Metal Masters",
+        "Metal Masters",
+        "Beyblade Metal Masters ita sub",
+        "Beyblade Metal Masters 2",
+        "Metal Fight Baku",
+        "Beyblade Metal Masters episodio"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "beyblade metal fury": {
+      "key": "beyblade metal fury",
+      "title": "Beyblade Metal Fury",
+      "jtitle": "Metal Fight Beyblade 4D",
+      "aliases": [
+        "Beyblade Metal Fury ita",
+        "Beyblade Metal Fury sub",
+        "Beyblade Metal Fury anime",
+        "Beyblade Metal Fury serie",
+        "Beybleid Metal Fury",
+        "Metal Fury",
+        "Beyblade Metal Fury ita sub",
+        "Beyblade Metal Fury 3",
+        "Metal Fight 4D",
+        "Beyblade Metal Fury episodio"
+      ],
+      "updatedAt": "2026-12-07T10:08:06.130Z"
+    },
+    "beyblade shogun steel": {
+      "key": "beyblade shogun steel",
+      "title": "Beyblade Shogun Steel",
+      "jtitle": "Metal Fight Beyblade Zero G",
+      "aliases": [
+        "Beyblade Zero G",
+        "BeyBlade ShogunStil",
+        "Beyblade Scogun Stil",
+        "Beblade Shogun Steel",
+        "Metal Fight Beyblade Zerogi",
+        "Beyblade Shogun Steel ita",
+        "Beyblade shogunsteel",
+        "Beyblade ZeroG",
+        "Beyblade Shogun Stiil"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "beyblade beywheelz": {
+      "key": "beyblade beywheelz",
+      "title": "Beyblade BeyWheelz",
+      "jtitle": "Beyblade BeyWheelz",
+      "aliases": [
+        "BeyWheelz",
+        "Beyblade Beywheels",
+        "BeyWeelz",
+        "Beyblade Beiwheelz",
+        "Bey Wheelz",
+        "Beyblade Beiweelz",
+        "Beywheelz anime",
+        "Beyblade Beywheellz",
+        "Beyblade Beywhilz",
+        "Beyweelz beyblade"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "beywarriors beyraiderz": {
+      "key": "beywarriors beyraiderz",
+      "title": "BeyWarriors BeyRaiderz",
+      "jtitle": "BeyWarriors BeyRaiderz",
+      "aliases": [
+        "BeyRaiderz",
+        "Bey Warriors Bey Raiderz",
+        "Beywarriors Beiraiderz",
+        "Beywarrior Beyraiders",
+        "Beywarrior Beiraiderz",
+        "Beywarriors Beyraider",
+        "Beyraiders",
+        "Beywarriors beyraiderz ita",
+        "Beiwarriors Beyraiderz",
+        "Beywarriorsz Beyraiderz"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "beywarriors cyborg": {
+      "key": "beywarriors cyborg",
+      "title": "BeyWarriors Cyborg",
+      "jtitle": "BeyWarriors Cyborg",
+      "aliases": [
+        "Beywarriors Saiborg",
+        "Beywarrior Cyborg",
+        "Beywarriors Siborg",
+        "Beiwarriors Cyborg",
+        "Beywarriors Cybork",
+        "Beywarriors Cyborg ita",
+        "Beywarriors Ciborg",
+        "Bey warriors cyborg",
+        "Beywarriorscyborg",
+        "Beywarrior saiborg"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "karin piccola dea": {
+      "key": "karin piccola dea",
+      "title": "Karin Piccola Dea",
+      "jtitle": "Kamichama Karin",
+      "aliases": [
+        "Karin Piccola Dea anime",
+        "Kamichama Karin ita",
+        "Karin piccola dea ita",
+        "Karin picola dea",
+        "Kamichama karin anime",
+        "Karin piccola dea sub",
+        "Kamichama Karin serie",
+        "Karin picco la dea",
+        "Karin piccola dea streaming"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "welcome to irabu s office": {
+      "key": "welcome to irabu s office",
+      "title": "Welcome to Irabu's Office",
+      "jtitle": "Kuuchuu Buranko",
+      "aliases": [
+        "Kuchu Buranko",
+        "Welcome to Irabus Office",
+        "Irabu's Office",
+        "Welcome to Irabu office",
+        "Kuchuu Buranko anime",
+        "Kuuchuu buranko ita",
+        "Kuchu buranko anime",
+        "Irabus Office anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "hakone chan": {
+      "key": "hakone chan",
+      "title": "Hakone-chan",
+      "jtitle": "Onsen Yousei Hakone-chan",
+      "aliases": [
+        "Hakonechan",
+        "Onsen Yosei Hakonechan",
+        "Hakone chan anime",
+        "Onsen yosei hakone chan",
+        "Hakone-chan ita",
+        "Hakone chan serie",
+        "Hakonecian",
+        "Hakone-chan sub",
+        "Onsen yousei hakone"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "shinzo": {
+      "key": "shinzo",
+      "title": "Shinzo",
+      "jtitle": "Mushrambo",
+      "aliases": [
+        "Shinzo anime",
+        "Shinzo ita",
+        "Shinzo serie",
+        "Mushrambo anime",
+        "Shinso",
+        "Shinzo streaming",
+        "Shinzo cartoon",
+        "Mushrambo ita",
+        "Shinzo mushrambo"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "real drive": {
+      "key": "real drive",
+      "title": "Real Drive",
+      "jtitle": "RD Sennou Chousashitsu",
+      "aliases": [
+        "RD Sennou Chosashitsu",
+        "Real Drive anime",
+        "RD Sennou Chousashitsu ita",
+        "Real Drive ita",
+        "Real Draiv",
+        "RD Sennou Chousashitsu anime",
+        "Real Drive serie",
+        "Sennou Chousashitsu",
+        "Real Drive sub"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "ghost in the shell": {
+      "key": "ghost in the shell",
+      "title": "Ghost in the Shell",
+      "jtitle": "Koukaku Kidoutai",
+      "aliases": [
+        "Ghost in the shell anime",
+        "Koukaku Kidotai",
+        "Ghost in shell",
+        "Ghost in the shell ita",
+        "Ghost in the scell",
+        "Kokaku Kidotai",
+        "Ghost in the shell serie",
+        "Gits",
+        "Ghost inthe shell"
+      ],
+      "updatedAt": "2026-12-07T10:08:22.439Z"
+    },
+    "dorohedoro": {
+      "key": "dorohedoro",
+      "title": "Dorohedoro",
+      "jtitle": "Dorohedoro",
+      "aliases": [
+        "Doro hedoro",
+        "Doroedoro",
+        "Doroedro",
+        "Doro hedro",
+        "Dorohedoro anime",
+        "Dorohedoro sub ita",
+        "Dorohedoro netflix",
+        "Doro edoro",
+        "Dorohedoro streaming",
+        "Dorohedoro serie",
+        "Dorohedoro manga"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "dororo to hyakkimaru": {
+      "key": "dororo to hyakkimaru",
+      "title": "Dororo to Hyakkimaru",
+      "jtitle": "Dororo to Hyakkimaru",
+      "aliases": [
+        "Dororo",
+        "Dororo e Hyakkimaru",
+        "Dororo to Hiakkimaru",
+        "Dororo hyakkimaru",
+        "Dororo anime",
+        "Dororo serie",
+        "Dororo hyakimaru",
+        "Dororo to hiakimaru",
+        "Dororo sub ita",
+        "Dororo streaming",
+        "Dororo 2019"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "lady oscar": {
+      "key": "lady oscar",
+      "title": "Lady Oscar",
+      "jtitle": "Versailles no Bara",
+      "aliases": [
+        "Le rose di Versailles",
+        "Lady oscar anime",
+        "Ledi oscar",
+        "La rosa di versailles",
+        "Versailles no bara sub ita",
+        "Lady oscar streaming",
+        "Lady oscar ita",
+        "Lady oscar serie",
+        "Oscar di versailles",
+        "Ladyoscar"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "my next life as a villainess all routes lead to doom": {
+      "key": "my next life as a villainess all routes lead to doom",
+      "title": "My Next Life as a Villainess: All Routes Lead to Doom",
+      "jtitle": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta...",
+      "aliases": [
+        "My Next Life as a Villainess",
+        "Hamefura",
+        "Otome Game no Hametsu Flag",
+        "Bakarina",
+        "Villainess anime",
+        "Hamefura anime",
+        "My next life as a villainess sub ita",
+        "Hametsu flag",
+        "My next life as a villainess ita",
+        "Otome game hametsu flag",
+        "Villainess all routes lead to doom"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "ninja collection": {
+      "key": "ninja collection",
+      "title": "Ninja Collection",
+      "jtitle": "Ninja Collection",
+      "aliases": [
+        "Ninja collection anime",
+        "Ninja colection",
+        "Ninja colletion",
+        "Ninjacollection",
+        "Ninja collection sub ita",
+        "Ninja collection serie",
+        "Ninja collection streaming",
+        "Ninja collection ita",
+        "Ninja collection horror",
+        "Ninja collection episodio",
+        "Ninja collection ep"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "wasurenagumo": {
+      "key": "wasurenagumo",
+      "title": "Wasurenagumo",
+      "jtitle": "Li'l Spider Girl",
+      "aliases": [
+        "Wasurenagumo anime",
+        "Wasurena gumo",
+        "Wasurenagumo sub ita",
+        "Wasurenagumo ita",
+        "Wasurenagumo streaming",
+        "Wasurenagumo movie",
+        "Wasurenagumo film",
+        "Wasurenagumo corto",
+        "Wasurenagumo oav",
+        "Spider girl anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "gasaraki": {
+      "key": "gasaraki",
+      "title": "Gasaraki",
+      "jtitle": "Gasaraki",
+      "aliases": [
+        "Gasarachi",
+        "Gassaraky",
+        "Gasaraki anime",
+        "Gasaraki sub ita",
+        "Gasaraki streaming",
+        "Gasaraki serie",
+        "Gasaraki ita",
+        "Gasaraki mech",
+        "Gasaraki robot",
+        "Gasaraki episodi",
+        "Gassarakia"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "yuru yuri ten": {
+      "key": "yuru yuri ten",
+      "title": "Yuru Yuri Ten",
+      "jtitle": "Yuru Yuri,",
+      "aliases": [
+        "Yuru Yuri",
+        "Yuru yuri anime",
+        "Yuru yuri sub ita",
+        "Yuru yuri streaming",
+        "Yuruyuri",
+        "Yuru yuri 10",
+        "Yuru yuri ita",
+        "Yuru yuri serie",
+        "Yuru yuri ten sub",
+        "Yuru yuri ten streaming",
+        "Yuru yuri episodes"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "aragne sign of vermillion": {
+      "key": "aragne sign of vermillion",
+      "title": "Aragne: Sign of Vermillion",
+      "jtitle": "Aragne no Mushikago",
+      "aliases": [
+        "Aragne anime",
+        "Aragne sign of vermilion",
+        "Aragne vermillion",
+        "Aragne sub ita",
+        "Aragne ita",
+        "Aragne streaming",
+        "Aragne film",
+        "Aragne movie",
+        "Aragne mushikago",
+        "Aragne horror"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
+    },
+    "mini yuri": {
+      "key": "mini yuri",
+      "title": "Mini Yuri",
+      "jtitle": "Mini Yuri",
+      "aliases": [
+        "Mini yuri anime",
+        "Mini yuri sub ita",
+        "Mini yuri streaming",
+        "Mini yuri ita",
+        "Mini yuri serie",
+        "Miniyuri",
+        "Mini yuri corto",
+        "Mini yuri episodio",
+        "Mini yuri ep",
+        "Mini yuri watch",
+        "Mini yuri shorts"
+      ],
+      "updatedAt": "2026-12-07T10:08:27.893Z"
     }
   },
   "searchIndex": {},
@@ -26602,6 +27148,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638107908-wieiq",
+      "timestamp": "2026-12-07T10:08:27.893Z",
+      "section": "anime",
+      "summary": "Indicizzate 994 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638076871-kk9sj",
       "timestamp": "2026-12-07T10:07:56.860Z",
@@ -26893,12 +27445,6 @@
     {
       "id": "1796499631806-at3zl",
       "timestamp": "2026-12-05T19:40:31.806Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796499619460-mtnnn",
-      "timestamp": "2026-12-05T19:40:19.460Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
