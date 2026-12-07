@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 178,
-  "updatedAt": "2026-12-07T10:11:36.925Z",
+  "version": 180,
+  "updatedAt": "2026-12-07T10:11:51.648Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -31028,6 +31028,353 @@
         "Chillin in my 30s demon king"
       ],
       "updatedAt": "2026-12-07T10:11:36.925Z"
+    },
+    "black and white warriors": {
+      "key": "black and white warriors",
+      "title": "Black and White Warriors",
+      "jtitle": "Heibai Wushang",
+      "aliases": [
+        "Black and White Wariors",
+        "Heibai Wusang",
+        "Heibai Wushuang",
+        "BlackandWhiteWarriors",
+        "Eibai Wushang",
+        "Black e White Warriors",
+        "Heibai Wushang anime",
+        "BlackandWhite",
+        "Heibai Wushang subs"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "the devil ring": {
+      "key": "the devil ring",
+      "title": "The Devil Ring",
+      "jtitle": "Jie Mo Ren",
+      "aliases": [
+        "Devil Ring",
+        "The DevilRin",
+        "JieMoRen",
+        "Jie Mo Ren anime",
+        "Diel Ring",
+        "The Devel Ring",
+        "Gie Mo Ren",
+        "The Devil Ring ita",
+        "The Devil Ring sub",
+        "Jie Mo Ren sub"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "saezuru tori wa habatakanai the clouds gather": {
+      "key": "saezuru tori wa habatakanai the clouds gather",
+      "title": "Saezuru Tori wa Habatakanai: The Clouds Gather",
+      "jtitle": "Saezuru Tori wa Habatakanai: The Clouds Gather",
+      "aliases": [
+        "Saezuru Tori wa Habatakanai",
+        "The Clouds Gather",
+        "Saezuru Tori",
+        "Saezuru",
+        "Saezuru Tori wa Habatakanai The Clouds Gather",
+        "Saezuru Tori wa Habatakanai Clouds Gather",
+        "Saezuru Tori wa Habatakanai ita",
+        "Saezuru Tori wa Habatakanai sub",
+        "Saezuru Tori wa Habatakanai film"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "maison ikkoku cara dolce kyoko": {
+      "key": "maison ikkoku cara dolce kyoko",
+      "title": "Maison Ikkoku - Cara dolce Kyoko",
+      "jtitle": "Maison Ikkoku",
+      "aliases": [
+        "Cara dolce Kyoko",
+        "Maison Ikkoku Cara dolce Kyoko",
+        "Maison Ikkoku Italia",
+        "Maison Ikoku",
+        "Cara dolce Kioko",
+        "Maison Ikoku Cara dolce Kyoko",
+        "Maison Ikkoku ita",
+        "Maison Ikkoku serie",
+        "Cara dolce Kyoko anime",
+        "Maisonn Ikkoku",
+        "Maison Ikkoku Kyoko"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "maison ikkoku shiki utsuriyuku kisetsu no naka de": {
+      "key": "maison ikkoku shiki utsuriyuku kisetsu no naka de",
+      "title": "Maison Ikkoku: Shiki Utsuriyuku Kisetsu no Naka de",
+      "jtitle": "Maison Ikkoku: Shiki Utsuriyuku Kisetsu no Naka de",
+      "aliases": [
+        "Maison Ikkoku Shiki Utsuriyuku",
+        "Shiki Utsuriyuku Kisetsu no Naka de",
+        "Maison Ikkoku OAV",
+        "Maison Ikkoku Shiki",
+        "Maison Ikkoku Kisetsu",
+        "Maison Ikkoku Special",
+        "Shiki Utsuriyuku Kisetsu",
+        "Maison Ikkoku Shiki Utsuriyuku Kisetsu",
+        "Maison Ikkoku OAV Shiki",
+        "Maison Ikkoku episodio speciale"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "maison ikkoku bangai hen ikkokujima nanpa shimatsuki": {
+      "key": "maison ikkoku bangai hen ikkokujima nanpa shimatsuki",
+      "title": "Maison Ikkoku: Bangai-hen - Ikkokujima Nanpa Shimatsuki",
+      "jtitle": "Maison Ikkoku: Bangai-hen - Ikkokujima Nanpa Shimatsuki",
+      "aliases": [
+        "Maison Ikkoku Bangai hen",
+        "Ikkokujima Nanpa Shimatsuki",
+        "Maison Ikkoku Ikkokujima",
+        "Maison Ikkoku Ikkokujima Nanpa",
+        "Maison Ikkoku Special Ikkokujima",
+        "Bangai hen Ikkokujima",
+        "Maison Ikkoku Nanpa Shimatsuki",
+        "Ikkokujima Nanpa",
+        "Maison Ikkoku Bangai-hen",
+        "Maison Ikkoku Ikkoku Jima",
+        "Ikkokujima Nanpa Shimatsuki anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "maison ikkoku kanketsu hen": {
+      "key": "maison ikkoku kanketsu hen",
+      "title": "Maison Ikkoku: Kanketsu-hen",
+      "jtitle": "Maison Ikkoku: Kanketsu-hen",
+      "aliases": [
+        "Maison Ikkoku Kanketsu hen",
+        "Maison Ikkoku Film",
+        "Kanketsu hen",
+        "Maison Ikkoku Kanketsu",
+        "Maison Ikkoku finale",
+        "Maison Ikkoku ultima parte",
+        "Kanketsu hen Maison Ikkoku",
+        "Maison Ikkoku Kanketsu-hen",
+        "Maison Ikkoku Film Kanketsu",
+        "Kanketsuhen",
+        "Maison Ikkoku Kanketsu film"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "aoi sekai no chuushin de": {
+      "key": "aoi sekai no chuushin de",
+      "title": "Aoi Sekai no Chuushin de",
+      "jtitle": "World War Blue",
+      "aliases": [
+        "Aoi Sekai",
+        "Aoi Sekai no Chushin de",
+        "World War Blue anime",
+        "Aoi Sekai no Chuushinde",
+        "Aoi Sekai Chuushin de",
+        "Aoi Sekai no Chushinde",
+        "WorldWarBlue",
+        "Aoi Sekai no Ciuscin de",
+        "Aoi Sekai no Chuushin",
+        "World War Blue ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "koro sensei quest": {
+      "key": "koro sensei quest",
+      "title": "Koro Sensei Quest",
+      "jtitle": "Koro-sensei Quest",
+      "aliases": [
+        "Koro Sensei",
+        "Koro Sensei Quest anime",
+        "Koro Sensei Quest ita",
+        "Koro Sensei Quest sub",
+        "KoroSenseiQuest",
+        "Koro Sensei Quest serie",
+        "Koro Sensei Quest spin off",
+        "Koro Sensei Quest sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "quando c era marnie": {
+      "key": "quando c era marnie",
+      "title": "Quando c'era Marnie",
+      "jtitle": "Omoide no Marnie",
+      "aliases": [
+        "Quando cera Marnie",
+        "Marnie Studio Ghibli",
+        "Quando c era Marnie",
+        "Omoide no Marni",
+        "Quando cera Marni",
+        "Marnie anime",
+        "Quando c'era Marnie film",
+        "Studio Ghibli Quando c'era Marnie",
+        "Omoide no Marnie ita",
+        "Quando cera Marnie anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:45.918Z"
+    },
+    "zatch bell": {
+      "key": "zatch bell",
+      "title": "Zatch Bell",
+      "jtitle": "Konjiki no Gash Bell",
+      "aliases": [
+        "Gash Bell",
+        "Zach Bell",
+        "ZatchBel",
+        "Gashbell",
+        "Zatch Bel",
+        "Konjiki no Gash",
+        "Zachi Bel",
+        "Gash Bel"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "idol": {
+      "key": "idol",
+      "title": "Idol",
+      "jtitle": "Idol",
+      "aliases": [
+        "Idol Anime",
+        "Idols",
+        "Idol Series",
+        "Idoll",
+        "Aidol",
+        "Idol anime series",
+        "Idol story",
+        "Idol saga",
+        "Idol show"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "shin shirayuki hime densetsu pretear": {
+      "key": "shin shirayuki hime densetsu pretear",
+      "title": "Shin Shirayuki-hime Densetsu Prétear",
+      "jtitle": "Prétear: The New Legend of Snow White",
+      "aliases": [
+        "Shin Shirayuki hime Densetsu Pretear",
+        "Pretear",
+        "La leggenda di biancaneve",
+        "Prétear",
+        "Pretear The New Legend of Snow White",
+        "Shin Shirayukihime",
+        "Pretear anime",
+        "Preteare",
+        "Shirayuki hime",
+        "Pretiare"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "cross game": {
+      "key": "cross game",
+      "title": "Cross Game",
+      "jtitle": "Cross Game",
+      "aliases": [
+        "Kurosu Geimu",
+        "Crossgame",
+        "Cros Game",
+        "Cross Ghem",
+        "Cross Game Adachi",
+        "Cross Game anime",
+        "Kross Game",
+        "Cross Game ITA",
+        "Cross Game serie"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "la collina dei papaveri": {
+      "key": "la collina dei papaveri",
+      "title": "La Collina Dei Papaveri",
+      "jtitle": "Kokurikozaka kara",
+      "aliases": [
+        "From Up on Poppy Hill",
+        "La collina dei papaveri film",
+        "Collina dei papaveri",
+        "Kokuriko zaka",
+        "Papaveri Studio Ghibli",
+        "La colina dei papaveri",
+        "Kokuriko-zaka kara",
+        "La collina dei papaveri anime"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "amatsuki": {
+      "key": "amatsuki",
+      "title": "Amatsuki",
+      "jtitle": "Amatsuki",
+      "aliases": [
+        "Amatuki",
+        "Amachuki",
+        "Ammatsuki",
+        "Amatsuki anime",
+        "Ama tsuki",
+        "Amatsuchi",
+        "Amatsuki serie",
+        "Amatsuki ita",
+        "Amatzuki"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "hal": {
+      "key": "hal",
+      "title": "Hal",
+      "jtitle": "Hal",
+      "aliases": [
+        "Hal film",
+        "Hal anime",
+        "Hal movie",
+        "Hal Wit Studio",
+        "Hall",
+        "Haru",
+        "Hal story",
+        "Hal 2013",
+        "Hal anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "fake un indagine confidenziale": {
+      "key": "fake un indagine confidenziale",
+      "title": "Fake: Un'indagine Confidenziale",
+      "jtitle": "Fake",
+      "aliases": [
+        "Fake Un'indagine Confidenziale",
+        "Fake OVA",
+        "Fake anime",
+        "Fake indagine confidenziale",
+        "Fake anime ita",
+        "Fake manga",
+        "Feke",
+        "Fake indaggine",
+        "Fake confidenziale"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "big fish begonia": {
+      "key": "big fish begonia",
+      "title": "Big Fish & Begonia",
+      "jtitle": "Da Yu Hai Tang",
+      "aliases": [
+        "Big Fish and Begonia",
+        "Big Fish Begonia",
+        "Big Fish & Begonia film",
+        "Big fish e begonia",
+        "Bigfish Begonia",
+        "Big Fish Begonia anime",
+        "Bigfish and begonia",
+        "Da Yu Hai Tang movie"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
+    },
+    "red garden": {
+      "key": "red garden",
+      "title": "Red Garden",
+      "jtitle": "Red Garden",
+      "aliases": [
+        "Red Garden anime",
+        "Red Garden serie",
+        "Red Garden ita",
+        "RedGarden",
+        "Red Gardien",
+        "Red Gardin",
+        "Red Garden gonzo",
+        "Red Garden story",
+        "Red Garden serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:11:51.648Z"
     }
   },
   "searchIndex": {},
