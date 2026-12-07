@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 292,
-  "updatedAt": "2026-12-07T10:35:04.665Z",
+  "version": 294,
+  "updatedAt": "2026-12-07T10:36:31.690Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -57355,6 +57355,352 @@
         "I May Be Guild Receptionist"
       ],
       "updatedAt": "2026-12-07T10:35:04.665Z"
+    },
+    "honey lemon soda": {
+      "key": "honey lemon soda",
+      "title": "Honey Lemon Soda",
+      "jtitle": "Honey Lemon Soda",
+      "aliases": [
+        "Honi Lemon Soda",
+        "HoneyLemonSoda",
+        "Honeylemon",
+        "Honey Lemon",
+        "Honi Lemon",
+        "HoniLemon",
+        "HoneyLemon Soda",
+        "Honi Lemon Soda anime",
+        "Honey Lemon Soda ita"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "possibly the greatest alchemist of all time": {
+      "key": "possibly the greatest alchemist of all time",
+      "title": "Possibly the Greatest Alchemist of All Time",
+      "jtitle": "Izure Saikyou no Renkinjutsushi?",
+      "aliases": [
+        "Izure Saikyou no Renkinjutsushi",
+        "Izure Saikyo",
+        "Greatest Alchemist of All Time",
+        "Il miglior alchimista di sempre",
+        "Izure Saikyo no Renkinjutsushi",
+        "Isure Saikyo",
+        "Greatest Alchemist",
+        "Renkinjutsushi",
+        "Alchimista di sempre",
+        "Izure Saikyou"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "i have a crush at work": {
+      "key": "i have a crush at work",
+      "title": "I Have a Crush at Work",
+      "jtitle": "Kono Kaisha ni Suki na Hito ga Imasu",
+      "aliases": [
+        "Crush at Work",
+        "Kono Kaisha",
+        "Suki na Hito ga Imasu",
+        "I Have a Crush",
+        "Crush a lavoro",
+        "Kono Kaisha ni Suki",
+        "Kono Kaisha Suki",
+        "Crush at work anime"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "promise of wizard": {
+      "key": "promise of wizard",
+      "title": "Promise of Wizard",
+      "jtitle": "Mahoutsukai no Yakusoku",
+      "aliases": [
+        "Mahoyaku",
+        "Mahoyaku anime",
+        "Promessa del mago",
+        "Mahoutsukai",
+        "Yakusoku",
+        "Mahoutsukai Yakusoku",
+        "Promise of a Wizard",
+        "Maho Yaku"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "momentary lily": {
+      "key": "momentary lily",
+      "title": "Momentary Lily",
+      "jtitle": "Momentary Lily",
+      "aliases": [
+        "Momentari Lily",
+        "MomentaryLilly",
+        "Momentary Lili",
+        "Lily momentanea",
+        "Momentary Lily anime",
+        "Momentary Lilli",
+        "Momentary Lily sub",
+        "Momenrary Lily",
+        "Momentari Lilli"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "okitsura fell in love with an okinawan girl but i just wish i know what she s saying": {
+      "key": "okitsura fell in love with an okinawan girl but i just wish i know what she s saying",
+      "title": "OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She’s Saying",
+      "jtitle": "Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru",
+      "aliases": [
+        "Okitsura",
+        "Okinawa de Suki ni Natta Ko",
+        "Okinawa de Suki",
+        "Okitsura anime",
+        "Okinawa girl",
+        "Okitsura okinawa",
+        "Okinawa dialect anime",
+        "Fell in love with an okinawan girl",
+        "Okitsura ita",
+        "Okinawan girl anime",
+        "Okinawa de Suki ni Natta"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "the red ranger becomes an adventurer in another world": {
+      "key": "the red ranger becomes an adventurer in another world",
+      "title": "The Red Ranger Becomes an Adventurer in Another World",
+      "jtitle": "Sentai Red Isekai de Boukensha ni Naru",
+      "aliases": [
+        "The Red Ranger Becomes an Adventurer",
+        "Sentai Red Isekai",
+        "Red Ranger Isekai",
+        "Red Ranger adventurer",
+        "Sentai Red",
+        "Sentai Red Boukensha",
+        "Red Ranger anime",
+        "Red Ranger isekai anime",
+        "Sentai Red Isekai de"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "uniteup uni birth": {
+      "key": "uniteup uni birth",
+      "title": "UniteUp! -Uni:Birth",
+      "jtitle": "UniteUp! Uni:Birth",
+      "aliases": [
+        "UniteUp UniBirth",
+        "UniteUp Uni Birth",
+        "Unite Up Uni Birth",
+        "UniteUp",
+        "Uni Birth",
+        "UniteUp UniBirth anime",
+        "Unite Up",
+        "UniteUp Uni",
+        "UniBirth anime"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "ubel blatt": {
+      "key": "ubel blatt",
+      "title": "Übel Blatt",
+      "jtitle": "Ubel Blatt",
+      "aliases": [
+        "UbelBlatt",
+        "Ubel Blat",
+        "Ubel Blate",
+        "Ubel Blatt anime",
+        "Ubel Blatt ita",
+        "Ubel Blatt sub",
+        "UbelBlat",
+        "Ubel",
+        "Blatt"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "massara": {
+      "key": "massara",
+      "title": "Massara",
+      "jtitle": "Massara",
+      "aliases": [
+        "Massara anime",
+        "Masara",
+        "Massara sub",
+        "Massara ita",
+        "Massara serie",
+        "Massara ost",
+        "Massara official",
+        "Massara anime ita",
+        "Massara story"
+      ],
+      "updatedAt": "2026-12-07T10:36:25.153Z"
+    },
+    "mobile suit gundam requiem for vengeance": {
+      "key": "mobile suit gundam requiem for vengeance",
+      "title": "Mobile Suit Gundam: Requiem for Vengeance",
+      "jtitle": "Kidou Senshi Gundam: Fukushuu no Requiem",
+      "aliases": [
+        "Gundam Requiem for Vengeance",
+        "Kidou Senshi Gundam Fukushuu no Requiem",
+        "Requiem for Vengeance",
+        "Mobile Suit Gundam Requiem",
+        "Gundam Fukushuu no Requiem",
+        "Gundam Recviem for Vengeance",
+        "Mobilesuit Gundam Requiem",
+        "Gundam Requeim for Vengeance",
+        "Requiem for Vengeance anime",
+        "Kidou Senshi Gundam Requiem",
+        "Gundam Riquiem for Vengeance"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "reideen": {
+      "key": "reideen",
+      "title": "Reideen",
+      "jtitle": "Reideen",
+      "aliases": [
+        "Raideen",
+        "Reiden",
+        "Raidin",
+        "Reideen the Brave",
+        "Yusha Reideen",
+        "Reideen anime",
+        "Raiden anime",
+        "Reideen robot",
+        "Reidhen",
+        "Reideem"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "linebarrels of iron": {
+      "key": "linebarrels of iron",
+      "title": "Linebarrels of Iron",
+      "jtitle": "Kurogane no Linebarrels",
+      "aliases": [
+        "Linebarrels",
+        "Kurogane no Linebarrel",
+        "Line barrel of iron",
+        "Linebarrells of Iron",
+        "Linebarrels of iron anime",
+        "Linebarrels of airon",
+        "Kurogane Linebarrels",
+        "Linebarrrels of Iron"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "s cry ed": {
+      "key": "s cry ed",
+      "title": "s-CRY-ed",
+      "jtitle": "s.CRY.ed",
+      "aliases": [
+        "Scryed",
+        "S Cry ed",
+        "Skryed",
+        "S Cryed",
+        "Scryed anime",
+        "Scry ed",
+        "Scryed serie",
+        "Skried",
+        "S cryed anime"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "yumedamaya kidan": {
+      "key": "yumedamaya kidan",
+      "title": "Yumedamaya Kidan",
+      "jtitle": "Yumedamaya Kidan",
+      "aliases": [
+        "Yumedamaya",
+        "Yumedama ya Kidan",
+        "Yumedamayakidan",
+        "Yumedamaya Kidan anime",
+        "Yumedamaiya Kidan",
+        "Yumedamaya Kidhan",
+        "Yumedamayakidan anime",
+        "Yumedamaya Kidan sub",
+        "Yumeda maya Kidan",
+        "Yumedamaya Cidan"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "great dangaioh": {
+      "key": "great dangaioh",
+      "title": "Great Dangaioh",
+      "jtitle": "Haja Kyosei G Dangaiou",
+      "aliases": [
+        "G Dangaioh",
+        "Great Dangaiou",
+        "Dangaioh",
+        "Haja Kyosei G Dangaioh",
+        "Great Dangaio",
+        "Great Dangaioh anime",
+        "Haja Kyosei G Dangaio",
+        "Great Dangaioh sub",
+        "Greit Dangaioh"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "aria the avvenire": {
+      "key": "aria the avvenire",
+      "title": "Aria the Avvenire",
+      "jtitle": "Aria the Avvenire",
+      "aliases": [
+        "Aria Avvenire",
+        "Aria the Avenire",
+        "Aria the Avvenire anime",
+        "Aria the Avvenire sub",
+        "Aria the Avenire ITA",
+        "Aria the Avvenire OVA",
+        "Aria the Avenire anime",
+        "Aria Avvenire anime"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "gundam evolve": {
+      "key": "gundam evolve",
+      "title": "Gundam Evolve",
+      "jtitle": "Gundam Evolve",
+      "aliases": [
+        "Gundam Evolv",
+        "Gundam Evolve anime",
+        "Gundam Evolve OVA",
+        "Gundam Evolve sub",
+        "Mobile Suit Gundam Evolve",
+        "Gundam Evolve ita",
+        "Gundam Evolvee",
+        "Gundam Evolve serie",
+        "Gundam Evolver",
+        "Gundam Evolve epis"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "suki desu suzuki kun": {
+      "key": "suki desu suzuki kun",
+      "title": "Suki desu Suzuki-kun",
+      "jtitle": "Suki desu Suzuki-kun",
+      "aliases": [
+        "Suki desu Suzuki kun",
+        "Suki desu Suzuki",
+        "Suki desu Suzuki kun anime",
+        "Suki desu Suzuki kun sub",
+        "Sukidesu Suzuki kun",
+        "Suki desu Suzuki-kun anime",
+        "Suki desu Suzuki kun ita",
+        "Suki desu Suzuki kun manga",
+        "Suki desu Suzuki-kun manga",
+        "Suki desu Suzukikun"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
+    },
+    "dogs bullets carnage": {
+      "key": "dogs bullets carnage",
+      "title": "Dogs: Bullets & Carnage",
+      "jtitle": "Dogs: Bullets & Carnage",
+      "aliases": [
+        "Dogs Bullets and Carnage",
+        "Dogs Bullets Carnage",
+        "Dogs Bullets & Carnage anime",
+        "Dogs Bullets and Carnage anime",
+        "Dogs Bullets Carnage OVA",
+        "Dogs Bullets & Carnage sub",
+        "Dogs Bullets and Carnage sub",
+        "Dogs Bullets and Carnage ita",
+        "Dogs Bullets e Carnage",
+        "Dogs Bullets Carnage anime"
+      ],
+      "updatedAt": "2026-12-07T10:36:31.690Z"
     }
   },
   "searchIndex": {},
