@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 193,
-  "updatedAt": "2026-12-07T10:13:42.558Z",
+  "version": 195,
+  "updatedAt": "2026-12-07T10:13:57.988Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -35656,6 +35656,545 @@
         "Happy Birthday Inochi Kagayaku Toki sub"
       ],
       "updatedAt": "2026-12-07T10:13:42.558Z"
+    },
+    "mouse": {
+      "key": "mouse",
+      "title": "Mouse",
+      "jtitle": "Mouse",
+      "aliases": [
+        "Mouse anime",
+        "Mouse serie",
+        "Maus anime",
+        "Mouse ita",
+        "Mouse sub",
+        "Mause",
+        "Mouse serie tv",
+        "Mouse completo",
+        "Mouse episodi",
+        "Mouse streaming"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "allison to lillia": {
+      "key": "allison to lillia",
+      "title": "Allison to Lillia",
+      "jtitle": "Allison & Lillia",
+      "aliases": [
+        "Allison e Lillia",
+        "Alison to Lillia",
+        "Allison and Lillia",
+        "AlisontoLillia",
+        "Allison e Lilia",
+        "Allison to Lilia",
+        "Allison e Lillia anime",
+        "Alli e Lilli"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "digimon tamers": {
+      "key": "digimon tamers",
+      "title": "Digimon Tamers",
+      "jtitle": "Digimon Tamers",
+      "aliases": [
+        "Digimon Tamer",
+        "Digimon Tamers ita",
+        "Digimon Tamers sub",
+        "Digimon Terza serie",
+        "Digimon Tamers serie",
+        "Digimon Tammers",
+        "Digimon Tamers sub ita",
+        "Digimon Tamers completo",
+        "Digimon Tamers streaming"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "digimon frontier": {
+      "key": "digimon frontier",
+      "title": "Digimon Frontier",
+      "jtitle": "Digimon Frontier",
+      "aliases": [
+        "Digimon Frontier ita",
+        "Digimon Frontier sub",
+        "Digimon Frontier serie",
+        "Digimon Frontier completo",
+        "Digimon Frontier streaming",
+        "Digimon Frontiera",
+        "Digimon Frontir",
+        "Digimon Frontier anime",
+        "Digimon Frontier sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "pokemon sole e luna": {
+      "key": "pokemon sole e luna",
+      "title": "Pokemon Sole e Luna",
+      "jtitle": "Pokemon Sun & Moon",
+      "aliases": [
+        "Pokemon Sun and Moon",
+        "Pokemon Sole Luna",
+        "Pokemon Sole e Luna serie",
+        "Pokemon sole e luna ita",
+        "Pokemon sole e luna sub",
+        "Pokemon Sun Moon",
+        "Pokemon sole luna anime",
+        "Pokemon S&M"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "digimon savers": {
+      "key": "digimon savers",
+      "title": "Digimon Savers",
+      "jtitle": "Digimon Savers",
+      "aliases": [
+        "Digimon Data Squad",
+        "Digimon Savers ita",
+        "Digimon Savers sub",
+        "Digimon Savers anime",
+        "Digimon Severs",
+        "Digimon Savers serie",
+        "Digimon Savers completo",
+        "Digimon Savers streaming",
+        "Digimon Savers sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "digimon fusion": {
+      "key": "digimon fusion",
+      "title": "Digimon Fusion",
+      "jtitle": "Digimon Xros Wars",
+      "aliases": [
+        "Digimon Fusion ita",
+        "Digimon Fusion sub",
+        "Digimon Fusion serie",
+        "Digimon Xros Wars ita",
+        "Digimon Xros Wars sub",
+        "Digimon Fusion anime",
+        "Digimon Fusion completo",
+        "Digimon Xros Wars anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "digimon universe appli monsters": {
+      "key": "digimon universe appli monsters",
+      "title": "Digimon Universe: Appli Monsters",
+      "jtitle": "Digimon Universe App Monsters",
+      "aliases": [
+        "Digimon Universe Appli Monsters",
+        "Appli Monsters",
+        "Digimon Appmon",
+        "Appmon",
+        "Digimon Universe Appli Monsters ita",
+        "Digimon Universe Appli Monsters sub",
+        "Digimon Appli Monsters",
+        "Digimon Appli Monsters anime",
+        "Digimon Appli Monsters serie",
+        "Digimon Appli Monsters ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "yumeria": {
+      "key": "yumeria",
+      "title": "Yumeria",
+      "jtitle": "Yumeria",
+      "aliases": [
+        "Yumeria anime",
+        "Yumeria serie",
+        "Yumeria ita",
+        "Yumeria sub",
+        "Yumeria serie tv",
+        "Yumeria completo",
+        "Yumeria streaming",
+        "Yumeria episodi",
+        "Yumeria anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "k seven stories movie 1 r b blaze": {
+      "key": "k seven stories movie 1 r b blaze",
+      "title": "K: Seven Stories Movie 1 - R:B - Blaze",
+      "jtitle": "K: SEVEN STORIES \"R:B - BLAZE -\"",
+      "aliases": [
+        "K Seven Stories R:B Blaze",
+        "K Movie R:B Blaze",
+        "K Seven Stories Blaze",
+        "K R:B Blaze",
+        "K Seven Stories Movie 1",
+        "K R B Blaze",
+        "K Seven Stories R B Blaze",
+        "K Seven Stories movie",
+        "K Seven Stories RB Blaze",
+        "K R:B Blaze movie"
+      ],
+      "updatedAt": "2026-12-07T10:13:43.076Z"
+    },
+    "africa no salaryman": {
+      "key": "africa no salaryman",
+      "title": "Africa no Salaryman",
+      "jtitle": "Africa Salaryman",
+      "aliases": [
+        "African Salaryman",
+        "Africa no Salariman",
+        "Africa no Salari Man",
+        "Africa Salary Man",
+        "Africanosalaryman",
+        "Africa Salarymen",
+        "Salaryman Africa",
+        "Africano Salaryman"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "il cuneo dell amore": {
+      "key": "il cuneo dell amore",
+      "title": "Il Cuneo Dell'amore",
+      "jtitle": "Ai no Kusabi",
+      "aliases": [
+        "Il Cuneo dell Amore",
+        "Cuneo dell Amore",
+        "Il cuneo dellamore",
+        "Ainokusabi",
+        "Cuneo dell'amore",
+        "Aino Kusabi",
+        "Ilcuneodellamore",
+        "Kusabi",
+        "Ai no kusabi anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "basquash": {
+      "key": "basquash",
+      "title": "Basquash",
+      "jtitle": "Basquash",
+      "aliases": [
+        "Basquash anime",
+        "Basquash!",
+        "Basquas",
+        "Basquash series",
+        "Basquash ita",
+        "Basquash subtitled",
+        "Basquas anime",
+        "Basqash",
+        "Basquasc",
+        "Basquash streaming",
+        "Basquash completo"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "i love you baby": {
+      "key": "i love you baby",
+      "title": "I Love You, Baby",
+      "jtitle": "Aishiteruze Baby★★",
+      "aliases": [
+        "Aishiteruze Baby",
+        "I love you baby anime",
+        "Aishiteruze Baby star",
+        "I love you baby ita",
+        "Aisciteruze baby",
+        "Aishiteruze babi",
+        "Aishiteruze baby serie",
+        "I love you baby completo",
+        "Aishiteruze baby sub",
+        "Aishiteruze"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "hyakka ryouran samurai after": {
+      "key": "hyakka ryouran samurai after",
+      "title": "Hyakka Ryouran: Samurai After",
+      "jtitle": "Hyakka Ryouran: Samurai After",
+      "aliases": [
+        "Samurai After",
+        "Hyakka Ryouran Samurai After",
+        "Hyakka Ryoran Samurai After",
+        "Hyakka Ryouuran Samurai After",
+        "Samurai Girls After",
+        "Hyakkaryouran Samurai After",
+        "Hyakka ryoran after",
+        "Samurai after anime",
+        "Hyakka ryuran samurai after",
+        "Hyakkaryouran after"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "hyakka ryouran samurai girls": {
+      "key": "hyakka ryouran samurai girls",
+      "title": "Hyakka Ryouran: Samurai Girls",
+      "jtitle": "Hyakka Ryouran: Samurai Girls",
+      "aliases": [
+        "Samurai Girls",
+        "Hyakka Ryouran",
+        "Hyakka Ryoran Samurai Girls",
+        "Hyakkaryouran Samurai Girls",
+        "Hyakka Ryuran",
+        "Samurai Girls anime",
+        "Hyakkaryouran",
+        "Hyakka ryoran",
+        "Samurai Girls ita",
+        "Hyakka Ryouuran Samurai Girls",
+        "Samurai girls sub"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "slayers": {
+      "key": "slayers",
+      "title": "Slayers",
+      "jtitle": "Slayers",
+      "aliases": [
+        "Slayers anime",
+        "The Slayers",
+        "Slayers ita",
+        "Slayers serie",
+        "Sleyers",
+        "Slayer",
+        "Slayers sub",
+        "Slayers completi",
+        "Slayers serie tv",
+        "Slayers streaming",
+        "Slayers anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "slayers try": {
+      "key": "slayers try",
+      "title": "Slayers Try",
+      "jtitle": "Slayers Try",
+      "aliases": [
+        "Slayers Try anime",
+        "Slayers Try ita",
+        "Slayers Try serie",
+        "Slayers Try sub",
+        "Slayers Try streaming",
+        "Slayers serie Try",
+        "Slayer Try",
+        "Slayers Try completo",
+        "Slayers Try sub ita",
+        "Slayers Try stagioni",
+        "Try Slayers"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "generator gawl": {
+      "key": "generator gawl",
+      "title": "Generator Gawl",
+      "jtitle": "Generator Gawl",
+      "aliases": [
+        "Generator Gawl anime",
+        "Generator Gowl",
+        "Generator Gal",
+        "Generator Gawl ita",
+        "Generator Gawl streaming",
+        "Generator Gawl sub",
+        "Gawl anime",
+        "Generator gawl completo",
+        "Generator gawl serie",
+        "Generator gawl sub ita",
+        "Generator gowl anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "blade of the immortal": {
+      "key": "blade of the immortal",
+      "title": "Blade of the Immortal",
+      "jtitle": "Blade of the Immortal",
+      "aliases": [
+        "L'immortale",
+        "Blade of the Immortal anime",
+        "Mugen no Juunin",
+        "Blade of the immortal ita",
+        "Mugen no Junin",
+        "Blade of the immortal serie",
+        "Blade of the immortal sub",
+        "L immortale anime",
+        "Blade of the immortal streaming",
+        "Blade of the immortal completo",
+        "L'immortale serie"
+      ],
+      "updatedAt": "2026-12-07T10:13:51.164Z"
+    },
+    "mugen no juunin immortal": {
+      "key": "mugen no juunin immortal",
+      "title": "Mugen no Juunin: Immortal",
+      "jtitle": "Blade of the Immortal",
+      "aliases": [
+        "Mugen no Junin",
+        "L'immortale",
+        "Mugenn no Juunin",
+        "Blade of Immortal",
+        "Mugen no Juuin",
+        "Mugen no Juni",
+        "Mugennojuunin",
+        "Bladeoftheimmortal",
+        "Blade of Immortal Anime",
+        "Mugen Juunin Immortal"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "mnemosyne": {
+      "key": "mnemosyne",
+      "title": "Mnemosyne",
+      "jtitle": "Rin: Daughters of Mnemosyne",
+      "aliases": [
+        "Rin Daughters of Mnemosyne",
+        "Mnemosine",
+        "Rin Mnemosyne",
+        "Mnemosyne anime",
+        "Mnemosine anime",
+        "Rin figlia di Mnemosyne",
+        "Mnemosyne rin",
+        "Mnemosine rin",
+        "Mnemosyne serie",
+        "Rin mnemosyne ita",
+        "Mnemosyne saga"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "free frfr short": {
+      "key": "free frfr short",
+      "title": "Free!: FrFr - Short",
+      "jtitle": "Free!: FrFr - Short",
+      "aliases": [
+        "Free FrFr",
+        "Free Short",
+        "Free FrFr Short",
+        "Free Extra",
+        "Free Episodi Speciali",
+        "Free FrFr Special",
+        "Free Fr Fr",
+        "Free Short Anime",
+        "Free FrFr OVA",
+        "Free Short Episodi",
+        "Free serie speciale",
+        "Free extra short"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "shironeko project zero": {
+      "key": "shironeko project zero",
+      "title": "Shironeko Project: Zero",
+      "jtitle": "Shironeko Project ZERO",
+      "aliases": [
+        "Shironeko Project",
+        "Shironeko Project Zero Chronicle",
+        "Shironeko Zero",
+        "Shironeko Project Zero Anime",
+        "Scironeko Project",
+        "Shironeko Progetto",
+        "Shironeko Project Zero Ita",
+        "Shironeko Chronicle",
+        "Sironiko Project",
+        "Shironeko Project Zero Saga",
+        "Shironeko zero anime"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "deca dence": {
+      "key": "deca dence",
+      "title": "Deca-Dence",
+      "jtitle": "DECA-DENCE",
+      "aliases": [
+        "Deca Dence",
+        "Decadence",
+        "Deca Dence Anime",
+        "Decadence Anime",
+        "Deca Dence serie",
+        "Decadance",
+        "Deca Dence ita",
+        "Decadance anime",
+        "DecaDence serie"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "woodpecker detective s office": {
+      "key": "woodpecker detective s office",
+      "title": "Woodpecker Detective's Office",
+      "jtitle": "Kitsutsuki Tanteidokoro",
+      "aliases": [
+        "Woodpecker Detective Office",
+        "Woodpecker Detective",
+        "Woodpecker Detective's Office Anime",
+        "Kitsutsuki Tanteidokoro Anime",
+        "Kitsutsuki",
+        "Woodpecker Detective Office Ita",
+        "Kitsusuki Tanteidokoro",
+        "Woodpecker Detectives Office",
+        "Kitsutsuki Tantei",
+        "Woodpecker Tanteidokoro"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "id invaded": {
+      "key": "id invaded",
+      "title": "ID:Invaded",
+      "jtitle": "ID: INVADED",
+      "aliases": [
+        "ID Invaded",
+        "ID Invaded Anime",
+        "IdInvaded",
+        "ID Invaded Serie",
+        "Id Invaded Ita",
+        "ID:Invaded Anime",
+        "ID Invaded I.D.",
+        "ID Invaded serie completa",
+        "Id-Invaded",
+        "ID Invaded investigativo"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "houkago teibou nisshi": {
+      "key": "houkago teibou nisshi",
+      "title": "Houkago Teibou Nisshi",
+      "jtitle": "Diary of Our Days at the Breakwater",
+      "aliases": [
+        "Houkago Teibou",
+        "Teibou Nisshi",
+        "Houkago Teibou Nisshi Anime",
+        "Diary of Our Days",
+        "Teibou Nisshi Anime",
+        "Houkago Teibo Nisshi",
+        "Houkago Teibou Nishi",
+        "Houkago Teibou anime",
+        "Teibo Nisshi",
+        "Houkago Teibou Nisshi ita"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "arte": {
+      "key": "arte",
+      "title": "Arte",
+      "jtitle": "Arte",
+      "aliases": [
+        "Arte Anime",
+        "Arte serie",
+        "Arte ita",
+        "Arte episodio",
+        "Arte manga anime",
+        "Arte firenze",
+        "Arte serie animata",
+        "Arte storia",
+        "Arte anime ita",
+        "Arte serie tv",
+        "Arte episodio 1"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
+    },
+    "gibiate": {
+      "key": "gibiate",
+      "title": "Gibiate",
+      "jtitle": "GIBIATE",
+      "aliases": [
+        "Gibiate Anime",
+        "Gibiate Serie",
+        "Gibiate Ita",
+        "Gibiata",
+        "Gibiate Saga",
+        "Gibiate episodio",
+        "Gibiate anime ita",
+        "Gibiate serie animata",
+        "Gibiate horror",
+        "Gibiate episodio 1",
+        "Gibiate sub",
+        "Gibiate subs"
+      ],
+      "updatedAt": "2026-12-07T10:13:57.988Z"
     }
   },
   "searchIndex": {},
@@ -35698,6 +36237,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638438003-16oyy",
+      "timestamp": "2026-12-07T10:13:57.988Z",
+      "section": "anime",
+      "summary": "Indicizzate 1831 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638422597-clb0x",
       "timestamp": "2026-12-07T10:13:42.558Z",
@@ -35991,12 +36536,6 @@
       "timestamp": "2026-12-07T09:56:29.536Z",
       "section": "anime",
       "summary": "Indicizzate 361 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637373740-iy2ws",
-      "timestamp": "2026-12-07T09:56:13.738Z",
-      "section": "anime",
-      "summary": "Indicizzate 368 serie uniche con alias ed errori AI"
     }
   ]
 }
