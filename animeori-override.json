@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 132,
-  "updatedAt": "2026-12-07T10:03:13.391Z",
+  "version": 134,
+  "updatedAt": "2026-12-07T10:03:27.942Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -21247,6 +21247,364 @@
         "Sengoku Basara Samurai Kings sub"
       ],
       "updatedAt": "2026-12-07T10:03:13.391Z"
+    },
+    "fractale": {
+      "key": "fractale",
+      "title": "Fractale",
+      "jtitle": "Fractale",
+      "aliases": [
+        "Fraktale",
+        "Fractal",
+        "Fraktal",
+        "Frak tale",
+        "Fractal anime",
+        "Fraktele",
+        "Frak tale anime",
+        "Fractale serie",
+        "Frak tale serie",
+        "Fractal ita",
+        "Fractale sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "miss hokusai": {
+      "key": "miss hokusai",
+      "title": "Miss Hokusai",
+      "jtitle": "Sarusuberi: Miss Hokusai",
+      "aliases": [
+        "Sarusuberi",
+        "Miss Hokusei",
+        "Mis Hokusai",
+        "Missokusai",
+        "Sarusuberi Miss Hokusai",
+        "Hokusai anime",
+        "Miss Hokuzai",
+        "Mis Hokusay",
+        "Hokusai movie",
+        "Sarusubery",
+        "Miss Hokusai film"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "ef a tale of memories": {
+      "key": "ef a tale of memories",
+      "title": "ef: A Tale of Memories.",
+      "jtitle": "ef - a tale of memories.",
+      "aliases": [
+        "ef A Tale of Memories",
+        "ef Memories",
+        "ef a tale of memory",
+        "ef tale of memories",
+        "ef memories anime",
+        "ef a tale of memoris",
+        "ef tale of memory",
+        "ef memories series",
+        "ef a tale of memori",
+        "ef anime",
+        "ef memories ita",
+        "ef tale of memories sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "kono oto tomare": {
+      "key": "kono oto tomare",
+      "title": "Kono Oto Tomare",
+      "jtitle": "Kono Oto Tomare!: Sounds of Life",
+      "aliases": [
+        "Sounds of Life",
+        "Kono Oto Tomare Sounds of Life",
+        "Kono Oto Tomare anime",
+        "Kono Oto Tomare ita",
+        "Kono Oto Tomare sub",
+        "Kono Oto Tomare sub ita",
+        "Kono Oto Tomare sounds of life anime",
+        "Kono oto tomare serie",
+        "Kono Oto Tomare sub eng",
+        "Kono oto tomare ita sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "shoumetsu toshi": {
+      "key": "shoumetsu toshi",
+      "title": "Shoumetsu Toshi",
+      "jtitle": "AFTERLOST",
+      "aliases": [
+        "Shoumetsu Toshi Afterlost",
+        "Shometsu Toshi",
+        "Shoumetsu Toshi anime",
+        "Shoumetsu Toshi ita",
+        "Shoumetsu Toshi sub",
+        "Afterlost anime",
+        "Shoumetsu Toshi sub ita",
+        "Shoumetsu Toshi serie",
+        "Shoumetsu Toshi sub eng"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "kabukichou sherlock": {
+      "key": "kabukichou sherlock",
+      "title": "Kabukichou Sherlock",
+      "jtitle": "Case File nº221: Kabukicho",
+      "aliases": [
+        "Case File 221 Kabukicho",
+        "Kabukicho Sherlock",
+        "Kabukicho Sherlock anime",
+        "Kabukichou Sherlock anime",
+        "Sherlock Kabukichou",
+        "Sherlock Kabukicho",
+        "Kabukicho Sherlock ita",
+        "Kabukichou Sherlock sub",
+        "Case File 221",
+        "Kabukicho Sherlock sub ita",
+        "Kabukichou Sherlock serie"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "senryuu shoujo": {
+      "key": "senryuu shoujo",
+      "title": "Senryuu Shoujo",
+      "jtitle": "Senryu Girl",
+      "aliases": [
+        "Senryuu Shōjo",
+        "Senryu Shoujo",
+        "Senryuu Shoujo anime",
+        "Senryuu Shoujo sub ita",
+        "Senryu Girl anime",
+        "Senryu Shoujo sub",
+        "Senryuu Shoujo serie",
+        "Senryuu Shoujo ita",
+        "Senryuu Shojo",
+        "Senryuu Shoujo sub eng"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "sewayaki kitsune no senko san": {
+      "key": "sewayaki kitsune no senko san",
+      "title": "Sewayaki Kitsune no Senko-san",
+      "jtitle": "The Helpful Fox Senko-san",
+      "aliases": [
+        "Senko san",
+        "Sewayaki Kitsune no Senko san",
+        "Helpful Fox Senko san",
+        "Senko san anime",
+        "Sewayaki Kitsune no Senko san anime",
+        "Sewayaki Kitsune no Senko san sub",
+        "Senko san ita",
+        "Sewayaki Kitsune no Senko san sub ita",
+        "Senko san serie",
+        "Sewayaki Kitsune no Senko san sub eng"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "avatar la leggenda di aang": {
+      "key": "avatar la leggenda di aang",
+      "title": "Avatar - La leggenda di Aang",
+      "jtitle": "Avatar - La leggenda di Aang",
+      "aliases": [
+        "Avatar La leggenda di Aang",
+        "Avatar Aang",
+        "Avatar serie animata",
+        "Avatar prima serie",
+        "Avatar stagione 1",
+        "Avatar Aang ita",
+        "Avatar Aang sub",
+        "Avatar la leggenda di aang ita",
+        "Avatar il dominio dell aria",
+        "Avatar serie tv",
+        "Avatar anime",
+        "Avatar aang serie completa"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "avatar la leggenda di korra": {
+      "key": "avatar la leggenda di korra",
+      "title": "Avatar - La leggenda di Korra",
+      "jtitle": "Avatar - La leggenda di Korra",
+      "aliases": [
+        "Avatar La leggenda di Korra",
+        "Avatar Korra",
+        "Avatar sequel",
+        "La leggenda di Korra",
+        "Avatar Korra ita",
+        "Avatar Korra sub",
+        "Korra serie",
+        "La leggenda di Korra ita",
+        "Avatar la leggenda di korra stagioni",
+        "Avatar serie Korra",
+        "Korra anime",
+        "Avatar korra serie completa"
+      ],
+      "updatedAt": "2026-12-07T10:03:21.217Z"
+    },
+    "dantalian no shoka": {
+      "key": "dantalian no shoka",
+      "title": "Dantalian no Shoka",
+      "jtitle": "The Mystic Archives of Dantalian",
+      "aliases": [
+        "Dantalian no Scioca",
+        "Dantalian no Scoka",
+        "Mystic Archives of Dantalian",
+        "Dantalian Archives",
+        "Dantalian no Shoca",
+        "Dantaliano Shoka",
+        "Dantaliano Scioca",
+        "Dantalian no Shoka anime"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "walkure romanze": {
+      "key": "walkure romanze",
+      "title": "Walkure Romanze",
+      "jtitle": "Walkure Romanze",
+      "aliases": [
+        "Walkurie Romanze",
+        "Valkyrie Romanze",
+        "Valchiria Romanze",
+        "Walkure Romanz",
+        "Walkure Romanza",
+        "WalkureRomance",
+        "Valkure Romanze",
+        "Walkure Romanze anime",
+        "Walchure Romanze"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "photokano": {
+      "key": "photokano",
+      "title": "Photokano",
+      "jtitle": "Photo Kano",
+      "aliases": [
+        "Fotokano",
+        "Foto Kano",
+        "Photocano",
+        "Photo Kano anime",
+        "Fotocano",
+        "Photo Kano serie",
+        "Fotokano anime"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "papa datte shitai": {
+      "key": "papa datte shitai",
+      "title": "Papa datte, Shitai",
+      "jtitle": "Papa datte, Shitai",
+      "aliases": [
+        "Papa datte Shitai",
+        "Papa datte Shitai anime",
+        "Papa date Shitai",
+        "Papa datte Scitai",
+        "Papa datte Sitai",
+        "Papadatte Shitai",
+        "Papa datte Shittai",
+        "Papà datte Shitai",
+        "Papa datte Shitai serie",
+        "Papa datte Shitai sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "liz to aoi tori": {
+      "key": "liz to aoi tori",
+      "title": "Liz to Aoi Tori",
+      "jtitle": "Liz and the Blue Bird",
+      "aliases": [
+        "Liz e l'uccellino azzurro",
+        "Liz to Aoi Tori anime",
+        "Liz to Aoi Tori film",
+        "Liz to Aoi Tory",
+        "Liz e l'uccello blu",
+        "Liz to Aoy Tori",
+        "Liz to Aoi Tori sub",
+        "Liz to Aoi Tori ita"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "pokemon movie 21 in ognuno di noi": {
+      "key": "pokemon movie 21 in ognuno di noi",
+      "title": "Pokemon Movie 21: In ognuno di noi",
+      "jtitle": "Pokemon Movie 21: Minna no Monogatari",
+      "aliases": [
+        "Pokemon In ognuno di noi",
+        "Pokemon Movie 21",
+        "Pokemon Minna no Monogatari",
+        "Pokemon il film 21",
+        "Pokemon in ognuno di noi film",
+        "Pokemon film 21",
+        "Pokemon Movie 21 ita",
+        "In ognuno di noi pokemon",
+        "Pokemon Movie 21 sub",
+        "Pokemon film 21 in ognuno di noi"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "godzilla 3 hoshi wo kuu mono": {
+      "key": "godzilla 3 hoshi wo kuu mono",
+      "title": "Godzilla 3: Hoshi wo Kuu Mono",
+      "jtitle": "Godzilla: The Planet Eater",
+      "aliases": [
+        "Godzilla Hoshi wo Kuu Mono",
+        "Godzilla The Planet Eater",
+        "Godzilla 3 Planet Eater",
+        "Godzilla Hoshi wo Kuu Mono anime",
+        "Godzilla film 3",
+        "Godzilla 3",
+        "Godzilla Planet Eater",
+        "Godzilla Hoshi wo Kuumono",
+        "Godzilla The Planet Eater film",
+        "Godzilla 3 ita"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "ikkitousen western wolves": {
+      "key": "ikkitousen western wolves",
+      "title": "Ikkitousen: Western Wolves",
+      "jtitle": "Ikkitousen: Western Wolves",
+      "aliases": [
+        "Ikkitousen Western Wolves",
+        "Ikkitousen Western Wolves anime",
+        "Ikki Tousen Western Wolves",
+        "Ikkitousen Western Wolves OVA",
+        "Ikkitousen Western Wolves sub",
+        "Ikkitousen Western Wolves ita",
+        "Ikkitousen Western Wolf",
+        "Ikkitousen Western Wolves serie",
+        "Ikkitusen Western Wolves",
+        "Ikkitoosen Western Wolves"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "prison lab": {
+      "key": "prison lab",
+      "title": "Prison Lab",
+      "jtitle": "Prison Lab",
+      "aliases": [
+        "Prison Lab anime",
+        "Prison Lab manga",
+        "Prison Lab serie",
+        "PrisonLab",
+        "Prizon Lab",
+        "Prison Lab sub",
+        "Prison Lab ita",
+        "Prison Lab online",
+        "Prison Lab ep"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
+    },
+    "bokura ga ita": {
+      "key": "bokura ga ita",
+      "title": "Bokura ga Ita",
+      "jtitle": "Bokura ga Ita",
+      "aliases": [
+        "Bokura ga Ita anime",
+        "Bokura ga Ita serie",
+        "Bokura ga Ita ita",
+        "Bokura ga Ita sub",
+        "Bokura ga Ita romance",
+        "Bokura ga Ita eps",
+        "Bokuraga Ita",
+        "Bokura ga Ita anime ita",
+        "Bokura ga Itha"
+      ],
+      "updatedAt": "2026-12-07T10:03:27.942Z"
     }
   },
   "searchIndex": {},
