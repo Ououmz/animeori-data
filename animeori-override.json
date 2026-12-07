@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 295,
-  "updatedAt": "2026-12-07T10:37:29.741Z",
+  "version": 296,
+  "updatedAt": "2026-12-07T10:37:48.054Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -58,49 +58,6 @@
         "Kanjo no Tomodachi",
         "Kanojo no Tomdachi",
         "Kanojo no Tomodchi"
-      ]
-    },
-    "one-piece-ita.d5nahE": {
-      "slug": "one-piece-ita.d5nahE",
-      "updatedAt": "2026-12-06T02:08:19.869Z",
-      "title": "One Piece (ITA)",
-      "jtitle": "One Piece (ITA)",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBZcIwQMLE9CXlUJcQ.jpg",
-      "type": "TV",
-      "isDub": true,
-      "searchAliases": [
-        "one piece",
-        "One Piece ITA",
-        "One Piece Italiano",
-        "One Piece Doppiato",
-        "OnePiece",
-        "OnePiece ITA",
-        "OP",
-        "OP ITA",
-        "Wan Pisu",
-        "Wanpisu",
-        "Wan Pīsu",
-        "One Peace",
-        "OnePeace",
-        "One Peace ITA",
-        "One Pice",
-        "OnePice",
-        "One Pice ITA",
-        "One Pece",
-        "OnePece",
-        "One Peice",
-        "OnePeice",
-        "On Piece",
-        "OnPiece",
-        "One Pies",
-        "OnePies",
-        "One Pisce",
-        "Uan Pis",
-        "Uanpis",
-        "One Piece All arrembaggio",
-        "All arrembaggio",
-        "One Piece dub ita",
-        "One Piece audio ita"
       ]
     }
   },
@@ -57702,6 +57659,12 @@
   },
   "changelog": [
     {
+      "id": "1796639868083-lh2ap",
+      "timestamp": "2026-12-07T10:37:48.054Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"one-piece-ita.d5nahE\""
+    },
+    {
       "id": "1796639849765-nu6ee",
       "timestamp": "2026-12-07T10:37:29.741Z",
       "section": "anime",
@@ -57994,12 +57957,6 @@
       "timestamp": "2026-12-07T10:08:31.122Z",
       "section": "anime",
       "summary": "Indicizzate 1351 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638107908-wieiq",
-      "timestamp": "2026-12-07T10:08:27.893Z",
-      "section": "anime",
-      "summary": "Indicizzate 994 serie uniche con alias ed errori AI"
     }
   ]
 }
