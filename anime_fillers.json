@@ -57,6 +57,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "aldnoah zero",
+    "mal_id": 22729,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "aldnoah zero 2",
+    "mal_id": 27655,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "alice to zouroku",
     "mal_id": 34350,
     "fillerEpisodes": []
@@ -155,6 +165,11 @@
   {
     "normalizedTitle": "asura cryin 2",
     "mal_id": 6676,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "atom the beginning",
+    "mal_id": 33371,
     "fillerEpisodes": []
   },
   {
@@ -433,6 +448,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "chihayafuru",
+    "mal_id": 10800,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "chihayafuru 2",
+    "mal_id": 14397,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "chitose is in the ramune bottle part 2",
     "mal_id": 62484,
     "fillerEpisodes": []
@@ -445,6 +470,11 @@
   {
     "normalizedTitle": "chuunibyou demo koi ga shitai ren",
     "mal_id": 18671,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "cinderella girls gekijou",
+    "mal_id": 34257,
     "fillerEpisodes": []
   },
   {
@@ -470,6 +500,15 @@
     "normalizedTitle": "classroom crisis",
     "mal_id": 30383,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "claymore",
+    "mal_id": 1818,
+    "fillerEpisodes": [
+      24,
+      25,
+      26
+    ]
   },
   {
     "normalizedTitle": "clockwork planet",
@@ -524,6 +563,11 @@
   {
     "normalizedTitle": "dakara boku wa h ga dekinai",
     "mal_id": 12549,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "danmachi",
+    "mal_id": 28121,
     "fillerEpisodes": []
   },
   {
@@ -1740,6 +1784,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "flcl",
+    "mal_id": 227,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "flip flappers",
     "mal_id": 32979,
     "fillerEpisodes": []
@@ -2553,6 +2602,21 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "nodame cantabile",
+    "mal_id": 1698,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "nodame cantabile finale",
+    "mal_id": 5690,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "nodame cantabile paris hen",
+    "mal_id": 4477,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "noragami",
     "mal_id": 20507,
     "fillerEpisodes": [
@@ -2848,6 +2912,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "sekai ichi hatsukoi",
+    "mal_id": 9926,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "sekkou boys",
     "mal_id": 31540,
     "fillerEpisodes": []
@@ -2910,6 +2979,11 @@
   {
     "normalizedTitle": "steins gate",
     "mal_id": 9253,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "strike the blood",
+    "mal_id": 18277,
     "fillerEpisodes": []
   },
   {
@@ -3045,6 +3119,11 @@
   {
     "normalizedTitle": "wagamama high spec",
     "mal_id": 31439,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "warau salesman new",
+    "mal_id": 34550,
     "fillerEpisodes": []
   },
   {
