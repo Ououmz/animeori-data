@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 206,
-  "updatedAt": "2026-12-07T10:16:06.957Z",
+  "version": 209,
+  "updatedAt": "2026-12-07T10:16:26.302Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -38110,6 +38110,546 @@
         "HoukagonoBreath"
       ],
       "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "sword of the demon hunter kijin gentosho": {
+      "key": "sword of the demon hunter kijin gentosho",
+      "title": "Sword of the Demon Hunter: Kijin Gentosho",
+      "jtitle": "Kijin Gentoushou",
+      "aliases": [
+        "Kijin Gentosho",
+        "Sword of the Demon Hunter",
+        "Kijin Gentocho",
+        "Kijin Gentoshu",
+        "Kijin Gentosho anime",
+        "Kigin Gentosho",
+        "Gentosho",
+        "Kijin Gentoshio",
+        "Sword of the Demon Hunter Kijin",
+        "Kijin Gentosho italiano"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "the ossan newbie adventurer trained to death by the most powerful party became invincible": {
+      "key": "the ossan newbie adventurer trained to death by the most powerful party became invincible",
+      "title": "The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible",
+      "jtitle": "Shinmai Ossan Bouken-sha, Saikyou Party ni Shinu Hodo Kitaerarete Muteki ni Naru.",
+      "aliases": [
+        "Shinmai Ossan Boukensha",
+        "Ossan Newbie Adventurer",
+        "Shinmai Ossan",
+        "The Ossan Newbie Adventurer",
+        "Shinmai Ossan Boukensha Saikyou Party",
+        "Ossan Newbie Adventurer anime",
+        "Shinmai Osan Boukensha",
+        "Shinmai Ossan Boken-sha",
+        "Ossan Newbie Adventurer ITA",
+        "Shinmai Ossan Boukensa",
+        "The Ossan Newbie",
+        "Shinmai Ossan Bouken"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "dungeon people": {
+      "key": "dungeon people",
+      "title": "Dungeon People",
+      "jtitle": "Dungeon no Naka no Hito",
+      "aliases": [
+        "Dungeon People anime",
+        "Dungeon people sub ita",
+        "Dungeon no Naka",
+        "Dungeon no Naka no Hito anime",
+        "Dungeon people italiano",
+        "Dungeon no Naka no Hito ita",
+        "Dungeon peopel",
+        "Dungon people",
+        "Dungeon no Naka no Hito sub",
+        "Dungeon no Naka no Hitto"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "my wife has no emotion": {
+      "key": "my wife has no emotion",
+      "title": "My Wife Has No Emotion",
+      "jtitle": "Boku no Tsuma wa Kanjou ga Nai",
+      "aliases": [
+        "Boku no Tsuma wa Kanjou",
+        "Boku no Tsuma",
+        "My Wife Has No Emotion anime",
+        "My Wife Has No Emotion ita",
+        "Boku no Tsuma wa Kanjou ga Nay",
+        "Boku no Tsuma wa Kanjou ga Nai anime",
+        "My Wife Has No Emozione",
+        "My Wife Has No Emotion sub",
+        "Boku no Tsuma Kanjou ga Nai"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "the first slam dunk": {
+      "key": "the first slam dunk",
+      "title": "The First Slam Dunk",
+      "jtitle": "THE FIRST SLAM DUNK",
+      "aliases": [
+        "Slam Dunk The First",
+        "Slam Dunk film",
+        "Slam Dunk movie",
+        "The First Slam Dunk italiano",
+        "The First Slam Dunk ITA",
+        "The First Slam Dunk film",
+        "Slam Dunk nuovo",
+        "The First Slam Dunk sub",
+        "Slam Dunk the first film",
+        "The Firs Slam Dunk",
+        "The First Slamdunk"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "my deer friend nokotan": {
+      "key": "my deer friend nokotan",
+      "title": "My Deer Friend Nokotan",
+      "jtitle": "Shikanoko Nokonoko Koshitantan",
+      "aliases": [
+        "Nokotan",
+        "Shikanoko Nokonoko",
+        "Shikanoko",
+        "My Deer Friend Nokotan anime",
+        "My Deer Friend Nokotan ita",
+        "Shikanoko Nokonoko Koshitantan anime",
+        "Shikanoko Nokonoko Koshitantan sub",
+        "Shikanoko Nokonoko Koshitatan",
+        "My Deer Friend Nokotan italiano",
+        "Nokotan anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "a journey through another world raising kids while adventuring": {
+      "key": "a journey through another world raising kids while adventuring",
+      "title": "A Journey Through Another World: Raising Kids While Adventuring",
+      "jtitle": "Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu",
+      "aliases": [
+        "Isekai Yururi Kikou",
+        "A Journey Through Another World",
+        "Isekai Yururi Kikou Kosodateshinagara Boukensha Shimasu",
+        "Raising Kids While Adventuring",
+        "Isekai Yururi Kikou anime",
+        "Isekai Yururi Kikou ita",
+        "A Journey Through Another World anime",
+        "Isekai Yururi Kiko",
+        "Isekai Yururi Kikou sub",
+        "Isekai Yururi Kikou Raising Kids",
+        "A Journey Through Another World ITA"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "the strongest magician in the demon lord s army was a human": {
+      "key": "the strongest magician in the demon lord s army was a human",
+      "title": "The Strongest Magician in the Demon Lord's Army was a Human",
+      "jtitle": "Maougun Saikyou no Majutsushi wa Ningen datta",
+      "aliases": [
+        "The Strongest Magician in the Demon Lord Army",
+        "Maougun Saikyou",
+        "Maougun Saikyou no Majutsushi",
+        "The Strongest Magician anime",
+        "The Strongest Magician in the Demon Lord Army was a Human",
+        "Maougun Saikyou no Majutsushi wa Ningen",
+        "Maougun Saikyou no Majutsushi ita",
+        "The Strongest Magician sub",
+        "Maougun Saikyou no Majutsushi anime",
+        "Strongest Magician Demon Lord Army",
+        "Maougun Saikyo no Majutsushi"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "senpai is an otokonoko": {
+      "key": "senpai is an otokonoko",
+      "title": "Senpai Is an Otokonoko",
+      "jtitle": "Senpai wa Otokonoko",
+      "aliases": [
+        "Senpai wa Otokonoko anime",
+        "Senpai wa Otokonoko ita",
+        "Senpai wa Otokonoko sub",
+        "Senpai is an Otokonoko anime",
+        "Senpai wa Otokonoko italiano",
+        "Senpai wa Otokonoko sub ita",
+        "Senpai wa Otokonko",
+        "Senpai wa Otoko no ko",
+        "Senpai wa Otokonoko 2024"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "my oni girl": {
+      "key": "my oni girl",
+      "title": "My Oni Girl",
+      "jtitle": "Suki demo Kirai na Amanojaku",
+      "aliases": [
+        "My Oni Girl film",
+        "My Oni Girl movie",
+        "Suki demo Kirai na Amanojaku film",
+        "My Oni Girl anime",
+        "My Oni Girl ita",
+        "Suki demo Kirai na Amanojaku sub",
+        "Suki demo Kirai na Amanojaku anime",
+        "My Oni Girl Netflix",
+        "My Oni Girl sub ita",
+        "Suki demo Kirai na Amanojaku ita"
+      ],
+      "updatedAt": "2026-12-07T10:16:15.663Z"
+    },
+    "a nobody s way up to an exploration hero": {
+      "key": "a nobody s way up to an exploration hero",
+      "title": "A Nobody's Way Up to an Exploration Hero",
+      "jtitle": "Mob kara Hajimaru Tansaku Eiyuutan",
+      "aliases": [
+        "A Nobodys Way Up",
+        "Mob kara Hajimaru",
+        "Anobody's Way Up",
+        "Mob kara",
+        "Mob kara Hajimaru Eiyutan",
+        "Tansaku Eiyuutan",
+        "Nobody's Way Up",
+        "A Nobodys Way Up Exploration Hero",
+        "Mob kara hajimaru tansaku",
+        "Eiyuutan",
+        "A Nobodys Way Up to Hero"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "rising impact": {
+      "key": "rising impact",
+      "title": "Rising Impact",
+      "jtitle": "Rising Impact",
+      "aliases": [
+        "Rising Impat",
+        "Raizing Impact",
+        "Rising Inpact",
+        "RisingImpact",
+        "Rising Impack",
+        "Rising Impakt",
+        "Rising Imapct",
+        "Rizing Impact",
+        "Rising Impacet",
+        "Rising Impeact",
+        "Rising Imapact"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "il ragazzo e l airone": {
+      "key": "il ragazzo e l airone",
+      "title": "Il ragazzo e l'airone",
+      "jtitle": "Kimitachi wa Dou Ikiru ka",
+      "aliases": [
+        "Il ragazzo e airone",
+        "Il ragazzo e il airone",
+        "Kimitachi wa do ikiru ka",
+        "Il ragazzo e larione",
+        "Il ragazzo e lairone",
+        "Il ragazzo e l'airone anime",
+        "Kimitachi wa Dou Ikiruka",
+        "Il ragazzo e l airone",
+        "Kimitachi wa do ikiruka",
+        "Il ragazzo e l'airone film"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "alice gear aegis expansion": {
+      "key": "alice gear aegis expansion",
+      "title": "Alice Gear Aegis Expansion",
+      "jtitle": "Alice Gear Aegis Expansion",
+      "aliases": [
+        "Alice Gear Aegis",
+        "Alice Gear",
+        "Alice Geer Aegis",
+        "Alice Giar Aegis",
+        "Alice Gear Egis",
+        "Alice Gear Aegis Expansione",
+        "Alice Gear Aegis Ex",
+        "Alis Gear Aegis",
+        "Alice Gear Aegis Espansion",
+        "Alice Gear Aigis",
+        "Alice Geer Aegis Expansion"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "magic tree house": {
+      "key": "magic tree house",
+      "title": "Magic Tree House",
+      "jtitle": "Magic Tree House",
+      "aliases": [
+        "Magic Treehouse",
+        "Majic Tree House",
+        "Magic Tri House",
+        "Magic Tree Hause",
+        "Magic Tree Haus",
+        "Majic Treehouse",
+        "Magic Tree House anime",
+        "Magic Tree House movie",
+        "Magic Tre House",
+        "Magic Tree Howse",
+        "Magic Tree House film"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "himitsu no aipri": {
+      "key": "himitsu no aipri",
+      "title": "Himitsu no AiPri",
+      "jtitle": "Himitsu no AiPri",
+      "aliases": [
+        "Himitsu no Aipuri",
+        "AiPri",
+        "Aipuri",
+        "Himitsu no Ai Pri",
+        "Himitsu no Aipry",
+        "Imitsu no Aipri",
+        "Himitsu no AiPri anime",
+        "Himitsu no Aipuri anime",
+        "Himitsuno Aipri",
+        "Himitsu no Aipri serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "the grimm variations": {
+      "key": "the grimm variations",
+      "title": "The Grimm Variations",
+      "jtitle": "Grimm Kumikyoku",
+      "aliases": [
+        "Grimm Variations",
+        "The Grimm Variation",
+        "Grimm Variations anime",
+        "The Grim Variations",
+        "The Grimm Variatons",
+        "Grimm Kumikyoku anime",
+        "The Grimm Varianz",
+        "The Grimm Var",
+        "Grimm Kumikyoku Netflix",
+        "The Grimm Variations serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "candy candy": {
+      "key": "candy candy",
+      "title": "Candy Candy",
+      "jtitle": "Candy Candy",
+      "aliases": [
+        "CandyCandy",
+        "Kandy Kandy",
+        "Candy",
+        "Candi Candi",
+        "Candy Kandy",
+        "Kandy Candy",
+        "Candy Candy anime",
+        "Candy Candy serie",
+        "Candi Candy",
+        "Candy Candy retro",
+        "Candy Candy classica"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "dragon age dawn of the seeker": {
+      "key": "dragon age dawn of the seeker",
+      "title": "Dragon Age: Dawn of the Seeker",
+      "jtitle": "Dragon Age: Blood Mage no Seisen",
+      "aliases": [
+        "Dragon Age Blood Mage no Seisen",
+        "Dawn of the Seeker",
+        "Dragon Age Dawn of the Seeker",
+        "Dragon Age Dawn of Seeker",
+        "Dragon Age Blood Mage",
+        "Dawn of the Seeker anime",
+        "Dragon Age anime",
+        "Dragon Age film",
+        "Dragon Age Seeker",
+        "Dragon Age Dawn of the Seker",
+        "Dragon Age Bloodmage"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "blassreiter": {
+      "key": "blassreiter",
+      "title": "Blassreiter",
+      "jtitle": "Blassreiter",
+      "aliases": [
+        "Blasreiter",
+        "Blass Reiter",
+        "Blas Reiter",
+        "Blassreiter anime",
+        "Blasreiter anime",
+        "Blassraiter",
+        "Blassriter",
+        "Blassreiter serie",
+        "Blassreiter completa",
+        "Blassreiter sub",
+        "Blassreiter ita"
+      ],
+      "updatedAt": "2026-12-07T10:16:21.639Z"
+    },
+    "genesis climber mospeada": {
+      "key": "genesis climber mospeada",
+      "title": "Genesis Climber Mospeada",
+      "jtitle": "Kikou Souseiki Mospeada",
+      "aliases": [
+        "Mospeada",
+        "Genesys Climber Mospeada",
+        "Genesi Climber Mospeada",
+        "Mospeada anime",
+        "Genesis Climber",
+        "Mospiada",
+        "Kikou Souseiki",
+        "GenesisClimberMospeada",
+        "Mospeada serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "4 cut hero": {
+      "key": "4 cut hero",
+      "title": "4 Cut Hero",
+      "jtitle": "Si Ge Yongzhe",
+      "aliases": [
+        "Four Cut Hero",
+        "4cuthero",
+        "Quattro cut hero",
+        "4 Cut Hero anime",
+        "4Cut Hero",
+        "Four Cut Hiero",
+        "4 cat hero",
+        "4 cut hero serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "t p bon": {
+      "key": "t p bon",
+      "title": "T・P BON",
+      "jtitle": "T.P BON",
+      "aliases": [
+        "T P BON",
+        "TP BON",
+        "Time Patrol Bon",
+        "TPBon",
+        "T P Bon anime",
+        "Tpi Bon",
+        "Ti Pi Bon",
+        "T P Bon serie",
+        "Time Patrol",
+        "T. P. Bon"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "garouden the way of the lone wolf": {
+      "key": "garouden the way of the lone wolf",
+      "title": "Garouden: The Way of the Lone Wolf",
+      "jtitle": "Garouden: The Way of the Lone Wolf",
+      "aliases": [
+        "Garouden",
+        "Garouden The Way of the Lone Wolf",
+        "The Way of the Lone Wolf",
+        "Garuden",
+        "Garoden anime",
+        "Garouden lone wolf",
+        "Way of the lone wolf",
+        "Garuden the way",
+        "Garouden series",
+        "Garuden lone wolf"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "hero tales": {
+      "key": "hero tales",
+      "title": "Hero Tales",
+      "jtitle": "Juushin Enbu: Hero Tales",
+      "aliases": [
+        "Juushin Enbu",
+        "Jushin Enbu",
+        "Hero Tales anime",
+        "Juushin Enbu Hero Tales",
+        "Hero Tales serie",
+        "Hiero Tales",
+        "Hero Tales sub",
+        "Juushin"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "scan2go": {
+      "key": "scan2go",
+      "title": "Scan2Go",
+      "jtitle": "Scan2Go",
+      "aliases": [
+        "Scan to Go",
+        "Scan 2 Go",
+        "ScantuGo",
+        "Scan2 Go",
+        "Scan2Go anime",
+        "Scan togo",
+        "Scan2Go serie",
+        "Scan2go sub",
+        "Scan tu go"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "belladonna of sadness": {
+      "key": "belladonna of sadness",
+      "title": "Belladonna of Sadness",
+      "jtitle": "Kanashimi no Belladonna",
+      "aliases": [
+        "Belladonna of Sadness anime",
+        "Sadness of Belladonna",
+        "Beladonna of Sadness",
+        "Belladona of Sadness",
+        "Belladonna anime",
+        "Kanashimi no Belladonna movie",
+        "Belladonna of Sadness ita",
+        "Bella donna of sadness"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "grendizer u": {
+      "key": "grendizer u",
+      "title": "Grendizer U",
+      "jtitle": "Grendizer U",
+      "aliases": [
+        "Grendizer",
+        "GrendizerU",
+        "Grendizer Nu",
+        "Grendizer U anime",
+        "Grendizer reboot",
+        "Grendizer new",
+        "Grendiser U",
+        "Grendizer U serie",
+        "Grendizer U ita"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "failure frame i became the strongest and annihilated everything with low level spells": {
+      "key": "failure frame i became the strongest and annihilated everything with low level spells",
+      "title": "Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells",
+      "jtitle": "Hazurewaku no \"Joutai Ijou Skill\" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",
+      "aliases": [
+        "Failure Frame",
+        "Hazurewaku no Joutai Ijou Skill",
+        "Hazurewaku",
+        "Failure Frame anime",
+        "Failure Frame serie",
+        "I became the strongest",
+        "Failure Frame sub",
+        "Hazurewaku no Joutai",
+        "FailureFrame",
+        "Failure Frame light novel anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
+    },
+    "blue lock": {
+      "key": "blue lock",
+      "title": "Blue Lock",
+      "jtitle": "Blue Lock vs. U-20 Japan",
+      "aliases": [
+        "Blue Lock vs U-20 Japan",
+        "Bluelock",
+        "Blue Lock anime",
+        "Blue Lock serie",
+        "Blue Lock sub",
+        "Blu Lock",
+        "Blue Lok",
+        "Blue Lock ita",
+        "Blulock"
+      ],
+      "updatedAt": "2026-12-07T10:16:26.302Z"
     }
   },
   "searchIndex": {},
@@ -38152,6 +38692,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638586324-jwwfb",
+      "timestamp": "2026-12-07T10:16:26.302Z",
+      "section": "anime",
+      "summary": "Indicizzate 1415 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638566981-duni9",
       "timestamp": "2026-12-07T10:16:06.957Z",
@@ -38445,12 +38991,6 @@
       "timestamp": "2026-12-07T09:57:42.175Z",
       "section": "anime",
       "summary": "Indicizzate 420 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637454306-2tu8n",
-      "timestamp": "2026-12-07T09:57:34.303Z",
-      "section": "anime",
-      "summary": "Indicizzate 451 serie uniche con alias ed errori AI"
     }
   ]
 }
