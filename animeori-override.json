@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 234,
-  "updatedAt": "2026-12-07T10:19:46.290Z",
+  "version": 236,
+  "updatedAt": "2026-12-07T10:20:04.116Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -43425,9 +43425,15 @@
         "Aharen san anime",
         "Aharen san hakanai",
         "Aharen san wa hakarenai ITA",
-        "Aharinsan wa hakarenai"
+        "Aharinsan wa hakarenai",
+        "Aharen san wa hakarenai anime",
+        "Aharen-san wa hakarenay",
+        "Aharen san wa hakarenay",
+        "Aharensan hakarenai",
+        "Aharen san wa hacarenai",
+        "Aharen san wa hakarenai sub"
       ],
-      "updatedAt": "2026-12-07T10:19:34.496Z"
+      "updatedAt": "2026-12-07T10:19:52.922Z"
     },
     "can a boy girl friendship survive": {
       "key": "can a boy girl friendship survive",
@@ -43797,6 +43803,548 @@
         "Hana Doll Flowering Reinterpretation"
       ],
       "updatedAt": "2026-12-07T10:19:46.290Z"
+    },
+    "subarashiki kono sekai": {
+      "key": "subarashiki kono sekai",
+      "title": "Subarashiki Kono Sekai",
+      "jtitle": "The World Ends with You",
+      "aliases": [
+        "TWEWY",
+        "Subarashikikono sekai",
+        "Subarashiki konosekai",
+        "The world ends with u",
+        "Subarashichi kono sekai",
+        "Subarashiki kono sekay",
+        "The world end with you",
+        "TWEWI",
+        "Subarashiki kono sekai anime"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "hero return": {
+      "key": "hero return",
+      "title": "Hero Return",
+      "jtitle": "Yingxiong Zai Lin",
+      "aliases": [
+        "Hero Return anime",
+        "Ero Return",
+        "Yingxiong Zailin",
+        "Hero Retrun",
+        "Ero Riturn",
+        "Yinxiong Zai Lin",
+        "Hero Return ita",
+        "Hero Retern",
+        "Hero Return serie"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "miss kobayashi s dragon maid s": {
+      "key": "miss kobayashi s dragon maid s",
+      "title": "Miss Kobayashi's Dragon Maid S Short Animation Series",
+      "jtitle": "Kobayashi-san Chi no Maid Dragon S Short Animation Series",
+      "aliases": [
+        "Miss Kobayashi Dragon Maid S",
+        "Kobayashi-san Chi no Maid Dragon S",
+        "Dragon Maid S",
+        "Maid Dragon S",
+        "Kobayashi Dragon Maid",
+        "Miss Kobayashi S",
+        "Miss kobayasi dragon maid",
+        "Miss kobayashi dragom maid",
+        "Maid dragon s anime",
+        "Kobayashis dragon maid s",
+        "Miss kobayashi dragon maid short",
+        "Miss kobayasi dragon maid s"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "she professed herself pupil of the wise man": {
+      "key": "she professed herself pupil of the wise man",
+      "title": "She Professed Herself Pupil of the Wise Man",
+      "jtitle": "Kenja no Deshi wo Nanoru Kenja",
+      "aliases": [
+        "Kenja no Deshi",
+        "She professed herself pupil",
+        "Pupil of the wise man",
+        "Kenja no deshi wo nanoru kenja anime",
+        "She profest herself pupil",
+        "Kenja no deshi o nanoru kenja",
+        "Kenja no deshi wo nanorukenja",
+        "She professed herself pupil of the wiseman",
+        "Kenja no deshi anime"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "leadale no daichi nite": {
+      "key": "leadale no daichi nite",
+      "title": "Leadale no Daichi nite",
+      "jtitle": "In the Land of Leadale",
+      "aliases": [
+        "Leadale anime",
+        "Land of Leadale",
+        "Leadale no daichinite",
+        "Leadale no daichi nite anime",
+        "Leadale no daichi nitte",
+        "In the land of leadal",
+        "Leadale no daicinite",
+        "Leadale no daichi nete",
+        "Leadale no daishi nite"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "orient": {
+      "key": "orient",
+      "title": "Orient",
+      "jtitle": "Orient",
+      "aliases": [
+        "Orient anime",
+        "Oriente",
+        "Orient serie",
+        "Orient ita",
+        "Orient manga",
+        "Orients",
+        "Orient sub",
+        "Orient anime ita",
+        "Orient l'anime",
+        "Orient serie tv"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "sasaki to miyano": {
+      "key": "sasaki to miyano",
+      "title": "Sasaki to Miyano",
+      "jtitle": "Sasaki and Miyano",
+      "aliases": [
+        "Sasaki e Miyano",
+        "Sasaki miyano",
+        "Sasakito miyano",
+        "Sasaki to miyano anime",
+        "Sasaki to miyano ita",
+        "Sasaki e miyano anime",
+        "Sasaki to miyanno",
+        "Sasaki to miyano sub",
+        "Sasaki and miyano anime",
+        "Sasaki e miyano serie"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "shikkakumon no saikyou kenja": {
+      "key": "shikkakumon no saikyou kenja",
+      "title": "Shikkakumon no Saikyou Kenja",
+      "jtitle": "The Strongest Sage With the Weakest Crest",
+      "aliases": [
+        "Strongest Sage",
+        "Shikkakumon no saikyo kenja",
+        "Shikkakumon no saikyoukenja",
+        "The strongest sage",
+        "Shikkakumon no saikyo kenja anime",
+        "Shikkakumon no saikyokenja",
+        "Shikakumon no saikyou kenja",
+        "The strongest sage with the weakest crest anime",
+        "Shikkakumon no saikyou kenja ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "ganbare douki chan": {
+      "key": "ganbare douki chan",
+      "title": "Ganbare Douki-chan",
+      "jtitle": "Ganbare Douki-chan",
+      "aliases": [
+        "Ganbare Doukichan",
+        "Ganbare Douki chan anime",
+        "Ganbare doki chan",
+        "Ganbare douki chan ita",
+        "Ganbare douki-chan anime",
+        "Ganbare douki chan sub",
+        "Ganbare douki chan serie",
+        "Ganbare dokichan",
+        "Ganbare douki chan net",
+        "Ganbare doukic-han"
+      ],
+      "updatedAt": "2026-12-07T10:19:52.922Z"
+    },
+    "the heike story": {
+      "key": "the heike story",
+      "title": "The Heike Story",
+      "jtitle": "Heike Monogatari",
+      "aliases": [
+        "La storia degli Heike",
+        "Heike Story",
+        "Heike Monogatari anime",
+        "The Heike Story ita",
+        "Heiche Monogatari",
+        "Heike Monogattari",
+        "The Heike Stori",
+        "Eike Monogatari",
+        "Heike Story anime",
+        "Storia degli Heike"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "blade runner black lotus": {
+      "key": "blade runner black lotus",
+      "title": "Blade Runner: Black Lotus",
+      "jtitle": "Blade Runner: Black Lotus",
+      "aliases": [
+        "Blade Runner Black Lotus",
+        "Black Lotus",
+        "Blade Runner anime",
+        "Blade Runner Black Lotus ita",
+        "Blade Runner Blac Lotus",
+        "Blade Runner Black Lotus sub",
+        "Blad Runner Black Lotus",
+        "Black Lotus anime",
+        "Blade Runner Blacklotus",
+        "Blade Runner Lotus",
+        "Blade Runner Blach Lotus"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "star wars visions": {
+      "key": "star wars visions",
+      "title": "Star Wars: Visions",
+      "jtitle": "Star Wars: Visions",
+      "aliases": [
+        "Star Wars Visions",
+        "Star Wars Visions ita",
+        "Star Wars Vision",
+        "Star Wars anime",
+        "Star Wars Visions sub",
+        "Star Wars Visioni",
+        "Star Wars Visione",
+        "Star Wars Visons",
+        "Starwars Visions",
+        "Star Wars Visions anime",
+        "Star Wars Visioni ita",
+        "Star Wars Visions sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "akebi chan no sailor fuku": {
+      "key": "akebi chan no sailor fuku",
+      "title": "Akebi-chan no Sailor-fuku",
+      "jtitle": "Akebi's Sailor Uniform",
+      "aliases": [
+        "Akebis Sailor Uniform",
+        "Akebi chan Sailor Fuku",
+        "Akebi chan",
+        "Akebi chan no Sailor",
+        "Akebi Sailor Uniform",
+        "Akebi chan Sailor",
+        "Akebi chan no sailorfuku",
+        "Akebi chan no sailor fuku ita",
+        "Akebi chan sailor fucu",
+        "Akebi chan no seilor fuku",
+        "Akebi sailor"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "tribe nine": {
+      "key": "tribe nine",
+      "title": "Tribe Nine",
+      "jtitle": "Tribe Nine",
+      "aliases": [
+        "Tribe Nine anime",
+        "Tribe Nine ita",
+        "Tribe Nine sub",
+        "Tribe Nine sub ita",
+        "Trib Nine",
+        "Tribe Nain",
+        "Tribe Nine serie",
+        "Tribe Nine streaming",
+        "Tribe Nine episodi",
+        "TribeNine"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "heroine tarumono kiraware heroine to naisho no oshigoto": {
+      "key": "heroine tarumono kiraware heroine to naisho no oshigoto",
+      "title": "Heroine Tarumono! Kiraware Heroine to Naisho no Oshigoto",
+      "jtitle": "Heroines Run the Show",
+      "aliases": [
+        "Heroine Tarumono",
+        "Heroine Tarumono Kiraware Heroine",
+        "Heroine Tarumono anime",
+        "Heroine Tarumono ita",
+        "Heroine Tarumono sub",
+        "Heroines Run the Show ita",
+        "Heroine Tarumono Naisho no Oshigoto",
+        "Heroine Tarumono kiraware",
+        "Heroine Tarumono sub ita",
+        "Heroine Tarumono streaming",
+        "Heroine Tarumono serie"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "love live nijigasaki gakuen school idol doukoukai": {
+      "key": "love live nijigasaki gakuen school idol doukoukai",
+      "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai",
+      "jtitle": "Love Live! Nijigasaki High School Idol Club",
+      "aliases": [
+        "Love Live Nijigasaki",
+        "Nijigasaki High School Idol Club",
+        "Love Live Nijigasaki anime",
+        "Love Live Nijigasaki ita",
+        "Love Live Nijigasaki sub",
+        "Nijigasaki School Idol Club",
+        "Love Live Nijigasaki club",
+        "Love Live Nijigasaki serie",
+        "Love Live Nijigasaki streaming",
+        "Nijigasaki anime",
+        "Love Live Nijigasaki sub ita",
+        "Nijigasaki Gakuen"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "shikimori s not just a cutie": {
+      "key": "shikimori s not just a cutie",
+      "title": "Shikimori's Not Just a Cutie",
+      "jtitle": "Kawaii Dake ja Nai Shikimori-san",
+      "aliases": [
+        "Shikimori s Not Just a Cutie",
+        "Shikimori",
+        "Shikimori anime",
+        "Shikimori ita",
+        "Shikimori sub",
+        "Shikimori not just a cutie",
+        "Kawaii Dake ja Nai Shikimori",
+        "Shikimori san",
+        "Shikimori non è solo una cutie",
+        "Shikimori sub ita",
+        "Shikimori anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "cue": {
+      "key": "cue",
+      "title": "Cue",
+      "jtitle": "Cue",
+      "aliases": [
+        "Cue anime",
+        "Cue anime ita",
+        "Cue sub",
+        "Cue sub ita",
+        "Cue serie",
+        "Cue streaming",
+        "Cue episodi",
+        "Cue serie tv",
+        "Cue cartone",
+        "Cue nipponico",
+        "Cue anime 2022"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "pokemon evolutions": {
+      "key": "pokemon evolutions",
+      "title": "Pokemon Evolutions",
+      "jtitle": "Pokémon Evolutions",
+      "aliases": [
+        "Pokemon Evolutions ita",
+        "Pokemon Evolutions sub",
+        "Pokemon Evolutions anime",
+        "Pokémon Evolutions anime",
+        "Pokemon Evolutions sub ita",
+        "Pokemon Evolution",
+        "Pokemon Evolutions episodi",
+        "Pokemon Evolutions streaming",
+        "Pokemon Evolutions ita streaming"
+      ],
+      "updatedAt": "2026-12-07T10:19:58.366Z"
+    },
+    "pokemon movie 23 i segreti della giungla": {
+      "key": "pokemon movie 23 i segreti della giungla",
+      "title": "Pokemon Movie 23: I Segreti della Giungla",
+      "jtitle": "Pokemon Movie 23: Secrets of the Jungle",
+      "aliases": [
+        "Pokemon film 23",
+        "I segreti della giungla",
+        "Pokemon secrets of the jungle",
+        "Pokemon il segreto della giungla",
+        "Pokemon giungla",
+        "Pokemon 23",
+        "Isegretidellagiungla",
+        "Pokemon film 23 segreti",
+        "Pokemon movie 23",
+        "Il segreto della giungla pokemon",
+        "Pokemon jungle movie",
+        "Secrets of the jungle"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "bright samurai soul": {
+      "key": "bright samurai soul",
+      "title": "Bright: Samurai Soul",
+      "jtitle": "Bright: Samurai Soul",
+      "aliases": [
+        "Bright Samurai Soul",
+        "Bright Samurai",
+        "Samurai Soul",
+        "Bright Samurai Sol",
+        "Bright Samuray Soul",
+        "Brigt Samurai Soul",
+        "Bright Samurai Soule",
+        "Samurai Soul Netflix",
+        "Bright Anime",
+        "Bright film anime",
+        "Bright Samurai Soul ita",
+        "Brigt Samuray Sol"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "ro kyu bu tomoka no ichigo sundae": {
+      "key": "ro kyu bu tomoka no ichigo sundae",
+      "title": "Ro-Kyu-Bu!: Tomoka no Ichigo Sundae",
+      "jtitle": "Ro-Kyu-Bu!: Tomoka no Ichigo Sundae",
+      "aliases": [
+        "Ro Kyu Bu Tomoka",
+        "Tomoka no Ichigo Sundae",
+        "Ro Kyu Bu OAV",
+        "Ro Kyu Bu Tomoka Sundae",
+        "Rokyubu Tomoka",
+        "Ro Kyu Bu speciale",
+        "Ro Kyu Bu Tomoka no Ichigo",
+        "RoKyuBu Tomoka no Ichigo Sundae",
+        "Ro Kyu Bu Tomoka Sandae",
+        "Tomoka Ichigo Sundae",
+        "Ro Kyu Bu extra"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "ro kyu bu ss": {
+      "key": "ro kyu bu ss",
+      "title": "Ro-Kyu-Bu! SS",
+      "jtitle": "Ro-Kyu-Bu! SS",
+      "aliases": [
+        "Ro Kyu Bu SS",
+        "Ro Kyu Bu 2",
+        "Ro Kyu Bu seconda stagione",
+        "Rokyubu SS",
+        "Ro Kyu Bu SS ita",
+        "Ro Kyu Bu S S",
+        "RoKyuBu season 2",
+        "Ro Kyu Bu due",
+        "Ro Kyu Bu serie 2",
+        "Ro Kyu Bu SS anime",
+        "Rokyubu seconda stagione"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "natsume yuujinchou ishi okoshi to ayashiki raihousha": {
+      "key": "natsume yuujinchou ishi okoshi to ayashiki raihousha",
+      "title": "Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha",
+      "jtitle": "Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha",
+      "aliases": [
+        "Natsume Yuujinchou Ishi Okoshi",
+        "Natsume Ishi Okoshi",
+        "Natsume Yuujinchou film",
+        "Natsume Yuujinchou nuovo film",
+        "Natsume Yuujinchou ayashiki raihousha",
+        "Natsume Yuujinchou 2021",
+        "Natsume film 2021",
+        "Ishi Okoshi to Ayashiki Raihousha",
+        "Natsume Yuujinchou Ishi",
+        "Natsume Yuujinchou movie",
+        "Natsume Yuujinchou special",
+        "Natsume Yuujincho Ishi Okoshi"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "trapped in a dating sim the world of otome games is tough for mobs": {
+      "key": "trapped in a dating sim the world of otome games is tough for mobs",
+      "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+      "jtitle": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+      "aliases": [
+        "Trapped in a Dating Sim",
+        "Otome Game Sekai wa Mob",
+        "Mobuseka",
+        "Otome game mob",
+        "Trapped in a dating sim anime",
+        "Otome games is tough for mobs",
+        "Trapped in a dating sim ita",
+        "Mondo otome game tough mobs",
+        "Otome game sekai",
+        "Trapped in a dating sim mob",
+        "Otome Game Mob ni Kibishii",
+        "Trapped in a dating sim mobseka"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "the greatest demon lord is reborn as a typical nobody": {
+      "key": "the greatest demon lord is reborn as a typical nobody",
+      "title": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
+      "jtitle": "Shijou Saikyou no Daimaou, Murabito A ni Tensei suru",
+      "aliases": [
+        "Greatest Demon Lord is Reborn",
+        "Shijou Saikyou no Daimaou",
+        "Murabito A ni Tensei suru",
+        "Greatest Demon Lord Typical Nobody",
+        "Demon Lord Reborn as Typical Nobody",
+        "Shijou Saikyou no Daimaou Murabito A",
+        "Greatest Demon Lord anime",
+        "Demon Lord Typical Nobody",
+        "Greatest Demon Lord ita",
+        "Murabito A",
+        "Greatest Demon Lord reborn",
+        "Typical Nobody demon lord"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "healer girl": {
+      "key": "healer girl",
+      "title": "Healer Girl",
+      "jtitle": "Healer Girl",
+      "aliases": [
+        "Healer Girls",
+        "Hilar Girl",
+        "Healer Girl anime",
+        "Healer Girl ita",
+        "Healer Girl sub",
+        "Healer Girl musica",
+        "Healer Girl serie",
+        "Healer Girl 2022",
+        "HealerGirl",
+        "Healer girl music",
+        "Healer Girl eng"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "love all play": {
+      "key": "love all play",
+      "title": "Love All Play",
+      "jtitle": "Love All Play",
+      "aliases": [
+        "Love All Play anime",
+        "Love All Play serie",
+        "Love All Play badminton",
+        "Love All Play ita",
+        "Love All Play sub",
+        "LoveAllPlay",
+        "Love Al Play",
+        "Love All Plei",
+        "Love All Play 2022",
+        "Love All Play sport",
+        "Love All Play badminton anime"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
+    },
+    "yoru no kuni": {
+      "key": "yoru no kuni",
+      "title": "Yoru no Kuni",
+      "jtitle": "Yoru no Kuni",
+      "aliases": [
+        "Yoru no Kuni anime",
+        "Yoru no Kuni net",
+        "Yoru no Kuni ita",
+        "YorunoKuni",
+        "Yoru no Kuni short",
+        "Yoru no Kuni movie",
+        "Yoru no Kuni sub",
+        "Yoru no Kuni trailer",
+        "Yoru no Kuni episodio",
+        "Yoru no Kuni anime short",
+        "Yoru no Kuni storie"
+      ],
+      "updatedAt": "2026-12-07T10:20:04.116Z"
     }
   },
   "searchIndex": {},
@@ -43839,6 +44387,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638804150-q8lsb",
+      "timestamp": "2026-12-07T10:20:04.116Z",
+      "section": "anime",
+      "summary": "Indicizzate 2238 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638786307-vjpvf",
       "timestamp": "2026-12-07T10:19:46.290Z",
@@ -44132,12 +44686,6 @@
       "timestamp": "2026-12-07T09:59:31.574Z",
       "section": "anime",
       "summary": "Indicizzate 721 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637559659-bpfyl",
-      "timestamp": "2026-12-07T09:59:19.653Z",
-      "section": "anime",
-      "summary": "Indicizzate 548 serie uniche con alias ed errori AI"
     }
   ]
 }
