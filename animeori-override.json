@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 211,
-  "updatedAt": "2026-12-07T10:16:41.096Z",
+  "version": 214,
+  "updatedAt": "2026-12-07T10:17:02.239Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -39188,6 +39188,483 @@
         "Choyaku Hyakuninisshu Utakoi"
       ],
       "updatedAt": "2026-12-07T10:16:41.096Z"
+    },
+    "binbougami ga": {
+      "key": "binbougami ga",
+      "title": "Binbougami ga",
+      "jtitle": "Good Luck Girl",
+      "aliases": [
+        "Binbo gami ga",
+        "Binbougamiga",
+        "Binbugami ga",
+        "Binbougami",
+        "Bimbogami ga",
+        "Binbogami",
+        "Good Luck Girl anime",
+        "Binbougami ga sub",
+        "Binbougami ga ita"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "sands of destruction": {
+      "key": "sands of destruction",
+      "title": "Sands of Destruction",
+      "jtitle": "World Destruction: Sekai Bokumetsu no Rokunin",
+      "aliases": [
+        "World Destruction",
+        "Sekai Bokumetsu no Rokunin",
+        "Sands of Destrucction",
+        "Sands of Destrucion",
+        "Sand of Destruction",
+        "World Destruction anime",
+        "Sands of Destruction ita",
+        "Sekai Bokumetsu",
+        "Sands of Destrution"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "food wars the fifth plate": {
+      "key": "food wars the fifth plate",
+      "title": "Food Wars! The Fifth Plate",
+      "jtitle": "Shokugeki no Souma: Gou no Sara",
+      "aliases": [
+        "Food Wars The Fifth Plate",
+        "Shokugeki no Souma Gou no Sara",
+        "Food Wars 5",
+        "Shokugeki no Soma 5",
+        "Food Wars stagione 5",
+        "Food Wars fifth plate",
+        "Shokugeki no Souma 5",
+        "Food Wars 5 stagione",
+        "Shokugeki no Soma stagione 5",
+        "Food Wars la quinta portata"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "i don t like my big brother at all": {
+      "key": "i don t like my big brother at all",
+      "title": "I Don't Like My Big Brother At All",
+      "jtitle": "Oniichan no Koto nanka Zenzen Suki ja Nai n da kara ne",
+      "aliases": [
+        "Oniichan no Koto nanka Zenzen Suki ja Nai",
+        "Oniichan no Koto",
+        "I dont like my big brother",
+        "Oniichan no Koto nanka",
+        "Non mi piace mio fratello",
+        "Onichan no Koto",
+        "Idontlike my big brother",
+        "Oniichan no koto nanka zenzen"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "kimi no hikari asagao to kase san": {
+      "key": "kimi no hikari asagao to kase san",
+      "title": "Kimi no Hikari: Asagao to Kase-san.",
+      "jtitle": "Your Light: Kase-san and Morning Glories",
+      "aliases": [
+        "Kimi no Hikari Asagao to Kase san",
+        "Asagao to Kase san",
+        "Your Light Kase san",
+        "Kase san",
+        "Kimi no hikari",
+        "Asagao to Kasesan",
+        "Kase-san",
+        "Kase san anime",
+        "Asagao to Kase san OVA",
+        "Asagao to Kasesan sub"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "noein mou hitori no kimi e": {
+      "key": "noein mou hitori no kimi e",
+      "title": "Noein: Mou Hitori no Kimi e",
+      "jtitle": "Noein: Mou Hitori no Kimi e",
+      "aliases": [
+        "Noein Mou Hitori no Kimi e",
+        "Noein",
+        "Mou Hitori no Kimi e",
+        "Noein anime",
+        "Noein mou hitori",
+        "Noein no hitori no kimi e",
+        "Noein la mia altra me",
+        "Noein ita",
+        "Noein sub",
+        "Noein serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "zenonzard": {
+      "key": "zenonzard",
+      "title": "Zenonzard",
+      "jtitle": "ZENONZARD",
+      "aliases": [
+        "Zenonzard anime",
+        "Zenon zard",
+        "Zenonzard ita",
+        "Zenon zard anime",
+        "Zenonzard sub",
+        "Zenonzard serie",
+        "Zenonzard the animation",
+        "Zenonzard card game"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "kyashan il ragazzo androide": {
+      "key": "kyashan il ragazzo androide",
+      "title": "Kyashan il ragazzo androide",
+      "jtitle": "Shinzou Ningen Casshern",
+      "aliases": [
+        "Casshern",
+        "Kyashan",
+        "Kyashan anime",
+        "Kyashan classico",
+        "Kyashan serie",
+        "Kiascian",
+        "Kyashan vecchio",
+        "Kyashan il ragazzo",
+        "Kyashan 1973"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "koukaku no pandora": {
+      "key": "koukaku no pandora",
+      "title": "Koukaku no Pandora",
+      "jtitle": "Pandora in the Crimson Shell",
+      "aliases": [
+        "Koukaku no pandora anime",
+        "Koukaku no Pandora sub",
+        "Pandora in the Crimson Shell anime",
+        "Koukaku no Pandora ita",
+        "Koukaku no",
+        "Koukaku no pandora serie",
+        "Pandora in the crimson",
+        "Koukaku no pandora 2016"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "breakers": {
+      "key": "breakers",
+      "title": "Breakers",
+      "jtitle": "Breakers",
+      "aliases": [
+        "Breakers anime",
+        "Breakers serie",
+        "Breakers ita",
+        "Breakers sub",
+        "Breakers sport anime",
+        "Breakers 2020",
+        "Breakers serie tv",
+        "Breakers serie completa",
+        "Anime Breakers"
+      ],
+      "updatedAt": "2026-12-07T10:16:51.045Z"
+    },
+    "koitabi true tours nanto": {
+      "key": "koitabi true tours nanto",
+      "title": "Koitabi: True Tours Nanto",
+      "jtitle": "Koitabi: True Tours Nanto",
+      "aliases": [
+        "Koitabi",
+        "True Tours Nanto",
+        "Koitabi True Tours",
+        "Koitabi Nanto",
+        "Coitabi",
+        "Koitabi True Tours Nanto"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "tsuyokiss": {
+      "key": "tsuyokiss",
+      "title": "Tsuyokiss",
+      "jtitle": "Tsuyokiss",
+      "aliases": [
+        "Tsuyokis",
+        "Tsuyo Kiss",
+        "Tsuyokis anime",
+        "Tsuiokiss",
+        "Tsuyokiss anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "macross": {
+      "key": "macross",
+      "title": "Macross: Do You Remember Love?",
+      "jtitle": "Macross: Do You Remember Love?",
+      "aliases": [
+        "Macross",
+        "Do You Remember Love",
+        "Super Dimension Fortress Macross",
+        "Macross Do You Remember Love",
+        "Macross movie",
+        "Makross",
+        "Macross film"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "senjou no valkyria": {
+      "key": "senjou no valkyria",
+      "title": "Senjou no Valkyria",
+      "jtitle": "Senjou no Valkyria",
+      "aliases": [
+        "Valkyria Chronicles",
+        "Senjo no Valkyria",
+        "Senjou no Valkiria",
+        "Senjou no Valkyria anime",
+        "Valkyria Chronicles anime",
+        "Senjo no Valkiria"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "macross f": {
+      "key": "macross f",
+      "title": "Macross F",
+      "jtitle": "Macross Frontier",
+      "aliases": [
+        "Macross F anime",
+        "Macross Frontier anime",
+        "MacrossF"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "olympia kyklos": {
+      "key": "olympia kyklos",
+      "title": "Olympia Kyklos",
+      "jtitle": "Extra Olympia Kyklos",
+      "aliases": [
+        "Olympia Kiklos",
+        "Olympia Kyklos anime",
+        "Olimpia Kyklos"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "business fish": {
+      "key": "business fish",
+      "title": "Business Fish",
+      "jtitle": "Business Fish",
+      "aliases": [
+        "Business Fish anime",
+        "BusinessFish"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "doujin work": {
+      "key": "doujin work",
+      "title": "Doujin Work",
+      "jtitle": "Dojin Work",
+      "aliases": [
+        "Dojin Work anime",
+        "Doujin Work anime",
+        "DoujinWork"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "princess connect re dive": {
+      "key": "princess connect re dive",
+      "title": "Princess Connect! Re:Dive",
+      "jtitle": "Princess Connect! Re:Dive",
+      "aliases": [
+        "Princess Connect Re Dive",
+        "Princess Connect",
+        "Priconne",
+        "Princess Connect Re Dive anime",
+        "Princess Connect ReDive",
+        "Priconne Re Dive"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "ai yori aoshi": {
+      "key": "ai yori aoshi",
+      "title": "Ai Yori Aoshi",
+      "jtitle": "Ai Yori Aoshi",
+      "aliases": [
+        "Ai Yori Aoshi anime",
+        "Aiyoriaoshi"
+      ],
+      "updatedAt": "2026-12-07T10:16:56.334Z"
+    },
+    "dareka no manazashi": {
+      "key": "dareka no manazashi",
+      "title": "Dareka no Manazashi",
+      "jtitle": "Someone's Gaze",
+      "aliases": [
+        "Dareka no manazzashi",
+        "Dareka no manazasi",
+        "Dareka no manazashi sub ita",
+        "Somoenes Gaze",
+        "Darekanomanazashi",
+        "Sguardi di qualcuno",
+        "Dareka no manazashi anime",
+        "Dare ka no manazashi",
+        "Dareka no manazashi film"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "kitakubu katsudou kiroku": {
+      "key": "kitakubu katsudou kiroku",
+      "title": "Kitakubu Katsudou Kiroku",
+      "jtitle": "Chronicles of the Going Home Club",
+      "aliases": [
+        "Kitakubu Katsudo Kiroku",
+        "Kitakubu katsudoukiroku",
+        "Kitakubu katsuduo kiroku",
+        "Kitakubu katsudou kiroko",
+        "Going Home Club",
+        "Kitakubu",
+        "Kitakubu katsudo chiroku",
+        "Kitakubu katsudou chiroku",
+        "Chronicles of the going home club anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "mardock scramble the first compression": {
+      "key": "mardock scramble the first compression",
+      "title": "Mardock Scramble: The First Compression",
+      "jtitle": "Mardock Scramble: The First Compression",
+      "aliases": [
+        "Mardock Scramble The First Compression",
+        "Mardock Scramble 1",
+        "Mardock Scramble First Compression",
+        "Mardock Scramble Compression",
+        "Mardoc Scramble",
+        "Mardock Skramble",
+        "Mardock Scramble The First",
+        "Mardock scramble prima compressione",
+        "Mardock scramble la prima compressione",
+        "Mardock scrambl the first compression",
+        "Mardock scramble the first compression ita"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "mardock scramble the second combustion": {
+      "key": "mardock scramble the second combustion",
+      "title": "Mardock Scramble: The Second Combustion",
+      "jtitle": "Mardock Scramble: The Second Combustion",
+      "aliases": [
+        "Mardock Scramble The Second Combustion",
+        "Mardock Scramble 2",
+        "Mardock Scramble Second Combustion",
+        "Mardock Scramble Combustion",
+        "Mardoc Scramble 2",
+        "Mardock Skramble 2",
+        "Mardock Scramble The Second",
+        "Mardock scramble seconda combustione",
+        "Mardock scramble la seconda combustione",
+        "Mardock scrambl the second combustion",
+        "Mardock scramble the second combustion ita"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "mardock scramble the third exhaust": {
+      "key": "mardock scramble the third exhaust",
+      "title": "Mardock Scramble: The Third Exhaust",
+      "jtitle": "Mardock Scramble: The Third Exhaust",
+      "aliases": [
+        "Mardock Scramble The Third Exhaust",
+        "Mardock Scramble 3",
+        "Mardock Scramble Third Exhaust",
+        "Mardock Scramble Exhaust",
+        "Mardoc Scramble 3",
+        "Mardock Skramble 3",
+        "Mardock Scramble The Third",
+        "Mardock scramble terza estrazione",
+        "Mardock scramble la terza estrazione",
+        "Mardock scrambl the third exhaust",
+        "Mardock scramble the third exhaust ita"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "tokyo autumn session": {
+      "key": "tokyo autumn session",
+      "title": "Tokyo Autumn Session",
+      "jtitle": "Tokyo Autumn Session",
+      "aliases": [
+        "Tokyo Autun Session",
+        "Tokio Autumn Session",
+        "Tokyo Oturn Session",
+        "Tokyo Autumn Sesion",
+        "Tokyo autunno session",
+        "Tokyo autumn seshion",
+        "Tokio autun session",
+        "Tokyo autunno sesion",
+        "Tokyo autumnsession",
+        "Tokyo autumn session anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "baby i love you daze": {
+      "key": "baby i love you daze",
+      "title": "Baby I Love You Daze",
+      "jtitle": "Baby I Love You Daze",
+      "aliases": [
+        "Baby I love you",
+        "Baby iloveyou daze",
+        "Baby I love u daze",
+        "Beby I love you daze",
+        "Baby I luv you daze",
+        "Baby i love you daze anime",
+        "Baby iloveyoudaze",
+        "Baby i love you daze sub ita",
+        "Baby i love you daze film",
+        "Baby i love you daze corto"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "regalia the three sacred stars": {
+      "key": "regalia the three sacred stars",
+      "title": "Regalia: The Three Sacred Stars",
+      "jtitle": "Regalia: The Three Sacred Stars",
+      "aliases": [
+        "Regalia The Three Sacred Stars",
+        "Regalia",
+        "Regalia the three stars",
+        "Regalia 3 sacred stars",
+        "Regalia le tre stelle sacre",
+        "Regalia the three sacred star",
+        "Regalia the 3 sacred stars",
+        "Regalia the three sacredstars",
+        "Regalia the three scered stars",
+        "Regalia the three sacred starrs",
+        "Regalia the three sacred stars anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "ore no yubi de midarero heitengo futarikiri no salon de": {
+      "key": "ore no yubi de midarero heitengo futarikiri no salon de",
+      "title": "Ore no Yubi de Midarero.: Heitengo Futarikiri no Salon de...",
+      "jtitle": "Ore no Yubi de Midarero.: Heitengo Futarikiri no Salon de...",
+      "aliases": [
+        "Ore no yubi de midarero",
+        "Ore no yubi de midarero heitengo",
+        "Ore no yubi de midarero salon",
+        "Heitengo futarikiri no salon de",
+        "Ore no yubi de midarero futarikiri",
+        "Ore no yubi",
+        "Ore no yubi midarero",
+        "Ore no yubi de midarero sub ita",
+        "Ore no yubi de midarero heitengo futarikiri",
+        "Ore no yubi de midarero ita",
+        "Ore no yubi de midarero salon de"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
+    },
+    "made in abyss movie 1 tabidachi no yoake": {
+      "key": "made in abyss movie 1 tabidachi no yoake",
+      "title": "Made in Abyss Movie 1: Tabidachi no Yoake",
+      "jtitle": "Made in Abyss: Journey's Dawn",
+      "aliases": [
+        "Made in Abyss Movie 1",
+        "Made in Abyss Tabidachi no Yoake",
+        "Made in Abyss Journey's Dawn",
+        "Made in Abyss movie 1 ita",
+        "Made in Abyss film 1",
+        "Made in Abyss tabidachi",
+        "Made in Abis movie 1",
+        "Made in Abyss tabidachi no yoake ita",
+        "Made in Abyss tabidachi yoake",
+        "Made in Abyss primo film",
+        "Made in abyss journey dawn"
+      ],
+      "updatedAt": "2026-12-07T10:17:02.239Z"
     }
   },
   "searchIndex": {},
@@ -39230,6 +39707,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638622255-6ybu0",
+      "timestamp": "2026-12-07T10:17:02.239Z",
+      "section": "anime",
+      "summary": "Indicizzate 2026 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638601109-qplup",
       "timestamp": "2026-12-07T10:16:41.096Z",
@@ -39523,12 +40006,6 @@
       "timestamp": "2026-12-07T09:57:59.786Z",
       "section": "anime",
       "summary": "Indicizzate 452 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637471136-irioi",
-      "timestamp": "2026-12-07T09:57:51.134Z",
-      "section": "anime",
-      "summary": "Indicizzate 509 serie uniche con alias ed errori AI"
     }
   ]
 }
