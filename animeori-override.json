@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 203,
-  "updatedAt": "2026-12-07T10:15:26.519Z",
+  "version": 206,
+  "updatedAt": "2026-12-07T10:16:06.957Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -37591,6 +37591,525 @@
         "Vampire dorms"
       ],
       "updatedAt": "2026-12-07T10:15:26.519Z"
+    },
+    "solo leveling": {
+      "key": "solo leveling",
+      "title": "Solo Leveling",
+      "jtitle": "Ore dake Level Up na Ken",
+      "aliases": [
+        "SoloLeveling",
+        "Solo Liveling",
+        "Solo Levelling",
+        "Solo Livelling",
+        "Ore dake Level Up",
+        "SL anime",
+        "Solo Levelin",
+        "Solo Leveling Ita"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "metallic rouge": {
+      "key": "metallic rouge",
+      "title": "Metallic Rouge",
+      "jtitle": "Metallic Rouge",
+      "aliases": [
+        "Metalik Rouge",
+        "Metallic Ruge",
+        "Metalic Rouge",
+        "Metallic Rouge anime",
+        "Metalik Ruge",
+        "MetallicRouge",
+        "Metalic Ruge",
+        "Metalica Rouge",
+        "Metallic Ruoge"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "mashle magic and muscles": {
+      "key": "mashle magic and muscles",
+      "title": "Mashle: Magic and Muscles",
+      "jtitle": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+      "aliases": [
+        "Mashle",
+        "Mashle Magic and Muscles",
+        "Mashle Magic and Muscle",
+        "Mashle Anime",
+        "Mashle Ita",
+        "Masle",
+        "Mashle Magia e Muscoli",
+        "Mashle Muscoli",
+        "Mashle Magic",
+        "Mashle Sanma Taisou"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "yami shibai 12": {
+      "key": "yami shibai 12",
+      "title": "Yami Shibai 12",
+      "jtitle": "Yamishibai: Japanese Ghost Stories 12",
+      "aliases": [
+        "Yami Shibai",
+        "Yamishibai",
+        "Yami Sci-bai",
+        "Yami Scibai",
+        "Yami Shibai Japanese Ghost Stories",
+        "Yami Sci-bai 12",
+        "Jami Shibai",
+        "Yami Shybai",
+        "Yami Sci Bai",
+        "Yami Shibai Horror"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "monsters 103 mercies dragon damnation": {
+      "key": "monsters 103 mercies dragon damnation",
+      "title": "Monsters: 103 Mercies Dragon Damnation",
+      "jtitle": "Monsters: Ippyaku Sanjou Hiryuu Jigoku",
+      "aliases": [
+        "Monsters 103 Mercies Dragon Damnation",
+        "Monsters Oda",
+        "Monsters 103",
+        "Monsters Dragon Damnation",
+        "Monsters Ippyaku Sanjou Hiryuu Jigoku",
+        "Monsters One Piece",
+        "Monster 103 Mercies",
+        "Monsters Ryuma",
+        "Monsters 103 Dragon",
+        "Monsters Damnation"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "dan da dan": {
+      "key": "dan da dan",
+      "title": "Dan Da Dan",
+      "jtitle": "Dandadan",
+      "aliases": [
+        "DanDaDan anime",
+        "Danda Dan",
+        "Dan Da Dan Ita",
+        "Dan-da-dan",
+        "Dan Da Dan Sub",
+        "DanDaDan manga anime"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "ramen akaneko": {
+      "key": "ramen akaneko",
+      "title": "Ramen Akaneko",
+      "jtitle": "Red Cat Ramen",
+      "aliases": [
+        "Ramen Aka Neko",
+        "Akaneko Ramen",
+        "Ramen Akane ko",
+        "Ramen Akaneko anime",
+        "Red Cat Ramen anime",
+        "Ramen Aka Neko anime",
+        "Ramen Akane",
+        "Akaneko"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "the elusive samurai": {
+      "key": "the elusive samurai",
+      "title": "The Elusive Samurai",
+      "jtitle": "Nige Jouzu no Wakagimi",
+      "aliases": [
+        "Elusive Samurai",
+        "The Elusive Samuray",
+        "The Elusive Samurai Ita",
+        "Nige Jouzu",
+        "Il samurai sfuggente",
+        "Elusive Samurai anime",
+        "The Elusive Samurai anime",
+        "Nige Jouzu no Wakagimi anime"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "astro note": {
+      "key": "astro note",
+      "title": "Astro Note",
+      "jtitle": "Astro Note",
+      "aliases": [
+        "Astronote",
+        "Astro Note anime",
+        "Astro Note sub",
+        "Astro Not",
+        "Astro Note Ita",
+        "AstroNote anime",
+        "Astro Note serie",
+        "Astro Note 2024",
+        "Astro Note trama"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "studio apartment good lighting angel included": {
+      "key": "studio apartment good lighting angel included",
+      "title": "Studio Apartment, Good Lighting, Angel Included",
+      "jtitle": "One Room, Hiatari Futsuu, Tenshi-tsuki.",
+      "aliases": [
+        "Studio Apartment Good Lighting Angel Included",
+        "One Room Hiatari Futsuu Tenshi-tsuki",
+        "Studio Apartment Angel",
+        "Good Lighting Angel Included",
+        "One Room Hiatari",
+        "Studio Apartment Good Lighting",
+        "Hiatari Futsuu Tenshi-tsuki",
+        "Studio Apartment Angel anime",
+        "Studio Apartment Good Lighting Angel",
+        "Angel Included anime"
+      ],
+      "updatedAt": "2026-12-07T10:15:57.485Z"
+    },
+    "rinkai": {
+      "key": "rinkai",
+      "title": "Rinkai",
+      "jtitle": "Rinkai",
+      "aliases": [
+        "Rinkai Cycling",
+        "Rinkai Project",
+        "Rinkai anime",
+        "Rinkai sport",
+        "Rinkai ciling",
+        "Rinkai saicling",
+        "Rinkai sciclismo",
+        "Rincai",
+        "Rinkhai",
+        "Rinkay",
+        "Rinkai serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "venus wars": {
+      "key": "venus wars",
+      "title": "Venus Wars",
+      "jtitle": "Venus Senki",
+      "aliases": [
+        "Venus War",
+        "Venus Senchi",
+        "Vinus Wars",
+        "VenusW ars",
+        "Venus wars anime",
+        "Venus senki movie",
+        "Vinus senki",
+        "Venus wars ita",
+        "Venus wars sub",
+        "Venus wars film"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "the cockpit": {
+      "key": "the cockpit",
+      "title": "The Cockpit",
+      "jtitle": "The Cockpit",
+      "aliases": [
+        "Cockpit",
+        "The Cockpit anime",
+        "The Cockpit leiji matsumoto",
+        "The Cocpit",
+        "The Cock pit",
+        "The Cokpit",
+        "The Kokpit",
+        "Cockpit oav",
+        "The Cockpit sub",
+        "The Cockpit ita",
+        "The Cockpit serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "tenshi no tamago": {
+      "key": "tenshi no tamago",
+      "title": "Tenshi no Tamago",
+      "jtitle": "Angel's Egg",
+      "aliases": [
+        "Tenshi no Tamago anime",
+        "Tenshi no Tamago movie",
+        "Tenshi no Tamago oshii",
+        "Tenshi no tamago film",
+        "Tenshinotamago",
+        "Tenshi no Tamingo",
+        "Tenshi no Tamago sub",
+        "Tenshi no Tamago ita",
+        "Tensi no Tamago",
+        "Angels Egg"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "shuffle": {
+      "key": "shuffle",
+      "title": "Shuffle",
+      "jtitle": "Shuffle",
+      "aliases": [
+        "Shuffle anime",
+        "Shuffle visual novel",
+        "Shuffle anime ita",
+        "Shuffle sub",
+        "Shufle",
+        "Shaffle",
+        "Shuffel",
+        "Shuffl",
+        "Shuffle serie",
+        "Shuffle ep",
+        "Shuffle completo"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "megaton kyuu musashi": {
+      "key": "megaton kyuu musashi",
+      "title": "Megaton-kyuu Musashi",
+      "jtitle": "Megaton Musashi",
+      "aliases": [
+        "Megaton musashi anime",
+        "Megaton musashi sub",
+        "Megaton musashi ita",
+        "Megatonkyuu musashi",
+        "Megaton musaschi",
+        "Megaton musaci",
+        "Megaton kyu musashi",
+        "Megaton musashi ep",
+        "Megaton musashi mecha",
+        "Megaton musashi serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "trouble chocolate": {
+      "key": "trouble chocolate",
+      "title": "Trouble Chocolate",
+      "jtitle": "Trouble Chocolate",
+      "aliases": [
+        "Trouble chocolate anime",
+        "Trouble chocolate sub",
+        "Trouble choccolate",
+        "Trouble chocollate",
+        "Trubble chocolate",
+        "Trouble ciocolate",
+        "Trouble chocolate ita",
+        "Trouble chocolate serie",
+        "Trouble chocolate ep",
+        "Trouble choco",
+        "Troublechoc"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "akihabara dennou gumi": {
+      "key": "akihabara dennou gumi",
+      "title": "Akihabara Dennou-gumi",
+      "jtitle": "Cyber Team in Akihabara",
+      "aliases": [
+        "Akihabara denno gumi",
+        "Akihabara dennou gumi anime",
+        "Akihabara cyber team",
+        "Akihabara denou gumi",
+        "Akihabara dennou gumi sub",
+        "Akihabara dennou gumi ita",
+        "Akihabara dennou gumi ep",
+        "Akihabara dennougumi",
+        "Akihabara denno",
+        "Akihabara dennou gumi serie"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "angel links": {
+      "key": "angel links",
+      "title": "Angel Links",
+      "jtitle": "Seihou Tenshi Angel Links",
+      "aliases": [
+        "Angel links anime",
+        "Angel links sub",
+        "Angel links ita",
+        "Angel linx",
+        "Angel links ep",
+        "Angel links serie",
+        "Angel links scifi",
+        "Angel links ost",
+        "Seihou tenshi"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "kay s daily doodles": {
+      "key": "kay s daily doodles",
+      "title": "Kay's Daily Doodles",
+      "jtitle": "Xiaoke de Huatu Xie Hua",
+      "aliases": [
+        "Kay's doodles",
+        "Kays daily doodles",
+        "Kay's daily doodle",
+        "Kay daily doodles",
+        "Kays daily doodle",
+        "Kay s daily doodles anime",
+        "Kays daily doodles sub",
+        "Kays daily doodles ita",
+        "Kays daily doodles ep",
+        "Kay's daily doodles web"
+      ],
+      "updatedAt": "2026-12-07T10:16:02.209Z"
+    },
+    "the snow queen": {
+      "key": "the snow queen",
+      "title": "The Snow Queen",
+      "jtitle": "Yuki no Joou",
+      "aliases": [
+        "La regina delle nevi",
+        "Snow Queen anime",
+        "Yukinojoou",
+        "Yuki no Jou",
+        "Regina delle nevi",
+        "Yuki no Jo",
+        "SnowQueen",
+        "Regina delle nevi anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "tokyo underground": {
+      "key": "tokyo underground",
+      "title": "Tokyo Underground",
+      "jtitle": "Tokyo Underground",
+      "aliases": [
+        "Tokio Underground",
+        "TokyoUnderground",
+        "Tokio Undergraund",
+        "Tokyo Undergroun",
+        "Tokio Under",
+        "Tokyo Underground anime",
+        "Tokio Undergroud",
+        "TokyoUndergraund"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "whispered words": {
+      "key": "whispered words",
+      "title": "Whispered Words",
+      "jtitle": "Sasameki Koto",
+      "aliases": [
+        "SasamekiKoto",
+        "WhisperedWords",
+        "Sasameki",
+        "Susurros",
+        "SasamekiKotto",
+        "Whisperd Words",
+        "Sasameki Coto",
+        "SasamekiKoto anime"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "schoolgirl strikers animation channel": {
+      "key": "schoolgirl strikers animation channel",
+      "title": "Schoolgirl Strikers: Animation Channel",
+      "jtitle": "Schoolgirl Strikers Animation Channel",
+      "aliases": [
+        "Schoolgirl Strikers",
+        "SchoolgirlStrikers",
+        "School Girl Strikers",
+        "Schoolgirl Striker",
+        "Schoolgirl Strikers anime",
+        "Skoolgirl Strikers",
+        "Schoolgirl Strikers Channel",
+        "Scoolgirl Strikers",
+        "SchoolgirlStrikersAnimation"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "kuramerukagari": {
+      "key": "kuramerukagari",
+      "title": "Kuramerukagari",
+      "jtitle": "Kuramerukagari",
+      "aliases": [
+        "Kurameru Kagari",
+        "Kuramero Kagari",
+        "Kuramerukagari anime",
+        "Kuramerukagary",
+        "Kuramerukagary anime",
+        "Kurameru",
+        "Kuramerukagari movie",
+        "Kuramerukagari ita",
+        "Kuramerukagari sub"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "kurayukaba": {
+      "key": "kurayukaba",
+      "title": "Kurayukaba",
+      "jtitle": "Kurayukaba",
+      "aliases": [
+        "Kurayukaba anime",
+        "Kurayukaba movie",
+        "Kurayukaba ita",
+        "Kurayukaba sub",
+        "Kurayukaba film",
+        "Kurayukaba trailer",
+        "Kurayukaba eng",
+        "Kurayukaba trailer ita",
+        "Kurayukaba streaming"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "pokemon horizons the series": {
+      "key": "pokemon horizons the series",
+      "title": "Pokemon Horizons: The Series",
+      "jtitle": "Pocket Monsters",
+      "aliases": [
+        "Pokemon Horizons",
+        "Pokemon Orizzonti",
+        "Pokemon Horizons The Series",
+        "Pokemon Horizons anime",
+        "Pokemon Horizons ita",
+        "Pokèmon Horizons",
+        "Pokemon orizzonti serie",
+        "Pokemon Horizons streaming",
+        "Pokemon Horizons ep"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "journey to bloom": {
+      "key": "journey to bloom",
+      "title": "Journey to Bloom",
+      "jtitle": "Journey to Bloom",
+      "aliases": [
+        "Journeytobloom",
+        "Journey to Bloom anime",
+        "Journey to bloom ita",
+        "Viaggio verso bloom",
+        "Journey to bloom sub",
+        "Journey to Bloom film",
+        "Journey to bloom ep",
+        "Journey to bloom serie",
+        "Journey to bloomstreaming"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "sand land the series": {
+      "key": "sand land the series",
+      "title": "Sand Land: The Series",
+      "jtitle": "Sand Land: The Series",
+      "aliases": [
+        "Sand Land",
+        "Sand Land The Series",
+        "Sandland",
+        "Sandland The Series",
+        "Sand Land anime",
+        "Sand Land serie",
+        "Sand Land ita",
+        "Sand Land sub",
+        "Sand Land streaming",
+        "Sand Land eps"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
+    },
+    "pokemon paldean winds": {
+      "key": "pokemon paldean winds",
+      "title": "Pokemon: Paldean Winds",
+      "jtitle": "Houkago no Breath",
+      "aliases": [
+        "Pokemon Paldean Winds",
+        "Pokemon Venti di Paldea",
+        "Paldean Winds",
+        "Pokemon Paldean Winds anime",
+        "Pokemon Paldean Winds ita",
+        "Pokemon Paldean",
+        "Paldean Winds Pokemon",
+        "Pokemon Venti di Paldea ita",
+        "HoukagonoBreath"
+      ],
+      "updatedAt": "2026-12-07T10:16:06.957Z"
     }
   },
   "searchIndex": {},
@@ -37633,6 +38152,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638566981-duni9",
+      "timestamp": "2026-12-07T10:16:06.957Z",
+      "section": "anime",
+      "summary": "Indicizzate 1385 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638526552-vr43p",
       "timestamp": "2026-12-07T10:15:26.519Z",
@@ -37926,12 +38451,6 @@
       "timestamp": "2026-12-07T09:57:34.303Z",
       "section": "anime",
       "summary": "Indicizzate 451 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637434248-yv1jp",
-      "timestamp": "2026-12-07T09:57:14.243Z",
-      "section": "anime",
-      "summary": "Indicizzate 421 serie uniche con alias ed errori AI"
     }
   ]
 }
