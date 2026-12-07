@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 327,
-  "updatedAt": "2026-12-07T10:47:19.701Z",
+  "version": 328,
+  "updatedAt": "2026-12-07T10:49:22.277Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -63113,6 +63113,44 @@
         "Storia di Peline"
       ],
       "updatedAt": "2026-12-07T10:47:19.701Z"
+    },
+    "chuunibyou demo koi ga shitai ren lite": {
+      "key": "chuunibyou demo koi ga shitai ren lite",
+      "title": "Chuunibyou demo Koi ga Shitai! Ren Lite",
+      "jtitle": "Love, Chunibyo & Other Delusions!: Heart Throb Lite Shorts",
+      "aliases": [
+        "Chuunibyou Ren Lite",
+        "Love Chunibyo Other Delusions Lite",
+        "Chunibyo Heart Throb Lite",
+        "Chuunibyou demo Koi ga Shitai Lite",
+        "Cunibio Ren Lite",
+        "Chuunibyo Lite",
+        "Chunibyo Lite Shorts",
+        "Chuunibyou Ren Oav Lite",
+        "Chuunibyo Heart Throb Short",
+        "Chunibyo demo koi ga shitai lite",
+        "Chuunibyo demo koi ga shitai ren"
+      ],
+      "updatedAt": "2026-12-07T10:49:22.277Z"
+    },
+    "ojisan and marshmallow episode 13 hige san and marshmallow": {
+      "key": "ojisan and marshmallow episode 13 hige san and marshmallow",
+      "title": "Ojisan and Marshmallow Episode 13: Hige-san and Marshmallow",
+      "jtitle": "Ojisan to Marshmallow: Hige-san to Yume Mashmallow",
+      "aliases": [
+        "Ojisan and Marshmallow 13",
+        "Hige-san and Marshmallow",
+        "Ojisan to Marshmallow Hige-san",
+        "Ojisan and Marshmallow extra",
+        "Ojisan and Marshmallow speciale",
+        "Higesan and Marshmallow",
+        "Oji san and Marshmallow",
+        "Ojisan e Marshmallow",
+        "Hige san e Marshmallow",
+        "Ojisan and Marshmallow ep 13",
+        "Ojisan and Marshmallow episodio 13"
+      ],
+      "updatedAt": "2026-12-07T10:49:22.277Z"
     }
   },
   "searchIndex": {},
