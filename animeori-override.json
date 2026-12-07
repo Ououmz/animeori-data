@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 243,
-  "updatedAt": "2026-12-07T10:21:15.674Z",
+  "version": 246,
+  "updatedAt": "2026-12-07T10:21:34.287Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -46478,6 +46478,528 @@
         "Kishin Corp Anime"
       ],
       "updatedAt": "2026-12-07T10:21:15.674Z"
+    },
+    "yotoden chronicle of the warlord period": {
+      "key": "yotoden chronicle of the warlord period",
+      "title": "Yotoden: Chronicle of the Warlord Period",
+      "jtitle": "Sengoku Kitan Youtouden",
+      "aliases": [
+        "Yotoden",
+        "Cronache del periodo dei generali",
+        "Yotoden Chronicle",
+        "Yotouden",
+        "Yoto den",
+        "Yotodhen",
+        "Sengoku Kitan",
+        "Warlord Period Anime",
+        "Jotoden",
+        "Yotoden Warlord"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "majuu senshi luna varga": {
+      "key": "majuu senshi luna varga",
+      "title": "Majuu Senshi Luna Varga",
+      "jtitle": "Majuu Senshi Luna Varga",
+      "aliases": [
+        "Luna Varga",
+        "Maju Senshi Luna Varga",
+        "Maju Senshi Lunavarga",
+        "Majuu Senshi Lunavarga",
+        "Luna Varga anime",
+        "Magiu Senshi Luna Varga",
+        "Majuu Senshi Luna Varga sub",
+        "Lunavarga"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "girl from phantasia": {
+      "key": "girl from phantasia",
+      "title": "Girl from Phantasia",
+      "jtitle": "Fantasia",
+      "aliases": [
+        "Girl from Fantasia",
+        "GirlfromPhantasia",
+        "Phantasia anime",
+        "Ragazza di Phantasia",
+        "Girl from Fantesia",
+        "Fantasia serie",
+        "Garl from Phantasia",
+        "Girl from Fantasya"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "giant robo gaiden ginrei": {
+      "key": "giant robo gaiden ginrei",
+      "title": "Giant Robo Gaiden GinRei",
+      "jtitle": "Giant Robo Gaiden GinRei",
+      "aliases": [
+        "Giant Robo GinRei",
+        "GinRei",
+        "Giant Robo Gaiden",
+        "Giant Robo Gin Rei",
+        "Gin Rei Special",
+        "Giant Robo Ginrei Special",
+        "Jiant Robo Ginrei",
+        "Ginrei anime",
+        "Gian Robo Ginrei",
+        "Gin Rei Gaiden"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "beyond twilight": {
+      "key": "beyond twilight",
+      "title": "Beyond Twilight",
+      "jtitle": "Hyakki Yakoushou",
+      "aliases": [
+        "Hyakki Yakosho",
+        "Beyond Twilight anime",
+        "Hyakki Yakousho",
+        "Byond Twilight",
+        "Biond Twilight",
+        "Hyakki Yako",
+        "Hyakki Yakoushou sub",
+        "Hyakkii Yakoushou",
+        "Beyond Twilite"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "super heavy god gravion": {
+      "key": "super heavy god gravion",
+      "title": "Super Heavy God Gravion",
+      "jtitle": "Choujuushin Gravion",
+      "aliases": [
+        "Gravion",
+        "Choujushin Gravion",
+        "Super Heavy God Gravion anime",
+        "Gravion anime",
+        "Choujuushin Gravion sub",
+        "Gravyon",
+        "Super Heavy God Gravyon",
+        "Gravion serie",
+        "Choujushin Gravyon"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "maken liner 0011 henshin seyo": {
+      "key": "maken liner 0011 henshin seyo",
+      "title": "Maken Liner 0011 Henshin Seyo",
+      "jtitle": "Maken Liner 0011 Henshin Seyo",
+      "aliases": [
+        "Maken Liner 0011",
+        "Maken Liner",
+        "Maken Liner 0011 Henshin",
+        "Maken Liner 0011 Henshin Seyo sub",
+        "Maken Liner zero zero undici",
+        "Maken Lainer 0011",
+        "Maken Liner 0011 anime",
+        "Maken Liner 0011 Henshin Seyo ita",
+        "MakenLiner"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "project a ko": {
+      "key": "project a ko",
+      "title": "Project A-Ko",
+      "jtitle": "Project A-Ko",
+      "aliases": [
+        "Project A Ko",
+        "Project Ako",
+        "Project A-Ko anime",
+        "Progetto A-Ko",
+        "Project A Ko serie",
+        "Project A Ko sub",
+        "Progetto A Ko",
+        "Project A-Ko film",
+        "Project A Ko classics"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "inferious wakusei senshi gaiden condition green": {
+      "key": "inferious wakusei senshi gaiden condition green",
+      "title": "Inferious Wakusei Senshi Gaiden Condition Green",
+      "jtitle": "Inferious Wakusei Senshi Gaiden Condition Green",
+      "aliases": [
+        "Condition Green",
+        "Inferious Wakusei Senshi Gaiden",
+        "Condition Green anime",
+        "Inferious Wakusei Senshi",
+        "Condition Green sub",
+        "Condition Green serie",
+        "Inferious Wakusei",
+        "Condition Grin",
+        "Inferious Wakusei Senshi Condition Green",
+        "Condition Green Gaiden"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "suite pretty cure": {
+      "key": "suite pretty cure",
+      "title": "Suite Pretty Cure",
+      "jtitle": "Suite Precure♪",
+      "aliases": [
+        "Suite Precure",
+        "Suite Pretty Cure anime",
+        "Suite Pretty Cure sub",
+        "Suite Precure serie",
+        "Suite Precure♪ sub",
+        "Suite Pretty Cureita",
+        "Sweet Pretty Cure",
+        "Suite Pre Cure",
+        "Suite Pretty Cure 8",
+        "Suite Precure it"
+      ],
+      "updatedAt": "2026-12-07T10:21:23.550Z"
+    },
+    "the humanoid": {
+      "key": "the humanoid",
+      "title": "The Humanoid",
+      "jtitle": "The Humanoid: Ai no Wakusei Lezeria",
+      "aliases": [
+        "Ai no Wakusei Lezeria",
+        "The Humanoid Lezeria",
+        "Humanoid",
+        "De Humanoid",
+        "The Humenoid",
+        "Humanoid Ai no Wakusei",
+        "The Humanoid Anime",
+        "Lezeria",
+        "Ai no Wakusei"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "nayuta": {
+      "key": "nayuta",
+      "title": "Nayuta",
+      "jtitle": "Nayuta",
+      "aliases": [
+        "Nayuta Anime",
+        "Naiuta",
+        "Nayuta ova",
+        "Naiyuta",
+        "Nayta",
+        "Nayuta OAV",
+        "Nayuta lezeria",
+        "Nayuta serie",
+        "Nayuta story"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "izumo": {
+      "key": "izumo",
+      "title": "Izumo",
+      "jtitle": "Izumo",
+      "aliases": [
+        "Izumo anime",
+        "Izumo serie",
+        "Isumo",
+        "Izumo Takeki Tsurugi no Senki",
+        "Izumo 1",
+        "Izumo complete",
+        "Izumo ita",
+        "Izumo sub"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "marriage of god soul godannar": {
+      "key": "marriage of god soul godannar",
+      "title": "Marriage of God & Soul Godannar",
+      "jtitle": "Shinkon Gattai Godannar",
+      "aliases": [
+        "Marriage of God and Soul Godannar",
+        "Godannar",
+        "Godannar anime",
+        "Godanar",
+        "God an nar",
+        "Godannar serie",
+        "Marriage of God Soul",
+        "Shinkon Gattai",
+        "Godannar ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "un fiocco per sognare un fiocco per cambiare": {
+      "key": "un fiocco per sognare un fiocco per cambiare",
+      "title": "Un fiocco per sognare, un fiocco per cambiare",
+      "jtitle": "Hime-chan no Ribbon",
+      "aliases": [
+        "Un fiocco per sognare un fiocco per cambiare",
+        "Un fiocco per sognare",
+        "Hime chan no Ribbon",
+        "Himechan no Ribbon",
+        "Fiocco per sognare",
+        "Un fiocco per cambiare",
+        "Himechan",
+        "Un fiocco per sognare anime",
+        "Hime chan"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "parasite dolls": {
+      "key": "parasite dolls",
+      "title": "Parasite Dolls",
+      "jtitle": "Parasite Dolls",
+      "aliases": [
+        "Parasite Doll",
+        "Parassite Dolls",
+        "Parasite Dol",
+        "Parasite Dolls anime",
+        "Parasite Dolls OAV",
+        "Parasite Dolls serie",
+        "Parassite Doll",
+        "Parasite Dols",
+        "Parasite Dolls ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "3x3 eyes": {
+      "key": "3x3 eyes",
+      "title": "3x3 Eyes",
+      "jtitle": "3x3 Eyes",
+      "aliases": [
+        "Tre per tre eyes",
+        "3 x 3 Eyes",
+        "3x3 eyes anime",
+        "Sazan Eyes",
+        "Sazan Aizu",
+        "3 per 3 eyes",
+        "3x3 eyes ova",
+        "3x3 eyes serie",
+        "Tre per tre"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "armored trooper votoms": {
+      "key": "armored trooper votoms",
+      "title": "Armored Trooper Votoms",
+      "jtitle": "Soukou Kihei Votoms",
+      "aliases": [
+        "Votoms",
+        "Armored Trooper",
+        "Armored Troper Votoms",
+        "Armored Trooper Votoms anime",
+        "Votoms anime",
+        "Armor Trooper Votoms",
+        "Soukou Kihei",
+        "Armored Tropper Votoms"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "marika s love meter malfunction": {
+      "key": "marika s love meter malfunction",
+      "title": "Marika's Love Meter Malfunction",
+      "jtitle": "Marika-chan no Koukando wa Bukkowareteiru",
+      "aliases": [
+        "Marika chan no Koukando wa Bukkowareteiru",
+        "Marika Love Meter",
+        "Marika Love Meter Malfunction",
+        "Marika chan Koukando",
+        "Marika s Love Meter",
+        "Marika Love",
+        "Marika chan",
+        "Marika Love Meter Malfunction anime",
+        "Marika Malfunction"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "armor hunter mellowlink": {
+      "key": "armor hunter mellowlink",
+      "title": "Armor Hunter Mellowlink",
+      "jtitle": "Kikou Ryouhei Merowlink",
+      "aliases": [
+        "Mellowlink",
+        "Armor Hunter",
+        "Mellow link",
+        "Armor Hunter Mellowlink anime",
+        "Kikou Ryouhei Mellowlink",
+        "Mellowlink anime",
+        "Armor Hunter Melowlink",
+        "Armor Hunter Mellow link"
+      ],
+      "updatedAt": "2026-12-07T10:21:28.436Z"
+    },
+    "spicchi di cielo tra baffi di fumo": {
+      "key": "spicchi di cielo tra baffi di fumo",
+      "title": "Spicchi di cielo tra baffi di fumo",
+      "jtitle": "Romeo no Aoi Sora",
+      "aliases": [
+        "Spicchi di cielo",
+        "Baffi di fumo",
+        "Romeo e i fratelli del cielo",
+        "Romeo no Aoi Sola",
+        "Spicchi di cielo baffi di fumo",
+        "Romeo e i cieli azzurri",
+        "Romeo no Aoi Sora anime",
+        "Spicchi di cielo tra baffi fumo",
+        "Romeo e il cielo azzurro"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "papa gambalunga": {
+      "key": "papa gambalunga",
+      "title": "Papà Gambalunga",
+      "jtitle": "Watashi no Ashinaga Ojisan",
+      "aliases": [
+        "Papa Gambalunga",
+        "Ashinaga Ojisan",
+        "Il mio papà gambalunga",
+        "Papagambalunga",
+        "Papa gamba lunga",
+        "Papà gamba lunga",
+        "Ashinaga Ojisan anime",
+        "Il mio papa gambalunga",
+        "Watashi no Ashinaga",
+        "Papa gambalunga ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "do you like big girls": {
+      "key": "do you like big girls",
+      "title": "Do You Like Big Girls?",
+      "jtitle": "Ookii Onnanoko wa Suki desu ka?",
+      "aliases": [
+        "Ookii Onnanoko wa Suki desu ka",
+        "Do you like big girls",
+        "Ookii Onnanoko",
+        "Okii Onnanoko wa Suki desu ka",
+        "Do you like big girls anime",
+        "Ookii Onnanoko wa Suki",
+        "Ookii onnako",
+        "Ti piacciono le ragazze grandi",
+        "Ookii Onanoko",
+        "Ookii Onnanoko wa suki desuka",
+        "Big girls anime"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "a little snow fairy sugar": {
+      "key": "a little snow fairy sugar",
+      "title": "A Little Snow Fairy Sugar",
+      "jtitle": "Chicchana Yukitsukai Sugar",
+      "aliases": [
+        "Snow Fairy Sugar",
+        "Piccola fata della neve Sugar",
+        "Chicchana Yukitsukai",
+        "A little snow fairy",
+        "Sugar fata della neve",
+        "Cicciana Yukitsukai Sugar",
+        "Little snow fairy",
+        "Chicchana Yukitsukai Sagara",
+        "Piccola fata Sugar",
+        "Sugar anime"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "a tutto gas": {
+      "key": "a tutto gas",
+      "title": "A tutto gas",
+      "jtitle": "Yoroshiku Mechadock",
+      "aliases": [
+        "Mechadock",
+        "Yoroshiku Mekadock",
+        "Yoroshiku Mechadok",
+        "A tutto gas anime",
+        "Serie auto a tutto gas",
+        "Mechadock anime",
+        "A tutto gas cartone",
+        "Yoroshiku Mechadock ita",
+        "A tutto gas serie"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "pretty cure max heart": {
+      "key": "pretty cure max heart",
+      "title": "Pretty Cure Max Heart Movie 2 - Amici per sempre",
+      "jtitle": "Futari wa Precure: Max Heart Movie 2 - Yukizora no Tomodachi",
+      "aliases": [
+        "Futari wa Precure Max Heart",
+        "Pretty Cure Max Heart",
+        "Max Heart",
+        "Precure Max Heart",
+        "Pretty Cure Amici per sempre",
+        "Futari wa Precure Max Heart Movie",
+        "Pretty Cure Max Heart Movie",
+        "Precure Amici per sempre",
+        "Max Heart Amici per sempre",
+        "Futari wa Pretty Cure Max Heart",
+        "Pretty cure max heart ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "nippon sangoku the three nations of the crimson sun": {
+      "key": "nippon sangoku the three nations of the crimson sun",
+      "title": "Nippon Sangoku: The Three Nations of the Crimson Sun",
+      "jtitle": "Nippon Sangoku",
+      "aliases": [
+        "Nippon Sangoku The Three Nations",
+        "The Three Nations of the Crimson Sun",
+        "Crimson Sun anime",
+        "Nippon Sangoku Crimson Sun",
+        "Nippon Sangoku manga",
+        "Tre nazioni del sole cremisi",
+        "Nipon Sangoku",
+        "Nippon Sankoku",
+        "Crimson Sun",
+        "Nippon Sangoku serie"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "pretty cure splash star": {
+      "key": "pretty cure splash star",
+      "title": "Pretty Cure Splash Star - Le leggendarie guerriere",
+      "jtitle": "Futari wa Precure: Splash☆Star Movie - Tick Tack Kiki Ippatsu",
+      "aliases": [
+        "Futari wa Precure Splash Star",
+        "Pretty Cure Splash Star",
+        "Splash Star",
+        "Precure Splash Star",
+        "Le leggendarie guerriere",
+        "Splash Star le leggendarie guerriere",
+        "Futari wa Pretty Cure Splash Star",
+        "Precure Splash Star movie",
+        "Splash Star film",
+        "Pretty cure splash star ita",
+        "Splashstar"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "yes pretty cure 5 le pretty cure nel regno degli specchi": {
+      "key": "yes pretty cure 5 le pretty cure nel regno degli specchi",
+      "title": "Yes! Pretty Cure 5 - Le Pretty Cure nel Regno degli Specchi",
+      "jtitle": "Yes! Precure 5 Movie: Kagami no Kuni no Miracle Daibouken",
+      "aliases": [
+        "Yes Precure 5 Regno degli Specchi",
+        "Yes Pretty Cure 5 Movie Specchi",
+        "Yes Pretty Cure 5",
+        "Regno degli specchi movie",
+        "Yes Precure 5 Kagami no Kuni",
+        "Pretty cure nel regno degli specchi",
+        "Yes Pretty Cure 5 film specchi",
+        "Yes Precure 5 Mirror Kingdom",
+        "Yes Pretty Cure 5 specchi",
+        "Pretty cure 5 regno specchi",
+        "Yes pretty cure 5 movie"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
+    },
+    "yes pretty cure 5 gogo": {
+      "key": "yes pretty cure 5 gogo",
+      "title": "Yes! Pretty Cure 5 GoGo",
+      "jtitle": "Yes! Precure 5 GoGo",
+      "aliases": [
+        "Yes Precure 5 GoGo",
+        "Yes Pretty Cure 5 GoGo",
+        "Precure 5 GoGo",
+        "Yes Precure 5 Gogo anime",
+        "Yes Pretty Cure 5 Gogo ita",
+        "Yes Precure GoGo",
+        "Yes Pretty cure 5 go go",
+        "Pretty cure 5 gogo",
+        "Yes Precure 5 GoGo serie",
+        "Yes Precure 5 GoGo film",
+        "Yes Pretty cure gogo"
+      ],
+      "updatedAt": "2026-12-07T10:21:34.287Z"
     }
   },
   "searchIndex": {},
@@ -46520,6 +47042,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638894305-8iekg",
+      "timestamp": "2026-12-07T10:21:34.287Z",
+      "section": "anime",
+      "summary": "Indicizzate 1641 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638875697-pli5r",
       "timestamp": "2026-12-07T10:21:15.674Z",
@@ -46813,12 +47341,6 @@
       "timestamp": "2026-12-07T10:02:13.692Z",
       "section": "anime",
       "summary": "Indicizzate 679 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637658374-n9buh",
-      "timestamp": "2026-12-07T10:00:58.362Z",
-      "section": "anime",
-      "summary": "Indicizzate 841 serie uniche con alias ed errori AI"
     }
   ]
 }
