@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 252,
-  "updatedAt": "2026-12-07T10:22:58.687Z",
+  "version": 255,
+  "updatedAt": "2026-12-07T10:23:24.222Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -48252,6 +48252,532 @@
         "Mujikaku Seijo anime"
       ],
       "updatedAt": "2026-12-07T10:22:58.687Z"
+    },
+    "sparks of tomorrow": {
+      "key": "sparks of tomorrow",
+      "title": "Sparks of Tomorrow",
+      "jtitle": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+      "aliases": [
+        "Nijusseiki Denki Mokuroku",
+        "Eureka Evrika",
+        "Nijuseiki Denki",
+        "Nijusseki Denki",
+        "Nijusseiki Denki Mokuroku Eureka Evrika",
+        "Sparks of Tomoro",
+        "Sparks of Tomorrow Anime",
+        "Nijusseiki Denky Mokuroku",
+        "Eureka Evrika anime",
+        "Sparks of Tomorrow sub"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "mimi e le ragazze della pallavolo": {
+      "key": "mimi e le ragazze della pallavolo",
+      "title": "Mimì e le ragazze della pallavolo",
+      "jtitle": "Ashita e Attack",
+      "aliases": [
+        "Mimi e le ragazze della pallavolo",
+        "Mimì e la pallavolo",
+        "Mimi e le ragazze pallavolo",
+        "Mimi pallavolo",
+        "Mimi ragazze pallavolo",
+        "Mimi e le ragazze della palavolo",
+        "Mimi e le ragazze della palla volo",
+        "Ashita e Atak",
+        "Mimi volleyball",
+        "Mimie le ragazze della pallavolo"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "the irresponsible captain tylor": {
+      "key": "the irresponsible captain tylor",
+      "title": "The Irresponsible Captain Tylor",
+      "jtitle": "Musekinin Kanchou Tylor",
+      "aliases": [
+        "Captain Tylor",
+        "Capitano Tylor",
+        "Irresponsible Captain Tylor",
+        "Captain Tailor",
+        "Captain Tylor anime",
+        "Musekinin Kancio Tylor",
+        "Kanchou Tylor",
+        "Captain Tylor serie",
+        "Irresponsabile Capitano Tylor"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "honor of kings everdream": {
+      "key": "honor of kings everdream",
+      "title": "Honor Of Kings: EverDream",
+      "jtitle": "Wangzhe Rongyao: Rongyao Zhi Zhang - Sui Yue Pian",
+      "aliases": [
+        "Honor of Kings EverDream",
+        "Wangzhe Rongyao EverDream",
+        "Honor of Kings Ever Dream",
+        "Honor of Kings Sui Yue Pian",
+        "EverDream",
+        "Honor of Kings EverDream anime",
+        "Honor of King EverDream",
+        "Wangzhe Rongyao Ever Dream",
+        "Rongyao Zhi Zhang Sui Yue Pian",
+        "Honor of Kings Ever Dream anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "honor of kings destiny": {
+      "key": "honor of kings destiny",
+      "title": "Honor Of Kings: Destiny",
+      "jtitle": "Wangzhe Rongyao: Rongyao Zhi Zhang - Mingyun Pian",
+      "aliases": [
+        "Honor of Kings Destiny",
+        "Wangzhe Rongyao Destiny",
+        "Honor of Kings Mingyun Pian",
+        "Honor of Kings Mingyun",
+        "Rongyao Zhi Zhang Mingyun Pian",
+        "Honor of Kings Destiny anime",
+        "Wangzhe Rongyao Mingyun Pian",
+        "Honor of King Destiny",
+        "Honor of Kings Destiny sub",
+        "Honor of Kings serie Destiny",
+        "Honor of Kings Mingyun Pian anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "a d police to protect and serve": {
+      "key": "a d police to protect and serve",
+      "title": "A.D. Police: To Protect and Serve",
+      "jtitle": "A.D. Police",
+      "aliases": [
+        "A.D. Police To Protect and Serve",
+        "AD Police To Protect and Serve",
+        "AD Police",
+        "AD Police anime",
+        "AD Police to protect",
+        "A D Police To Protect",
+        "AD Police serie",
+        "AD Police to protect and serve anime",
+        "A.D. Police protect and serve",
+        "AD Police sub"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "a d police files": {
+      "key": "a d police files",
+      "title": "A.D. Police Files",
+      "jtitle": "A.D. Police",
+      "aliases": [
+        "AD Police Files",
+        "AD Police Files anime",
+        "AD Police OAV",
+        "A D Police Files",
+        "AD Police serie",
+        "A.D. Police File",
+        "AD Police Files sub",
+        "AD Police files OVA",
+        "AD Police 1990",
+        "AD Police Files ita"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "bubblegum crisis": {
+      "key": "bubblegum crisis",
+      "title": "Bubblegum Crisis",
+      "jtitle": "Bubblegum Crisis",
+      "aliases": [
+        "Bubblegum Crisi",
+        "Bubble gum Crisis",
+        "BGC",
+        "Bubblegum Crisis anime",
+        "Bubblegum Crisis 1987",
+        "Bubblegum Crisis serie",
+        "Bubble gum Crisi",
+        "Buble gum Crisis",
+        "Bubblegum Crisis OAV",
+        "Bubblegum Crisis sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "my classmate s a sexy actress and now we live together": {
+      "key": "my classmate s a sexy actress and now we live together",
+      "title": "My Classmate's a Sexy Actress, and Now We Live Together?",
+      "jtitle": "Onaji Semi no Someya-san ga Sexy Joyuu datta Hanashi.",
+      "aliases": [
+        "My Classmate's a Sexy Actress",
+        "Onaji Semi no Someya-san",
+        "My Classmate is a Sexy Actress",
+        "My Classmate's a Sexy Actress and now we live together",
+        "Onaji Semi",
+        "My Classmate Sexy Actress",
+        "Someya-san ga Sexy Joyuu",
+        "Onaji Semi no Someya-san ga Sexy Joyuu",
+        "My Classmate a Sexy Actress",
+        "Someya-san",
+        "My Classmate is a Sexy Actress anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "the ogre s bride": {
+      "key": "the ogre s bride",
+      "title": "The Ogre's Bride",
+      "jtitle": "Oni no Hanayome",
+      "aliases": [
+        "Ogre's Bride",
+        "Oni no Hanayome anime",
+        "The Ogre Bride",
+        "Oni no Hanayome serie",
+        "Onino Hanayome",
+        "Ogres Bride",
+        "The Ogre's Bride sub",
+        "Oni no Hanayome ita",
+        "The Ogre's Bride anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:07.041Z"
+    },
+    "kaiju girl caramelise": {
+      "key": "kaiju girl caramelise",
+      "title": "Kaiju Girl Caramelise",
+      "jtitle": "Otome Kaijuu Caraméliser",
+      "aliases": [
+        "Otome Kaijuu Carameliser",
+        "Kaiju Girl Caramellise",
+        "Kaijugirl Caramelise",
+        "Ragazza Kaiju Caramelise",
+        "Kaiju Girl Caramellizer",
+        "Kaiju Girl Caramelizer",
+        "Otome Kaiju Caramelliser",
+        "Kaijugirl",
+        "Otome Kaiju",
+        "Kaiju Girl Caramilise"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "boogiepop phantom": {
+      "key": "boogiepop phantom",
+      "title": "Boogiepop Phantom",
+      "jtitle": "Boogiepop wa Warawanai",
+      "aliases": [
+        "Boogie pop Phantom",
+        "Bugipop Phantom",
+        "Bugiepop Phantom",
+        "Boogiepop",
+        "Boogiepop Anime",
+        "Boogiepop Fantom",
+        "Boogie pop",
+        "Bugie pop Phantom",
+        "Boogiepop Warawanai"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "the boy and the witch": {
+      "key": "the boy and the witch",
+      "title": "The Boy and the Witch",
+      "jtitle": "Ai no Yakusoku",
+      "aliases": [
+        "Ragazzo e la Strega",
+        "Il Ragazzo e la Strega",
+        "Boy and the Witch",
+        "Ai no Iakusoku",
+        "Boy and Witch",
+        "The Boy and Witch",
+        "Ai no Yakusoku Anime",
+        "Boy Witch",
+        "Ragazzo e Strega"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "i predatori del tempo": {
+      "key": "i predatori del tempo",
+      "title": "I predatori del tempo",
+      "jtitle": "Time Bokan Series: Time Patroltai Otasukeman",
+      "aliases": [
+        "Time Bokan",
+        "Time Patroltai Otasukeman",
+        "Predatori del tempo",
+        "I predatori",
+        "Time Bokan Series",
+        "Time Bokan Otasukeman",
+        "Predatori del tempo anime",
+        "Otasukeman",
+        "Time Bokan I predatori del tempo",
+        "Predatori tempo"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "gordian warrior": {
+      "key": "gordian warrior",
+      "title": "Gordian Warrior",
+      "jtitle": "Toushi Gordian",
+      "aliases": [
+        "Gordian",
+        "Gordian Warriors",
+        "Il guerriero Gordian",
+        "Gordian Guerriero",
+        "Toshi Gordian",
+        "Gordian Warrio",
+        "Gordian Warrior Anime",
+        "Gordian guerriero spaziale",
+        "Gordian Warrior ita"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "from overshadowed to overpowered second reincarnation of a talentless sage": {
+      "key": "from overshadowed to overpowered second reincarnation of a talentless sage",
+      "title": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+      "jtitle": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
+      "aliases": [
+        "Rakudai Kenja no Gakuin Musou",
+        "From Overshadowed to Overpowered",
+        "Second Reincarnation of a Talentless Sage",
+        "Rakudai Kenja",
+        "Overshadowed to Overpowered",
+        "Rakudai Kenja no Gakuin",
+        "Talentless Sage",
+        "Rakudai Kenja Nidome no Tensei",
+        "Gakuin Musou",
+        "Overshadowed Overpowered",
+        "Rakudai Kenja no Gakuin Musou Nidome no Tensei"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "dara san of reiwa": {
+      "key": "dara san of reiwa",
+      "title": "Dara-san of Reiwa",
+      "jtitle": "Reiwa no Dara-san",
+      "aliases": [
+        "Dara san Reiwa",
+        "Reiwa no Darasan",
+        "Dara san",
+        "Darasan of Reiwa",
+        "Dara san Reiwa anime",
+        "Reiwa Dara san",
+        "Dara-san",
+        "Dara san of Reiva",
+        "Dara san of Reiwa anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "the frontier lord begins with zero subjects": {
+      "key": "the frontier lord begins with zero subjects",
+      "title": "The Frontier Lord Begins with Zero Subjects",
+      "jtitle": "Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
+      "aliases": [
+        "Frontier Lord Begins with Zero Subjects",
+        "Ryoumin 0-nin",
+        "Henkyou Ryoushu-sama",
+        "Frontier Lord",
+        "Zero Subjects",
+        "Frontier Lord Zero Subjects",
+        "Ryoumin Zero nin",
+        "Frontier Lord Anime",
+        "Frontier Lord Begins"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "rich girl caretaker i m secretly the caregiver of the most popular girl in this rich kid school": {
+      "key": "rich girl caretaker i m secretly the caregiver of the most popular girl in this rich kid school",
+      "title": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
+      "jtitle": "Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",
+      "aliases": [
+        "Saijo no Osewa",
+        "Rich Girl Caretaker",
+        "I am secretly the caregiver",
+        "Saijo no Osewa Takane no Hana",
+        "Most popular girl rich kid school",
+        "Rich Girl Caretaker anime",
+        "Saijo no Osewa Takane no Hanadarake",
+        "Caregiver of the most popular girl",
+        "Rich kid school anime",
+        "Saijo no Osewa anime",
+        "Rich Girl Caretaker I am secretly"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "the insipid prince s furtive grab for the throne": {
+      "key": "the insipid prince s furtive grab for the throne",
+      "title": "The Insipid Prince's Furtive Grab for The Throne",
+      "jtitle": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
+      "aliases": [
+        "The Insipid Prince",
+        "Saikyou Degarashi Ouji",
+        "Anyaku Teii Arasoi",
+        "Insipid Prince Furtive Grab",
+        "Insipid Prince Anime",
+        "Saikyou Degarashi Ouji no Anyaku",
+        "Prince Furtive Grab",
+        "Degarashi Ouji",
+        "The Insipid Prince Furtive Grab",
+        "Anyaku Teii"
+      ],
+      "updatedAt": "2026-12-07T10:23:18.834Z"
+    },
+    "crest of the stars": {
+      "key": "crest of the stars",
+      "title": "Crest of the Stars",
+      "jtitle": "Seikai no Monshou",
+      "aliases": [
+        "Seikai no Monsho",
+        "Crest of Stars",
+        "Seikai no Monshoo",
+        "Crest of the Star",
+        "Seikai Monshou",
+        "Seikaino Monshou",
+        "Crest of the stars anime",
+        "Seikai no Monchou"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "banner of the stars": {
+      "key": "banner of the stars",
+      "title": "Banner of the Stars",
+      "jtitle": "Seikai no Senki",
+      "aliases": [
+        "Banner of Stars",
+        "Seikai Senki",
+        "Banner of the Star",
+        "Seikai no Senky",
+        "Seikaino Senki",
+        "Banner of the Stars anime",
+        "Seikai Senky",
+        "Seikai no Senkki"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "gunbuster": {
+      "key": "gunbuster",
+      "title": "Gunbuster",
+      "jtitle": "op wo Nerae! Gunbuster",
+      "aliases": [
+        "Top wo Nerae",
+        "Topu wo Nerae",
+        "Gun baster",
+        "Gunbaster",
+        "Gun busta",
+        "Ganbuster",
+        "Top o Nerae",
+        "Topu o Nerae",
+        "Gunbasta",
+        "Gunbuster anime"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "goodbye lara": {
+      "key": "goodbye lara",
+      "title": "Goodbye, Lara",
+      "jtitle": "Sayonara Lara",
+      "aliases": [
+        "Goodbye Lara",
+        "Gudbye Lara",
+        "Addio Lara",
+        "Sayonara lara anime",
+        "Godbye Lara",
+        "Sayonara larra",
+        "Gudbye laura",
+        "Goodbye lara ita",
+        "Sayonara lara sub"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "the world s strongest rearguard": {
+      "key": "the world s strongest rearguard",
+      "title": "The World's Strongest Rearguard",
+      "jtitle": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
+      "aliases": [
+        "Sekai Saikyou no Kouei",
+        "World's Strongest Rearguard",
+        "Sekai Saikyo no Kouei",
+        "Sekai Saikio no Kouei",
+        "Sekai Saikyou no Koei",
+        "The Worlds Strongest Rearguard",
+        "Sekai Saikio no Koei",
+        "Strongest Rearguard",
+        "Sekai Saikyou Kouei"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "smoking behind the supermarket with you": {
+      "key": "smoking behind the supermarket with you",
+      "title": "Smoking Behind the Supermarket with You",
+      "jtitle": "Super no Ura de Yani Suu Futari",
+      "aliases": [
+        "Smoking Supermarket",
+        "Super no Ura",
+        "Yani Suu Futari",
+        "Smoking behind supermarket",
+        "Super no ura de yani su",
+        "Fumare dietro il supermercato",
+        "Smoking behind the supermarket",
+        "Super no Ura de Yani"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "the forsaken saintess and her foodie roadtrip in another world": {
+      "key": "the forsaken saintess and her foodie roadtrip in another world",
+      "title": "The Forsaken Saintess and her Foodie Roadtrip in Another World",
+      "jtitle": "Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita",
+      "aliases": [
+        "The Forsaken Saintess",
+        "Suterare Seijo no Isekai Gohan Tabi",
+        "Forsaken Saintess Foodie Roadtrip",
+        "Suterare Seijo",
+        "Isekai Gohan Tabi",
+        "Saintess Foodie Roadtrip",
+        "Suterare Seijo no Isekai",
+        "Suterare Seijo Foodie",
+        "Forsaken Saintess",
+        "Suterare seijo no isekai gohan"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "young ladies don t play fighting games": {
+      "key": "young ladies don t play fighting games",
+      "title": "Young Ladies Don't Play Fighting Games",
+      "jtitle": "Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai",
+      "aliases": [
+        "Tai-Ari deshita",
+        "Taiari deshita",
+        "Ojousama wa Kakutou Game nante Shinai",
+        "Tai Ari",
+        "Taiari",
+        "Ojousama wa Kakutou Game",
+        "Young ladies fighting games",
+        "Tai-ari deshita anime",
+        "Ojousama wa kakuto game"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "victoria of many faces": {
+      "key": "victoria of many faces",
+      "title": "Victoria of Many Faces",
+      "jtitle": "Tefuda ga Oome no Victoria",
+      "aliases": [
+        "Tefuda ga Ome no Victoria",
+        "Victoria of many faces anime",
+        "Tefuda ga Oome",
+        "Victoria of many face",
+        "Tefuda ga Ome",
+        "Tefuda ga Oome Victoria",
+        "Victoria faces",
+        "Tefuda ga Oome no Viktoria"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
+    },
+    "oh boy was i wrong about her": {
+      "key": "oh boy was i wrong about her",
+      "title": "Oh Boy, Was I Wrong About Her",
+      "jtitle": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",
+      "aliases": [
+        "Oh Boy Was I Wrong About Her",
+        "Tenkou-saki no Seiso Karen na Bishoujo",
+        "Tenkou saki no Seiso Karen",
+        "Oh boy I was wrong about her",
+        "Tenkou saki no Seiso",
+        "Oh boy was I wrong",
+        "Seiso Karen na Bishoujo",
+        "Tenkou-saki anime",
+        "Oh boy wrong about her",
+        "Tenkou saki no bishoujo"
+      ],
+      "updatedAt": "2026-12-07T10:23:24.222Z"
     }
   },
   "searchIndex": {},
@@ -48294,6 +48820,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639004252-pdxpy",
+      "timestamp": "2026-12-07T10:23:24.222Z",
+      "section": "anime",
+      "summary": "Indicizzate 1732 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638978715-4kuwa",
       "timestamp": "2026-12-07T10:22:58.687Z",
@@ -48587,12 +49119,6 @@
       "timestamp": "2026-12-07T10:02:44.511Z",
       "section": "anime",
       "summary": "Indicizzate 977 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637758326-0bsgc",
-      "timestamp": "2026-12-07T10:02:38.311Z",
-      "section": "anime",
-      "summary": "Indicizzate 711 serie uniche con alias ed errori AI"
     }
   ]
 }
