@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 92,
-  "updatedAt": "2026-12-07T09:57:42.175Z",
+  "version": 94,
+  "updatedAt": "2026-12-07T09:57:51.134Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -10613,6 +10613,505 @@
         "Outcast anime"
       ],
       "updatedAt": "2026-12-07T09:57:42.175Z"
+    },
+    "eiyuu kaitai": {
+      "key": "eiyuu kaitai",
+      "title": "\"Eiyuu\" Kaitai",
+      "jtitle": "Eiyu Kaitai",
+      "aliases": [
+        "Eiyuu Kaitai",
+        "EiyuuKatay",
+        "Eio Kaitai",
+        "Eiyuu Katay",
+        "Eiyuu Kaitay",
+        "Eiyuu Kaytai",
+        "Eiyuukaitai",
+        "Eyu Kaitai",
+        "Eiu Kaitai"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "b project kodou ambitious": {
+      "key": "b project kodou ambitious",
+      "title": "B-Project: Kodou*Ambitious",
+      "jtitle": "B-Project: Kodou*Ambitious",
+      "aliases": [
+        "B-Project Kodou Ambitious",
+        "B Project",
+        "BProject",
+        "B Project Kodou Ambitious",
+        "B Project Ambitious",
+        "BProject Kodou",
+        "Bi Project",
+        "B Pro",
+        "Be Project",
+        "B Project Codou"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "saiki kusuo no nan": {
+      "key": "saiki kusuo no nan",
+      "title": "Saiki Kusuo no Ψ-nan",
+      "jtitle": "Saiki Kusuo no Ψ-nan",
+      "aliases": [
+        "Saiki Kusuo",
+        "Saiki",
+        "Saiki K",
+        "Saiki Kusuo no Nan",
+        "Saiki Kusuo no Psi-nan",
+        "Saiki Kusuo no Sai-nan",
+        "Saiky Kusuo",
+        "Saiki Kuso",
+        "Saki Kusuo",
+        "Saiki Kusuo no Saian"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "god eater": {
+      "key": "god eater",
+      "title": "God Eater",
+      "jtitle": "God Eater",
+      "aliases": [
+        "GodEater",
+        "God Eter",
+        "God Etar",
+        "God Eater Anime",
+        "Got Eater",
+        "God Eatter",
+        "God Edter",
+        "God Etor"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "tsubasa": {
+      "key": "tsubasa",
+      "title": "Tsubasa",
+      "jtitle": "Tsubasa RESERVoir",
+      "aliases": [
+        "Tsubasa Reservoir Chronicle",
+        "Tsubasa Chronicle",
+        "Tsubasa Cronicle",
+        "Tsubasa Resovoir",
+        "Tsubasa Resevoir",
+        "Subasa",
+        "Tsubasa Cronache"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "white album": {
+      "key": "white album",
+      "title": "White Album",
+      "jtitle": "White Album",
+      "aliases": [
+        "WhiteAlbum",
+        "White Alburm",
+        "White Albm",
+        "Uait Album",
+        "White Albun",
+        "White Albon",
+        "White Albo",
+        "Wite Album",
+        "White Alubm"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "mahou shoujo madoka magica": {
+      "key": "mahou shoujo madoka magica",
+      "title": "Mahou Shoujo Madoka★Magica",
+      "jtitle": "Puella Magi Madoka Magica",
+      "aliases": [
+        "Mahou Shoujo Madoka Magica",
+        "Madoka Magica",
+        "Madoka",
+        "Mahou Madoka",
+        "Madoka Magika",
+        "Madoka Magica Anime",
+        "Mahosoujo Madoka",
+        "Madoka Majica",
+        "Madocha Magica"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "mon soni d artagnan no idol sengen": {
+      "key": "mon soni d artagnan no idol sengen",
+      "title": "Mon-Soni! D'Artagnan no Idol Sengen",
+      "jtitle": "MSonic",
+      "aliases": [
+        "Mon-Soni D'Artagnan no Idol Sengen",
+        "Mon Soni",
+        "Mon-Soni",
+        "D'Artagnan no Idol Sengen",
+        "Mon Soni DArtagnan",
+        "MonSoni",
+        "DArtagnan",
+        "Mon Soni Idol",
+        "Mon Soni Idol Sengen"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "nhk ni youkoso": {
+      "key": "nhk ni youkoso",
+      "title": "NHK ni Youkoso",
+      "jtitle": "Welcome to the N.H.K.",
+      "aliases": [
+        "Welcome to the NHK",
+        "NHK",
+        "NHK ni Yokoso",
+        "NHK ni Ioukoso",
+        "NHK ni Youkuso",
+        "NHK ni Yokuso",
+        "Welcom to NHK",
+        "NHK ni Iokoso",
+        "Welcome to NHK"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "shining hearts shiawase no pan": {
+      "key": "shining hearts shiawase no pan",
+      "title": "Shining Hearts: Shiawase no Pan",
+      "jtitle": "Shining Hearts: Shiawase no Pan",
+      "aliases": [
+        "Shining Hearts Shiawase no Pan",
+        "Shining Hearts",
+        "Shiawase no Pan",
+        "Shining Hearts Pan",
+        "Shining Heart",
+        "Shiawase Pan",
+        "Shining Hearts Shiawase",
+        "Shining Harts",
+        "Shining Hearts Shiawase no Pan Anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:40.858Z"
+    },
+    "omiai aite wa oshiego tsuyoki na mondaiji": {
+      "key": "omiai aite wa oshiego tsuyoki na mondaiji",
+      "title": "Omiai Aite wa Oshiego, Tsuyoki na, Mondaiji.",
+      "jtitle": "Omiai Aite wa Oshiego, Tsuyokina, Mondaiji.",
+      "aliases": [
+        "Omiai Aite wa Oshiego",
+        "Tsuyoki na Mondaiji",
+        "Oshiego Tsuyoki na Mondaiji",
+        "Omiai Aite",
+        "Omiai Aite wa Oshiego Tsuyoki na Mondaiji",
+        "Omiai Aitte wa Oshiego",
+        "Oshiego Tsuyokina Mondaiji",
+        "Omiai Aite wa Oshiieggo",
+        "Mondaiji Anime",
+        "Omiai Aite wa Oshiego Tsuyokina"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "osake wa fuufu ni natte kara": {
+      "key": "osake wa fuufu ni natte kara",
+      "title": "Osake wa Fuufu ni Natte kara",
+      "jtitle": "Love is Like a Cocktail",
+      "aliases": [
+        "Osake wa Fuufu",
+        "Osake wa Fufu ni Natte kara",
+        "Love is Like a Coctail",
+        "Osake wa Fuufu ni Natte",
+        "Osake wa Fufu",
+        "Osake wa Fuufu ni Nattekara",
+        "Osake wa Fuu fu ni Natte kara",
+        "Love is Like Cocktail"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "chu feng b e e": {
+      "key": "chu feng b e e",
+      "title": "Chu Feng: B.E.E",
+      "jtitle": "School Shock",
+      "aliases": [
+        "Chu Feng BEE",
+        "Chu Feng",
+        "Chu Feng B.E.E",
+        "Chu Feng BEE Anime",
+        "School Shock Anime",
+        "Chufeng BEE",
+        "Chu Feng B E E"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "ichigo 100": {
+      "key": "ichigo 100",
+      "title": "Ichigo 100%",
+      "jtitle": "Strawberry 100%",
+      "aliases": [
+        "Ichigo 100",
+        "Strawberry 100",
+        "Ichigo 100 Percent",
+        "Ichigo Cento Per Cento",
+        "Iciogo 100",
+        "Ichigo 100percent",
+        "Ichigo 100x100",
+        "Ichigo 100p"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "letter bee": {
+      "key": "letter bee",
+      "title": "Letter Bee",
+      "jtitle": "Tegami Bachi: Letter Bee",
+      "aliases": [
+        "Tegami Bachi",
+        "Tegami Bachi Letter Bee",
+        "Letter Bee Anime",
+        "Tegami Bachi Anime",
+        "Lettera Bee",
+        "Letter Bi",
+        "Tegami Baci",
+        "Letter Bee Tegami Bachi",
+        "Tegami Bachi Letter",
+        "Letta Bee"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "garo vanishing line": {
+      "key": "garo vanishing line",
+      "title": "Garo: Vanishing Line",
+      "jtitle": "GARO -VANISHING LINE",
+      "aliases": [
+        "Garo Vanishing Line",
+        "Garo Vanishing",
+        "Vanishing Line",
+        "Garo Anime",
+        "Garo Vanishing Line Anime",
+        "Garo Vaniscng Line",
+        "Garo Vanishin Line",
+        "Garo Vancishing Line",
+        "Garo Vanish Line",
+        "Garo",
+        "Vanishing Line Garo"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "code realize sousei no himegimi": {
+      "key": "code realize sousei no himegimi",
+      "title": "Code:Realize: Sousei no Himegimi",
+      "jtitle": "Code:Realize ~Guardian of Rebirth",
+      "aliases": [
+        "Code Realize",
+        "Code Realize Sousei no Himegimi",
+        "Code Realize Guardian of Rebirth",
+        "Code Realize Sousei",
+        "Code Realize Himegimi",
+        "Code Realize Anime",
+        "Code Realize Sousei no Himegimi Anime",
+        "Code Realize Guardian",
+        "Code Realize Rebirth"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "evil or live": {
+      "key": "evil or live",
+      "title": "Evil or Live",
+      "jtitle": "Evil or Live",
+      "aliases": [
+        "Evil or Live Anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "hakkenden touhou hakken ibun": {
+      "key": "hakkenden touhou hakken ibun",
+      "title": "Hakkenden: Touhou Hakken Ibun",
+      "jtitle": "Hakkenden -Eight Dogs of the East",
+      "aliases": [
+        "Hakkenden",
+        "Hakkenden Touhou Hakken Ibun",
+        "Hakkenden Eight Dogs of the East",
+        "Hakkenden Touhou Hakken",
+        "Hakkenden Ibun",
+        "Hakkenden Anime",
+        "Hakkenden Touhou Hakken Ibun Anime",
+        "Hakkenden Touhou",
+        "Hakkenden Eight Dogs",
+        "Hakkenden Touho Hakken Ibun",
+        "Hakkenden Touhou Hakkenibun"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "ange vierge": {
+      "key": "ange vierge",
+      "title": "Ange Vierge",
+      "jtitle": "Ange Vierge",
+      "aliases": [
+        "Ange Vierge Anime",
+        "Ange Vierg"
+      ],
+      "updatedAt": "2026-12-07T09:57:46.042Z"
+    },
+    "school days": {
+      "key": "school days",
+      "title": "School Days",
+      "jtitle": "School Days",
+      "aliases": [
+        "scool days",
+        "school deis",
+        "skool days",
+        "scul deis",
+        "scuoldays",
+        "school day",
+        "scholl days",
+        "school daiz",
+        "schooldeis",
+        "skul days"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "amanchu": {
+      "key": "amanchu",
+      "title": "Amanchu",
+      "jtitle": "Amanchu",
+      "aliases": [
+        "amanciu",
+        "amanchuu",
+        "amanchu!",
+        "amancu",
+        "aman cju",
+        "amanchio",
+        "amancciu",
+        "amanshu",
+        "amanciou",
+        "amanchu anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "ame iro cocoa": {
+      "key": "ame iro cocoa",
+      "title": "Ame-iro Cocoa",
+      "jtitle": "Rainy Cocoa",
+      "aliases": [
+        "Ameiro Cocoa",
+        "ame iro kocoa",
+        "ameiro coco",
+        "rainy coco",
+        "ame iro coccoa",
+        "ameiro kokua",
+        "rainy kocoa",
+        "ameiro cokoa"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "bleach": {
+      "key": "bleach",
+      "title": "Bleach",
+      "jtitle": "Bleach",
+      "aliases": [
+        "blecc",
+        "blech",
+        "blice",
+        "bleic",
+        "bleach anime",
+        "bliec",
+        "blitch",
+        "bleacc",
+        "bleach serie",
+        "bleicci"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "majin bone": {
+      "key": "majin bone",
+      "title": "Majin Bone",
+      "jtitle": "Majin Bone",
+      "aliases": [
+        "majin bon",
+        "magin bone",
+        "majinbone",
+        "masin bone",
+        "majin boun",
+        "magin bon",
+        "majin boon",
+        "majin von",
+        "majin bone anime",
+        "majin bone serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "hello kiniro mosaic": {
+      "key": "hello kiniro mosaic",
+      "title": "Hello!! Kiniro Mosaic",
+      "jtitle": "Hello!! KINMOZA",
+      "aliases": [
+        "Kiniro Mosaic",
+        "Kinmoza",
+        "hello kiniro mosaico",
+        "kinmosa",
+        "kiniromosaic",
+        "kiniro mosai",
+        "hello kinmoza",
+        "kiniro mosaik"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "magic kyun renaissance": {
+      "key": "magic kyun renaissance",
+      "title": "Magic-Kyun! Renaissance",
+      "jtitle": "Magic-Kyun! Renaissance",
+      "aliases": [
+        "Magic Kyun",
+        "magic kion renaissance",
+        "magickyun",
+        "magic kyun renascence",
+        "magic kyun renassance",
+        "magic kiun",
+        "magic kyun rinasciamento",
+        "magic kion",
+        "magic kyun renaissance anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "monster hunter stories ride on": {
+      "key": "monster hunter stories ride on",
+      "title": "Monster Hunter Stories: Ride On",
+      "jtitle": "Monster Hunter Stories: Ride On",
+      "aliases": [
+        "Monster Hunter Stories",
+        "Monster Hunter Ride On",
+        "monster hunter rideon",
+        "monster hunter storie",
+        "monster hunter stories rideon",
+        "monster hunte stories",
+        "monstah hunter stories",
+        "monster hunter ride on anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "candy boy": {
+      "key": "candy boy",
+      "title": "Candy Boy",
+      "jtitle": "Candy Boy: Nonchalant Talk of the Certain Twin Sisters in Daily Life",
+      "aliases": [
+        "candyboi",
+        "kandy boy",
+        "candi boy",
+        "candy boy anime",
+        "candyboy",
+        "kandy boi",
+        "candi boi",
+        "candy boy twins",
+        "candy boy series",
+        "cendy boy"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "shaman king": {
+      "key": "shaman king",
+      "title": "Shaman King: Flowers",
+      "jtitle": "Shaman King: Flowers",
+      "aliases": [
+        "Shaman King Flowers",
+        "shaman king flower",
+        "shaman king flours",
+        "shaman king flauers",
+        "shaman king fliwers",
+        "shaman king flowres",
+        "shaman king flowers anime",
+        "shaman king flowers serie",
+        "saman king flowers",
+        "shaman king flouers"
+      ],
+      "updatedAt": "2026-12-07T09:57:51.134Z"
     }
   },
   "searchIndex": {},
@@ -10655,6 +11154,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637471136-irioi",
+      "timestamp": "2026-12-07T09:57:51.134Z",
+      "section": "anime",
+      "summary": "Indicizzate 509 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637462184-cg1le",
       "timestamp": "2026-12-07T09:57:42.175Z",
