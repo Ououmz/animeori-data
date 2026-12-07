@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 266,
-  "updatedAt": "2026-12-07T10:25:42.069Z",
+  "updatedAt": "2026-12-07T10:25:46.343Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -51436,6 +51436,353 @@
         "Seeing double anime ita"
       ],
       "updatedAt": "2026-12-07T10:25:42.069Z"
+    },
+    "the yuzuki family s four sons": {
+      "key": "the yuzuki family s four sons",
+      "title": "The Yuzuki Family's Four Sons",
+      "jtitle": "Yuzuki-san Chi no Yonkyoudai.",
+      "aliases": [
+        "Yuzuki-san Chi no Yonkyoudai",
+        "The Yuzuki Family Four Sons",
+        "Yuzuki san chi no Yonkyodai",
+        "Yuzukisan",
+        "Yuzuki family 4 sons",
+        "I quattro fratelli Yuzuki",
+        "Yuzuki san chi no Yon kyodai",
+        "I 4 fratelli Yuzuki",
+        "Yuzukis family",
+        "Yuzuki san chi",
+        "Yuzukisan chi no yonkyoudai"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "jujutsu kaisen": {
+      "key": "jujutsu kaisen",
+      "title": "Jujutsu Kaisen 3: The Culling Game",
+      "jtitle": "Jujutsu Kaisen 3: Shimetsu Kaiyuu - Zenpen",
+      "aliases": [
+        "Jujutsu Kaisen",
+        "JJK",
+        "Jujutsu Kaisen Culling Game",
+        "Jujutsu Kaisen 3",
+        "Jujutsu Kaise",
+        "Giujutsu Kaisen",
+        "Jujutsu Kaisen Shimetsu Kaiyuu",
+        "Jujutsu kaisen 3 the culling game",
+        "Giu giutsu kaisen",
+        "Jujutsu Kaisen ita",
+        "Jujutsukaisen"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "excel saga": {
+      "key": "excel saga",
+      "title": "Excel Saga",
+      "jtitle": "Heppoko Jikken Animation Excel♥Saga",
+      "aliases": [
+        "Heppoko Jikken Animation Excel Saga",
+        "ExcelSaga",
+        "Exel Saga",
+        "Eccel Saga",
+        "Excel Saga anime",
+        "Excel saga ep",
+        "ExelSaga",
+        "Heppoko Jikken",
+        "Excel Saga integrale",
+        "Excel Saga sub"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "yoku wakaru gendai mahou": {
+      "key": "yoku wakaru gendai mahou",
+      "title": "Yoku Wakaru Gendai Mahou",
+      "jtitle": "Modern Magic Made Simple",
+      "aliases": [
+        "Yoku wakaru gendai maho",
+        "Modern Magic",
+        "Gendai Mahou",
+        "Yoku wakaru gendai mahu",
+        "Yokuwakarugendaimahou",
+        "Yoku wakaru",
+        "Magia moderna",
+        "Yoku wakaru gendai maho anime",
+        "Gendai mahou anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "hokkaido gals are super adorable": {
+      "key": "hokkaido gals are super adorable",
+      "title": "Hokkaido Gals Are Super Adorable",
+      "jtitle": "Dosanko Gal wa Namara Menkoi",
+      "aliases": [
+        "Dosanko Gal",
+        "Hokkaido Gals",
+        "Hokkaido gals are adorable",
+        "Dosanko Gal wa Namara Menkoi anime",
+        "Hokkaido gals anime",
+        "Dosanko Gal wa Namara Menkoi ita",
+        "Hokkaido gals super adorable",
+        "Hokkaido Gals are super adora",
+        "Dosanko gal anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "suicide squad isekai": {
+      "key": "suicide squad isekai",
+      "title": "Suicide Squad Isekai",
+      "jtitle": "Isekai Suicide Squad",
+      "aliases": [
+        "Suicide Squad anime",
+        "Suicide squad ise kai",
+        "Suicide Squad isekai anime",
+        "Isekai suicide squad DC",
+        "Suicid squad isekai",
+        "Suicide Squad isekai sub",
+        "Isekai squad",
+        "Suicide Squad isekai serie",
+        "Suicide Squad Isekai ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "mf ghost": {
+      "key": "mf ghost",
+      "title": "MF Ghost",
+      "jtitle": "MF Ghost",
+      "aliases": [
+        "MFG",
+        "MF Ghost anime",
+        "MF Ghost serie",
+        "MF Ghost ita",
+        "Emmeffe Ghost",
+        "MF Ghost 1",
+        "MF Ghost sub",
+        "MF Ghost episodi",
+        "MF Ghost streaming",
+        "MFG anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "our dating story the experienced you and the inexperienced me": {
+      "key": "our dating story the experienced you and the inexperienced me",
+      "title": "Our Dating Story: The Experienced You and The Inexperienced Me",
+      "jtitle": "Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",
+      "aliases": [
+        "Our Dating Story",
+        "Keikenzumi na Kimi to Keiken Zero na Ore ga",
+        "The Experienced You and The Inexperienced Me",
+        "Keikenzumi",
+        "Our dating story anime",
+        "Keikenzumi na Kimi to",
+        "Our dating story sub",
+        "Keikenzumi na kimi to keiken zero",
+        "Keikenzumi anime",
+        "Our dating story ita",
+        "Experienced you inexperienced me"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "pluto": {
+      "key": "pluto",
+      "title": "Pluto",
+      "jtitle": "Pluto",
+      "aliases": [
+        "Pluto Netflix",
+        "Pluto anime",
+        "Pluto Urasawa",
+        "Pluto serie",
+        "Pluto streaming",
+        "Pluto ita",
+        "Pluto episodi",
+        "Pluto netflix anime",
+        "Pluto sub",
+        "Pluto manga anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "gun x sword": {
+      "key": "gun x sword",
+      "title": "Gun x Sword",
+      "jtitle": "Gun x Sword",
+      "aliases": [
+        "Gun Sword",
+        "GunxSword",
+        "Gun per sword",
+        "Gun cross sword",
+        "Gun x sword anime",
+        "Gun x sword sub",
+        "Gun x sword ita",
+        "Gun x sword serie",
+        "GunxSword anime",
+        "Gun sword anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:41.627Z"
+    },
+    "dead mount death play": {
+      "key": "dead mount death play",
+      "title": "Dead Mount Death Play",
+      "jtitle": "Dead Mount Death Play",
+      "aliases": [
+        "Dead Mount DeathPlay",
+        "Deadmount Death Play",
+        "DMDP",
+        "Ded Mount Death Play",
+        "Dead Maunt Death Play",
+        "Dead Mount Desu Plei",
+        "Dead Mount Death Prei",
+        "Deadmount",
+        "Morto e giocato",
+        "Dead Mount Death Play anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "protocol rain": {
+      "key": "protocol rain",
+      "title": "Protocol: Rain",
+      "jtitle": "Bokura no Ameiro Protocol",
+      "aliases": [
+        "Protocol Rain",
+        "Protocol Rain anime",
+        "ProtocolRain",
+        "Bokura no Ameiro",
+        "Ameiro Protocol",
+        "Protocollo Pioggia",
+        "Protocol Rain sub ita",
+        "Protocol Rain ita",
+        "Bokura no Ameiro Protocoll"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "power of hope pretty cure full bloom": {
+      "key": "power of hope pretty cure full bloom",
+      "title": "Power of Hope: Pretty Cure Full Bloom",
+      "jtitle": "Kibou no Chikara: Otona Precure '23",
+      "aliases": [
+        "Power of Hope Pretty Cure Full Bloom",
+        "Kibou no Chikara Otona Precure",
+        "Otona Precure 23",
+        "Pretty Cure Full Bloom",
+        "Power of Hope Precure",
+        "Precure Full Bloom",
+        "Otona Precure",
+        "Kibou no Chikara",
+        "Power of Hope Pretty Cure",
+        "Pretty Cure adulta",
+        "Kibō no Chikara"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "banished from the hero s party i decided to live a quiet life in the countryside": {
+      "key": "banished from the hero s party i decided to live a quiet life in the countryside",
+      "title": "Banished From The Hero's Party, I Decided To Live A Quiet Life In The Countryside",
+      "jtitle": "Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita",
+      "aliases": [
+        "Banished From The Hero's Party",
+        "Shin no Nakama",
+        "Slow Life in the Countryside",
+        "Banished from the Heros Party",
+        "Shin no Nakama ja Nai",
+        "Banished From Hero Party",
+        "Shin no Nakama anime",
+        "Banished from hero party slow life",
+        "La vita tranquilla dell'eroe",
+        "Banished from hero s party"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "the weakest tamer began a journey to pick up trash": {
+      "key": "the weakest tamer began a journey to pick up trash",
+      "title": "The Weakest Tamer Began a Journey to Pick Up Trash",
+      "jtitle": "Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.",
+      "aliases": [
+        "The Weakest Tamer",
+        "Saijaku Tamer",
+        "Weakest Tamer began a journey",
+        "Saijaku Tamer wa Gomi Hiroi",
+        "The weakest tamer anime",
+        "Tamer raccoglitrice di rifiuti",
+        "Gomi Hiroi no Tabi",
+        "Weakest Tamer pick up trash",
+        "La tamer più debole"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "villainess level 99 i may be the hidden boss but i m not the demon lord": {
+      "key": "villainess level 99 i may be the hidden boss but i m not the demon lord",
+      "title": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord",
+      "jtitle": "Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen",
+      "aliases": [
+        "Villainess Level 99",
+        "Akuyaku Reijou Level 99",
+        "Villainess Level 99 hidden boss",
+        "Villainess Level 99 anime",
+        "Villainess level novantanove",
+        "Akuyaku Reijo Level 99",
+        "Villainess Lv 99",
+        "Villainess Level 99 demon lord",
+        "Akuyaku Reijou Level 99 Watashi wa Ura-Boss"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "the wrong way to use healing magic": {
+      "key": "the wrong way to use healing magic",
+      "title": "The Wrong Way to Use Healing Magic",
+      "jtitle": "Chiyu Mahou no Machigatta Tsukaikata",
+      "aliases": [
+        "Chiyu Mahou",
+        "Wrong Way Healing Magic",
+        "Uso sbagliato della magia curativa",
+        "Chiyu Mahou anime",
+        "The wrong way to use magic",
+        "Healing Magic sbagliato",
+        "Chiyu Maho no Machigatta Tsukaikata"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "doctor elise the royal lady with the lamp": {
+      "key": "doctor elise the royal lady with the lamp",
+      "title": "Doctor Elise: The Royal Lady with the Lamp",
+      "jtitle": "Gekai Elise",
+      "aliases": [
+        "Doctor Elise",
+        "Doctor Elise Royal Lady",
+        "Dottoressa Elise",
+        "Doctor Elise anime",
+        "Gekai Elise anime",
+        "Elise la dottoressa",
+        "Doctor Elise The Royal Lady",
+        "Dottor Elise"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "delusional monthly magazine": {
+      "key": "delusional monthly magazine",
+      "title": "Delusional Monthly Magazine",
+      "jtitle": "Gekkan Mousou Kagaku",
+      "aliases": [
+        "Delusional Monthly",
+        "Rivista mensile delirante",
+        "Gekkan Mosou Kagaku",
+        "Delusional Magazine",
+        "Gekkan Mouso Kagaku",
+        "Delusional Monthly Magazine anime"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
+    },
+    "fluffy paradise": {
+      "key": "fluffy paradise",
+      "title": "Fluffy Paradise",
+      "jtitle": "Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.",
+      "aliases": [
+        "Isekai de Mofumofu Nadenade",
+        "Mofumofu Nadenade",
+        "Fluffy Paradise anime",
+        "Paradiso soffice",
+        "Isekai Mofumofu",
+        "Fluffy Paradise isekai",
+        "Mofumofu Nadenade suru Tame ni",
+        "Fluffy Paradise ita"
+      ],
+      "updatedAt": "2026-12-07T10:25:46.343Z"
     }
   },
   "searchIndex": {},
