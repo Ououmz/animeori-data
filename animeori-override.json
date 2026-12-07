@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 118,
-  "updatedAt": "2026-12-07T10:00:36.127Z",
+  "version": 121,
+  "updatedAt": "2026-12-07T10:00:58.362Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -16803,6 +16803,544 @@
         "Baccano Episodi"
       ],
       "updatedAt": "2026-12-07T10:00:36.127Z"
+    },
+    "darker than black ryuusei no gemini": {
+      "key": "darker than black ryuusei no gemini",
+      "title": "Darker than Black: Ryuusei no Gemini",
+      "jtitle": "Darker than Black: Gemini of the Meteor",
+      "aliases": [
+        "Darker than Black Gemini of the Meteor",
+        "Darker than Black 2",
+        "DTB 2",
+        "Darker than black ryuusei no gemini",
+        "Darker tan black rusei no gemini",
+        "Darcher than black",
+        "Darker than black ryuusei",
+        "Gemini of the Meteor",
+        "Darker than black gemini meteor",
+        "Darker tan blak",
+        "Darcher dan black",
+        "Darker than black ryuusei gemini"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "kurozuka": {
+      "key": "kurozuka",
+      "title": "Kurozuka",
+      "jtitle": "Kurozuka",
+      "aliases": [
+        "Kurozuca",
+        "Kuro zuka",
+        "Curozuka",
+        "Kurozukka",
+        "Kurozuka anime",
+        "Kurozuka series",
+        "Kurozuca anime",
+        "Kuro zuka anime",
+        "Kurozuka ita",
+        "Kurozuka sub",
+        "Kurozuka streaming"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "blade soul": {
+      "key": "blade soul",
+      "title": "Blade & Soul",
+      "jtitle": "Blade & Soul",
+      "aliases": [
+        "Blade and Soul",
+        "Blade soul",
+        "Bladesoul",
+        "Blade n soul",
+        "Blade e soul",
+        "Buredo soulu",
+        "Blade and soul anime",
+        "Blade e soul anime",
+        "Blade soul sub",
+        "Blade soul ita",
+        "Bladesoul anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "shiki": {
+      "key": "shiki",
+      "title": "Shiki",
+      "jtitle": "Shiki",
+      "aliases": [
+        "Sciki",
+        "Shiky",
+        "Shiki anime",
+        "Shiki horror",
+        "Shiki serie",
+        "Shiki sub",
+        "Shiki ita",
+        "Shiki streaming",
+        "Shiki vampiri",
+        "Shiki watch",
+        "Sciki anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "hyakuren no haou to seiyaku no valkyria": {
+      "key": "hyakuren no haou to seiyaku no valkyria",
+      "title": "Hyakuren no Haou to Seiyaku no Valkyria",
+      "jtitle": "The Master of Ragnarok & Blesser of Einherjar",
+      "aliases": [
+        "The Master of Ragnarok",
+        "Hyakuren no Haou",
+        "Hyakuren no hauo",
+        "Hyakuren no haou seiyaku valkyria",
+        "Master of Ragnarok",
+        "Hyakuren no haou anime",
+        "Hyakuren no haou to seiyaku",
+        "Hyakuren no hauo to seiyaku",
+        "Master of ragnarok and blesser",
+        "Hyakuren no haou sub",
+        "Hyakuren no haou ita",
+        "Valkyria anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "gunslinger stratos": {
+      "key": "gunslinger stratos",
+      "title": "Gunslinger Stratos",
+      "jtitle": "Gunslinger Stratos",
+      "aliases": [
+        "Gunslinger stratos the animation",
+        "Gunslinger stratos anime",
+        "Gunslingher stratos",
+        "Gunslinger stratto",
+        "Gun slinger stratos",
+        "Gunslinger stratos ita",
+        "Gunslinger stratos sub",
+        "Gunslinger stratos serie",
+        "Gunslinger stratos streaming",
+        "Gunslinger stratos 1",
+        "Gunslingher stratos anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "seirei no moribito": {
+      "key": "seirei no moribito",
+      "title": "Seirei no Moribito",
+      "jtitle": "Moribito - Guardian of the Spirit",
+      "aliases": [
+        "Moribito Guardian of the Spirit",
+        "Moribito",
+        "Seirei no moribito anime",
+        "Seirei no moribitto",
+        "Seirei no moribito ita",
+        "Seirei no moribito sub",
+        "Seirei no moribito streaming",
+        "Moribito guardian",
+        "Seirei no moribito serie",
+        "Seirei no moribito eng",
+        "Seirei no moribito watch"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "nejimaki seirei senki tenkyou no alderamin": {
+      "key": "nejimaki seirei senki tenkyou no alderamin",
+      "title": "Nejimaki Seirei Senki: Tenkyou no Alderamin",
+      "jtitle": "Alderamin on the Sky",
+      "aliases": [
+        "Nejimaki Seirei Senki",
+        "Tenkyou no Alderamin",
+        "Nejimaki seirei senki alderamin",
+        "Alderamin on the sky anime",
+        "Tenkyou no alderamin anime",
+        "Nejimaki seirei senki tenkyou",
+        "Alderamin anime",
+        "Nejimaki seirei senki sub",
+        "Nejimaki seirei senki ita",
+        "Nejimaki seirei senki streaming",
+        "Alderamin on the sky serie"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "akikan": {
+      "key": "akikan",
+      "title": "Akikan",
+      "jtitle": "Akikan",
+      "aliases": [
+        "Akikann",
+        "Akikan anime",
+        "Akikan serie",
+        "Akikan ita",
+        "Akikan sub",
+        "Akikan streaming",
+        "Akikan watch",
+        "Akikan eps",
+        "Akikan episodes",
+        "Akikan eng",
+        "Akikan series"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "kenzen robo daimidaler": {
+      "key": "kenzen robo daimidaler",
+      "title": "Kenzen Robo Daimidaler",
+      "jtitle": "Daimidaler: Prince vs. Penguin Empire",
+      "aliases": [
+        "Daimidaler Prince vs Penguin Empire",
+        "Daimidaler",
+        "Kenzen robo",
+        "Kenzen robo daimidaler anime",
+        "Kenzen robo daimidaler ita",
+        "Kenzen robo daimidaler sub",
+        "Kenzen robo daimidaler streaming",
+        "Kenzen robo daimidaler serie",
+        "Kenzen robo daimidaller",
+        "Kenzen robo daimidaler watch",
+        "Daimidaler anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:43.902Z"
+    },
+    "kenran butou sai the mars daybreak": {
+      "key": "kenran butou sai the mars daybreak",
+      "title": "Kenran Butou Sai: The Mars Daybreak",
+      "jtitle": "Mars Daybreak",
+      "aliases": [
+        "Kenran Butou Sai",
+        "The Mars Daybreak",
+        "Mars Deibrek",
+        "Mars Deibric",
+        "Kenran Butosai",
+        "Mars Day Break",
+        "Kenran Butou Sai Mars Daybreak",
+        "Mars Daybrek",
+        "Kenran Buto Sai",
+        "Mars Daybrech"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "tales of zestiria the": {
+      "key": "tales of zestiria the",
+      "title": "Tales of Zestiria the",
+      "jtitle": "Tales of Zestiria the Cross",
+      "aliases": [
+        "Tales of Zestiria",
+        "Zestiria",
+        "Tales of Zestiria Cross",
+        "Tales of Zestirya",
+        "Tales of Zestia",
+        "Zestiria Cross",
+        "Tales of Zestiria the X",
+        "Tales of Zestiria theCross",
+        "Tales of Zestiria anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "yume oukoku to nemureru 100 nin no ouji sama": {
+      "key": "yume oukoku to nemureru 100 nin no ouji sama",
+      "title": "Yume Oukoku to Nemureru 100-nin no Ouji-sama",
+      "jtitle": "100 Sleeping Princes and the Kingdom of Dreams",
+      "aliases": [
+        "100 Sleeping Princes",
+        "Yume Oukoku",
+        "Yume 100",
+        "Kingdom of Dreams",
+        "Yume Oukoku to Nemureru 100 nin",
+        "100 Sleeping Princes and Kingdom of Dreams",
+        "Yume Oukoku 100 Ouji",
+        "Yume Oukoku 100",
+        "Yume Oukoku to Nemureru 100nin",
+        "Yume Oukoku Ouji Sama",
+        "Yume Oukoku 100 Ouji-sama"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "aguu tensai ningyou": {
+      "key": "aguu tensai ningyou",
+      "title": "Aguu: Tensai Ningyou",
+      "jtitle": "Aguu: Genius Dolls",
+      "aliases": [
+        "Aguu Genius Dolls",
+        "Aguu Tensai Ningyo",
+        "Aguu",
+        "Tensai Ningyou",
+        "Aguu Genius Doll",
+        "Agu Tensai Ningyou",
+        "Aguu Tensai Ninguo",
+        "Aguu Tensai Ningio",
+        "Aguu Genius Dolls anime",
+        "Aguu Tensai Ningyo anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "phantom in the twilight": {
+      "key": "phantom in the twilight",
+      "title": "Phantom in the Twilight",
+      "jtitle": "Phantom in the Twilight",
+      "aliases": [
+        "Fantom in the Twilight",
+        "Phantom Twilight",
+        "Phantom in Twilight",
+        "Fantom in Twilight",
+        "Phantom in the Twilait",
+        "Phantom in the Twilight anime",
+        "Fantom in the Twilait",
+        "Phanton in the Twilight",
+        "Phantom in the Twylight"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "yama no susume": {
+      "key": "yama no susume",
+      "title": "Yama no Susume",
+      "jtitle": "Encouragement of Climb",
+      "aliases": [
+        "Yama no Susume anime",
+        "Yama no Sume",
+        "Yama no Susume Climb",
+        "Yamanosusume",
+        "Yama no Susume Season",
+        "Encouragement of Climb anime",
+        "Yama no Susme",
+        "Yama no Susumme"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "joshiochi 2 kai kara onnanoko ga futtekita": {
+      "key": "joshiochi 2 kai kara onnanoko ga futtekita",
+      "title": "Joshiochi!: 2-kai kara Onnanoko ga... Futtekita!?",
+      "jtitle": "Joshiochi!: 2-kai kara Onnanoko ga... Futtekita!?",
+      "aliases": [
+        "Joshiochi",
+        "Joshiochi 2-kai",
+        "Joshiochi 2 kai",
+        "2-kai kara Onnanoko ga Futtekita",
+        "Joshiochi anime",
+        "Joshiochi 2kai",
+        "Onnanoko ga Futtekita",
+        "Joshiochi Futtekita",
+        "Joshiochi 2-kai kara Onnanoko",
+        "Joshiochi 2 kai kara"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "baki": {
+      "key": "baki",
+      "title": "Baki",
+      "jtitle": "Baki",
+      "aliases": [
+        "Baki the Grappler",
+        "Baki anime",
+        "Baki serie",
+        "Baki Netflix",
+        "Baky",
+        "Baki Hanma",
+        "Baki Grappler",
+        "Baki series",
+        "Baki Netflix anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "i want you to show me your panties with a disgusted face": {
+      "key": "i want you to show me your panties with a disgusted face",
+      "title": "I Want You To Show Me Your Panties With a Disgusted Face",
+      "jtitle": "Iya na Kao sare nagara Opantsu Misete Moraitai",
+      "aliases": [
+        "Iya na Kao sare nagara Opantsu",
+        "Iya na Kao",
+        "Iya na Kao Opantsu",
+        "I Want You To Show Me Your Panties",
+        "Iya na Kao sare nagara",
+        "Opantsu Misete Moraitai",
+        "Iya na Kao sare nagara Opantsu Misete",
+        "Iya na Kao show me panties",
+        "Iya na Kao Opantsu anime",
+        "Iya na Kao sare nagara Opantsu anime"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "tears to tiara": {
+      "key": "tears to tiara",
+      "title": "Tears to Tiara",
+      "jtitle": "Tears to Tiara",
+      "aliases": [
+        "Tears to Tiara anime",
+        "Tears of Tiara",
+        "Tears to Tyara",
+        "Tears to Tiara series",
+        "Tear to Tiara",
+        "Tears to Tiarra",
+        "Tears to Tiara fantasy",
+        "Tears to Tiara eng",
+        "Tears to Tiara ITA"
+      ],
+      "updatedAt": "2026-12-07T10:00:49.952Z"
+    },
+    "super lovers": {
+      "key": "super lovers",
+      "title": "Super Lovers",
+      "jtitle": "Super Lovers",
+      "aliases": [
+        "SuperLover",
+        "Super Lover",
+        "Supa Lovers",
+        "Super Luvers",
+        "Super Lovars",
+        "Super Luvars",
+        "Super Lovers anime",
+        "Super Lovers sub ita",
+        "Superlovers"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "dramatical murder": {
+      "key": "dramatical murder",
+      "title": "DRAMAtical Murder",
+      "jtitle": "DRAMAtical Murder",
+      "aliases": [
+        "DramaticalMurder",
+        "Drammatical Murder",
+        "Dramatica Murder",
+        "Dramatical Murder anime",
+        "Dramatical Marder",
+        "Dramatical Murda",
+        "Drammatical Marder",
+        "Dramatical Murder sub"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "wolf children ame e yuki i bambini lupo": {
+      "key": "wolf children ame e yuki i bambini lupo",
+      "title": "Wolf Children - Ame e Yuki i bambini lupo",
+      "jtitle": "Ookami Kodomo no Ame to Yuki",
+      "aliases": [
+        "Wolf Children",
+        "Wolf Children Ame e Yuki",
+        "I bambini lupo",
+        "Ookami Kodomo",
+        "Wolf Children ita",
+        "Wolf Children film",
+        "Wolf Children bambini lupo",
+        "Wolf Cildren",
+        "Ookami Kodomo no Ame",
+        "Wolf Children subs"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "asagao to kase san": {
+      "key": "asagao to kase san",
+      "title": "Asagao to Kase-san.",
+      "jtitle": "Asagao to Kase-san.",
+      "aliases": [
+        "Asagao to Kase-san",
+        "Asagao to Kasesan",
+        "Kase-san",
+        "Asagao e Kase-san",
+        "Asagao Kase san",
+        "Asagao to Kase san anime",
+        "Asagao to Kase-san ova",
+        "Asagao to Kase san sub ita",
+        "Asagao to Kasesan sub",
+        "Asagao kase"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "shinya tensai bakabon": {
+      "key": "shinya tensai bakabon",
+      "title": "Shinya! Tensai Bakabon",
+      "jtitle": "Late night! The Genius Bakabon",
+      "aliases": [
+        "Shinya Tensai Bakabon",
+        "Tensai Bakabon",
+        "Shinya Tensai Bakabon anime",
+        "Shinya Tensai Bakabon ita",
+        "Shinya Tensai Bakabon sub",
+        "Shinya Tensai Bacabon",
+        "Sinya Tensai Bakabon",
+        "Shinya Tensai Bakabon serie",
+        "Bakabon anime",
+        "Late night Tensai Bakabon"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "ani ni tsukeru kusuri wa nai": {
+      "key": "ani ni tsukeru kusuri wa nai",
+      "title": "Ani ni Tsukeru Kusuri wa Nai",
+      "jtitle": "Ani ni Tsukeru Kusuri wa Nai",
+      "aliases": [
+        "Ani ni Tsukeru Kusuri",
+        "Ani ni Tsukeru",
+        "Ani ni Tsukeru Kusuri wa Nai anime",
+        "Anini Tsukeru Kusuri wa Nai",
+        "Ani ni Tsukeru Kusuri wa Nai sub ita",
+        "Ani ni Tsukeru Kusuri wa Nai ita",
+        "Ani ni Tsukeru Kusuri wa Nai serie"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "sirius the jaeger": {
+      "key": "sirius the jaeger",
+      "title": "Sirius the Jaeger",
+      "jtitle": "Sirius",
+      "aliases": [
+        "Sirius the Jeger",
+        "Sirius Jaeger",
+        "Sirius the Yaeger",
+        "Sirius the Jager",
+        "Sirius the Jaeger anime",
+        "Sirius the Jaeger ita",
+        "Sirius the Jaeger sub ita",
+        "Sirius the Jaeger serie",
+        "Sirius the Jaeger sub"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "free take your marks": {
+      "key": "free take your marks",
+      "title": "Free!: Take Your Marks",
+      "jtitle": "Free! -Take Your Marks",
+      "aliases": [
+        "Free Take Your Marks",
+        "Free Take Your Marks anime",
+        "Free Take Your Marks ita",
+        "Free Take Your Marks sub ita",
+        "Free Movie Take Your Marks",
+        "Free Take Your Marks film",
+        "Free Take Your Marks sub",
+        "Free Take Your Mark",
+        "Free Take Your Marks movie",
+        "Free Take Your Marks film ita"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "godzilla 2 kessen kidou zoushoku toshi": {
+      "key": "godzilla 2 kessen kidou zoushoku toshi",
+      "title": "Godzilla 2: Kessen Kidou Zoushoku Toshi",
+      "jtitle": "Godzilla: City on the Edge of Battle",
+      "aliases": [
+        "Godzilla City on the Edge of Battle",
+        "Godzilla 2 Kessen Kidou Zoushoku Toshi",
+        "Godzilla Kessen Kidou Zoushoku Toshi",
+        "Godzilla 2 anime",
+        "Godzilla 2 film",
+        "Godzilla 2 ita",
+        "Godzilla City on the Edge of Battle ita",
+        "Godzilla 2 sub ita",
+        "Godzilla 2 film sub",
+        "Godzilla 2 Kessen"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
+    },
+    "jinrui wa suitai shimashita": {
+      "key": "jinrui wa suitai shimashita",
+      "title": "Jinrui wa Suitai Shimashita",
+      "jtitle": "Humanity Has Declined",
+      "aliases": [
+        "Jinrui wa Suitai Shimashita anime",
+        "Jinrui wa Suitai Shimashita ita",
+        "Jinrui wa Suitai Shimashita sub",
+        "Jinrui wa Suitai Shimashita sub ita",
+        "Jinrui wa Suitai Shimashita serie",
+        "Jinrui wa Suitai",
+        "Humanity Has Declined anime",
+        "Jinrui wa Suitai Shimashita eng sub"
+      ],
+      "updatedAt": "2026-12-07T10:00:58.362Z"
     }
   },
   "searchIndex": {},
@@ -16845,6 +17383,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637658374-n9buh",
+      "timestamp": "2026-12-07T10:00:58.362Z",
+      "section": "anime",
+      "summary": "Indicizzate 841 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637636136-gfquo",
       "timestamp": "2026-12-07T10:00:36.127Z",
