@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 94,
-  "updatedAt": "2026-12-07T09:57:51.134Z",
+  "version": 95,
+  "updatedAt": "2026-12-07T09:57:59.786Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -10663,9 +10663,16 @@
         "Saiky Kusuo",
         "Saiki Kuso",
         "Saki Kusuo",
-        "Saiki Kusuo no Saian"
+        "Saiki Kusuo no Saian",
+        "Saiki Kusuo no Psi Nan",
+        "The Disastrous Life of Saiki K",
+        "Saiki Kusuo anime",
+        "Saiki Kusuo no Psi-nan ita",
+        "Saiki Kusuo no Psi-nan sub",
+        "Saiki Kusuo no Nan streaming",
+        "Saiki K anime"
       ],
-      "updatedAt": "2026-12-07T09:57:40.858Z"
+      "updatedAt": "2026-12-07T09:57:54.132Z"
     },
     "god eater": {
       "key": "god eater",
@@ -11112,6 +11119,518 @@
         "shaman king flouers"
       ],
       "updatedAt": "2026-12-07T09:57:51.134Z"
+    },
+    "itou junji collection": {
+      "key": "itou junji collection",
+      "title": "Itou Junji: Collection",
+      "jtitle": "The Junji Ito Collection",
+      "aliases": [
+        "Junji Ito Collection",
+        "Ito Junji",
+        "Junji Ito Horror",
+        "Ito Junji Collection",
+        "Itu Junji",
+        "Giunji Ito",
+        "Junji Ito Anime",
+        "Ito Junji Colletion",
+        "Junji Ito Raccolta",
+        "Itou Junji Horror"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "sanrio danshi": {
+      "key": "sanrio danshi",
+      "title": "Sanrio Danshi",
+      "jtitle": "Sanrio Boys",
+      "aliases": [
+        "Sanrio Danshi Anime",
+        "Sanrio Danchi",
+        "Sanrio Boys Anime",
+        "Sanrio Dansi",
+        "Sanrio Danshi sub ita",
+        "Sanrio Danshi serie",
+        "Sanrio Danci",
+        "Sanrio Danzhi",
+        "Sanrio Boys Sanrio Danshi"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "citrus": {
+      "key": "citrus",
+      "title": "Citrus",
+      "jtitle": "Citrus",
+      "aliases": [
+        "Citrus Anime",
+        "Citrus Yuri",
+        "Citrus Serie",
+        "Citrus Sub Ita",
+        "Citrus Manga Anime",
+        "Sitrus",
+        "Citrus Anime Italia",
+        "Citrus yuri anime",
+        "Citrus Aihara",
+        "Citrus Mei Yuzu"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "slow start": {
+      "key": "slow start",
+      "title": "Slow Start",
+      "jtitle": "Slow Start",
+      "aliases": [
+        "Slow Start Anime",
+        "Slow Start Ita",
+        "Slow Start Slice of Life",
+        "Slow Start Sub",
+        "Slow Start Series",
+        "Slo Start",
+        "Slow Start Anime Italia",
+        "Slow Start Hana",
+        "Slow Start 2018",
+        "Slow Start Doga Kobo"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "cardcaptor sakura": {
+      "key": "cardcaptor sakura",
+      "title": "Cardcaptor Sakura",
+      "jtitle": "Cardcaptor Sakura",
+      "aliases": [
+        "Sakura",
+        "Card Captor Sakura",
+        "Sakura Pescatrice di Carte",
+        "Cardcaptor Sakura Clear Card",
+        "Cardcaptor",
+        "Sakura Cardcaptor",
+        "Sakura Anime",
+        "Cardcaptor Sakura Ita",
+        "Sakura Card Captor",
+        "CardcaptorSakura"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "gakuen babysitters": {
+      "key": "gakuen babysitters",
+      "title": "Gakuen Babysitters",
+      "jtitle": "School Babysitters",
+      "aliases": [
+        "Gakuen Babysitters Anime",
+        "Gakuen Babysitters Ita",
+        "School Babysitters Anime",
+        "Gakuen Babysitter",
+        "Gakuen Babisitters",
+        "School Babysitters Sub Ita",
+        "Gakuen Babysitter Anime",
+        "Gakuen Baby Sitters",
+        "Gakuen Babysitters Series"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "kokkoku": {
+      "key": "kokkoku",
+      "title": "Kokkoku",
+      "jtitle": "Kokkoku",
+      "aliases": [
+        "Kokkoku Anime",
+        "Kokkoku Moment by Moment",
+        "Kokkoku Ita",
+        "Kokkoku Series",
+        "Kokkoku Sub Ita",
+        "Kokoku",
+        "Kokkoku Anime Italia",
+        "Kokkoku Manga Anime",
+        "Kokkoku Time Stop",
+        "Kokkoku AAV"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "basilisk ouka ninpouchou": {
+      "key": "basilisk ouka ninpouchou",
+      "title": "Basilisk: Ouka Ninpouchou",
+      "jtitle": "Basilisk: The Ouka Ninja Scrolls",
+      "aliases": [
+        "Basilisk Ouka Ninpouchou",
+        "Basilisk The Ouka Ninja Scrolls",
+        "Basilisk Ouka",
+        "Basilisk 2",
+        "Basilisk Ninpouchou",
+        "Basilisk Ouka Ninpou",
+        "Basilisk Ouka Ninja Scrolls",
+        "Basilisk Ouka Ita",
+        "Basilisk Ouka Anime",
+        "Basilisk Ouka Ninpucho"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "damepri anime caravan": {
+      "key": "damepri anime caravan",
+      "title": "DamePri Anime Caravan",
+      "jtitle": "Dame x Prince Anime Caravan",
+      "aliases": [
+        "DamePri",
+        "Dame x Prince",
+        "DamePri Anime",
+        "Dame Pri",
+        "Dame Prince Anime",
+        "Damepri Caravan",
+        "Dame Prince Anime Caravan",
+        "Damepri Sub Ita",
+        "Dame Prince Ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "ryuuou no oshigoto": {
+      "key": "ryuuou no oshigoto",
+      "title": "Ryuuou no Oshigoto",
+      "jtitle": "The Ryuo's Work is Never Done",
+      "aliases": [
+        "Ryuou no Oshigoto",
+        "Ryuo no Oshigoto",
+        "Ryuou no Oshigoto Anime",
+        "Ryuuou no Oshigoto Anime",
+        "Ryuuo no Oshigoto",
+        "Ryuuou no Oshigoto Ita",
+        "Ryuuou no Oshigoto Sub",
+        "Ryuuo no Oshigoto Anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:49.279Z"
+    },
+    "marchen madchen": {
+      "key": "marchen madchen",
+      "title": "Marchen Madchen",
+      "jtitle": "Märchen Mädchen",
+      "aliases": [
+        "Maerchen Maedchen",
+        "Marchen Madken",
+        "Merken Madchen",
+        "Marchen Madchen anime",
+        "Fairytale Girls",
+        "Maerchen Madchen",
+        "Marchen Madchen sub",
+        "Marchen Madchen ita",
+        "Marchen Madcen"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "hakyuu houshin engi": {
+      "key": "hakyuu houshin engi",
+      "title": "Hakyuu Houshin Engi",
+      "jtitle": "Hakyu Hoshin Engi",
+      "aliases": [
+        "Hakiu Hoshin Engi",
+        "Houshin Engi",
+        "Hakyu Hoshin Engi anime",
+        "Hakyuu Houshin Engi ita",
+        "Hoshin Engi",
+        "Hakyuu Houshin",
+        "Hakiu Houshin Engi",
+        "Hakyuu Hoshin"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "hakata tonkotsu ramens": {
+      "key": "hakata tonkotsu ramens",
+      "title": "Hakata Tonkotsu Ramens",
+      "jtitle": "Hakata Tonkotsu Ramens",
+      "aliases": [
+        "Hakata Tonkotsu Ramens anime",
+        "Hakata Tonkotsu Ramen",
+        "Hakata Tonkotsu",
+        "Hakata Tonkotsu Ramens ita",
+        "Hakata Tonkotsu Ramens sub",
+        "Hakata Tonkotzu Ramens",
+        "Hakata Tonkotsu Ramence",
+        "Tonkotsu Ramens",
+        "Hakata Tonkotsu Ramns"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "beatless": {
+      "key": "beatless",
+      "title": "Beatless",
+      "jtitle": "Beatless",
+      "aliases": [
+        "Beatless anime",
+        "Beatles anime",
+        "Beatless ita",
+        "Beatless sub",
+        "Bitless",
+        "Beatles",
+        "Beatless serie",
+        "Beatless streaming",
+        "Beatles anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "yuru camp": {
+      "key": "yuru camp",
+      "title": "Yuru Camp△",
+      "jtitle": "Laid-Back Camp",
+      "aliases": [
+        "Yuru Camp",
+        "Laid Back Camp",
+        "Yuru Camp anime",
+        "Yuru Kamp",
+        "Yuru Camp ita",
+        "Yuru Camp sub",
+        "Yuru Canp",
+        "Yuru Campu",
+        "Yuru Camp delta",
+        "Yuru Camp serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "sora yori mo tooi basho": {
+      "key": "sora yori mo tooi basho",
+      "title": "Sora yori mo Tooi Basho",
+      "jtitle": "A Place Further Than The Universe",
+      "aliases": [
+        "Sora yori",
+        "Sora yori mo Tooi Basho anime",
+        "Sora yori mo Tooi Basho ita",
+        "Sora yori mo Tooi Basho sub",
+        "Sora yori mo Tooi Basho streaming",
+        "Sora yori mo Toi Basho",
+        "A Place Further Than Universe",
+        "Sora yori mo Tooi Bascio"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "nanatsu no bitoku": {
+      "key": "nanatsu no bitoku",
+      "title": "Nanatsu no Bitoku",
+      "jtitle": "The Seven Heavenly Virtues",
+      "aliases": [
+        "Nanatsu no Bitoku anime",
+        "Nanatsu no Bitoku ita",
+        "Nanatsu no Bitoku sub",
+        "Nanatsu Bitoku",
+        "Seven Heavenly Virtues",
+        "Nanatsu no Bitoku streaming",
+        "Nanatsu no Bitoku serie",
+        "Nanatsu no Bytoku"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "mitsuboshi colors": {
+      "key": "mitsuboshi colors",
+      "title": "Mitsuboshi Colors",
+      "jtitle": "Mitsuboshi Colors",
+      "aliases": [
+        "Mitsuboshi Colors anime",
+        "Mitsuboshi Colors ita",
+        "Mitsuboshi Colors sub",
+        "Mitsuboshi Colours",
+        "Mitsuboshi Color",
+        "Mitsuboshi Colors streaming",
+        "Mitsuboshi Colors serie",
+        "Mitsuboshi Colurs",
+        "Mitsuboshi Colores"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "miira no kaikata": {
+      "key": "miira no kaikata",
+      "title": "Miira no Kaikata",
+      "jtitle": "How to Keep a Mummy",
+      "aliases": [
+        "Miira no Kaikata anime",
+        "Miira no Kaikata ita",
+        "Miira no Kaikata sub",
+        "Miira no Kaikata streaming",
+        "Miira no Kaikata serie",
+        "Miira no Kaikata sub ita",
+        "Miira no Kaikata ep"
+      ],
+      "updatedAt": "2026-12-07T09:57:54.132Z"
+    },
+    "koi wa ameagari no you ni": {
+      "key": "koi wa ameagari no you ni",
+      "title": "Koi wa Ameagari no You ni",
+      "jtitle": "After the Rain",
+      "aliases": [
+        "Koi wa Ameagari",
+        "Ameagari",
+        "Koi wa Ameagari no Yoni",
+        "Koi wa Ameagari no Yo ni",
+        "Kois wa Ameagari",
+        "After the Rain anime",
+        "Amagari no You ni",
+        "Koi wa Ameagari no Juni",
+        "Koiwaameagari",
+        "Koi wa ameagari no youni",
+        "Ameagari no you ni"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "fate extra last encore": {
+      "key": "fate extra last encore",
+      "title": "Fate/Extra Last Encore",
+      "jtitle": "Fate/Extra Last Encore",
+      "aliases": [
+        "Fate Extra",
+        "Fate Extra Last Encore",
+        "Fate/Extra",
+        "Fate Extra LastEncore",
+        "FateExtra Last Encore",
+        "Fate Extra Last Oncore",
+        "Fete Extra",
+        "Fate Last Encore",
+        "FateExtra",
+        "Fate Extr",
+        "Fate Extra Last Ancore",
+        "Fate Extra Last Encor"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "grancrest senki": {
+      "key": "grancrest senki",
+      "title": "Grancrest Senki",
+      "jtitle": "Record of Grancrest War",
+      "aliases": [
+        "Grancrest",
+        "Gran Crest Senki",
+        "Record of Grancrest",
+        "Grancrest Senchi",
+        "Grancret Senki",
+        "Grancres Senki",
+        "Grancrest Senky",
+        "Record of Gran crest War",
+        "Grancrest war",
+        "Gran crest"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "darling in the franxx": {
+      "key": "darling in the franxx",
+      "title": "Darling in the FranXX",
+      "jtitle": "DARLING in the FRANXX",
+      "aliases": [
+        "FranXX",
+        "Darling in the Franx",
+        "Darling in the Franxx anime",
+        "Darling in Franxx",
+        "Darling in the Franks",
+        "Darling in the Frankxx",
+        "Darling in the Franxxs",
+        "Darling in da Franxx",
+        "Darling in the Frannxx",
+        "Darling in the Fran xx",
+        "Darling in the Frank"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "overlord": {
+      "key": "overlord",
+      "title": "Overlord",
+      "jtitle": "Overlord",
+      "aliases": [
+        "Overlord anime",
+        "Over lord",
+        "Overlord ita",
+        "Ovelord",
+        "Overlod",
+        "Overload",
+        "Overlord sub",
+        "Over Lord anime",
+        "Overlrod",
+        "Overloard",
+        "Ovelrod"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "death march kara hajimaru isekai kyousoukyoku": {
+      "key": "death march kara hajimaru isekai kyousoukyoku",
+      "title": "Death March kara Hajimaru Isekai Kyousoukyoku",
+      "jtitle": "Death March to the Parallel World Rhapsody",
+      "aliases": [
+        "Death March",
+        "Death March Isekai",
+        "Death March kara Hajimaru",
+        "Death March anime",
+        "Death March Kyousoukyoku",
+        "Death March Isekai Kyousoukyoku",
+        "Death March Kiosoukyoku",
+        "Death March kara Hajimaru Isekai",
+        "Death March Parallell World",
+        "DeathMarch",
+        "Death March kyosoukyoku"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "killing bites": {
+      "key": "killing bites",
+      "title": "Killing Bites",
+      "jtitle": "Killing Bites",
+      "aliases": [
+        "KillingBites",
+        "Kiling Bites",
+        "Killing Baites",
+        "Killing Bytes",
+        "Killing Bite",
+        "Chilling Bites",
+        "Killing Baits",
+        "Killing Bitess",
+        "Kiling Baites",
+        "Killing Bites anime",
+        "Kylling Bites"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "ramen daisuki koizumi san": {
+      "key": "ramen daisuki koizumi san",
+      "title": "Ramen Daisuki Koizumi-san",
+      "jtitle": "Ms. Koizumi Loves Ramen Noodles",
+      "aliases": [
+        "Ramen Daisuki Koizumi san",
+        "Koizumi san",
+        "Ramen Daisuki Koizumi",
+        "Ms Koizumi",
+        "Ramen Daisuki",
+        "Ramen Daisuki Koizumisan",
+        "Ramen Koizumi",
+        "Ramen Daisuki Koizumisan anime",
+        "Ramen Daisuki Koizumi san anime",
+        "Ms Koizumi Loves Ramen"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "idolish7": {
+      "key": "idolish7",
+      "title": "IDOLiSH7",
+      "jtitle": "IDOLiSH7",
+      "aliases": [
+        "Idolish 7",
+        "Idolish",
+        "Idolish seven",
+        "Idolish7 anime",
+        "Idolishseven",
+        "Idolish 7 anime",
+        "Idolish-7",
+        "Idolish seven anime",
+        "Idolish seve",
+        "Idol ish 7",
+        "Idolish7 ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
+    },
+    "hakumei to mikochi": {
+      "key": "hakumei to mikochi",
+      "title": "Hakumei to Mikochi",
+      "jtitle": "Hakumei and Mikochi",
+      "aliases": [
+        "Hakumei Mikochi",
+        "Hakumei e Mikochi",
+        "Hakumei e Mikochi anime",
+        "Hakumei to Mikochi anime",
+        "Hakumey to Mikochi",
+        "Hakumei to Micochi",
+        "Hakumei to Mikoci",
+        "Hakumei to Mikochy",
+        "Hakumei and Micochi",
+        "Hakumei to Mikotchi"
+      ],
+      "updatedAt": "2026-12-07T09:57:59.786Z"
     }
   },
   "searchIndex": {},
@@ -11154,6 +11673,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637479788-eliy4",
+      "timestamp": "2026-12-07T09:57:59.786Z",
+      "section": "anime",
+      "summary": "Indicizzate 452 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637471136-irioi",
       "timestamp": "2026-12-07T09:57:51.134Z",
