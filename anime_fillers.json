@@ -1871,6 +1871,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "l attacco dei giganti",
+    "mal_id": 16498,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "le bizzarre avventure di jojo steel ball run",
     "mal_id": 61469,
     "fillerEpisodes": []
@@ -1919,6 +1924,13 @@
     "normalizedTitle": "mirai nikki",
     "mal_id": 10620,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "miss kobayashi s dragon maid",
+    "mal_id": 33206,
+    "fillerEpisodes": [
+      13
+    ]
   },
   {
     "normalizedTitle": "mission yozakura family 2 part 2",
@@ -2285,6 +2297,36 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "occultic nine",
+    "mal_id": 32962,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "oda nobuna no yabou",
+    "mal_id": 11933,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "ojisan and marshmallow",
+    "mal_id": 31848,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "okusama ga seitokaichou",
+    "mal_id": 28819,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "okusama ga seitokaichou 2",
+    "mal_id": 32603,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "omamori himari",
+    "mal_id": 6324,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "one piece",
     "mal_id": 21,
     "fillerEpisodes": [
@@ -2386,6 +2428,31 @@
       1029,
       1030
     ]
+  },
+  {
+    "normalizedTitle": "one punch man",
+    "mal_id": 30276,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "one room",
+    "mal_id": 34392,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "oneechan ga kita",
+    "mal_id": 20931,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "ookami shoujo to kuro ouji",
+    "mal_id": 23673,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "orange",
+    "mal_id": 32729,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "overgeared",
@@ -2545,6 +2612,16 @@
   {
     "normalizedTitle": "to be hero",
     "mal_id": 34009,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "tokyo ghoul",
+    "mal_id": 22319,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "tokyo ghoul a",
+    "mal_id": 27899,
     "fillerEpisodes": []
   },
   {
