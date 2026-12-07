@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 149,
-  "updatedAt": "2026-12-07T10:06:48.607Z",
+  "version": 152,
+  "updatedAt": "2026-12-07T10:07:12.880Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -24791,6 +24791,517 @@
         "Xing Chen"
       ],
       "updatedAt": "2026-12-07T10:06:48.607Z"
+    },
+    "wakaba girl": {
+      "key": "wakaba girl",
+      "title": "Wakaba*Girl",
+      "jtitle": "Wakaba Girl",
+      "aliases": [
+        "WakabaGirl",
+        "Wakaba Gurl",
+        "Wacaba Girl",
+        "Wakaba-Girl",
+        "Wakaba Garu",
+        "Wakabagir",
+        "Wakaba Girl anime",
+        "Wakaba Gril",
+        "WakabaG"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "angel heart": {
+      "key": "angel heart",
+      "title": "Angel Heart",
+      "jtitle": "Angel Heart",
+      "aliases": [
+        "AngelHart",
+        "Anjel Heart",
+        "Enjel Heart",
+        "Angelo Heart",
+        "Angel Hert",
+        "Angel Heart anime",
+        "Angel Hrt",
+        "AngelHear",
+        "Angelheart"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "idaten jump": {
+      "key": "idaten jump",
+      "title": "Idaten Jump",
+      "jtitle": "Idaten Jump",
+      "aliases": [
+        "IdatenJump",
+        "IdatenJamp",
+        "Idaten Giump",
+        "Idaten Zump",
+        "Idaten Giamp",
+        "IdatenJum",
+        "Idaten Djump",
+        "Idaten Jum"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "la legge di ueki": {
+      "key": "la legge di ueki",
+      "title": "La legge di Ueki",
+      "jtitle": "Ueki no Housoku",
+      "aliases": [
+        "Ueki no Hosoiku",
+        "La legge di Ueky",
+        "Lalegge di Ueki",
+        "Ueki Housoku",
+        "La legge di Ueki anime",
+        "Ueki no Howsoku",
+        "Ueky no Housoku",
+        "La legge di Uek"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "soukyuu no fafner right of left single program": {
+      "key": "soukyuu no fafner right of left single program",
+      "title": "Soukyuu no Fafner: Right of Left - Single Program",
+      "jtitle": "Soukyuu no Fafner: Right of Left - Single Program",
+      "aliases": [
+        "Soukyuu no Fafner Right of Left",
+        "Fafner Right of Left",
+        "Soukyuu no Fafner Right of Left Single Program",
+        "Fafner ROL",
+        "Sokyu no Fafner Right of Left",
+        "Fafner Right of Left SP",
+        "Fafner Left of Right",
+        "Soukyuu no Fafner ROL",
+        "Sokyuno Fafner Right of Left",
+        "Fafner Right of Left OVA"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "soukyuu no fafner dead aggressor": {
+      "key": "soukyuu no fafner dead aggressor",
+      "title": "Soukyuu no Fafner: Dead Aggressor",
+      "jtitle": "Fafner of the Blue Sky",
+      "aliases": [
+        "Soukyuu no Fafner Dead Aggressor",
+        "Fafner Dead Aggressor",
+        "Sokyu no Fafner",
+        "Fafner DeadAgresor",
+        "Soukyuu no Fafner",
+        "Fafner Dead Agressor",
+        "Fafner Blu Sky",
+        "Fafner Dead Agresor",
+        "Soukyu no Fafner"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "ayashi no ceres": {
+      "key": "ayashi no ceres",
+      "title": "Ayashi no Ceres",
+      "jtitle": "Ceres, Celestial Legend",
+      "aliases": [
+        "Ceres Celestial Legend",
+        "Ayashi no Seres",
+        "Ayashi no Ceresis",
+        "Ceres Leggenda Celeste",
+        "Ayashi no Ceres anime",
+        "Ayashino Ceres",
+        "Ayashi no Cers",
+        "Aiasci no Ceres",
+        "Ceres Celestial"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "romantica clock": {
+      "key": "romantica clock",
+      "title": "Romantica Clock",
+      "jtitle": "Romantica Clock",
+      "aliases": [
+        "Romantica Cloc",
+        "Romantica Clok",
+        "Romantika Clock",
+        "RomanticaClk",
+        "RomanticaClock",
+        "Romantica Clocck",
+        "Romantica Klock",
+        "Romantika Clok",
+        "Romantica Clock anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "chrono crusade": {
+      "key": "chrono crusade",
+      "title": "Chrono Crusade",
+      "jtitle": "Chrno Crusade",
+      "aliases": [
+        "Chronocrusade",
+        "Cronocrusade",
+        "Chrono Crusad",
+        "Crono Crusade",
+        "Chrono Crusader",
+        "Chrno Crusad",
+        "Chrono Crusade anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "shirokuma cafe": {
+      "key": "shirokuma cafe",
+      "title": "Shirokuma Cafe",
+      "jtitle": "Polar Bear Cafe",
+      "aliases": [
+        "Shirokuma Kafe",
+        "ShirokumaCafe",
+        "Polar Bear Cafe anime",
+        "Sirokuma Cafe",
+        "Shirokuma Kaffe",
+        "Shirokuma Caffe",
+        "PolarBearCafe",
+        "Shirokuma Kafe anime"
+      ],
+      "updatedAt": "2026-12-07T10:06:56.717Z"
+    },
+    "log horizon": {
+      "key": "log horizon",
+      "title": "Log Horizon",
+      "jtitle": "Log Horizon: Entaku Houkai",
+      "aliases": [
+        "Log Horizon Entaku Houkai",
+        "Log Horizon Ita",
+        "Log Horison",
+        "LogHorizion",
+        "Log Horizzon",
+        "Log Horizont",
+        "Log Horyzon",
+        "Log Horyson",
+        "Logh Horizon",
+        "Log Horison Entaku"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "tetsuwan birdy": {
+      "key": "tetsuwan birdy",
+      "title": "Tetsuwan Birdy",
+      "jtitle": "Birdy the Mighty",
+      "aliases": [
+        "Tetsuwan Birdi",
+        "Tesuwan Birdy",
+        "Tetsuwan Birdy The Mighty",
+        "Tetsuwan Birdy Ita",
+        "Tetsuwan Bardi",
+        "Tetsuwan Birdy Serie",
+        "Tetsuwan Birdy Sub",
+        "Birdy The Mity",
+        "Tetsuwan Birdey"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "tetsuwan birdy decode": {
+      "key": "tetsuwan birdy decode",
+      "title": "Tetsuwan Birdy Decode:02",
+      "jtitle": "Birdy the Mighty: Decode 02",
+      "aliases": [
+        "Tetsuwan Birdy Decode",
+        "Tetsuwan Birdy Decode 02",
+        "Birdy the Mighty Decode",
+        "Tetsuwan Birdy Decode Ita",
+        "Tetsuwan Birdy Decode Sub",
+        "Tetsuwan Birdi Decode",
+        "Tetsuwan Birdy Dekode",
+        "Birdy The Mighty Dekode",
+        "Birdy Decode",
+        "Tetsuwan Birdy 02",
+        "Tetsuwan Birdy Decode02"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "ne zha": {
+      "key": "ne zha",
+      "title": "Ne Zha",
+      "jtitle": "Nezha Zhi Mo Tong Jiang Shi",
+      "aliases": [
+        "Nezha",
+        "Ne Zha Ita",
+        "Ne Zha Sub",
+        "Nezha Movie",
+        "Ne Zha Film",
+        "Necha",
+        "Ne Zha Animated",
+        "Ne Zha Chinese Anime",
+        "Ne Zha 2019"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "uzaki chan wa asobitai": {
+      "key": "uzaki chan wa asobitai",
+      "title": "Uzaki-chan wa Asobitai",
+      "jtitle": "Uzaki-chan Wants to Hang Out",
+      "aliases": [
+        "Uzaki-chan",
+        "Uzaki Chan",
+        "Uzaki Chan Wants to Hang Out",
+        "Uzaki Chan Ita",
+        "Uzaki Chan Sub",
+        "Usaki Chan",
+        "Uzaki Chan Wa Asobitai Ita",
+        "Uzaki Chan Asobitai",
+        "Uzaki Chan Anime",
+        "Uzaki Chan wa Assobitai"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "i cavalieri dello zodiaco": {
+      "key": "i cavalieri dello zodiaco",
+      "title": "I Cavalieri dello Zodiaco",
+      "jtitle": "Saint Seiya: Knights of the Zodiac",
+      "aliases": [
+        "Saint Seiya",
+        "Knights of the Zodiac",
+        "I Cavalieri Dello Zodiaco Ita",
+        "Saint Seiya Ita",
+        "Saint Seiya Sub",
+        "Cavalieri dello Zodiaco",
+        "Saint Seija",
+        "Saint Seia",
+        "Cavalieri Zodiaco"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "ginyuu mokushiroku meine liebe": {
+      "key": "ginyuu mokushiroku meine liebe",
+      "title": "Ginyuu Mokushiroku Meine Liebe",
+      "jtitle": "Ginyuu Mokushiroku Meine Liebe",
+      "aliases": [
+        "Meine Liebe",
+        "Ginyuu Mokushiroku",
+        "Ginyuu Mokushiroku Meine Liebe Ita",
+        "Ginyu Mokushiroku",
+        "Ginyuu Mokushiroku Meine Libe",
+        "Ginyu Mokushiroku Meine Liebe",
+        "Ginyuu Mokushiroku Anime",
+        "Meine Liebe Anime",
+        "Ginyuu Mokushiroku Sub",
+        "Giniu Mokushiroku"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "wizard barristers": {
+      "key": "wizard barristers",
+      "title": "Wizard Barristers",
+      "jtitle": "Wizard Barristers: Benmashi Cecil",
+      "aliases": [
+        "Wizard Barristers Benmashi Cecil",
+        "Wizard Barristers Ita",
+        "Wizard Barristers Sub",
+        "Wizard Baristers",
+        "Wizard Barrister",
+        "Benmashi Cecil",
+        "Wizard Barristers Anime",
+        "Wizard Baristers Cecil",
+        "Wizzard Barristers",
+        "Wizard Barrister Benmashi"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "tower of god": {
+      "key": "tower of god",
+      "title": "Tower of God",
+      "jtitle": "Kami no Tou",
+      "aliases": [
+        "Tower of God Ita",
+        "Tower of God Sub",
+        "Tower of God Anime",
+        "Tower Of God Crunchyroll",
+        "Tower of God Tog",
+        "Tauer of God",
+        "Tower of God Sub Ita",
+        "Kami no To",
+        "Tower Of God Webtoon"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "flowers of evil": {
+      "key": "flowers of evil",
+      "title": "Flowers of Evil",
+      "jtitle": "Aku no Hana",
+      "aliases": [
+        "Flowers of Evil Ita",
+        "Flowers of Evil Sub",
+        "Aku no Hana Anime",
+        "Flowers of Evil Anime",
+        "Aku no Hana Ita",
+        "Flowers of Evil Sub Ita",
+        "Flower of Evil",
+        "Aku no Hana Serie",
+        "Flowers of Evil Horror"
+      ],
+      "updatedAt": "2026-12-07T10:07:01.732Z"
+    },
+    "saint seiya omega": {
+      "key": "saint seiya omega",
+      "title": "Saint Seiya Omega",
+      "jtitle": "Saint Seiya Omega",
+      "aliases": [
+        "Cavalieri dello Zodiaco Omega",
+        "Saint Seiya O",
+        "I cavalieri dello zodiaco omega",
+        "Seinto Seiya Omega",
+        "Saint Seiya Omegha",
+        "Saintseiya Omega",
+        "Saint Seia Omega",
+        "SS Omega",
+        "Cavalieri Zodiaco Omega"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "hi scoool seha girls": {
+      "key": "hi scoool seha girls",
+      "title": "Hi☆sCoool! SeHa Girls",
+      "jtitle": "Hi☆sCoool! SeHa Girls",
+      "aliases": [
+        "Hi Scoool SeHa Girls",
+        "Seha Girls",
+        "Hi School Seha Girls",
+        "Hischool Seha Girls",
+        "Seha Girls Anime",
+        "Hi Scoool Seha",
+        "Seha Garls",
+        "Sega Hard Girls",
+        "Hi Scoool Sega Girls"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "earthian": {
+      "key": "earthian",
+      "title": "Earthian",
+      "jtitle": "Earthian",
+      "aliases": [
+        "Eartian",
+        "Earth ian",
+        "Eart ian",
+        "Eartyan",
+        "Earthian OAV",
+        "Earthian anime",
+        "Eartiyan",
+        "Earthyan",
+        "Earthian manga"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "arete hime": {
+      "key": "arete hime",
+      "title": "Arete Hime",
+      "jtitle": "Princess Arete",
+      "aliases": [
+        "Principessa Arete",
+        "Aretehime",
+        "Arete Hime Anime",
+        "Arete Himme",
+        "Aretè Hime",
+        "Hoshi no Arete",
+        "Arete Hime Film",
+        "Arete"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "queen s blade": {
+      "key": "queen s blade",
+      "title": "Queen's Blade",
+      "jtitle": "Queen's Blade",
+      "aliases": [
+        "Queens Blade",
+        "Queensblade",
+        "Queen s Blade",
+        "Quins Blade",
+        "Queen Blade",
+        "Queen's Blade Anime",
+        "Queens Blade serie",
+        "Queen Blade Italia",
+        "Q Blade"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "saint seiya soul of gold": {
+      "key": "saint seiya soul of gold",
+      "title": "Saint Seiya: Soul of Gold",
+      "jtitle": "Saint Seiya: Soul of Gold",
+      "aliases": [
+        "Saint Seiya Soul of Gold",
+        "Soul of Gold",
+        "Saint Seiya SOG",
+        "Cavalieri dello Zodiaco Soul of Gold",
+        "Saint Seiya Soul of Gold Italia",
+        "Seinto Seiya Soul of Gold",
+        "SS Soul of Gold",
+        "Soul of Gold Anime",
+        "Saintseiya Soul of Gold",
+        "Saint Seiya Gold"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "words bubble up like soda pop": {
+      "key": "words bubble up like soda pop",
+      "title": "Words Bubble Up Like Soda Pop",
+      "jtitle": "Cider no You ni Kotoba ga Wakiagaru",
+      "aliases": [
+        "Words Bubble Up",
+        "Cider no You ni",
+        "Soda Pop Anime",
+        "Words Bubble Up Like Soda",
+        "Cider no Kotoba",
+        "Words Bubble Up Like Soda Pop Italia",
+        "Cider no you ni kotoba ga wakiagaru ita",
+        "Words Bubble"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "listeners": {
+      "key": "listeners",
+      "title": "Listeners",
+      "jtitle": "Listeners",
+      "aliases": [
+        "Listeners Anime",
+        "Listners",
+        "Listerners",
+        "Listen ers",
+        "Listeners serie",
+        "Listeners mappa",
+        "Listeners ita",
+        "Lisseners",
+        "Anime Listeners"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "fate kaleid liner prisma illya prisma phantasm": {
+      "key": "fate kaleid liner prisma illya prisma phantasm",
+      "title": "Fate/Kaleid Liner Prisma Illya: Prisma★Phantasm",
+      "jtitle": "Fate/kaleid liner Prisma☆Illya: Prisma☆Phantasm",
+      "aliases": [
+        "Fate Kaleid Liner Prisma Illya Prisma Phantasm",
+        "Prisma Phantasm",
+        "Fate Prisma Phantasm",
+        "Fate Kaleid Phantasm",
+        "Prisma Illya Phantasm",
+        "Fate Kaleid Liner Prisma Illya",
+        "Prisma Illya Prisma Phantasm",
+        "Fate Kaleid Phantasm anime",
+        "Prisma Phantasm ita",
+        "Fate Kaleid Liner Prisma Illya Prisma Phantasm sub"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
+    },
+    "viaggio verso agartha": {
+      "key": "viaggio verso agartha",
+      "title": "Viaggio verso Agartha",
+      "jtitle": "Hoshi wo Ou Kodomo",
+      "aliases": [
+        "Children who chase lost voices",
+        "Viaggio verso Agarta",
+        "Hoshi wo Ou Kodomo Anime",
+        "Viaggio verso Agartha Film",
+        "Hoshi wo Ou Kodomo Italia",
+        "Children who chase lost voices ita",
+        "Viaggio verso Agarta anime",
+        "Hoshi wo Ou Kodomo ita"
+      ],
+      "updatedAt": "2026-12-07T10:07:12.880Z"
     }
   },
   "searchIndex": {},
@@ -24833,6 +25344,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638032889-4g948",
+      "timestamp": "2026-12-07T10:07:12.880Z",
+      "section": "anime",
+      "summary": "Indicizzate 902 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638008614-553tu",
       "timestamp": "2026-12-07T10:06:48.607Z",
@@ -25124,12 +25641,6 @@
     {
       "id": "1796498190831-amhn0",
       "timestamp": "2026-12-05T19:16:30.831Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1796497972676-3w8rw",
-      "timestamp": "2026-12-05T19:12:52.676Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
