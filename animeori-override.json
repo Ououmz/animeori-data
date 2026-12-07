@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 138,
-  "updatedAt": "2026-12-07T10:05:01.497Z",
+  "version": 139,
+  "updatedAt": "2026-12-07T10:05:11.937Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -22300,6 +22300,338 @@
         "Momo e no tegami ita"
       ],
       "updatedAt": "2026-12-07T10:05:01.497Z"
+    },
+    "mayoiga": {
+      "key": "mayoiga",
+      "title": "Mayoiga",
+      "jtitle": "The Lost Village",
+      "aliases": [
+        "Mayo iga",
+        "Maiioiga",
+        "Maioiga",
+        "Mayoyga",
+        "Majoiga",
+        "Villaggio perduto",
+        "Mayoiga anime",
+        "Maioiga anime"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "tenjou tenge": {
+      "key": "tenjou tenge",
+      "title": "Tenjou Tenge",
+      "jtitle": "Tenjho Tenge",
+      "aliases": [
+        "TenjouTenge",
+        "Tenjo Tenge",
+        "Tenjou Tenghe",
+        "Tenjo Tenje",
+        "Tenjou tenge anime",
+        "Tenge Tenjou",
+        "Tenjou tenge sub ita",
+        "TenjouTenge anime"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "patema inverted": {
+      "key": "patema inverted",
+      "title": "Patema Inverted",
+      "jtitle": "Sakasama no Patema",
+      "aliases": [
+        "Patema",
+        "Patema Invertita",
+        "Patema inverte",
+        "Sakasama no patema anime",
+        "Sakasama no patema ita",
+        "Patema inverted ita",
+        "Patema inverted film",
+        "Patema inveted"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "ryuugajou nanana no maizoukin": {
+      "key": "ryuugajou nanana no maizoukin",
+      "title": "Ryuugajou Nanana no Maizoukin",
+      "jtitle": "Nanana's Buried Treasure",
+      "aliases": [
+        "Nanana",
+        "Ryuugajou Nanana",
+        "Nanana no maizoukin",
+        "Il tesoro di Nanana",
+        "Nananas buried treasure",
+        "Nanana no maizukin",
+        "Ryuugajou nanana anime"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "sakamichi no apollon": {
+      "key": "sakamichi no apollon",
+      "title": "Sakamichi no Apollon",
+      "jtitle": "Kids on the Slope",
+      "aliases": [
+        "Sakamichi no apolon",
+        "Sakamici no apollon",
+        "Sakamichi apollon",
+        "Kids on the slope anime",
+        "Kids on the slope ita",
+        "Sakamichi no apollon ita",
+        "Sakamici no apolon",
+        "Sakamichi no apollo"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "hanasaku iroha": {
+      "key": "hanasaku iroha",
+      "title": "Hanasaku Iroha",
+      "jtitle": "Hanasaku Iroha: Blossoms for Tomorrow",
+      "aliases": [
+        "Hanasaku Iroha Blossoms for Tomorrow",
+        "Hanasaku iroha anime",
+        "Hanasaku iroha ita",
+        "Hanasaku iroha sub ita",
+        "Hanasaku iroha film",
+        "Hanasaku iroa",
+        "Hanasaku iroha serie",
+        "Hanasaku iroha 2011",
+        "Hanasaku iroha completo"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "hulaing babies": {
+      "key": "hulaing babies",
+      "title": "Hulaing Babies",
+      "jtitle": "Hulaing Babies",
+      "aliases": [
+        "Flying Babies",
+        "Hulaing babies anime",
+        "Hulaing babies ita",
+        "Hulaing babies sub ita",
+        "Hulaing babies serie",
+        "Hulaing babies episodes",
+        "Hulaing babis",
+        "Fulaing babies",
+        "Hulaing babies 2019"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "shounen maid": {
+      "key": "shounen maid",
+      "title": "Shounen Maid",
+      "jtitle": "Shonen Maid",
+      "aliases": [
+        "Shounen maid anime",
+        "Shonen maid ita",
+        "Shounen maid sub ita",
+        "Shounen maid serie",
+        "Shounen maid episodes",
+        "Shounen meid",
+        "Shonen meid",
+        "Shounen maid 2016"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "lance n masques": {
+      "key": "lance n masques",
+      "title": "Lance N' Masques",
+      "jtitle": "Lance N' Masques",
+      "aliases": [
+        "Lance and Masques",
+        "Lance n masques anime",
+        "Lance n masques ita",
+        "Lance n masques sub ita",
+        "Lance n masques episode",
+        "Lance n masques serie",
+        "Lance n maskes",
+        "Lance n masques 2015",
+        "Lance n masques ita sub"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "haruchika haruta to chika wa seishun suru": {
+      "key": "haruchika haruta to chika wa seishun suru",
+      "title": "HaruChika: Haruta to Chika wa Seishun suru",
+      "jtitle": "Haruchika: Haruta & Chika",
+      "aliases": [
+        "HaruChika",
+        "Haruta to Chika wa Seishun suru",
+        "Haruchika haruta to chika",
+        "Haruchika anime",
+        "Haruchika ita",
+        "Haruchika sub ita",
+        "Haruchika series",
+        "Haru chika",
+        "Haruchika haruta to chika wa seishun suru anime",
+        "Haruchika ita sub"
+      ],
+      "updatedAt": "2026-12-07T10:05:06.363Z"
+    },
+    "cyclops shoujo saipuu": {
+      "key": "cyclops shoujo saipuu",
+      "title": "Cyclops Shoujo Saipuu",
+      "jtitle": "Cyclops Shoujo Saipuu",
+      "aliases": [
+        "Cyclops Shojo Saipu",
+        "Ciclope Shoujo Saipuu",
+        "Saipuu",
+        "Cyclops Girl Saipuu",
+        "Saipu",
+        "Ciclopp shoujo saipu",
+        "Cyclops shojo saipuu",
+        "Cyclops shoujo saipu",
+        "Ciclope shojo saipuu"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "phantom requiem for the phantom": {
+      "key": "phantom requiem for the phantom",
+      "title": "Phantom: Requiem for the Phantom",
+      "jtitle": "Phantom: Requiem for the Phantom",
+      "aliases": [
+        "Phantom Requiem for the Phantom",
+        "Phantom Requiem",
+        "Phantom",
+        "Requiem for the Phantom",
+        "Fantom Requiem",
+        "Phantom Requiem for the Fandom",
+        "Phantom Requiem for phantom",
+        "Fantom",
+        "Phantom Requieme",
+        "Requiem of the Phantom"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "the leader": {
+      "key": "the leader",
+      "title": "The Leader",
+      "jtitle": "Ling Feng Zhe",
+      "aliases": [
+        "The Leader Anime",
+        "Ling Fengzhe",
+        "Leader anime",
+        "The Leader Marx",
+        "Lin Feng Zhe",
+        "The Leader cinese",
+        "Lingfengzhe",
+        "Ling Feng Zhe anime"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "capeta": {
+      "key": "capeta",
+      "title": "Capeta",
+      "jtitle": "Capeta",
+      "aliases": [
+        "Kapeta",
+        "Capeta anime",
+        "Capeta corse",
+        "Capeta k",
+        "Capeta formula",
+        "Kapetta",
+        "Capetta",
+        "Capeta serie",
+        "Kaapeta"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "sora no method": {
+      "key": "sora no method",
+      "title": "Sora no Method",
+      "jtitle": "Celestial Method",
+      "aliases": [
+        "Sora no Metodo",
+        "Sora no Method anime",
+        "Sora no Mettod",
+        "Celestial Method anime",
+        "Soranomethod",
+        "Sora no Metodo Celestial",
+        "Sora no Methoda",
+        "Celestial Metodo"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "monster": {
+      "key": "monster",
+      "title": "Monster",
+      "jtitle": "Monster",
+      "aliases": [
+        "Monster anime",
+        "Monster Naoki Urasawa",
+        "Monster Urasawa",
+        "Monster serie",
+        "Monster thriller",
+        "Monsters",
+        "Monster ita",
+        "Moster",
+        "Monster anime ita"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "suki na mono wa suki dakara shou ga nai": {
+      "key": "suki na mono wa suki dakara shou ga nai",
+      "title": "Suki na Mono wa Suki Dakara Shou ga Nai",
+      "jtitle": "Sukisho",
+      "aliases": [
+        "Suki na mono wa suki",
+        "Suki na mono wa suki dakara",
+        "Sukisyo",
+        "Suki na mono wa suki dakara shoga nai",
+        "Suki na mono",
+        "Sukisho anime",
+        "Suki na mono wa suki dakara shouganai",
+        "Sukishou"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "gravitation": {
+      "key": "gravitation",
+      "title": "Gravitation",
+      "jtitle": "Gravitation",
+      "aliases": [
+        "Gravitation anime",
+        "Gravitation yaoi",
+        "Gravitation serie",
+        "Gravitazion",
+        "Gravitation ita",
+        "Gravitation muraki",
+        "Gravitation shindou",
+        "Gravitation music",
+        "Gravitazione"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "gunslinger girl": {
+      "key": "gunslinger girl",
+      "title": "Gunslinger Girl",
+      "jtitle": "Gunslinger Girl",
+      "aliases": [
+        "Gunslinger Girl anime",
+        "Gunslinger",
+        "Gunslinger Girl ita",
+        "Gunslingergirl",
+        "Gunslinger Girl serie",
+        "Gunslingher Girl",
+        "Gunslinger Girl bambine",
+        "Gunslinger Gir",
+        "Gunslinger Girl stagione"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
+    },
+    "karin": {
+      "key": "karin",
+      "title": "Karin",
+      "jtitle": "Karin",
+      "aliases": [
+        "Karin anime",
+        "Karin vampira",
+        "Karin chibi vampire",
+        "Chibi Vampire Karin",
+        "Karin serie",
+        "Karin vampire anime",
+        "Karin manga",
+        "Karin ita",
+        "Karyin"
+      ],
+      "updatedAt": "2026-12-07T10:05:11.937Z"
     }
   },
   "searchIndex": {},
