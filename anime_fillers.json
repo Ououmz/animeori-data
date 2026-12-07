@@ -1389,6 +1389,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "bokusatsu tenshi dokuro chan",
+    "mal_id": 357,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "bokusatsu tenshi dokuro chan 2",
+    "mal_id": 2131,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "bokutachi wa benkyou ga dekinai chapel no kane wa x wo shukufuku suru",
     "mal_id": 42519,
     "fillerEpisodes": []
@@ -2272,6 +2282,40 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "d gray man",
+    "mal_id": 1482,
+    "fillerEpisodes": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  {
+    "normalizedTitle": "d gray man hallow",
+    "mal_id": 32370,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "d n angel",
     "mal_id": 61,
     "fillerEpisodes": []
@@ -2364,6 +2408,16 @@
   {
     "normalizedTitle": "danmachi gaiden sword oratoria",
     "mal_id": 32887,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "danna ga nani wo itteiru ka wakaranai ken",
+    "mal_id": 26349,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "danna ga nani wo itteiru ka wakaranai ken 2 sure me",
+    "mal_id": 29067,
     "fillerEpisodes": []
   },
   {
@@ -3897,6 +3951,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "donten ni warau",
+    "mal_id": 21743,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "dorei ku the animation",
     "mal_id": 36525,
     "fillerEpisodes": []
@@ -5208,6 +5267,16 @@
   {
     "normalizedTitle": "hajime no ippo",
     "mal_id": 263,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hajime no ippo new challenger",
+    "mal_id": 5258,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "hajime no ippo rising",
+    "mal_id": 19647,
     "fillerEpisodes": []
   },
   {
@@ -7920,6 +7989,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "maiden rose",
+    "mal_id": 5902,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "maison ikkoku bangai hen ikkokujima nanpa shimatsuki",
     "mal_id": 2459,
     "fillerEpisodes": []
@@ -9216,6 +9290,11 @@
   {
     "normalizedTitle": "nobunaga no shinobi ise kanegasaki hen",
     "mal_id": 34978,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "nobunaga the fool",
+    "mal_id": 21177,
     "fillerEpisodes": []
   },
   {
@@ -10768,6 +10847,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "seiken tsukai no world break",
+    "mal_id": 22663,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "seikoku no dragonar",
     "mal_id": 21033,
     "fillerEpisodes": []
@@ -10945,6 +11029,11 @@
   {
     "normalizedTitle": "serial experiments lain",
     "mal_id": 339,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "servamp",
+    "mal_id": 31229,
     "fillerEpisodes": []
   },
   {
@@ -13154,6 +13243,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "watashi ga motenai no wa dou kangaetemo omaera ga warui",
+    "mal_id": 16742,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "watashi ni tenshi ga maiorita special",
     "mal_id": 38999,
     "fillerEpisodes": []
@@ -13471,6 +13565,11 @@
   {
     "normalizedTitle": "yoru wa mijikashi arukeyo otome",
     "mal_id": 34537,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yosuga no sora",
+    "mal_id": 8861,
     "fillerEpisodes": []
   },
   {
