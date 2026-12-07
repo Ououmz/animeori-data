@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 332,
-  "updatedAt": "2026-12-07T12:54:05.233Z",
+  "version": 335,
+  "updatedAt": "2026-12-07T14:06:16.134Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -63125,6 +63125,547 @@
         "Burst Angel completo"
       ],
       "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "hyouka": {
+      "key": "hyouka",
+      "title": "Hyouka",
+      "jtitle": "Hyouka",
+      "aliases": [
+        "Hyoka",
+        "Hiouka",
+        "Hioyka",
+        "Hyouka anime",
+        "Hyou-ka",
+        "Hyuka",
+        "Hiyouka",
+        "Hyouka mystery",
+        "Hyouka kyoto animation",
+        "Hyoka anime",
+        "Hyouka subs"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "tasogare otome x amnesia": {
+      "key": "tasogare otome x amnesia",
+      "title": "Tasogare Otome x Amnesia",
+      "jtitle": "Dusk Maiden of Amnesia",
+      "aliases": [
+        "Tasogare Otome Amnesia",
+        "Dusk Maiden",
+        "Tasogare Otome x Amnesia anime",
+        "Tasogare Otome x Amnesia sub",
+        "Tasogare Otome",
+        "Dusk Maiden of Amnesia anime",
+        "Tasogare Otome per Amnesia",
+        "Tasogare Otome x Amnesia ita",
+        "Tasogare Otome di Amnesia",
+        "Tasogare Otome x Amnesia serie"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "vampire holmes": {
+      "key": "vampire holmes",
+      "title": "Vampire Holmes",
+      "jtitle": "Vampire Holmes",
+      "aliases": [
+        "Vampire Holms",
+        "Vampir Holmes",
+        "Vampire Homes",
+        "Vampire Holmes anime",
+        "Vampire Holmess",
+        "Vampir Holmes anime",
+        "Vampire Holmes sub",
+        "Vampire Holms anime",
+        "Vampire Holms ita",
+        "Vampire Holmes serie",
+        "Vampire Holms sub ita"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "valkyrie drive mermaid": {
+      "key": "valkyrie drive mermaid",
+      "title": "Valkyrie Drive: Mermaid",
+      "jtitle": "Valkyrie Drive: Mermaid",
+      "aliases": [
+        "Valkyrie Drive Mermaid",
+        "Valkyrie Drive",
+        "Valkyrie Drive Mermaids",
+        "Valkiri Drive Mermaid",
+        "Valkyrie Drive Mermaid anime",
+        "Valkyrie Driv Mermaid",
+        "Valkyrie Drive Mermaid sub",
+        "Valkyrie Drive Mermaid ita",
+        "Valkyrie Drive Mermaid serie",
+        "Valkiri Drive",
+        "Valkyrie Drive Mermaid uncensored",
+        "Valkyrie Drive M"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "z x ignition": {
+      "key": "z x ignition",
+      "title": "Z/X: Ignition",
+      "jtitle": "Z/X: Ignition",
+      "aliases": [
+        "Z X Ignition",
+        "ZX Ignition",
+        "Z/X Ignition",
+        "Z X Ignition anime",
+        "Z X Ignition sub",
+        "ZX Ignition anime",
+        "Z X Ignition ita",
+        "Z X Ignition serie",
+        "ZX Ignition serie",
+        "Z X Ignition zillions of enemy",
+        "Z X Ignition sub ita",
+        "Z X Ignishion"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "erased": {
+      "key": "erased",
+      "title": "Erased",
+      "jtitle": "Boku dake ga Inai Machi",
+      "aliases": [
+        "Boku dake ga inai machi anime",
+        "Erased anime",
+        "Erased serie",
+        "Erased sub",
+        "Erased ita",
+        "Boku dake ga Inai Machi sub",
+        "Erased boku dake",
+        "Boku dake ga inai machi ita",
+        "Erased serie tv",
+        "Erased sub ita"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "kyousou giga": {
+      "key": "kyousou giga",
+      "title": "Kyousou Giga",
+      "jtitle": "Kyousou Giga",
+      "aliases": [
+        "Kyoso Giga",
+        "Kyousou Gigar",
+        "Kyouso Giga",
+        "Kyousou Giga anime",
+        "Kyousou Giga sub",
+        "Kyousou Giga ita",
+        "Kyousou Giga serie",
+        "Kyoso Giga anime",
+        "Kyousou Giga ova",
+        "Kyousou Giga sub ita",
+        "Kyousou Giga kyoto"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "maji de watashi ni koi shinasai": {
+      "key": "maji de watashi ni koi shinasai",
+      "title": "Maji de Watashi ni Koi Shinasai",
+      "jtitle": "Majikoi: Oh! Samurai Girls",
+      "aliases": [
+        "Majikoi",
+        "Majikoi Oh Samurai Girls",
+        "Maji de Watashi ni Koi Shinasai anime",
+        "Majikoi anime",
+        "Majikoi sub",
+        "Majikoi ita",
+        "Maji de Watashi ni Koi Shinasai sub",
+        "Maji de Watashi ni Koi Shinasai ita",
+        "Majikoi serie",
+        "Maji de Watashi ni Koi Shinasai serie",
+        "Majikoi sub ita"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "handa kun": {
+      "key": "handa kun",
+      "title": "Handa-kun",
+      "jtitle": "Handa-kun",
+      "aliases": [
+        "Handa kun",
+        "Handa kun anime",
+        "Handa kun sub",
+        "Handa kun ita",
+        "Handa kun serie",
+        "Handa-kun anime",
+        "Handa kun sub ita",
+        "Handa kun episodio",
+        "Handa kun barakamon spin off",
+        "Handa kun spin off",
+        "Handa kun serie tv"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "denpa kyoushi": {
+      "key": "denpa kyoushi",
+      "title": "Denpa Kyoushi",
+      "jtitle": "Ultimate Otaku Teacher",
+      "aliases": [
+        "Denpa Kyoushi anime",
+        "Ultimate Otaku Teacher anime",
+        "Denpa Kyoushi sub",
+        "Denpa Kyoushi ita",
+        "Denpa Kyoshi",
+        "Denpa Kyoushi serie",
+        "Denpa Kyoushi sub ita",
+        "Ultimate Otaku Teacher sub",
+        "Denpa Kyoushi ultimate otaku teacher",
+        "Denpa Kyoushi serie tv"
+      ],
+      "updatedAt": "2026-12-07T14:06:04.795Z"
+    },
+    "negima": {
+      "key": "negima",
+      "title": "Negima!?",
+      "jtitle": "Negima!? Magister Negi Magi",
+      "aliases": [
+        "Negima",
+        "Magister Negi Magi",
+        "Negima Magister Negi Magi",
+        "Negima anime",
+        "Negi-ma",
+        "Negima anime ita",
+        "Negim!",
+        "Negi ma",
+        "Negima series",
+        "Negima sub ita"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "tactics": {
+      "key": "tactics",
+      "title": "Tactics",
+      "jtitle": "Tactics",
+      "aliases": [
+        "Tactics anime",
+        "Taktics",
+        "Tactics serie",
+        "Takitics",
+        "Tactis",
+        "Tactics anime ita",
+        "Tactics serie tv",
+        "Tactics sub",
+        "Tactics episodio"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "paradise kiss": {
+      "key": "paradise kiss",
+      "title": "Paradise Kiss",
+      "jtitle": "Paradise Kiss",
+      "aliases": [
+        "ParaKiss",
+        "ParadiseKiss",
+        "Paradise Kiss anime",
+        "Paradise Kiss ita",
+        "Paradise Kis",
+        "Paradiskiss",
+        "Para Kiss",
+        "Paradise Kiss sub ita"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "nanbaka": {
+      "key": "nanbaka",
+      "title": "Nanbaka",
+      "jtitle": "Nanbaka",
+      "aliases": [
+        "Nanbaka anime",
+        "Nan baka",
+        "Nanbakka",
+        "Nanbaca",
+        "Nanbaka sub",
+        "Nanbaka ita",
+        "Nanbaka serie",
+        "Nanbak",
+        "Nanbaka episodes"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "mitsudomoe": {
+      "key": "mitsudomoe",
+      "title": "Mitsudomoe",
+      "jtitle": "Mitsudomoe",
+      "aliases": [
+        "Mit-sudomoe",
+        "Mitsudomoe anime",
+        "Mitsudomo",
+        "Mitsudomoe ita",
+        "Mitzudomoe",
+        "Mitsudomoe sub",
+        "Mitsudomoe series",
+        "Mitsu domoe",
+        "Mitsudomoe ep"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "mitsudomoe zouryouchuu": {
+      "key": "mitsudomoe zouryouchuu",
+      "title": "Mitsudomoe Zouryouchuu",
+      "jtitle": "Mitsudomoe Zouryouchuu",
+      "aliases": [
+        "Mitsudomoe Zoryouchuu",
+        "Mitsudomoe 2",
+        "Mitsudomoe Zouryuchuu",
+        "Mitsudomoe Zouryouchu",
+        "Mitsudomoe Zouryouchuu anime",
+        "Zouryouchuu",
+        "Mitsudomoe Zouryouchuu ita",
+        "Mitsudomoe Zoryouchu",
+        "Mitsudomoe Zouryouchuu sub"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "choujigen game neptune": {
+      "key": "choujigen game neptune",
+      "title": "Choujigen Game Neptune",
+      "jtitle": "Hyperdimension Neptunia",
+      "aliases": [
+        "Neptunia",
+        "Hyperdimension",
+        "Neptunia anime",
+        "Choujigen Game Neptunia",
+        "Choujigen Neptune",
+        "Hyperdimension Neptunia ita",
+        "Neptunia sub",
+        "Hyper dimension neptunia"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "seikon no qwaser": {
+      "key": "seikon no qwaser",
+      "title": "Seikon no Qwaser",
+      "jtitle": "The Qwaser of Stigmata",
+      "aliases": [
+        "Qwaser",
+        "Seikon no Kwaser",
+        "Seikon no Qwasar",
+        "Seikon no Qwaser anime",
+        "Qwaser of Stigmata",
+        "Seikon no Qwaser ita",
+        "Qwaser sub",
+        "Seikon no Qwaser ep"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "samurai champloo": {
+      "key": "samurai champloo",
+      "title": "Samurai Champloo",
+      "jtitle": "Samurai Champloo",
+      "aliases": [
+        "Samurai Shamploo",
+        "Samurai Camploo",
+        "Samurai Champlu",
+        "Samurai Champlo",
+        "Samurai Champloo anime",
+        "Samurai Champloo ita",
+        "Samuraichamploo",
+        "Samurai Champloo sub",
+        "Samurai Champloo serie"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "pandora hearts": {
+      "key": "pandora hearts",
+      "title": "Pandora Hearts",
+      "jtitle": "PandoraHearts",
+      "aliases": [
+        "Pandora Hearts anime",
+        "Pandora Heart",
+        "Pandora Hearts ita",
+        "Pandora Hearts sub",
+        "Pandora Heartz",
+        "Pandora Harts",
+        "Pandora Hearts serie"
+      ],
+      "updatedAt": "2026-12-07T14:06:10.336Z"
+    },
+    "kiss him not me": {
+      "key": "kiss him not me",
+      "title": "Kiss Him, Not Me",
+      "jtitle": "Watashi ga Motete Dousunda",
+      "aliases": [
+        "Kiss Him Not Me",
+        "WataMote",
+        "Kiss him not me anime",
+        "Watashiga motete dousunda",
+        "Kishim not me",
+        "Kism not me",
+        "Kiss im not me",
+        "Watasci ga motete",
+        "Watashiga motte dousunda",
+        "Kishim not mi",
+        "Kiss him not mi"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "haibane renmei": {
+      "key": "haibane renmei",
+      "title": "Haibane Renmei",
+      "jtitle": "Haibane Renmei",
+      "aliases": [
+        "Haibane renmai",
+        "Haibane remei",
+        "Haibane renmey",
+        "Haibane renmel",
+        "Aibane renmei",
+        "Haibannerenmei",
+        "Haibane ren me",
+        "Haibane renmei anime",
+        "Haibane remmei",
+        "Haibane rennei",
+        "Haibane renm"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "love stage": {
+      "key": "love stage",
+      "title": "Love Stage",
+      "jtitle": "Love Stage",
+      "aliases": [
+        "Lovestage",
+        "Love stage anime",
+        "Love stage ita",
+        "Love stage sub",
+        "Love steige",
+        "Love staji",
+        "Luv stage",
+        "Love stage sub ita",
+        "Love stegg",
+        "Loves tage",
+        "Love stag"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "soredemo sekai wa utsukushii": {
+      "key": "soredemo sekai wa utsukushii",
+      "title": "Soredemo Sekai wa Utsukushii",
+      "jtitle": "The World is Still Beautiful",
+      "aliases": [
+        "Soreseka",
+        "Soredemo sekaiwa utsukushii",
+        "Soredemo sekai wa utsukushi",
+        "Soredemo sekai wa utsuchii",
+        "Soredemo sekaiwa",
+        "The world is still beautiful anime",
+        "Soredemo sekai",
+        "Soredemo sekai wa utskushii",
+        "Sore demo sekai wa utsukushii",
+        "Soredemo sekaiwa utsukusii"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "goshuushou sama ninomiya kun": {
+      "key": "goshuushou sama ninomiya kun",
+      "title": "Goshuushou-sama Ninomiya-kun",
+      "jtitle": "Good Luck! Ninomiya-kun",
+      "aliases": [
+        "Goshuushou sama ninomiyakun",
+        "Goshuushou sama ninomiya",
+        "Goshusho sama ninomiya kun",
+        "Goshuushousama ninomiya kun",
+        "Ninomiya kun",
+        "Goshuushou sama ninomiya k",
+        "Goshuushou sama ninomiya kun anime",
+        "Goshusho sama ninomiya",
+        "Goshuushou sama ninomiya kun ita"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "hentai ouji to warawanai neko": {
+      "key": "hentai ouji to warawanai neko",
+      "title": "Hentai Ouji to Warawanai Neko.",
+      "jtitle": "The \"Hentai\" Prince and the Stony Cat.",
+      "aliases": [
+        "Hentai Ouji to Warawanai Neko",
+        "Hentai Prince and the Stony Cat",
+        "HenNeko",
+        "Hentai ouji to warawanai neko anime",
+        "Hentai ouji warawanai neko",
+        "Hentai ouji to warawanai neco",
+        "Hentai oji to warawanai neko",
+        "Hentai ouji to warawanai neko ita",
+        "Hentai ouji to warawanai niko",
+        "Hentai ouji to warawanai",
+        "Hen neko",
+        "Hentai ouji to warawanai neko sub"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "grisaia no kajitsu": {
+      "key": "grisaia no kajitsu",
+      "title": "Grisaia no Kajitsu",
+      "jtitle": "Grisaia no Kajitsu",
+      "aliases": [
+        "Grisaia no kajitsu anime",
+        "Grisaia no kajits",
+        "Grisaria no kajitsu",
+        "Grisaia kajitsu",
+        "Grisaia no kajuitsu",
+        "Grisaia no kajitzu",
+        "Grisaia no kajitsu ita",
+        "Grisaia no kajitsu sub",
+        "Grisaia kajitsu anime",
+        "Grisaia no kajitsu sub ita",
+        "Grisai no kajitsu"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "grisaia no meikyuu caprice no mayu 0": {
+      "key": "grisaia no meikyuu caprice no mayu 0",
+      "title": "Grisaia no Meikyuu: Caprice no Mayu 0",
+      "jtitle": "The Labyrinth of Grisaia: The Cocoon of Caprice 0",
+      "aliases": [
+        "The Labyrinth of Grisaia",
+        "Grisaia no meikyuu",
+        "Grisaia no meikyuu caprice",
+        "Grisaia meikyuu",
+        "Grisaia no meikyuu caprice no mayu",
+        "Grisaia no meikyuu 0",
+        "Grisaia no meikyuu caprice 0",
+        "Grisaia no meikyuu caprice no mayu 0 anime",
+        "Grisaia no meikyuu caprice no mayu zero",
+        "Grisaia no meikuu",
+        "Grisaia no meikyuu caprice no mayu sub"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "grisaia no rakuen": {
+      "key": "grisaia no rakuen",
+      "title": "Grisaia no Rakuen",
+      "jtitle": "The Eden of Grisaia",
+      "aliases": [
+        "Grisaia rakuen",
+        "Grisaia no rakuen anime",
+        "Grisaia no rakuen ita",
+        "Grisaia no rakuen sub",
+        "Grisaia no rakuem",
+        "Grisaia no rakue",
+        "Grisaia no rakuen sub ita",
+        "Grisaia no rakuen season 3",
+        "Grisaria no rakuen",
+        "Grisaia no rakuen subbed"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "alice academy": {
+      "key": "alice academy",
+      "title": "Alice Academy",
+      "jtitle": "Gakuen Alice",
+      "aliases": [
+        "Gakuen alice academy",
+        "Alice academy anime",
+        "Alice academy ita",
+        "Alice academy sub",
+        "Gakuen arisu",
+        "Gakuen arice",
+        "Alice academy sub ita",
+        "Alice accademy",
+        "Alice academy 0",
+        "Gakuen alice academy anime"
+      ],
+      "updatedAt": "2026-12-07T14:06:16.134Z"
     }
   },
   "searchIndex": {},
@@ -63167,6 +63708,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796652376173-akozh",
+      "timestamp": "2026-12-07T14:06:16.134Z",
+      "section": "anime",
+      "summary": "Indicizzate 3349 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796640428303-4ukuq",
       "timestamp": "2026-12-07T10:47:08.267Z",
@@ -63460,12 +64007,6 @@
       "timestamp": "2026-12-07T10:13:57.988Z",
       "section": "anime",
       "summary": "Indicizzate 1831 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638422597-clb0x",
-      "timestamp": "2026-12-07T10:13:42.558Z",
-      "section": "anime",
-      "summary": "Indicizzate 1293 serie uniche con alias ed errori AI"
     }
   ]
 }
