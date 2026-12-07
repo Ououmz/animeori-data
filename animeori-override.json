@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 97,
-  "updatedAt": "2026-12-07T09:58:11.009Z",
+  "version": 98,
+  "updatedAt": "2026-12-07T09:58:26.869Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -11882,9 +11882,15 @@
         "Haecceitas no Hikari",
         "Chain Chronicle Haecitas no Hikari",
         "Chain Cronicle Haecceitas",
-        "ChainChronicle"
+        "ChainChronicle",
+        "Chain Chronicle anime",
+        "Cain Chronicle",
+        "Haecceitas no Hikari ita",
+        "Chain Chronicle Haecceitas",
+        "Chain Chronichle",
+        "Chain Chronicle la luce di Haecceitas"
       ],
-      "updatedAt": "2026-12-07T09:58:04.419Z"
+      "updatedAt": "2026-12-07T09:58:15.731Z"
     },
     "finder series": {
       "key": "finder series",
@@ -12155,6 +12161,517 @@
         "Manyu hikenchou uncensored"
       ],
       "updatedAt": "2026-12-07T09:58:11.009Z"
+    },
+    "karakai jouzu no takagi san": {
+      "key": "karakai jouzu no takagi san",
+      "title": "Karakai Jouzu no Takagi-san",
+      "jtitle": "Teasing Master Takagi-san",
+      "aliases": [
+        "Teasing Master Takagi san",
+        "Takagi san",
+        "Karakai Jozu no Takagi san",
+        "Karakai giouzu no takagisan",
+        "Takagisan",
+        "Takagi san anime",
+        "Karakai takagi san",
+        "Karakai jouzu no takagisan",
+        "Takagi-san",
+        "Teasing Master Takagi"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "25 sai no joshikousei": {
+      "key": "25 sai no joshikousei",
+      "title": "25-sai no Joshikousei",
+      "jtitle": "25-sai no Joshikousei",
+      "aliases": [
+        "25 sai no joshikousei",
+        "25 sai no joshikosei",
+        "Venticinque anni liceale",
+        "25 anni liceale",
+        "25-sai no joshikosei",
+        "25sai no joshikousei",
+        "25 anni joshikousei",
+        "Venticinque anni joshikousei",
+        "Joshikousei 25 sai",
+        "25 sai joshikousei",
+        "Venti cinque anni joshikousei"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "pop team epic": {
+      "key": "pop team epic",
+      "title": "Pop Team Epic",
+      "jtitle": "Poputepipikku",
+      "aliases": [
+        "Pop Team Epic anime",
+        "Poptepipiku",
+        "Pop team epic sub",
+        "Pop team epic ita",
+        "Poptepiku",
+        "Pop team epic comedy",
+        "Pop team epic serie",
+        "Pop team epic anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "takunomi": {
+      "key": "takunomi",
+      "title": "Takunomi.",
+      "jtitle": "Takunomi",
+      "aliases": [
+        "Takunomi anime",
+        "Takunomi serie",
+        "Takunomi ita",
+        "Takonomi",
+        "Takunomi sub",
+        "Takunomi anime ita",
+        "Takunomi drinking",
+        "Takunomi anime sub",
+        "Takunomi fansub"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "nekopara": {
+      "key": "nekopara",
+      "title": "Nekopara",
+      "jtitle": "Nekopara",
+      "aliases": [
+        "Neko para",
+        "Nekopara anime",
+        "Nekopara serie",
+        "Nekopara ita",
+        "Nekopara sub",
+        "Nekopara anime ita",
+        "Nekopara gattine",
+        "Nekopara catgirls",
+        "Nekopara ep",
+        "Nekopara series"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "devilman crybaby": {
+      "key": "devilman crybaby",
+      "title": "Devilman: Crybaby",
+      "jtitle": "Devilman Crybaby",
+      "aliases": [
+        "Devilman Cry baby",
+        "Devilman Crybaby ita",
+        "Devilman Crybaby sub",
+        "Devilman Netflix",
+        "Devilman cry baby ita",
+        "Devilman crybaby anime",
+        "Devilman Crybaby serie",
+        "Devilman crybaby netflix",
+        "Devilman cry baby sub",
+        "Devilman"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "fate grand order himuro no tenchi 7 nin no saikyou ijin hen": {
+      "key": "fate grand order himuro no tenchi 7 nin no saikyou ijin hen",
+      "title": "Fate/Grand Order: Himuro no Tenchi - 7-nin no Saikyou Ijin-hen",
+      "jtitle": "Fate/Grand Order: Himuro no Tenchi - 7-nin no Saikyou Ijin-hen",
+      "aliases": [
+        "Fate Grand Order Himuro no Tenchi",
+        "Himuro no Tenchi",
+        "FGO Himuro no Tenchi",
+        "Fate Himuro no Tenchi",
+        "Himuro no Tenchi 7 nin",
+        "Fate grand order 7 nin",
+        "Fate Himuro no Tenchi 7 nin",
+        "Himuro no tenchi saikyou ijin hen",
+        "FGO Himuro",
+        "Fate Grand Order Himuro",
+        "Himuro no tenchi anime"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "shinmai maou no testament departures": {
+      "key": "shinmai maou no testament departures",
+      "title": "Shinmai Maou no Testament Departures",
+      "jtitle": "The Testament of Sister New Devil Departures",
+      "aliases": [
+        "Shinmai Maou Departures",
+        "Testament of Sister New Devil Departures",
+        "Shinmai maou no testament",
+        "Shinmai maou departures ita",
+        "Shinmai maou departures sub",
+        "Shinmai maou no testament ova",
+        "Shinmai maou departures anime",
+        "Sister new devil departures"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "fate grand order moonlight lostroom": {
+      "key": "fate grand order moonlight lostroom",
+      "title": "Fate/Grand Order: Moonlight/Lostroom",
+      "jtitle": "Fate/Grand Order: Moonlight/Lostroom",
+      "aliases": [
+        "Fate Grand Order Moonlight Lostroom",
+        "Fate Grand Order Lostroom",
+        "Moonlight Lostroom",
+        "FGO Moonlight Lostroom",
+        "Fate Moonlight Lostroom",
+        "FGO Lostroom",
+        "Fate Grand Order Moonlight",
+        "Moonlight Lostroom anime",
+        "Fate Lostroom",
+        "FGO Moonlight Lostroom ita",
+        "FGO Moonlight Lostroom sub"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "shingetsutan tsukihime": {
+      "key": "shingetsutan tsukihime",
+      "title": "Shingetsutan Tsukihime",
+      "jtitle": "Lunar Legend Tsukihime",
+      "aliases": [
+        "Tsukihime anime",
+        "Tsukihime",
+        "Shingetsutan Tsukihime ita",
+        "Shingetsutan Tsukihime sub",
+        "Tsukihime leggenda lunare",
+        "Tsukihime serie",
+        "Tsukihime anime ita",
+        "Tsukihime 2003",
+        "Shingetsutan"
+      ],
+      "updatedAt": "2026-12-07T09:58:07.275Z"
+    },
+    "carnival phantasm": {
+      "key": "carnival phantasm",
+      "title": "Carnival Phantasm",
+      "jtitle": "Carnival Phantasm",
+      "aliases": [
+        "Carnival Fantasm",
+        "Carnival Fantastm",
+        "Carnival Fantesm",
+        "Carnival Phantasm ita",
+        "Carnival Phantazm",
+        "Karnival Phantasm",
+        "Carnival Phantasm serie",
+        "Carnival Fanthasm",
+        "Carnival Fantasm anime"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "pokemon movie 20 scelgo te": {
+      "key": "pokemon movie 20 scelgo te",
+      "title": "Pokemon Movie 20: Scelgo Te",
+      "jtitle": "Pokemon Movie 20: Kimi ni Kimeta",
+      "aliases": [
+        "Pokemon Scelgo Te",
+        "Pokemon Movie 20",
+        "Pokemon Kimi ni Kimeta",
+        "Pokemon 20esimo film",
+        "Pokemon Movie Scelgo Te",
+        "Pokemon il film scelgo te",
+        "Pokemon Kimi ni Kimeta ita",
+        "Pokemon scelgote",
+        "Pokemon film 20 scelgo te"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "spirit pact": {
+      "key": "spirit pact",
+      "title": "Spirit Pact",
+      "jtitle": "Ling Qi",
+      "aliases": [
+        "Lingqi",
+        "Spirit Pact anime",
+        "Spirit Pact ita",
+        "Spirit Pakt",
+        "Ling Chi",
+        "Spirith Pact",
+        "Ling Qi anime",
+        "Spirit Pact sub"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "cupid s chocolates": {
+      "key": "cupid s chocolates",
+      "title": "Cupid's Chocolates",
+      "jtitle": "Aishen Qiaokeli-ing...",
+      "aliases": [
+        "Cupids Chocolates",
+        "Aishen Qiaokeli-ing",
+        "Cupid Chocolates",
+        "Cupid Chocolate",
+        "Cupid s Chocolates anime",
+        "Aishen Qiaokeling",
+        "Cupids Cioccolatini",
+        "Cupid Chocolates ita",
+        "Cupid s Chocolate"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "nurarihyon no mago": {
+      "key": "nurarihyon no mago",
+      "title": "Nurarihyon no Mago",
+      "jtitle": "Nura: Rise of the Yokai Clan",
+      "aliases": [
+        "Nura Rise of the Yokai Clan",
+        "Nura",
+        "Nurarihyon no Mago ita",
+        "Nurarihyon no Mago anime",
+        "Nurarihion no Mago",
+        "Nurarihyon no Maggo",
+        "Nura Rise of the Yokai Clan ita",
+        "Nurarihyon mambo",
+        "Nurarihyon no Mago sub"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "kimi ga aruji de shitsuji ga ore de": {
+      "key": "kimi ga aruji de shitsuji ga ore de",
+      "title": "Kimi ga Aruji de Shitsuji ga Ore de",
+      "jtitle": "Kimi ga Aruji de Shitsuji ga Ore de",
+      "aliases": [
+        "Kimi ga Aruji",
+        "Shitsuji ga Ore de",
+        "Kimi ga Aruji de",
+        "Kimi ga aruji de shitsuji ga ore de anime",
+        "Kimi ga Aruji de Shitsuji ga Ore de ita",
+        "Kimiga aruji de shitsuji ga ore de",
+        "Kimi ga Aruji Shitsuji",
+        "Kimi ga Aruji de Shitsuji",
+        "Kimi ga Aruji de Shitsuji ga Ore de sub"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "skip beat": {
+      "key": "skip beat",
+      "title": "Skip Beat",
+      "jtitle": "Skip Beat",
+      "aliases": [
+        "Skip Beat anime",
+        "Skip Beat ita",
+        "Skip Beat sub",
+        "Skip Bit",
+        "SkipBeat",
+        "Skip Beet",
+        "Skip Beat serie",
+        "Skip Beat manga",
+        "Skip Beat completa"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "shirobako": {
+      "key": "shirobako",
+      "title": "Shirobako",
+      "jtitle": "Shirobako",
+      "aliases": [
+        "Shirobako anime",
+        "Shirobako ita",
+        "Shirobako sub",
+        "Shiro bako",
+        "Shirobaako",
+        "Shirobacko",
+        "Shirobaco",
+        "Shirobako serie",
+        "Shirobako completa"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "emiya san chi no kyou no gohan": {
+      "key": "emiya san chi no kyou no gohan",
+      "title": "Emiya-san Chi no Kyou no Gohan",
+      "jtitle": "Today's Menu for the Emiya Family",
+      "aliases": [
+        "Emiya san chi",
+        "Todays Menu for the Emiya Family",
+        "Emiya Family",
+        "Emiya-san Chi no Kyou no Gohan ita",
+        "Emiya san chi no kyou no gohan anime",
+        "Emiya cucina",
+        "Emiya san chi no kyo no gohan",
+        "Emiya-san Chi no Kyou no Gohan sub",
+        "Emiya-san Chi no Kyou no Gohan episodio"
+      ],
+      "updatedAt": "2026-12-07T09:58:15.731Z"
+    },
+    "kono naka ni hitori imouto ga iru": {
+      "key": "kono naka ni hitori imouto ga iru",
+      "title": "Kono Naka ni Hitori, Imouto ga Iru",
+      "jtitle": "NAKAIMO - My Little Sister Is Among Them",
+      "aliases": [
+        "Kono Naka ni Hitori Imouto ga Iru",
+        "Nakaimo",
+        "My Little Sister Is Among Them",
+        "Kono Naka ni Hitori Imoutoga Iru",
+        "Kono Nakani Hitori Imouto ga Iru",
+        "Nakaimo My Little Sister",
+        "Kono Naka ni Hitori Imoto ga Iru",
+        "Kononakani Imouto",
+        "Kono Naka ni Hitori Imouto ga Iru ITA",
+        "Naka Imo",
+        "Kono Naka ni Hitori Imoto"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "haiyore nyaruko san f": {
+      "key": "haiyore nyaruko san f",
+      "title": "Haiyore! Nyaruko-san F",
+      "jtitle": "Haiyore! Nyaruko-san F",
+      "aliases": [
+        "Haiyore Nyaruko san F",
+        "Nyaruko san",
+        "Haiyore Nyaruko san",
+        "Nyaruko san F",
+        "Haiyore Niaruko san",
+        "Nyaruko san F ITA",
+        "Haiiore Nyaruko san",
+        "Nyaruko chan F",
+        "Haiyore Nyaruko san F sub",
+        "Niaruko",
+        "Nyaruko-san"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "www working": {
+      "key": "www working",
+      "title": "WWW.Working",
+      "jtitle": "WWW.WAGNARIA",
+      "aliases": [
+        "WWW Working",
+        "WWW Wagnaria",
+        "WWWWorking",
+        "WWW Wagnaria ITA",
+        "WWW Wagnaria Sub",
+        "Working WWW",
+        "Wagnaria WWW",
+        "W W W Working",
+        "WWW Wagnaria anime",
+        "W.W.W. Working",
+        "WWW Working ITA"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "fortune arterial akai yakusoku": {
+      "key": "fortune arterial akai yakusoku",
+      "title": "Fortune Arterial: Akai Yakusoku",
+      "jtitle": "Fortune Arterial: Akai Yakusoku",
+      "aliases": [
+        "Fortune Arterial Akai Yakusoku",
+        "Fortune Arterial",
+        "Akai Yakusoku",
+        "Fortune Arterial ITA",
+        "Fortune Arterial Akai Yakusoku ITA",
+        "Fortune Arterial Red Promise",
+        "Fortune Arterial anime",
+        "Fortune Artereal",
+        "Akai Iakusoku",
+        "Fortune Arterial Akai Iakusoku",
+        "Fortune Arterial Sub"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "sukitte ii na yo": {
+      "key": "sukitte ii na yo",
+      "title": "Sukitte Ii na yo.",
+      "jtitle": "Say \"I Love You\".",
+      "aliases": [
+        "Sukitte Ii na yo",
+        "Say I Love You",
+        "Sukitte Ii na yo ITA",
+        "Sukite Ii na yo",
+        "Sukitte Iinayo",
+        "Say I Love You anime",
+        "Sukitte Ii na yo sub",
+        "Sukitte Ii na yo romance",
+        "Sukite Iinayo",
+        "Say I Love You ITA",
+        "Sukitte Ii na yo official"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "kimi ni todoke": {
+      "key": "kimi ni todoke",
+      "title": "Kimi ni Todoke",
+      "jtitle": "Kimi ni Todoke: From Me to You",
+      "aliases": [
+        "From Me to You",
+        "Kimi ni Todoke ITA",
+        "Kimi ni Todoke sub",
+        "Kimi ni Todoke anime",
+        "Kimi ni Todoke From Me to You",
+        "Kimi ni Todoke season 1",
+        "Kimi ni Todoke season 2",
+        "Kimi ni Todoke season 3",
+        "Kimi ni Todoke romance"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "itazura na kiss": {
+      "key": "itazura na kiss",
+      "title": "Itazura na Kiss",
+      "jtitle": "ItaKiss",
+      "aliases": [
+        "Itazura na Kiss ITA",
+        "Itazura na Kiss anime",
+        "Itazura na Kiss sub",
+        "Itazura na Kisu",
+        "Itazurana Kiss",
+        "Itazura na Kiss sub ita",
+        "Ita Kiss",
+        "Itazura na Kiss romanza",
+        "Itazura na Kiss anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "lovely complex": {
+      "key": "lovely complex",
+      "title": "Lovely Complex",
+      "jtitle": "Lovely★Complex",
+      "aliases": [
+        "Love Com",
+        "Lovely Complex ITA",
+        "Lovely Complex sub",
+        "Lovely Complex anime",
+        "Lovely Complex ita sub",
+        "Lovely Complex series",
+        "Lovely Complex romance",
+        "LoveCom",
+        "Lovely Complex sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "yozakura quartet hana no uta": {
+      "key": "yozakura quartet hana no uta",
+      "title": "Yozakura Quartet: Hana no Uta",
+      "jtitle": "Yozakura Quartet: Hana no Uta",
+      "aliases": [
+        "Yozakura Quartet Hana no Uta",
+        "Yozakura Quartet",
+        "Yozakura Quartet Hana no Uta ITA",
+        "Yozakura Quartet Hana no Uta sub",
+        "Yozakura Quartet anime",
+        "Yozakura Quartet series",
+        "Yozakura Quartet sub ita",
+        "Hana no Uta",
+        "Yozakura Quartet Hana no Uta watch",
+        "Yozakura Quartet episodes"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
+    },
+    "ouran koukou host club": {
+      "key": "ouran koukou host club",
+      "title": "Ouran Koukou Host Club",
+      "jtitle": "Ouran High School Host Club",
+      "aliases": [
+        "Ouran Host Club",
+        "Ouran Koukou Host Club ITA",
+        "Ouran Koukou Host Club sub",
+        "Ouran Host Club ITA",
+        "Ouran Host Club sub",
+        "Ouran High School Host Club ITA",
+        "Ouran Host Club anime",
+        "Ouran High School Host Club sub",
+        "Ouran Koukou Host Club anime",
+        "Ouran High School Host Club episode"
+      ],
+      "updatedAt": "2026-12-07T09:58:26.869Z"
     }
   },
   "searchIndex": {},
@@ -12197,6 +12714,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637506873-i5ash",
+      "timestamp": "2026-12-07T09:58:26.869Z",
+      "section": "anime",
+      "summary": "Indicizzate 487 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637491015-96d1v",
       "timestamp": "2026-12-07T09:58:11.009Z",
