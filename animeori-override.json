@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 246,
-  "updatedAt": "2026-12-07T10:21:34.287Z",
+  "version": 249,
+  "updatedAt": "2026-12-07T10:22:30.306Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -47170,6 +47170,551 @@
         "Kanojo Okari"
       ],
       "updatedAt": "2026-12-07T10:21:04.923Z"
+    },
+    "ghost concert missing songs": {
+      "key": "ghost concert missing songs",
+      "title": "Ghost Concert: Missing Songs",
+      "jtitle": "Ghost Concert: Missing Songs",
+      "aliases": [
+        "Ghost Concert Missing Songs",
+        "Ghost Concert",
+        "Gost Concert Missing Songs",
+        "Ghost Consert",
+        "Ghost Concert Mising Songs",
+        "Ghost Concert MissingSongs",
+        "Gost Konsert",
+        "Ghost Concert Missing Song",
+        "Ghost Concert Missing Song ITA",
+        "Ghost Concert Missing Songs anime"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "even a replica can fall in love": {
+      "key": "even a replica can fall in love",
+      "title": "Even a Replica Can Fall in Love",
+      "jtitle": "Replica datte, Koi wo Suru.",
+      "aliases": [
+        "Replica datte Koi wo Suru",
+        "Replica datte Koi wo Suru.",
+        "Even a Replica Can Fall inLove",
+        "Even a Replic Can Fall in Love",
+        "Replica datte Koi o Suru",
+        "Replica datte Koi wo Suru ITA",
+        "Replica datte Koi wo Suru anime",
+        "Even a Replica Can Fall in Love sub",
+        "Even a Replica"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "fresh pretty cure": {
+      "key": "fresh pretty cure",
+      "title": "Fresh Pretty Cure",
+      "jtitle": "Fresh Precure",
+      "aliases": [
+        "Fresh PrettyCure",
+        "Fresh Prekyure",
+        "Fresh Pretty Cur",
+        "Fresh Prettycure ITA",
+        "Fresh Precure anime",
+        "Fresh Pretty Cure sub",
+        "Fresh Pretty Cure sub ita",
+        "Fresh Precur"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "heartcatch pretty cure": {
+      "key": "heartcatch pretty cure",
+      "title": "Heartcatch Pretty Cure",
+      "jtitle": "Heartcatch Precure",
+      "aliases": [
+        "Heartcatch Prekyure",
+        "Heartcatch PrettyCure",
+        "Hearthcatch Pretty Cure",
+        "Heart catch Pretty Cure",
+        "Heartcatch Precure ITA",
+        "Heartcatch Precure anime",
+        "Heartcatch Pretty Cure sub",
+        "Heartcatch Precure sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "dandelion": {
+      "key": "dandelion",
+      "title": "Dandelion",
+      "jtitle": "Dandelion",
+      "aliases": [
+        "Dandelio",
+        "Dandeloin",
+        "Dandelion anime",
+        "Dandelion ITA",
+        "Dandelon",
+        "Dandelion sub",
+        "Dandelion sub ita",
+        "Dandelin",
+        "Dandelion manga anime"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "go for it nakamura kun": {
+      "key": "go for it nakamura kun",
+      "title": "Go For It, Nakamura-kun",
+      "jtitle": "Ganbare! Nakamura-kun",
+      "aliases": [
+        "Go For It Nakamura-kun",
+        "Ganbare Nakamura-kun",
+        "Go For It Nakamura kun",
+        "Ganbare Nakamura kun",
+        "Go For It Nakamurakun",
+        "Go For It Nakumura kun",
+        "Ganbare Nakamura",
+        "Go For It Nakamura-kun ITA",
+        "Go For It Nakamura-kun anime",
+        "Go For It Nakamura-kun sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "bomber bikers of shonan": {
+      "key": "bomber bikers of shonan",
+      "title": "Bomber Bikers of Shonan",
+      "jtitle": "Shounan Bakusouzoku",
+      "aliases": [
+        "Shonan Bakusouzoku",
+        "Bomber Bikers Shonan",
+        "Bomber Bikers of Shonan ITA",
+        "Shonan Bakuzozoku",
+        "Shounan Bakusozoku",
+        "Bomber Bikers of Shonan anime",
+        "Bomber Bikers of Shonan sub",
+        "Shonan Bikers"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "smile pretty cure": {
+      "key": "smile pretty cure",
+      "title": "Smile Pretty Cure! – Il film: Nel libro illustrato è tutto mescolato",
+      "jtitle": "Smile Precure! Movie: Ehon no Naka wa Minna Chiguhagu",
+      "aliases": [
+        "Smile Pretty Cure",
+        "Smile Precure",
+        "Smile Precure Movie",
+        "Smile Pretty Cure Il film",
+        "Smile Prettycure",
+        "Smile Prekyure",
+        "Smile Pretty Cure ITA",
+        "Smile Precure anime",
+        "Smile Pretty Cure movie ita",
+        "Smile Precure Movie sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "dokidoki pretty cure": {
+      "key": "dokidoki pretty cure",
+      "title": "Dokidoki! Pretty Cure",
+      "jtitle": "Dokidoki! Precure",
+      "aliases": [
+        "Dokidoki Pretty Cure",
+        "Dokidoki Precure",
+        "Dokidoki PrettyCure",
+        "Doki Doki Pretty Cure",
+        "Doki Doki Precure",
+        "Dokidoki Prekyure",
+        "Dokidoki Pretty Cure ITA",
+        "Dokidoki Precure anime",
+        "Dokidoki Pretty Cure sub",
+        "Dokidoki Precure sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "kirakira pretty cure a la mode": {
+      "key": "kirakira pretty cure a la mode",
+      "title": "Kirakira Pretty Cure A La Mode",
+      "jtitle": "Kirakira☆Precure A La Mode",
+      "aliases": [
+        "Kirakira Precure A La Mode",
+        "Kirakira Prekyure A La Mode",
+        "Kirakira Pretty Cure Ala Mode",
+        "Kirakira Precure A La Mode ITA",
+        "Kirakira Pretty Cure anime",
+        "Kirakira Precure",
+        "Kirakira Pretty Cure A La Mode sub",
+        "Kirakira Pretty Cure sub ita",
+        "Kirakira Prettycure A La Mode"
+      ],
+      "updatedAt": "2026-12-07T10:21:42.527Z"
+    },
+    "l incantevole creamy": {
+      "key": "l incantevole creamy",
+      "title": "L'incantevole Creamy",
+      "jtitle": "Mahou no Tenshi Creamy Mami",
+      "aliases": [
+        "Creamy Mami",
+        "Lincantevole Creamy",
+        "Incantevole Cremi",
+        "Creamy Mamy",
+        "Lincantevole Cremi",
+        "Magica Creamy",
+        "Cremi Mami",
+        "Mahou no Tenshi",
+        "Creamy Mami anime"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "hokuto no ken fist of the north star": {
+      "key": "hokuto no ken fist of the north star",
+      "title": "Hokuto no Ken: Fist of the North Star",
+      "jtitle": "Hokuto no Ken: Fist of the North Star",
+      "aliases": [
+        "Hokuto no Ken",
+        "Fist of the North Star",
+        "Ken il guerriero",
+        "Ken guerriero",
+        "Hokuto noken",
+        "Ken il guerriero anime",
+        "Ken il guerriero serie",
+        "Hokuto no ken italia",
+        "Hokuto no chen",
+        "Ken il gueriero",
+        "Hokuto no che",
+        "Ken il guerriero classico"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "colorful stage the movie a miku who can t sing": {
+      "key": "colorful stage the movie a miku who can t sing",
+      "title": "Colorful Stage! The Movie: A Miku Who Can't Sing",
+      "jtitle": "Project Sekai Movie: Kowareta Sekai to Utaenai Miku",
+      "aliases": [
+        "Colorful Stage Movie",
+        "Project Sekai Movie",
+        "A Miku Who Can't Sing",
+        "Kowareta Sekai to Utaenai Miku",
+        "Colorful Stage Miku",
+        "Prosekai movie",
+        "Colorfull stage",
+        "Project Sekai film",
+        "Miku movie",
+        "Colorful stage miku film",
+        "Pro sekai film",
+        "Colorful stage ita"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "ghost cat anzu": {
+      "key": "ghost cat anzu",
+      "title": "Ghost Cat Anzu",
+      "jtitle": "Bakeneko Anzu-chan",
+      "aliases": [
+        "Anzu il gatto fantasma",
+        "Ghost Cat Anzu movie",
+        "Bakeneko Anzu",
+        "Gatto fantasma Anzu",
+        "Ghost cat anzu anime",
+        "Bakeneko anzu chan",
+        "Anzu cat",
+        "Bakeneko anzu film",
+        "Ghostcat anzu",
+        "Anzu gatto fantasma"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "the girl downstairs extra": {
+      "key": "the girl downstairs extra",
+      "title": "The Girl Downstairs Extra",
+      "jtitle": "Aishang Ta de Liyou Extra",
+      "aliases": [
+        "Girl Downstairs",
+        "The Girl Downstairs",
+        "Aishang Ta de Liyou",
+        "The girl downstares",
+        "Girl downstairs extra",
+        "The girl down stairs",
+        "Girl downstairs anime",
+        "The girl downstairs oav",
+        "La ragazza del piano di sotto"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "monster eater": {
+      "key": "monster eater",
+      "title": "Monster Eater",
+      "jtitle": "Mamonogurai no Boukensha: Ore dake Mamono wo Kuratte Tsuyoku Naru",
+      "aliases": [
+        "Mamonogurai no Boukensha",
+        "Ore dake Mamono wo Kuratte Tsuyoku Naru",
+        "Monster Eater anime",
+        "Monster eter",
+        "Mamonogurai no boukensha ore dake",
+        "Monster eater serie",
+        "Mamonogurai",
+        "Monster eater ita",
+        "Mamonogurai no boukensha anime",
+        "Monster itear",
+        "Monster eater sub"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "magica doremi": {
+      "key": "magica doremi",
+      "title": "Magica Doremì",
+      "jtitle": "Ojamajo Doremi",
+      "aliases": [
+        "Magica Doremi",
+        "Doremi",
+        "Ojamajo",
+        "Magica doremi serie",
+        "Ojamajo doremi serie",
+        "Doremì",
+        "Magica doremi anime",
+        "Ojamajo doremi prima stagione",
+        "Magica doremi ita",
+        "Ojamajo doremi anime"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "ma che magie doremi": {
+      "key": "ma che magie doremi",
+      "title": "Ma che magie Doremì",
+      "jtitle": "Ojamajo Doremi Sharp",
+      "aliases": [
+        "Doremi sharp",
+        "Ojamajo doremi 2",
+        "Ma che magie doremi serie",
+        "Ma che magie doremi seconda stagione",
+        "Ojamajo doremi sharp anime",
+        "Ma che magie doremi anime",
+        "Doremi 2",
+        "Ojamajo doremi s",
+        "Ma che magie"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "doredo doremi": {
+      "key": "doredo doremi",
+      "title": "Doredò Doremì",
+      "jtitle": "Motto! Ojamajo Doremi",
+      "aliases": [
+        "Doredo doremi",
+        "Motto Ojamajo Doremi",
+        "Doredo doremi anime",
+        "Motto ojamajo",
+        "Ojamajo doremi 3",
+        "Doredo doremi serie",
+        "Motto ojamajo doremi ita",
+        "Doredò",
+        "Doredo doremi terza stagione",
+        "Doredo doremi sub"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "mille magie doremi": {
+      "key": "mille magie doremi",
+      "title": "Mille magie Doremì",
+      "jtitle": "Ojamajo Doremi Dokkaan",
+      "aliases": [
+        "Doremi Dokkaan",
+        "Mille magie doremi serie",
+        "Ojamajo doremi 4",
+        "Mille magie doremi anime",
+        "Ojamajo doremi dokkaan anime",
+        "Mille magie doremi ita",
+        "Ojamajo doremi finale",
+        "Doremi 4",
+        "Doremi dokkaan ita"
+      ],
+      "updatedAt": "2026-12-07T10:22:07.297Z"
+    },
+    "hello spank il film le pene d amore di spank": {
+      "key": "hello spank il film le pene d amore di spank",
+      "title": "Hello! Spank - Il film: Le pene d'amore di Spank",
+      "jtitle": "Ohayou! Spank",
+      "aliases": [
+        "Hello Spank",
+        "Ohayou Spank",
+        "Hello Spanc",
+        "Le pene d amore di Spank",
+        "Hello Spank film",
+        "Ohayo Spank",
+        "Hello Spank le pene damore",
+        "Hello Spank ita",
+        "Spank cartone",
+        "Hello Spanc film",
+        "Ohayou Spanc"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "burst angel": {
+      "key": "burst angel",
+      "title": "Burst Angel: Infinity",
+      "jtitle": "Bakuretsu Tenshi: Infinity",
+      "aliases": [
+        "Bakuretsu Tenshi",
+        "Burst Angel Infinity",
+        "Burst Angel anime",
+        "Bakuretsu Tenshi Infinity",
+        "Burst Angel sub",
+        "Burst Angel ita",
+        "Barst Angel",
+        "Bakuretsu Tenshi anime",
+        "Burst Angel serie",
+        "Burst Angel episodio",
+        "Burstangel",
+        "Burst Angel completo"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "rooster fighter": {
+      "key": "rooster fighter",
+      "title": "Rooster Fighter",
+      "jtitle": "Niwatori Fighter",
+      "aliases": [
+        "Rooster Fighter manga",
+        "Rooster Fighter anime",
+        "Ruster Fighter",
+        "Niwatori Faiter",
+        "Rooster Faiter",
+        "Gallo combattente",
+        "Rooster Fighter ita",
+        "Rooster Fighter serie",
+        "Niwatori Fighter anime",
+        "RoosterFighter",
+        "Roster Fighter"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "scarlet": {
+      "key": "scarlet",
+      "title": "Scarlet",
+      "jtitle": "Hateshinaki Scarlet",
+      "aliases": [
+        "Scarlet anime",
+        "Scarlet serie",
+        "Scarllet",
+        "Hateshinaki Scarllet",
+        "Scarlet ita",
+        "Scarlet sub",
+        "Hateshinaki Scarlet anime",
+        "Scarlet puntate",
+        "Scarlet film",
+        "Scarlet episode",
+        "Hateshinaki Skarlet"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "vampire knight": {
+      "key": "vampire knight",
+      "title": "Vampire Knight",
+      "jtitle": "Vampire Knight",
+      "aliases": [
+        "Vampire Knight anime",
+        "Vampire Knight serie",
+        "Vampair Knight",
+        "Vampire Nait",
+        "Vampire Knight ita",
+        "Vampire Knight sub",
+        "Vampire Knight episodio",
+        "Vampire Knight completo",
+        "Vampire Knight manga",
+        "Vampair Nait",
+        "Vampire Knight serie tv",
+        "Vampire Kight"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "the boy and the beast": {
+      "key": "the boy and the beast",
+      "title": "The Boy and the Beast",
+      "jtitle": "Bakemono no Ko",
+      "aliases": [
+        "The Boy and the Beast film",
+        "The boy and the beast anime",
+        "Bakemono no ko film",
+        "Boy and the beast",
+        "The boy and the beast ita",
+        "Bakemono no Ko ita",
+        "The boy and the beast sottotitolato",
+        "Bakemono no ko sub",
+        "Il ragazzo e la bestia",
+        "Bakemono no Ko film completo",
+        "The Boy and the Beast 2015"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "witch hat atelier": {
+      "key": "witch hat atelier",
+      "title": "Witch Hat Atelier",
+      "jtitle": "Tongari Boushi no Atelier",
+      "aliases": [
+        "Witch Hat Atelier anime",
+        "Witch Hat Atelier serie",
+        "Witch Hat Atelier manga",
+        "Tongari Boushi no Atelier anime",
+        "Witch Hat Atelier ita",
+        "Witch Hat Atelier sub",
+        "Wich Hat Atelier",
+        "Tongari Boushi no Atelie",
+        "Witch Hat Atelier puntate",
+        "L atelier del cappello di strega",
+        "Witch Hat Atelier streaming"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "daemons of the shadow realm": {
+      "key": "daemons of the shadow realm",
+      "title": "Daemons of the Shadow Realm",
+      "jtitle": "Yomi no Tsugai",
+      "aliases": [
+        "Daemons of the Shadow Realm anime",
+        "Yomi no Tsugai anime",
+        "Daemons of the Shadow Realm ita",
+        "Yomi no Tsugai ita",
+        "Daemons of the shadow realm manga",
+        "Demons of the shadow realm",
+        "Yomi no Tsugai serie",
+        "Daemons of the shadow realm sub",
+        "Yomi no Tsugay",
+        "Daemon of the shadow realm",
+        "Daemons of the Shadow Realm episodio"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "lulu l angelo tra i fiori": {
+      "key": "lulu l angelo tra i fiori",
+      "title": "Lulù l'Angelo tra i Fiori",
+      "jtitle": "Hana no Ko Lunlun",
+      "aliases": [
+        "Lulu l angelo tra i fiori",
+        "Lulu angelo tra i fiori",
+        "Hana no ko lun lun",
+        "Lulu l angelo tra i fiori anime",
+        "Lulù l angelo tra i fiori",
+        "Lulu angelo dei fiori",
+        "Lulu l angelo tra i fiori serie",
+        "Hana no Ko Lunlun anime",
+        "Lulu l angelo tra i fiori ita",
+        "Lulu l angelo tra i fiori completa",
+        "Lulu l angelo dei fiori"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
+    },
+    "santa company midsummer merry christmas": {
+      "key": "santa company midsummer merry christmas",
+      "title": "Santa Company: Midsummer Merry Christmas",
+      "jtitle": "Santa Company: Manatsu no Merry Christmas",
+      "aliases": [
+        "Santa Company",
+        "Santa Company Midsummer Merry Christmas",
+        "Santa Company film",
+        "Santa Company anime",
+        "Santa Company Manatsu no Merry Christmas",
+        "Santa Company ita",
+        "Santa Company sub",
+        "Santa Company Midsummer",
+        "Santa Company film completo",
+        "Santa Company Merry Christmas",
+        "Santa Company Manatsu no Merry",
+        "Santa Company episodio"
+      ],
+      "updatedAt": "2026-12-07T10:22:30.306Z"
     }
   },
   "searchIndex": {},
@@ -47212,6 +47757,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638950330-iebzr",
+      "timestamp": "2026-12-07T10:22:30.306Z",
+      "section": "anime",
+      "summary": "Indicizzate 1672 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638894305-8iekg",
       "timestamp": "2026-12-07T10:21:34.287Z",
@@ -47505,12 +48056,6 @@
       "timestamp": "2026-12-07T10:02:24.980Z",
       "section": "anime",
       "summary": "Indicizzate 918 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637733698-t6bhl",
-      "timestamp": "2026-12-07T10:02:13.692Z",
-      "section": "anime",
-      "summary": "Indicizzate 679 serie uniche con alias ed errori AI"
     }
   ]
 }
