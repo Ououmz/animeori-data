@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 335,
-  "updatedAt": "2026-12-07T14:06:16.134Z",
+  "version": 336,
+  "updatedAt": "2026-12-07T14:09:14.465Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -63666,6 +63666,176 @@
         "Gakuen alice academy anime"
       ],
       "updatedAt": "2026-12-07T14:06:16.134Z"
+    },
+    "mashiro iro symphony the color of lovers": {
+      "key": "mashiro iro symphony the color of lovers",
+      "title": "Mashiro-iro Symphony: The Color of Lovers",
+      "jtitle": "Mashiroiro Symphony: The Color of Lovers",
+      "aliases": [
+        "Mashiroiro Symphony",
+        "Mashiro Iro Symphony",
+        "Masiro Iro Sinfoni",
+        "Mashiro Iro Sinfony",
+        "Mashiroiro",
+        "The Color of Lovers",
+        "Mashiroiro Sinfoni",
+        "Mashiro Iro Symphoni",
+        "Mashiroirossymphony",
+        "Mashiro irosinfoni"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "akagami no shirayuki hime": {
+      "key": "akagami no shirayuki hime",
+      "title": "Akagami no Shirayuki-hime",
+      "jtitle": "Snow White with the Red Hair",
+      "aliases": [
+        "Akagami no Shirayuki Hime",
+        "Akagami Shirayuki Hime",
+        "Akagami no Shirayukihime",
+        "Akagami no Shirayuki",
+        "Biancaneve dai capelli rossi",
+        "Akagami shirayuki",
+        "Akagami no sirayuki hime",
+        "Akagami no scirayuki hime",
+        "Akagamino shirayukihime"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "yu gi oh vrains": {
+      "key": "yu gi oh vrains",
+      "title": "Yu-Gi-Oh! VRAINS",
+      "jtitle": "Yu☆Gi☆Oh! VRAINS",
+      "aliases": [
+        "Yu-Gi-Oh VRAINS",
+        "Yugioh VRAINS",
+        "Yu Gi Oh Vrains",
+        "Yugiho Vrains",
+        "Yu-Gi-Oh Vrain",
+        "Yugio Vrains",
+        "Yu gi oh vrain",
+        "Yu gi oh vrains ita"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "reikenzan hoshikuzu tachi no utage": {
+      "key": "reikenzan hoshikuzu tachi no utage",
+      "title": "Reikenzan: Hoshikuzu-tachi no Utage",
+      "jtitle": "Reikenzan: Hoshikuzu-tachi no Utage",
+      "aliases": [
+        "Reikenzan",
+        "Reikenzan Hoshikuzu tachi no Utage",
+        "Reikenzan Hoshikuzutachi no Utage",
+        "Reikenzan Hoshikuzu tachi",
+        "Reikenzan 1",
+        "Reikenzan stagione 1",
+        "Reikenzan prima stagione",
+        "Reikenzan Hoshikuzu",
+        "Reikenzan utage",
+        "Reiken zan"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "reikenzan eichi e no shikaku": {
+      "key": "reikenzan eichi e no shikaku",
+      "title": "Reikenzan: Eichi e no Shikaku",
+      "jtitle": "Reikenzan: Eichi e no Shikaku",
+      "aliases": [
+        "Reikenzan 2",
+        "Reikenzan Eichi e no Shikaku",
+        "Reikenzan Eichi e no Sikaku",
+        "Reikenzan seconda stagione",
+        "Reikenzan eichi",
+        "Reikenzan 2 stagione",
+        "Reikenzan shikaku",
+        "Reikenzan eichi e shikaku",
+        "Reiken zan eichi",
+        "Reikenzan eichi e no shikako"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "mahoujin guru guru": {
+      "key": "mahoujin guru guru",
+      "title": "Mahoujin Guru Guru",
+      "jtitle": "Magical Circle",
+      "aliases": [
+        "Guru Guru",
+        "Mahojin Guru Guru",
+        "Mahoujin Guruguru",
+        "Magical Circle Guru Guru",
+        "Mahou gin guru guru",
+        "Majoujin Guru Guru",
+        "Mahujin Guru Guru",
+        "Guru guru anime"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "the irresponsible galaxy tylor": {
+      "key": "the irresponsible galaxy tylor",
+      "title": "The Irresponsible Galaxy☆Tylor",
+      "jtitle": "Musekinin Galaxy☆Tylor",
+      "aliases": [
+        "The Irresponsible Galaxy Tylor",
+        "Irresponsible Galaxy Tylor",
+        "Galaxy Tylor",
+        "Musekinin Galaxy Tylor",
+        "Irresponsible Galaxy",
+        "Tylor Galaxy",
+        "The Irresponsible Galaxy",
+        "Irresponsabile Galaxy Tylor",
+        "The irresponsible galaxy tyler",
+        "Galaxy Tylor anime"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "rosario to vampire": {
+      "key": "rosario to vampire",
+      "title": "Rosario to Vampire",
+      "jtitle": "Rosario + Vampire",
+      "aliases": [
+        "Rosario Vampire",
+        "Rosario to Vampir",
+        "Rosario e Vampire",
+        "Rosario to vampiro",
+        "Rosario vampire anime",
+        "Rosario to vampiire",
+        "Rosariotovampire",
+        "Rosario tu vampire"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "elsword el lady": {
+      "key": "elsword el lady",
+      "title": "Elsword: El Lady",
+      "jtitle": "Elsword: El-ui Yeoin",
+      "aliases": [
+        "Elsword El Lady",
+        "Elsword",
+        "El Lady",
+        "Elsword El Lady anime",
+        "Elsword l lady",
+        "Elsword el lady sub ita",
+        "Elsword the animation",
+        "Elsword lady",
+        "El sword el lady",
+        "Elsword ellady"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
+    },
+    "hayate no gotoku": {
+      "key": "hayate no gotoku",
+      "title": "Hayate no Gotoku",
+      "jtitle": "Hayate the Combat Butler",
+      "aliases": [
+        "Hayate",
+        "Hayate Combat Butler",
+        "Hayate no gotoko",
+        "Hayate no gotok",
+        "Hayate the combat",
+        "Hayate no gotoku anime",
+        "Hayate no gotku"
+      ],
+      "updatedAt": "2026-12-07T14:09:14.465Z"
     }
   },
   "searchIndex": {},
