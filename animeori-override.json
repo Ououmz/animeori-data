@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 285,
-  "updatedAt": "2026-12-07T10:32:47.394Z",
+  "version": 288,
+  "updatedAt": "2026-12-07T10:33:30.938Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -56136,6 +56136,528 @@
         "Twilight out of focus manga"
       ],
       "updatedAt": "2026-12-07T10:32:47.394Z"
+    },
+    "kiitaro s yokai picture diary": {
+      "key": "kiitaro s yokai picture diary",
+      "title": "Kiitaro's yokai picture diary",
+      "jtitle": "Kiitarou Shounen no Youkai Enikki",
+      "aliases": [
+        "Kiitaro yokai picture diary",
+        "Kiitaro's Yokai",
+        "Kitaro yokai diary",
+        "Kitaro yokai picture",
+        "Kitarou Shonen Youkai Eniki",
+        "Kiitaro no yokai enikki",
+        "Kyitaro yokai diary",
+        "Kitaro's yokai picture diary",
+        "Kiitaro yokai enikki",
+        "Kiitaro's youkai picture diary"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "henkei shoujo": {
+      "key": "henkei shoujo",
+      "title": "Henkei Shoujo",
+      "jtitle": "Henkei Shojo",
+      "aliases": [
+        "Henkei Syojo",
+        "Henkeishoujo",
+        "Henkeishojo",
+        "Henkei shojo anime",
+        "Henkei shojo shorts",
+        "Henkei shoujo trasformazioni",
+        "Henkei shojo girls",
+        "Henkei shoio",
+        "Henkei shoujo ver",
+        "Henkei shoujo serie"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "oomuro ke dear sisters": {
+      "key": "oomuro ke dear sisters",
+      "title": "Oomuro-ke: Dear Sisters",
+      "jtitle": "Oomuro-ke: Dear Sisters",
+      "aliases": [
+        "Oomuroke Dear Sisters",
+        "Omuro-ke Dear Sisters",
+        "Omuroke Dear Sisters",
+        "Oomuro ke",
+        "Oomuroke",
+        "Omuro ke anime",
+        "Oomuro-ke film",
+        "Oomuro sisters",
+        "Oomuro ke dear sister",
+        "Oomuroke dear sisters ita",
+        "Omuroke sisters"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "hadashi no gen": {
+      "key": "hadashi no gen",
+      "title": "Hadashi no Gen",
+      "jtitle": "Barefoot Gen",
+      "aliases": [
+        "Gen di Hiroshima",
+        "Hadashi no Gen anime",
+        "Hadashino Gen",
+        "Hadashi no gene",
+        "Hadaci no Gen",
+        "Hadashi no Gen film",
+        "Barefoot Gen anime",
+        "Hadashi no Gen sub ita",
+        "Gen barefoot",
+        "Hada no Gen"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "madlax": {
+      "key": "madlax",
+      "title": "Madlax",
+      "jtitle": "Madlax",
+      "aliases": [
+        "Mad lax",
+        "Madlaks",
+        "Madlaxx",
+        "Madlax anime",
+        "Madlax serie",
+        "Madlax ita",
+        "Madlax sub ita",
+        "Madlax bee train",
+        "Madlax serie tv",
+        "Madlax completo",
+        "Madlax streaming"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "niea 7": {
+      "key": "niea 7",
+      "title": "NieA_7",
+      "jtitle": "NieA Under",
+      "aliases": [
+        "NieA 7",
+        "NieA7",
+        "NieA seven",
+        "Nie A 7",
+        "Nie A7",
+        "Niea7 anime",
+        "Nia 7",
+        "Niea sette",
+        "Niea 7 serie",
+        "Niea-7"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "mokke": {
+      "key": "mokke",
+      "title": "Mokke",
+      "jtitle": "Mokke",
+      "aliases": [
+        "Mokke anime",
+        "Mokke serie",
+        "Mokke ita",
+        "Mokke sub ita",
+        "Mokke streaming",
+        "Moke",
+        "Mokke supernatural",
+        "Mokke manga anime",
+        "Mokke ep",
+        "Mokke completo",
+        "Mokke episodi"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "starship operators": {
+      "key": "starship operators",
+      "title": "Starship Operators",
+      "jtitle": "Starship Operators",
+      "aliases": [
+        "Starship Operators anime",
+        "Star ship operators",
+        "Starship operator",
+        "Starship operators ita",
+        "Starship operators sub",
+        "Starship operators serie",
+        "Starship operators complet",
+        "Starship operators streaming",
+        "Starship operators ep",
+        "Starship operators anime ita",
+        "Starshipoperators"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "nitaboh": {
+      "key": "nitaboh",
+      "title": "Nitaboh",
+      "jtitle": "Nitaboh: Tsugaru Shamisen Shiso Gaibun",
+      "aliases": [
+        "Nitaboh film",
+        "Nitabo",
+        "Nitaboh anime",
+        "Nitaboh tsugaru shamisen",
+        "Nitaboh ita",
+        "Nitabo anime film",
+        "Nitabou",
+        "Nitaboh streaming",
+        "Nitaboh sub",
+        "Nitaboh shamisen"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "shiranpuri": {
+      "key": "shiranpuri",
+      "title": "Shiranpuri",
+      "jtitle": "Shiranpuri",
+      "aliases": [
+        "Shiranpuri anime",
+        "Shiranpuri film",
+        "Shiranpuri sub",
+        "Shiranpuri ita",
+        "Shiranpuri streaming",
+        "Shiran puri",
+        "Shiranpuri completo",
+        "Shiranpuri serie",
+        "Shiranpuri corto",
+        "Shiranpuri ep",
+        "Shiranpuri anime corto"
+      ],
+      "updatedAt": "2026-12-07T10:33:21.016Z"
+    },
+    "slayers premium": {
+      "key": "slayers premium",
+      "title": "Slayers Premium",
+      "jtitle": "Slayers Premium",
+      "aliases": [
+        "Slayers Movie Premium",
+        "Slayer Premium",
+        "Sleyers Premium",
+        "Slayers Premio",
+        "Slayers Movie",
+        "Slayers Premium Film",
+        "Slayers Premium OAV",
+        "Slayers Premium ITA",
+        "Slayers Premium Sub"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "ojiisan no lamp": {
+      "key": "ojiisan no lamp",
+      "title": "Ojiisan no Lamp",
+      "jtitle": "Ojii-san no Lamp",
+      "aliases": [
+        "Ojisan no Lamp",
+        "Ojiisan no Ramp",
+        "Il nonno e la lampada",
+        "Ojiisan no Ranp",
+        "Ogiisan no Lamp",
+        "Lampada del nonno",
+        "Ojiisan no Lamp Film",
+        "Ojiisan no Lamp Ita"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "dragon ball movie 01 la leggenda del drago shenron": {
+      "key": "dragon ball movie 01 la leggenda del drago shenron",
+      "title": "Dragon Ball Movie 01 - La leggenda del drago Shenron",
+      "jtitle": "Dragon Ball Movie 01: Shen Long no Densetsu",
+      "aliases": [
+        "La leggenda del drago Shenron",
+        "Dragon Ball Movie 1",
+        "Shen Long no Densetsu",
+        "Dragon Ball Shenron",
+        "Dragon Ball La leggenda",
+        "Dragon Ball Movie 01",
+        "Dragon Ball Film 1",
+        "La leggenda di Shenron",
+        "Dragon Ball Shen Long",
+        "Dragon Bal La leggenda del drago"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "dragon ball movie 02 la bella addormentata nel castello dei misteri": {
+      "key": "dragon ball movie 02 la bella addormentata nel castello dei misteri",
+      "title": "Dragon Ball Movie 02 - La bella addormentata nel castello dei misteri",
+      "jtitle": "Dragon Ball Movie 02: Majinjou no Nemurihime",
+      "aliases": [
+        "La bella addormentata nel castello",
+        "Dragon Ball Movie 2",
+        "Majinjou no Nemurihime",
+        "Dragon Ball Castello dei misteri",
+        "Dragon Ball Movie 02",
+        "Bella addormentata Dragon Ball",
+        "Dragon Ball film castello",
+        "Dragon Ball 2",
+        "Dragon Bal La bella addormentata",
+        "Castello dei misteri DB"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "la citta demoniaca shinjuku": {
+      "key": "la citta demoniaca shinjuku",
+      "title": "La città demoniaca Shinjuku",
+      "jtitle": "Makai Toshi Shinjuku",
+      "aliases": [
+        "Città demoniaca Shinjuku",
+        "La citta demoniaca",
+        "Makai Toshi",
+        "Demon City Shinjuku",
+        "Shinjuku demon city",
+        "La citta demoniaca Scinjuku",
+        "Makai Toshi Scinjuku",
+        "Citta demoniaca"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "last exile": {
+      "key": "last exile",
+      "title": "Last Exile: Ginyoku no Fam",
+      "jtitle": "Last Exile: Fam, the Silver Wing",
+      "aliases": [
+        "Last Exile",
+        "Last Exile Ginyoku no Fam",
+        "Last Exile Fam the Silver Wing",
+        "Last Exail",
+        "Last Exile Fam",
+        "Last Exile 2",
+        "Last Exil",
+        "Last Exile Argento",
+        "Last Exile Silver Wing",
+        "Last Exail Fam"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "nakoruru ano hito kara no okurimono": {
+      "key": "nakoruru ano hito kara no okurimono",
+      "title": "Nakoruru: Ano Hito kara no Okurimono",
+      "jtitle": "Nakoruru: Ano Hito kara no Okurimono",
+      "aliases": [
+        "Nakoruru Ano Hito kara no Okurimono",
+        "Nakoruru",
+        "Ano Hito kara no Okurimono",
+        "Nakoruru OAV",
+        "Nakoruru regalo",
+        "Nakoruru anime",
+        "Nakoruru Okurimono",
+        "Nakoruru special",
+        "Nakoruru Ano Hito",
+        "Nakoruru film"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "nadia e il mistero di fuzzy": {
+      "key": "nadia e il mistero di fuzzy",
+      "title": "Nadia e il mistero di Fuzzy",
+      "jtitle": "Fushigi no Umi no Nadia: Original",
+      "aliases": [
+        "Fushigi no Umi no Nadia",
+        "Nadia Fuzzy",
+        "Nadia e Fuzzy",
+        "Mistero di Fuzzy",
+        "Fushigi no Umi Nadia",
+        "Nadia mystery of fuzzy",
+        "Nadia mistero Fuzzy",
+        "Nadia il mistero di Fuzzy",
+        "Nadia special Fuzzy"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "eguchi hisashi no nantoka narudesho": {
+      "key": "eguchi hisashi no nantoka narudesho",
+      "title": "Eguchi Hisashi no Nantoka Narudesho",
+      "jtitle": "Eguchi Hisashi no Nantoka Narudesho",
+      "aliases": [
+        "Nantoka Narudesho",
+        "Eguchi Hisashi",
+        "Eguchi Hisashi no Nantoka",
+        "Nantoka Narudesho anime",
+        "Eguchi Hisashi anime",
+        "Eguci Hisashi",
+        "Nantoka Narudesho OAV",
+        "Eguchi Hisashi no Nantoka Narudesyo",
+        "Eguchi Hisashi no"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "scent of first love": {
+      "key": "scent of first love",
+      "title": "Scent of First Love",
+      "jtitle": "Hatsukoi no Nioi",
+      "aliases": [
+        "Scent of first love anime",
+        "Hatsukoi no Nioy",
+        "Scent of love",
+        "Hatsukoi nioi",
+        "Scent of first love film",
+        "Primo amore profumo",
+        "Scent of first love OAV",
+        "Hatsukoi no"
+      ],
+      "updatedAt": "2026-12-07T10:33:25.790Z"
+    },
+    "sunbeams": {
+      "key": "sunbeams",
+      "title": "Sunbeams",
+      "jtitle": "Sunbeams",
+      "aliases": [
+        "Sun beams",
+        "Sunbeam",
+        "Sun bems",
+        "Sanbeams",
+        "Sanbim",
+        "Sunbims",
+        "Sunbeams anime",
+        "Sunbeams sub ita",
+        "Serie Sunbeams"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "zoids": {
+      "key": "zoids",
+      "title": "Zoids",
+      "jtitle": "Zoids",
+      "aliases": [
+        "Zoid",
+        "Zois",
+        "Zoids anime",
+        "Zoids serie",
+        "Zoides",
+        "Zoyds",
+        "Zoids ita",
+        "Zoids sub",
+        "Zoids complete"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "la leggenda di hei": {
+      "key": "la leggenda di hei",
+      "title": "La leggenda di Hei",
+      "jtitle": "Luo Xiao Hei Zhan Ji",
+      "aliases": [
+        "Legend of Hei",
+        "La leggenda di Hey",
+        "Leggenda di Hei",
+        "Luo Xiaohei",
+        "Xiao Hei",
+        "Luo Xiao Hei",
+        "La leggendadihei",
+        "Hei anime",
+        "Luo Xiao Hei Zhanji"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "sonic": {
+      "key": "sonic",
+      "title": "Sonic",
+      "jtitle": "Sonic",
+      "aliases": [
+        "Sonic X",
+        "Sonic anime",
+        "Sonic serie",
+        "Sonik",
+        "Sonic the hedgehog",
+        "Sonic sub ita",
+        "Sonic ita",
+        "Sonic cartoon",
+        "Soni"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "aika r 16 virgin mission": {
+      "key": "aika r 16 virgin mission",
+      "title": "AIKa R-16: Virgin Mission",
+      "jtitle": "AIKa R-16: Virgin Mission",
+      "aliases": [
+        "Aika R16",
+        "Aika R 16",
+        "Aika R-16",
+        "Virgin Mission",
+        "Aika R16 Virgin Mission",
+        "Aika R 16 Virgin Mission",
+        "Aika R-16 Mission",
+        "Aika R-16 anime",
+        "Aika R16 sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "black magic m 66": {
+      "key": "black magic m 66",
+      "title": "Black Magic M-66",
+      "jtitle": "Black Magic M-66",
+      "aliases": [
+        "Black Magic M66",
+        "M-66",
+        "M66",
+        "Black Magic",
+        "Black Magic M 66",
+        "Blak Magic M66",
+        "Black Magic M66 anime",
+        "Black Magic M 66 sub",
+        "Black Magic M-66 ita"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "kazemakase tsukikage ran": {
+      "key": "kazemakase tsukikage ran",
+      "title": "Kazemakase Tsukikage Ran",
+      "jtitle": "Carried by the Wind: Tsukikage Ran",
+      "aliases": [
+        "Tsukikage Ran",
+        "Kazemakase",
+        "Tsukikage Ran anime",
+        "Kazemakase Tsukikage Ran sub",
+        "Tsukikage Ran sub ita",
+        "Kazemakase Tsukikageran",
+        "Tsukikage Ran italia",
+        "Kaze makase Tsukikage Ran"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "ransie la strega": {
+      "key": "ransie la strega",
+      "title": "Ransie la strega",
+      "jtitle": "Tokimeki Tonight",
+      "aliases": [
+        "Ransie",
+        "Ransy la strega",
+        "Ransi la strega",
+        "Ransie strega",
+        "Tokimeki",
+        "Ransie la strega anime",
+        "Ransie la strega ita",
+        "Ransie la strega sub"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "legend of exorcism": {
+      "key": "legend of exorcism",
+      "title": "Legend of Exorcism",
+      "jtitle": "Tianbao Fuyao Lu",
+      "aliases": [
+        "Tianbao Fuyaolu",
+        "Legend of Exorcism anime",
+        "Legend of Exorcism sub",
+        "Tianbao Fuyao Lu sub ita",
+        "Tianbao Fuyao",
+        "Legend of Exorcism ita",
+        "Exorcism anime",
+        "Legend of Exorcism china"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
+    },
+    "l invincibile dendoh": {
+      "key": "l invincibile dendoh",
+      "title": "L'invincibile Dendoh",
+      "jtitle": "Gear Fighter Dendoh",
+      "aliases": [
+        "Dendoh",
+        "Invincibile Dendoh",
+        "L invincibile Dendoh",
+        "Gear Fighter Dendou",
+        "Dendo",
+        "Dendoh anime",
+        "L'invincibile Dendoh ita",
+        "Dendoh sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:33:30.938Z"
     }
   },
   "searchIndex": {},
@@ -56178,6 +56700,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796639610961-tmvvw",
+      "timestamp": "2026-12-07T10:33:30.938Z",
+      "section": "anime",
+      "summary": "Indicizzate 2836 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796639456396-5l1y0",
       "timestamp": "2026-12-07T10:30:56.371Z",
@@ -56471,12 +56999,6 @@
       "timestamp": "2026-12-07T10:07:34.930Z",
       "section": "anime",
       "summary": "Indicizzate 932 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638032889-4g948",
-      "timestamp": "2026-12-07T10:07:12.880Z",
-      "section": "anime",
-      "summary": "Indicizzate 902 serie uniche con alias ed errori AI"
     }
   ]
 }
