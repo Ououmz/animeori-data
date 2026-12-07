@@ -3676,6 +3676,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "diabolik lovers",
+    "mal_id": 17513,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "diabolik lovers more blood",
+    "mal_id": 29974,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "dies irae",
     "mal_id": 32271,
     "fillerEpisodes": []
@@ -4809,6 +4819,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "goshuushou sama ninomiya kun",
+    "mal_id": 2494,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "gosick",
     "mal_id": 8425,
     "fillerEpisodes": []
@@ -4931,6 +4946,11 @@
   {
     "normalizedTitle": "hagure yuusha no aesthetica",
     "mal_id": 13161,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "haibane renmei",
+    "mal_id": 387,
     "fillerEpisodes": []
   },
   {
@@ -5289,8 +5309,32 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "higurashi no naku koro ni",
+    "mal_id": 934,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "higurashi no naku koro ni gou",
     "mal_id": 41006,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "higurashi no naku koro ni kai",
+    "mal_id": 1889,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "higurashi no naku koro ni kira",
+    "mal_id": 10491,
+    "fillerEpisodes": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "normalizedTitle": "higurashi no naku koro ni rei",
+    "mal_id": 3652,
     "fillerEpisodes": []
   },
   {
@@ -6563,6 +6607,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "kiss him not me",
+    "mal_id": 32899,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "kiss me licia",
     "mal_id": 2221,
     "fillerEpisodes": []
@@ -7190,6 +7239,11 @@
   {
     "normalizedTitle": "love live the school idol movie",
     "mal_id": 24997,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "love stage",
+    "mal_id": 21105,
     "fillerEpisodes": []
   },
   {
@@ -9317,6 +9371,15 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "pandora hearts",
+    "mal_id": 5530,
+    "fillerEpisodes": [
+      23,
+      24,
+      25
+    ]
+  },
+  {
     "normalizedTitle": "pandora to akubi",
     "mal_id": 39249,
     "fillerEpisodes": []
@@ -10187,6 +10250,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "samurai champloo",
+    "mal_id": 205,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "sankarea",
     "mal_id": 11499,
     "fillerEpisodes": []
@@ -10259,6 +10327,16 @@
   {
     "normalizedTitle": "seikoku no dragonar",
     "mal_id": 21033,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "seikon no qwaser",
+    "mal_id": 6500,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "seikon no qwaser 2",
+    "mal_id": 10073,
     "fillerEpisodes": []
   },
   {
@@ -10749,6 +10827,11 @@
   {
     "normalizedTitle": "sore ga seiyuu",
     "mal_id": 29163,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "soredemo sekai wa utsukushii",
+    "mal_id": 22101,
     "fillerEpisodes": []
   },
   {
