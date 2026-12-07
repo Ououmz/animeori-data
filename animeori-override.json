@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 109,
-  "updatedAt": "2026-12-07T09:59:31.574Z",
+  "version": 112,
+  "updatedAt": "2026-12-07T09:59:50.704Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -15161,6 +15161,529 @@
         "Ongaku Shiojo"
       ],
       "updatedAt": "2026-12-07T09:59:31.574Z"
+    },
+    "fantasy kaleidoscope the memories of phantasm": {
+      "key": "fantasy kaleidoscope the memories of phantasm",
+      "title": "Fantasy Kaleidoscope ~The Memories of Phantasm",
+      "jtitle": "Touhou Gensou Mangekyou: The Memories of Phantasm",
+      "aliases": [
+        "Fantasy Kaleidoscope",
+        "Touhou Gensou Mangekyou",
+        "The Memories of Phantasm",
+        "Fantasi Kaleidoscope",
+        "Touhou Memories of Phantasm",
+        "Fantasy Kaleidoscope Memories",
+        "Memories of Phantasm",
+        "Fantasy Kaleidoscope Touhou",
+        "Fantasie Kaleidoscope",
+        "Touhou Gensou Mangekyo",
+        "Fantasy Kaleidoscope Anime"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "suisei no gargantia": {
+      "key": "suisei no gargantia",
+      "title": "Suisei no Gargantia",
+      "jtitle": "Gargantia on the Verdurous Planet",
+      "aliases": [
+        "Gargantia",
+        "Suisei no Gargansia",
+        "Garganzia",
+        "Susei no Gargantia",
+        "Suisei Gargantia",
+        "Gargantia Verdurous Planet",
+        "Gargantya",
+        "Suisei no Gargantya",
+        "Gargantia Anime"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "utawarerumono itsuwari no kamen": {
+      "key": "utawarerumono itsuwari no kamen",
+      "title": "Utawarerumono: Itsuwari no Kamen",
+      "jtitle": "Utawarerumono: The False Faces",
+      "aliases": [
+        "Utawarerumono Itsuwari no Kamen",
+        "Utawarerumono The False Faces",
+        "Utawarerumono 2",
+        "Utawarerumono Itsuwari",
+        "Utawarerumono False Faces",
+        "Utwarerumono Itsuwari no Kamen",
+        "Utawarerumono Itsuswari no Kamen",
+        "Itsuwari no Kamen",
+        "Utawarerumono Itsuwari no Kamenn",
+        "Utawarerumono Fake Faces",
+        "Utawarerumono"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "hellsing": {
+      "key": "hellsing",
+      "title": "Hellsing: The Dawn",
+      "jtitle": "Hellsing: The Dawn",
+      "aliases": [
+        "Hellsing",
+        "Hellsing The Dawn",
+        "Helsing",
+        "Hellsing Dawn",
+        "Helsing The Dawn",
+        "Hellsing Doun",
+        "Helsing Anime",
+        "Hellsing Serie",
+        "Hellsing OAV",
+        "Hellsing Classico",
+        "Hell sing"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "hellsing ultimate": {
+      "key": "hellsing ultimate",
+      "title": "Hellsing Ultimate",
+      "jtitle": "Hellsing Ultimate",
+      "aliases": [
+        "Helsing Ultimate",
+        "Hellsing U",
+        "Hellsing Ultimate OAV",
+        "Hellsing Ultimate Series",
+        "Hellsing Ultimat",
+        "Helsing Ultimat",
+        "Hellsing OVA",
+        "Hellsing Ultimate Italia",
+        "Hellsing Ultimate SUB",
+        "Hellsing Ultimate Serie Completa"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "asobi asobase": {
+      "key": "asobi asobase",
+      "title": "Asobi Asobase",
+      "jtitle": "Asobi Asobase: Workshop Of Fun",
+      "aliases": [
+        "Asobi Asobase Workshop of Fun",
+        "Asobi Asobaze",
+        "Asobi Asobase Anime",
+        "Asobi Asobase Sub",
+        "Asobi Asobase ITA",
+        "Asobiasobase",
+        "Asobi Asobase Comedy",
+        "Asobie Asobase",
+        "Asobi Asobase Fun",
+        "Asobi Asobase Serie"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "tsukumogami kashimasu": {
+      "key": "tsukumogami kashimasu",
+      "title": "Tsukumogami Kashimasu",
+      "jtitle": "We Rent Tsukumogami",
+      "aliases": [
+        "Tsukumogami Kashimas",
+        "Tsukumogami Kasimasu",
+        "Tsukumogami",
+        "Tsukumogami Kashimaisu",
+        "Tsukumogami Kashiimasu",
+        "Tsukumogami Kashimasu Anime",
+        "Tsukumogami Kashimasu ITA",
+        "Tsukumogami We Rent",
+        "Tsukumogami Kashimasu Sub"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "kyoto teramachi sanjou no holmes": {
+      "key": "kyoto teramachi sanjou no holmes",
+      "title": "Kyoto Teramachi Sanjou no Holmes",
+      "jtitle": "Holmes of Kyoto",
+      "aliases": [
+        "Kyoto Teramachi Sanjo no Holmes",
+        "Teramachi Sanjou no Holmes",
+        "Kyoto Teramachi Holmes",
+        "Holmes Kyoto",
+        "Kyoto Teramachi Sanjou Holmes",
+        "Kyoto Teramaci Sanjou no Holmes",
+        "Kyoto Teramachi Sanjo Holmes",
+        "Kyoto Teramachi Sanjou no Holms",
+        "Kyoto Teramachi Sanjou no Holmes Anime"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "muhyo to rouji no mahouritsu soudan jimusho": {
+      "key": "muhyo to rouji no mahouritsu soudan jimusho",
+      "title": "Muhyo to Rouji no Mahouritsu Soudan Jimusho",
+      "jtitle": "Muhyo & Roji's Bureau of Supernatural Investigation",
+      "aliases": [
+        "Muhyo & Roji",
+        "Muhyo and Roji",
+        "Muhyo to Roji",
+        "Muhyo to Rouji no Mahouritsu",
+        "Muhyo to Rouji no Mahoritsu Soudan Jimusho",
+        "Muhyo Roji Bureau",
+        "Muhyo and Roji Bureau",
+        "Muhyo Rouji",
+        "Muhyo to Rouji",
+        "Muhyo to Rouji no Mahouritsu Jimusho"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "planetarian hoshi no hito": {
+      "key": "planetarian hoshi no hito",
+      "title": "Planetarian: Hoshi no Hito",
+      "jtitle": "Planetarian: Hoshi no Hito",
+      "aliases": [
+        "Planetarian Hoshi no Hito",
+        "Planetarian Movie",
+        "Hoshi no Hito",
+        "Planetarian Hoshi no Hito Movie",
+        "Planetarian Hoshi no Hito ITA",
+        "Planetarian Hoshi no Hito Sub",
+        "Planetarian Hoshi no Hito Film",
+        "Planetarian",
+        "Planetarian Hoshi no Hito Anime",
+        "Hoshi no Hito Planetarian",
+        "Planetarian Movie Hoshi no Hito"
+      ],
+      "updatedAt": "2026-12-07T09:59:39.678Z"
+    },
+    "kaze no stigma": {
+      "key": "kaze no stigma",
+      "title": "Kaze no Stigma",
+      "jtitle": "Kaze no Stigma",
+      "aliases": [
+        "Kazenostigma",
+        "Kaze no Stigam",
+        "Kaze no Sthigma",
+        "Ventus Stigma",
+        "Kaze no Stigma anime",
+        "Kaze no Stigma sub ita",
+        "Kaze no Stigmam",
+        "Kase no Stigma",
+        "Kaze no Stigma streaming"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "angels of death": {
+      "key": "angels of death",
+      "title": "Angels of Death",
+      "jtitle": "Satsuriku no Tenshi",
+      "aliases": [
+        "Angel of Death",
+        "Satsuriku no Tensci",
+        "Angels of Deth",
+        "Satsuriku no Tensi",
+        "Angelo di morte",
+        "Satsuriku no Tenshi ita",
+        "Angels of Death anime",
+        "Satsuriku no Tenshi sub"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "angolmois genkou kassenki": {
+      "key": "angolmois genkou kassenki",
+      "title": "Angolmois: Genkou Kassenki",
+      "jtitle": "Angolmois: Record of Mongol Invasion",
+      "aliases": [
+        "Angolmois Genkou Kassenki",
+        "Angolmois",
+        "Angolmois Record of Mongol Invasion",
+        "Angolmois Genko Kassenki",
+        "Angolmois Genkou Kasenki",
+        "Angolmoise Genkou Kassenki",
+        "Angolmois Genkou",
+        "Angolmois Genkou Kassenki sub",
+        "Angolmois Genkou Kassenki ita",
+        "Angolmois anime"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "how not to summon a demon lord": {
+      "key": "how not to summon a demon lord",
+      "title": "How Not to Summon a Demon Lord",
+      "jtitle": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu",
+      "aliases": [
+        "How Not to Summon a DemonLord",
+        "Isekai Maou",
+        "How Not to Summon a Demon Lord ita",
+        "Isekai Maou to Shoukan Shoujo",
+        "How Not to Summon a Demon Lord sub",
+        "How not to summon demon lord",
+        "Isekai Maou to Shoukan",
+        "Isekai Maou to Shoukan Shoujo no Dorei"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "happy sugar life": {
+      "key": "happy sugar life",
+      "title": "Happy Sugar Life",
+      "jtitle": "Happy Sugar Life",
+      "aliases": [
+        "Happysugarlife",
+        "Happy Sugar Raif",
+        "Happy Sugar Lyfe",
+        "Happy Sugar Life anime",
+        "Happy Sugar Life ita",
+        "Hapi Sugar Life",
+        "Happy Sugar Life sub",
+        "Happy Sugar Life sub ita",
+        "Happy Sugar Life streaming"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "sword gai": {
+      "key": "sword gai",
+      "title": "Sword Gai",
+      "jtitle": "Sword Gai",
+      "aliases": [
+        "Sword Guy",
+        "Sword Gay",
+        "Swordgai",
+        "Sword Gai The Animation",
+        "Sword Gai ita",
+        "Sword Gai sub",
+        "Sword Gai anime",
+        "Sword Gai streaming",
+        "Sowrd Gai"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "flcl progressive": {
+      "key": "flcl progressive",
+      "title": "FLCL Progressive",
+      "jtitle": "FLCL Progressive",
+      "aliases": [
+        "Fooly Cooly Progressive",
+        "FLCL 2",
+        "FLCL Progressive ita",
+        "FLCL Progressive sub",
+        "FLCL Progressive anime",
+        "FLCL Progessive",
+        "FLCL Progressive streaming",
+        "Fooly Cooly 2",
+        "FLCL Progressive sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "harukana receive": {
+      "key": "harukana receive",
+      "title": "Harukana Receive",
+      "jtitle": "Harukana Receive",
+      "aliases": [
+        "Harukana Recieve",
+        "Harukana Resive",
+        "Harukana Receive anime",
+        "Harukana Receive ita",
+        "Harukana Receive sub",
+        "Harukana Receive streaming",
+        "Harukana Receive sub ita",
+        "Harukana Receiv",
+        "Harukana Ricive"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "senjuushi": {
+      "key": "senjuushi",
+      "title": "Senjuushi",
+      "jtitle": "The Thousand Noble Musketeers",
+      "aliases": [
+        "Senjushi",
+        "Senjuushi anime",
+        "Senjuushi ita",
+        "Senjuushi sub",
+        "Senjuushi streaming",
+        "Senjuushi sub ita",
+        "The Thousand Noble Musketeers anime",
+        "Senjushi anime"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "planet with": {
+      "key": "planet with",
+      "title": "Planet With",
+      "jtitle": "Planet With",
+      "aliases": [
+        "Planetwit",
+        "Planet With anime",
+        "Planet With ita",
+        "Planet With sub",
+        "Planet With streaming",
+        "Planet With sub ita",
+        "Planet With serie",
+        "Plannet With",
+        "Planet With completo"
+      ],
+      "updatedAt": "2026-12-07T09:59:44.818Z"
+    },
+    "mobile suit gundam twilight axis akaki zan ei": {
+      "key": "mobile suit gundam twilight axis akaki zan ei",
+      "title": "Mobile Suit Gundam: Twilight Axis - Akaki Zan-ei",
+      "jtitle": "Mobile Suit Gundam: Twilight Axis - Akaki Zan-ei",
+      "aliases": [
+        "gundam twilight axis",
+        "twilight axis",
+        "akaki zan ei",
+        "gundam twailight axis",
+        "gundam twailit axis",
+        "mobile suit gundam twilight axis",
+        "gundam axis",
+        "akaki zanei",
+        "mobile suit gundam akaki zanei",
+        "gundam twilight axis akaki zanei"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "gegege no kitarou": {
+      "key": "gegege no kitarou",
+      "title": "Gegege no Kitarou",
+      "jtitle": "GeGeGe no Kitaro",
+      "aliases": [
+        "kitaro",
+        "ge ge ge no kitaro",
+        "gegege kitarou",
+        "gegege kitaro",
+        "gegheghe no kitaro",
+        "gegege no kitaru",
+        "gegegeno kitaro",
+        "kitaru",
+        "gegege no kitarou anime"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "asu no yoichi": {
+      "key": "asu no yoichi",
+      "title": "Asu no Yoichi",
+      "jtitle": "Samurai Harem",
+      "aliases": [
+        "asu no yoichi anime",
+        "asuno yoichi",
+        "asu no joichi",
+        "asu no yoici",
+        "asu no yoichi ita",
+        "samurai harem asu no yoichi",
+        "asuno joichi",
+        "asu no yoicci",
+        "yoichi anime"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "lupin": {
+      "key": "lupin",
+      "title": "Lupin Zero",
+      "jtitle": "Lupin Zero",
+      "aliases": [
+        "lupinzero",
+        "lupin serie zero",
+        "lupin iii zero",
+        "lupin zero anime",
+        "lupin ziro",
+        "lupin 0",
+        "lupin zero ita",
+        "lupin serie",
+        "nuovo lupin"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "nobunaga no shinobi anegawa ishiyama hen": {
+      "key": "nobunaga no shinobi anegawa ishiyama hen",
+      "title": "Nobunaga no Shinobi: Anegawa Ishiyama-hen",
+      "jtitle": "Ninja Girl & Samurai Master: Anegawa and Ishiyama Arc",
+      "aliases": [
+        "nobunaga no shinobi",
+        "ninja girl and samurai master",
+        "nobunaga no shinobi anegawa",
+        "anegawa ishiyama hen",
+        "nobunaga no shinobi ishiyama",
+        "nobunaga no shinoby",
+        "nobunaga shinobi anegawa",
+        "ninja girl samurai master",
+        "nobunaga no shinobe",
+        "nobunaga no shinobi arc anegawa"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "yoake tsugeru lu no uta": {
+      "key": "yoake tsugeru lu no uta",
+      "title": "Yoake Tsugeru Lu no Uta",
+      "jtitle": "Lu Over the Wall",
+      "aliases": [
+        "lu no uta",
+        "yoake tsugeru lu",
+        "lu over the wall anime",
+        "joake tsugeru lu",
+        "yoake tsugeru lu no uta ita",
+        "lu no uta movie",
+        "lu over wall",
+        "yoaketsugeru lu no uta"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "layton mystery tanteisha katri no nazotoki file": {
+      "key": "layton mystery tanteisha katri no nazotoki file",
+      "title": "Layton Mystery Tanteisha: Katri no Nazotoki File",
+      "jtitle": "Layton Mystery Tanteisha: Katri no Nazotoki File",
+      "aliases": [
+        "layton mystery tanteisha",
+        "katri no nazotoki file",
+        "professor layton anime",
+        "layton mystery",
+        "layton tanteisha",
+        "katri nazotoki file",
+        "layton mystery detective",
+        "layton mystery tanteisha katri",
+        "layton mystery file",
+        "layton katri no nazotoki"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "in questo angolo di mondo": {
+      "key": "in questo angolo di mondo",
+      "title": "In questo angolo di mondo",
+      "jtitle": "Kono Sekai no Katasumi ni",
+      "aliases": [
+        "in questo angolo di mondo anime",
+        "angolo di mondo",
+        "in questo angolo",
+        "kono sekai",
+        "in questo angolo del mondo",
+        "kono sekai no katasumi",
+        "in questo angolo di mondo film",
+        "angolo di mondo film",
+        "in questo angolo di mondo ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "isekai izakaya koto aitheria no izakaya nobu": {
+      "key": "isekai izakaya koto aitheria no izakaya nobu",
+      "title": "Isekai Izakaya: Koto Aitheria no Izakaya Nobu",
+      "jtitle": "Isekai Izakaya: Japanese Food From Another World",
+      "aliases": [
+        "isekai izakaya",
+        "izakaya nobu",
+        "isekai izakaya nobu",
+        "isekai izakaya koto aitheria",
+        "isekai izakaya anime",
+        "isekai izakaya japanese food",
+        "izakaya nobu anime",
+        "isekai izakaya nob",
+        "isekai izakaya aitheria",
+        "isekai isakaya nobu"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
+    },
+    "hisone to maso tan": {
+      "key": "hisone to maso tan",
+      "title": "Hisone to Maso-tan",
+      "jtitle": "Dragon Pilot: Hisone and Masotan",
+      "aliases": [
+        "dragon pilot",
+        "hisone and masotan",
+        "hisone to masotan",
+        "hisone to maso tan anime",
+        "dragon pilot hisone and masotan",
+        "hisona to masotan",
+        "hisone to masotan ita",
+        "hison e to masotan",
+        "dragon pilot anime",
+        "hisone masotan"
+      ],
+      "updatedAt": "2026-12-07T09:59:50.704Z"
     }
   },
   "searchIndex": {},
@@ -15203,6 +15726,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637590712-m2tqz",
+      "timestamp": "2026-12-07T09:59:50.704Z",
+      "section": "anime",
+      "summary": "Indicizzate 751 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637571579-trjo3",
       "timestamp": "2026-12-07T09:59:31.574Z",
