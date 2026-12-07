@@ -47,6 +47,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "amnesia",
+    "mal_id": 15085,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "another",
     "mal_id": 11111,
     "fillerEpisodes": []
@@ -85,6 +90,16 @@
   {
     "normalizedTitle": "ao no kanata no four rhythm",
     "mal_id": 28391,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "aoharu x kikanjuu",
+    "mal_id": 30205,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "aquarion evol",
+    "mal_id": 10447,
     "fillerEpisodes": []
   },
   {
@@ -2161,8 +2176,18 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "pan de peace",
+    "mal_id": 31498,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "paw palaces",
     "mal_id": 61640,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "plastic memories",
+    "mal_id": 27775,
     "fillerEpisodes": []
   },
   {
@@ -2176,8 +2201,18 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "rewrite",
+    "mal_id": 31716,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "rilakkuma",
     "mal_id": 60153,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "robotics notes",
+    "mal_id": 13599,
     "fillerEpisodes": []
   },
   {
@@ -2231,6 +2266,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "steins gate",
+    "mal_id": 9253,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "sword art online 2",
     "mal_id": 21881,
     "fillerEpisodes": []
@@ -2281,6 +2321,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "to be hero",
+    "mal_id": 34009,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "tokyo revengers war of the three titan arc",
     "mal_id": 59088,
     "fillerEpisodes": []
@@ -2293,6 +2338,16 @@
   {
     "normalizedTitle": "tougen anki nikko kegon falls arc",
     "mal_id": 63181,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "trinity seven",
+    "mal_id": 25157,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "tsuritama",
+    "mal_id": 12883,
     "fillerEpisodes": []
   },
   {
@@ -2311,6 +2366,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "wagamama high spec",
+    "mal_id": 31439,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "working 3",
+    "mal_id": 25879,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "yu gi oh card game the chronicles",
     "mal_id": 60651,
     "fillerEpisodes": []
@@ -2318,6 +2383,16 @@
   {
     "normalizedTitle": "yuri on ice",
     "mal_id": 32995,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yuuki yuuna wa yuusha de aru",
+    "mal_id": 25519,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "zankyou no terror",
+    "mal_id": 23283,
     "fillerEpisodes": []
   }
 ]
