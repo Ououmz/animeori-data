@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 319,
-  "updatedAt": "2026-12-07T10:43:45.039Z",
+  "version": 320,
+  "updatedAt": "2026-12-07T10:45:00.154Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:39:43.395Z",
     "hero": "2026-12-07T10:39:43.395Z",
@@ -61660,6 +61660,197 @@
         "Makaryudo Demon Hunter"
       ],
       "updatedAt": "2026-12-07T10:43:45.039Z"
+    },
+    "kaguya sama wa kokurasetai otona e no kaidan": {
+      "key": "kaguya sama wa kokurasetai otona e no kaidan",
+      "title": "Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
+      "jtitle": "Kaguya-sama: Love Is War -Stairway to Adulthood",
+      "aliases": [
+        "Kaguya sama Love is War",
+        "Kaguya sama Otona e no Kaidan",
+        "Kaguya sama Stairway to Adulthood",
+        "Kaguyasama",
+        "Kaguya sama Love is War Otona",
+        "Kaguiasama",
+        "Kaguya sama wa Kokurasetai",
+        "Kaguya sama Stairway",
+        "Love is War Otona e no Kaidan",
+        "Kaguyasama Love is War",
+        "Kaguiasama Love is War"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "time bokan 24": {
+      "key": "time bokan 24",
+      "title": "Time Bokan 24",
+      "jtitle": "Time Bokan 24",
+      "aliases": [
+        "Time Bokan",
+        "Time Bokan 2016",
+        "Taime Bokan 24",
+        "Time Bokan ventiquattro",
+        "Time Bokan 24 anime",
+        "Time Bokan twenty four",
+        "Timebokan 24",
+        "Time Bokan 24 sub ita",
+        "Time Bokan 24 ita",
+        "Time Bokan 24 serie",
+        "Timebokan"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "mikosuri han gekijou": {
+      "key": "mikosuri han gekijou",
+      "title": "Mikosuri Han-Gekijou",
+      "jtitle": "Mikosuri Han-Gekijou",
+      "aliases": [
+        "Mikosuri Han Gekijo",
+        "Mikosuri Han Gekijio",
+        "Mikosurihan Gekijou",
+        "Mikosuri Han Gekijou anime",
+        "Micosuri Han Gekijou",
+        "Mikosuri Han Gekijo anime",
+        "Mikosuri Han",
+        "Mikosurihan",
+        "Mikosuri Han Gekijou serie",
+        "Mikosuri Han Gekijou ita",
+        "Micosuri han",
+        "Mikosuri Han Gekijou sub"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "unbelievable space love": {
+      "key": "unbelievable space love",
+      "title": "Unbelievable Space Love",
+      "jtitle": "Unbelievable Space Love",
+      "aliases": [
+        "Unbelievable Space Love anime",
+        "Unbelievable Spacelove",
+        "Anbelievable Space Love",
+        "Unbelivable Space Love",
+        "Unbelievable Space Love sub ita",
+        "Unbelievable Space Love serie",
+        "Unbelievable Space Love ita",
+        "Unbelievablespacelove",
+        "Unbelievable Space Love tokusatsu",
+        "Unbelievable Space Love 2004",
+        "Unbelievable Spacelove anime"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "tree in the sun": {
+      "key": "tree in the sun",
+      "title": "Tree in the Sun",
+      "jtitle": "Hidamari no Ki",
+      "aliases": [
+        "Tree in the Sun anime",
+        "Hidamari no Ki anime",
+        "Tree in the Sun Osamu Tezuka",
+        "Tree in the Sun sub ita",
+        "Hidamari no Ki sub",
+        "Tree inthe Sun",
+        "Tree in the Sun ita",
+        "Hidamari no Ki serie",
+        "Tree in the Sun serie",
+        "Hidamari no Ki ita",
+        "Tree in the Sun 2000"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "fureru": {
+      "key": "fureru",
+      "title": "Fureru",
+      "jtitle": "Fureru.",
+      "aliases": [
+        "Fureru anime",
+        "Fureru movie",
+        "Fureru film",
+        "Fureru Super Peace Busters",
+        "Fureru 2024",
+        "Fureru sub ita",
+        "Fureru ita",
+        "Fureru anime film",
+        "Fureru film 2024",
+        "Fureru Mari Okada",
+        "Fureru studio cloverworks"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "hare guu": {
+      "key": "hare guu",
+      "title": "Haré+Guu",
+      "jtitle": "Jungle wa Itsumo Hare nochi Guu",
+      "aliases": [
+        "Hare Guu",
+        "Hare+Guu",
+        "Hare nochi Guu",
+        "Jungle Hare Guu",
+        "Hare Guu anime",
+        "Jungle wa Itsumo Hare nochi Guu anime",
+        "Hare Guu ita",
+        "Hare Guu sub ita",
+        "Hare e Guu",
+        "Harè Guu",
+        "Jungle Harenochi Guu"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "hare guu deluxe": {
+      "key": "hare guu deluxe",
+      "title": "Haré+Guu Deluxe",
+      "jtitle": "Jungle wa Itsumo Hare nochi Guu Deluxe",
+      "aliases": [
+        "Hare Guu Deluxe",
+        "Hare+Guu Deluxe",
+        "Hare Guu OVA",
+        "Hare Guu Deluxe anime",
+        "Jungle wa Itsumo Hare nochi Guu Deluxe anime",
+        "Hare Guu Deluxe sub ita",
+        "Hare Guu Deluxe ita",
+        "Hare Guu Deluxe OVA serie",
+        "Hare Guu Deluxe serie",
+        "Hareguu Deluxe",
+        "Jungle Hare nochi Guu Deluxe"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "christmas in january": {
+      "key": "christmas in january",
+      "title": "Christmas in January",
+      "jtitle": "1-gatsu ni wa Christmas",
+      "aliases": [
+        "Christmas in January anime",
+        "1gatsu ni wa Christmas",
+        "Christmas in January 1999",
+        "Christmas in January sub",
+        "Ichigatsu ni wa Christmas",
+        "Christmas in January ita",
+        "1 gatsu ni wa Christmas",
+        "Christmas in January serie",
+        "Christmas in January OVA",
+        "1gatsu niwa Christmas",
+        "Christmas in January sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
+    },
+    "sensei orchestra": {
+      "key": "sensei orchestra",
+      "title": "Sensei Orchestra",
+      "jtitle": "Sensei Orchestra",
+      "aliases": [
+        "Sensei Orchestra anime",
+        "Sensei Orchestra 2001",
+        "Sensei Orchestra OVA",
+        "Sensei Orchestra sub ita",
+        "Sensei Orchestra ita",
+        "Sensei Orchestra serie",
+        "Sensei Orchestra anime sub",
+        "Senseiorchestra",
+        "Sensei Orchestra trailer",
+        "Sensei Orchestra 2001 anime",
+        "Sensei Orchestra film"
+      ],
+      "updatedAt": "2026-12-07T10:45:00.154Z"
     }
   },
   "searchIndex": {},
