@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 215,
-  "updatedAt": "2026-12-07T10:17:10.567Z",
+  "version": 217,
+  "updatedAt": "2026-12-07T10:17:52.227Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -39841,6 +39841,562 @@
         "Miyo un amore felino streaming"
       ],
       "updatedAt": "2026-12-07T10:17:10.567Z"
+    },
+    "gundress": {
+      "key": "gundress",
+      "title": "Gundress",
+      "jtitle": "Gundress",
+      "aliases": [
+        "Gun dress",
+        "Gundres",
+        "Gundres anime",
+        "Gundress film",
+        "Gundress ita",
+        "Gundress sub",
+        "Gundres sub ita",
+        "Gundress movie",
+        "Gundress full movie",
+        "Gundress anime italia"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "dirty pair": {
+      "key": "dirty pair",
+      "title": "Dirty Pair",
+      "jtitle": "Dirty Pair",
+      "aliases": [
+        "Dirti Pair",
+        "Dirty Pear",
+        "Dirty Pair anime",
+        "Dirty Pair ita",
+        "Dirty Pair sub ita",
+        "Dirty Pair serie",
+        "Dirty Pair film",
+        "Dirty Pair ova",
+        "Dirti Pear anime",
+        "Dirty Pair sub",
+        "DirtyPair"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "vtuber legend how i went viral after forgetting to turn off my stream": {
+      "key": "vtuber legend how i went viral after forgetting to turn off my stream",
+      "title": "VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream",
+      "jtitle": "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
+      "aliases": [
+        "VTuber Legend",
+        "VTuber Nandaga",
+        "VTuber Legend anime",
+        "VTuber Legend sub ita",
+        "VTuber Legend ita",
+        "VTuber Nandaga Haishin Kiri Wasuretara",
+        "V Tuber Legend",
+        "VTuber Legend serie",
+        "VTuber Legend sub",
+        "VTuber Nandaga anime",
+        "VTuber Legend streaming",
+        "VTuber Legend ep"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "dragon quest yuusha abel densetsu": {
+      "key": "dragon quest yuusha abel densetsu",
+      "title": "Dragon Quest: Yuusha Abel Densetsu",
+      "jtitle": "Dragon Warrior",
+      "aliases": [
+        "Dragon Quest Yuusha Abel Densetsu",
+        "Dragon Quest Abel",
+        "Dragon Quest serie",
+        "Dragon Quest Yuusha Abel",
+        "Dragon Warrior anime",
+        "Dragon Quest Abel Densetsu",
+        "Dragon Quest ita",
+        "Dragon Quest sub ita",
+        "Yuusha Abel Densetsu",
+        "Dragon Quest vecchia serie",
+        "Dragon Warrior ita"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "ayakashi": {
+      "key": "ayakashi",
+      "title": "Ayakashi",
+      "jtitle": "Ayakashi",
+      "aliases": [
+        "Ayakashi Samurai Horror Tales",
+        "Ayakashi anime",
+        "Ayakashi sub ita",
+        "Ayakashi ita",
+        "Aiakashi",
+        "Ayakashi horror",
+        "Ayakashi serie",
+        "Ayakashi sub",
+        "Ayakashi episodic",
+        "Ayakashi horror tales",
+        "Ayakashi giapponese"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "dragon ball movie 03 il torneo di miifan": {
+      "key": "dragon ball movie 03 il torneo di miifan",
+      "title": "Dragon Ball Movie 03 - Il torneo di Miifan",
+      "jtitle": "Dragon Ball Movie 03: Makafushigi Daibouken",
+      "aliases": [
+        "Dragon Ball Il Torneo di Miifan",
+        "Dragon Ball Makafushigi Daibouken",
+        "Il Torneo di Miifan",
+        "Dragon Ball movie 3",
+        "Dragon Ball terzo film",
+        "Dragon Ball torneo Miifan",
+        "Dragon Ball Mifan",
+        "Dragon Ball Makafushigi",
+        "Dragon Ball movie 03",
+        "Torneo di Miifan",
+        "Dragon Ball 3",
+        "Dragon Ball film 3"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "dragon ball movie 04 la nascita degli eroi": {
+      "key": "dragon ball movie 04 la nascita degli eroi",
+      "title": "Dragon Ball Movie 04 - La nascita degli eroi",
+      "jtitle": "Dragon Ball Movie 04: Saikyou e no Michi",
+      "aliases": [
+        "Dragon Ball La Nascita degli Eroi",
+        "Dragon Ball Saikyou e no Michi",
+        "La Nascita degli Eroi",
+        "Dragon Ball movie 4",
+        "Dragon Ball quarto film",
+        "Dragon Ball film 4",
+        "Dragon Ball nascita eroi",
+        "Dragon Ball Saikyou",
+        "Dragon Ball Path to Power",
+        "Dragon Ball movie 04",
+        "Dragon Ball 4",
+        "Dragon Ball saga inizio"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "shin hakkenden": {
+      "key": "shin hakkenden",
+      "title": "Shin Hakkenden",
+      "jtitle": "Shin Hakkenden",
+      "aliases": [
+        "Shin Hakenden",
+        "Shin Hakkenden anime",
+        "Shin Hakkenden ita",
+        "Shin Hakkenden sub ita",
+        "Shin Hakkenden serie",
+        "Shin Hakkenden episodi",
+        "Shin Hakkenden sub",
+        "Hakkenden anime",
+        "Shin Hakkenden streaming",
+        "Shin Hakenden anime",
+        "Shin Hakkenden 1999"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "love hina": {
+      "key": "love hina",
+      "title": "Love Hina Again",
+      "jtitle": "Love Hina Again",
+      "aliases": [
+        "Love Hina",
+        "Love Hina Again anime",
+        "Love Hina Again ita",
+        "Love Hina Again sub ita",
+        "Love Hina serie",
+        "Love Hina Again ova",
+        "Love Hina Again sub",
+        "Love Hina Again episodi",
+        "Love Hina Again serie anime",
+        "Love Hina italia",
+        "Love Hina ova again"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "spiral bond of reasoning": {
+      "key": "spiral bond of reasoning",
+      "title": "Spiral: Bond of Reasoning",
+      "jtitle": "Spiral: Suiri no Kizuna",
+      "aliases": [
+        "Spiral Bond of Reasoning",
+        "Spiral Suiri no Kizuna",
+        "Spiral anime",
+        "Spiral Bond of Reasoning ita",
+        "Spiral Bond of Reasoning sub ita",
+        "Spiral serie",
+        "Spiral Suiri",
+        "Spiral anime detective",
+        "Spiral Bond of Reasoning sub",
+        "Spiral Bond of Reasoning streaming",
+        "Spiral Bond of Reasoning episodi",
+        "Spiral detective anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:40.442Z"
+    },
+    "battle doll angelic layer": {
+      "key": "battle doll angelic layer",
+      "title": "Battle Doll Angelic Layer",
+      "jtitle": "Kidou Tenshi Angelic Layer",
+      "aliases": [
+        "Angelic Layer",
+        "Battle Doll",
+        "Angelic Leier",
+        "Anjelic Layer",
+        "Engelic Layer",
+        "Angelic Layar",
+        "Battledoll Angelic Layer",
+        "AngelicLayer",
+        "KidouTenshiAngelicLayer",
+        "Angelo Layer",
+        "Anjelik Layer"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "dead dead demons dededede destruction": {
+      "key": "dead dead demons dededede destruction",
+      "title": "Dead Dead Demons Dededede Destruction",
+      "jtitle": "Dead Dead Demons Dededede Destruction",
+      "aliases": [
+        "Dead Dead Demons",
+        "Dededede Destruction",
+        "Dead Dead Demons Dededede",
+        "Dedede Destruction",
+        "DeadDeadDemonsDedededeDestruction",
+        "Dead Dead Demon",
+        "Deadedede Destruction",
+        "Dedede Destrucion",
+        "Dead Dead Demons Dedede",
+        "Dead Dead Demons Destruction",
+        "Dead Dead Demones",
+        "Dededede Destruction Anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "hanma baki vs kengan ashura": {
+      "key": "hanma baki vs kengan ashura",
+      "title": "Hanma Baki vs. Kengan Ashura",
+      "jtitle": "Baki Hanma VS Kengan Ashura",
+      "aliases": [
+        "Baki vs Kengan",
+        "Hanma Baki vs Kengan",
+        "Kengan vs Baki",
+        "Baki Kengan",
+        "Hanma Baki Kengan Ashura",
+        "Baki vs Kengan Ashura",
+        "Hanma Baki contro Kengan Ashura",
+        "Baki vs Kengan Asciura",
+        "Hanma Baki vs Kengan Asura",
+        "Baki contro Kengan",
+        "Baki vs KenganAshura"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "silent mobius": {
+      "key": "silent mobius",
+      "title": "Silent Mobius",
+      "jtitle": "Silent Möbius",
+      "aliases": [
+        "Sailent Mobius",
+        "Silent Mobius Anime",
+        "Silent Mobiusu",
+        "Silent Mobius ITA",
+        "Silent Mobius 1991",
+        "Saitent Mobius",
+        "Silent Möbius Anime",
+        "Silent Mobius Serie",
+        "Silent Mobius Sub"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "robin hood": {
+      "key": "robin hood",
+      "title": "Robin Hood",
+      "jtitle": "Robin Hood no Daibouken",
+      "aliases": [
+        "Robin Hood Anime",
+        "Le avventure di Robin Hood",
+        "Robin Hood Daibouken",
+        "Robin Hud",
+        "Robin Hood Rai",
+        "Robin Hood Daibuken",
+        "Robin Hood Serie",
+        "Robin Hood Anime ITA",
+        "Robin Hood Daiboken",
+        "Robin Hud no Daibouken",
+        "Robin Hood Cartone"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "sakuna of rice and ruin": {
+      "key": "sakuna of rice and ruin",
+      "title": "Sakuna: Of Rice and Ruin",
+      "jtitle": "Tensui no Sakuna-hime",
+      "aliases": [
+        "Sakuna",
+        "Sakuna of Rice and Ruin Anime",
+        "Sakuna Hime",
+        "Tensui no Sakunahime",
+        "Sakuna Of Rice And Ruin",
+        "Sakuna Rice and Ruin",
+        "Sakuna Of Rice And Ruin ITA",
+        "Sakunahime",
+        "Tensui Sakuna Hime",
+        "Sakuna of Rise and Ruin",
+        "Sakuna di Riso e Rovina"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "sakamoto days": {
+      "key": "sakamoto days",
+      "title": "Sakamoto Days",
+      "jtitle": "Sakamoto Days",
+      "aliases": [
+        "Sakamoto Days Anime",
+        "Sakamoto Days ITA",
+        "Sakamoto Dei",
+        "Sakamoto Deis",
+        "Sakamoto Daze",
+        "Sakamoto Days Serie",
+        "Sakamoto",
+        "Sakamoto Days Manga",
+        "Sakamoto Deis Anime",
+        "Sakamoto Days Sub",
+        "Sakamoto Days Streaming",
+        "Sakamoto Dais"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "outlanders": {
+      "key": "outlanders",
+      "title": "Outlanders",
+      "jtitle": "OUTLANDERS",
+      "aliases": [
+        "Autlanders",
+        "Outlanders Anime",
+        "Outlanders OAV",
+        "Outlander",
+        "Outlanders 1986",
+        "Autlanders Anime",
+        "Outlanders ITA",
+        "Outlanders Sub",
+        "Outlanders Streaming",
+        "Outlanders Ova",
+        "Outlander Anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "overman king gainer": {
+      "key": "overman king gainer",
+      "title": "Overman King Gainer",
+      "jtitle": "OVERMAN King Gainer",
+      "aliases": [
+        "King Gainer",
+        "Overman",
+        "King Gainer Anime",
+        "Overman King Geiner",
+        "Overman KingGainer",
+        "King Gainer ITA",
+        "Overman King Gainer ITA",
+        "King Gainer Sub",
+        "Overman King Gainer Sub",
+        "Overman King Geinar",
+        "King Geiner"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "petshop of horrors": {
+      "key": "petshop of horrors",
+      "title": "Petshop of Horrors",
+      "jtitle": "Petshop of Horrors",
+      "aliases": [
+        "Pet Shop of Horrors",
+        "Pet Shop of Horrors Anime",
+        "Petshop of Horrors OAV",
+        "Pet Shop of Horrors OAV",
+        "Pet Shop of Horrors ITA",
+        "Pet Shop of Horrors Sub",
+        "Pet Shop Horrors",
+        "Pet Shop of Horros",
+        "Petshop of Horrors Anime",
+        "Pet Shop of Horrors 1999",
+        "Pet Shop of Orrors"
+      ],
+      "updatedAt": "2026-12-07T10:17:46.354Z"
+    },
+    "arcade gamer fubuki": {
+      "key": "arcade gamer fubuki",
+      "title": "Arcade Gamer Fubuki",
+      "jtitle": "Arcade Gamer Fubuki",
+      "aliases": [
+        "Fubuki",
+        "Arcadegamer Fubuki",
+        "ArcadeGamerFubuki",
+        "Arcade Geimer Fubuki",
+        "Fubuki Arcade Gamer",
+        "Arcade gamer fuvuki",
+        "Arcad gamer fubuki",
+        "Gamer Fubuki",
+        "Fubuki anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "tasuketsu fate of the majority": {
+      "key": "tasuketsu fate of the majority",
+      "title": "Tasuketsu -Fate of the Majority",
+      "jtitle": "Tasuuketsu",
+      "aliases": [
+        "Tasuketsu",
+        "Fate of the Majority",
+        "Tasuketsu Fate of the Majority",
+        "Tasketsu",
+        "Tasuchetsu",
+        "Tasuketsu anime",
+        "Tasu ketsu",
+        "Fate of the majority anime",
+        "Tasuuketsu fate of the majority",
+        "Tasu chetsu"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "cardfight vanguard divinez": {
+      "key": "cardfight vanguard divinez",
+      "title": "Cardfight!! Vanguard: Divinez",
+      "jtitle": "Cardfight!! Vanguard: Divinez",
+      "aliases": [
+        "Cardfight Vanguard Divinez",
+        "Vanguard Divinez",
+        "Cardfight Vanguard",
+        "Vanguard Divinez anime",
+        "CardfightVanguard Divinez",
+        "Cardfight Vanguard Dvinez",
+        "Cardfight Vanguard Divinezz",
+        "Cardfai Vanguard",
+        "Vanguard Divine",
+        "Cardfight Vanguard Divinez ita",
+        "Vanguard Divinez sub"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "busou shinki armored war goddess": {
+      "key": "busou shinki armored war goddess",
+      "title": "Busou Shinki: Armored War Goddess",
+      "jtitle": "Busou Shinki",
+      "aliases": [
+        "Busou Shinki Armored War Goddess",
+        "Armored War Goddess",
+        "Busou Shinki anime",
+        "Busho Shinki",
+        "Busou Scinki",
+        "Busou Shinki Armored",
+        "Busou Shinki Goddess",
+        "BusouShinki",
+        "Buso Shinki",
+        "Busou Shinki Armored War Goddess ita"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "busou shinki moon angel": {
+      "key": "busou shinki moon angel",
+      "title": "Busou Shinki Moon Angel",
+      "jtitle": "Busou Shinki Moon Angel",
+      "aliases": [
+        "Moon Angel",
+        "Busou Shinki MoonAngel",
+        "Busou Shinki Moon",
+        "Busou Shinki Moon Angel anime",
+        "Busou Shinki MoonAngel anime",
+        "Busou Shinki OAV",
+        "Buso Shinki Moon Angel",
+        "Busou Scinki Moon Angel",
+        "Busou Shinki Moon Angel ita"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "ex driver": {
+      "key": "ex driver",
+      "title": "eX-Driver",
+      "jtitle": "éX-Driver",
+      "aliases": [
+        "EX Driver",
+        "ExDriver",
+        "Ex-Driver anime",
+        "Eks Driver",
+        "Ex Driver anime",
+        "Ex Driver ita",
+        "Ex Driver OAV",
+        "Ex-Driver serie"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "yoasobi gurashi": {
+      "key": "yoasobi gurashi",
+      "title": "Yoasobi Gurashi",
+      "jtitle": "Yoasobi Gurashi",
+      "aliases": [
+        "YoasobiGurashi",
+        "Yoasobi Gurashi anime",
+        "Yoasobi Guraschi",
+        "Yoasobi Gurasci",
+        "Yoasobi Gushi",
+        "Yoasobi Gurashi ita",
+        "Yoasobi Gurashi sub",
+        "Ioasobi Gurashi",
+        "Yoasobi Gurashi serie"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "okubyou na venus": {
+      "key": "okubyou na venus",
+      "title": "Okubyou na Venus",
+      "jtitle": "Okubyou na Venus",
+      "aliases": [
+        "Okubyou na Venus anime",
+        "Okubyouna Venus",
+        "Okubyou na Venus ita",
+        "Okubyou na Venuss",
+        "OkubyounaVenus",
+        "Okubuo na Venus",
+        "Okubyou na Venus sub",
+        "Okubyou Venus",
+        "Okubyou na Venus serie",
+        "Okubyou na Venues"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "dororo pilot": {
+      "key": "dororo pilot",
+      "title": "Dororo Pilot",
+      "jtitle": "Dororo (Pilot)",
+      "aliases": [
+        "Dororo Pilot episode",
+        "Dororo Pilot anime",
+        "Dororo Pilot OAV",
+        "Dororo pilot ita",
+        "Dororo pilot sub",
+        "Dororo Pilot 1969",
+        "Dororo pilota",
+        "Dororo pilota anime",
+        "Dororo original pilot",
+        "Dororo pilot version"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
+    },
+    "let this grieving soul retire": {
+      "key": "let this grieving soul retire",
+      "title": "Let This Grieving Soul Retire",
+      "jtitle": "Nageki no Bourei wa Intai shitai",
+      "aliases": [
+        "Nageki no Bourei",
+        "Grieving Soul Retire",
+        "Let This Grieving Soul Retire anime",
+        "Let this grieving soul retire ita",
+        "Nageki no Bourei anime",
+        "Let This Grieving Soul Retire sub",
+        "Nageki no Bourei wa Intai shitai anime"
+      ],
+      "updatedAt": "2026-12-07T10:17:52.227Z"
     }
   },
   "searchIndex": {},
@@ -39883,6 +40439,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638672246-ed6ua",
+      "timestamp": "2026-12-07T10:17:52.227Z",
+      "section": "anime",
+      "summary": "Indicizzate 1446 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638622255-6ybu0",
       "timestamp": "2026-12-07T10:17:02.239Z",
@@ -40176,12 +40738,6 @@
       "timestamp": "2026-12-07T09:58:11.009Z",
       "section": "anime",
       "summary": "Indicizzate 568 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637479788-eliy4",
-      "timestamp": "2026-12-07T09:57:59.786Z",
-      "section": "anime",
-      "summary": "Indicizzate 452 serie uniche con alias ed errori AI"
     }
   ]
 }
