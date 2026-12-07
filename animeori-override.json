@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 299,
-  "updatedAt": "2026-12-07T10:38:34.592Z",
+  "version": 300,
+  "updatedAt": "2026-12-07T10:38:44.754Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:30:09.447Z",
     "hero": "2026-12-07T10:30:09.447Z",
@@ -19,47 +19,6 @@
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
   "animeOverrides": {
-    "my-girlfriends-friend.JZBR4": {
-      "slug": "my-girlfriends-friend.JZBR4",
-      "updatedAt": "2026-12-06T01:58:03.678Z",
-      "title": "My Girlfriend's Friend",
-      "jtitle": "Kanojo no Tomodachi",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgzDzdQRwtCVw.jpg",
-      "type": "ONA",
-      "isDub": false,
-      "searchAliases": [
-        "test",
-        "My Girlfriends Friend",
-        "My Girlfriend Friend",
-        "My Girlfrend's Friend",
-        "My Girlfrends Friend",
-        "My Girlfriends Frend",
-        "My Girlfrend Frend",
-        "My Girlfreind's Friend",
-        "My Girlfriend's Freind",
-        "My Girlfrind's Friend",
-        "My Girlfriend's Frind",
-        "MyGirlfriendsFriend",
-        "Girlfriend's Friend",
-        "Girlfriends Friend",
-        "L'amica della mia ragazza",
-        "L amica della mia ragazza",
-        "Amica della mia ragazza",
-        "L'amica della mia ragaza",
-        "Kanojono Tomodachi",
-        "Kanojo Tomodachi",
-        "Kanojo no Tomodaci",
-        "Canogio no Tomodachi",
-        "Kanojo no Tomodaki",
-        "Kanojo no Tomodashi",
-        "Kanojo no Tomodach",
-        "Kanojo no Tomodacchi",
-        "Kanojyo no Tomodachi",
-        "Kanjo no Tomodachi",
-        "Kanojo no Tomdachi",
-        "Kanojo no Tomodchi"
-      ]
-    },
     "one-piece-ita.d5nahE": {
       "slug": "one-piece-ita.d5nahE",
       "updatedAt": "2026-12-06T02:08:19.869Z",
@@ -58423,6 +58382,12 @@
   },
   "changelog": [
     {
+      "id": "1796639924815-pnu7v",
+      "timestamp": "2026-12-07T10:38:44.754Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"my-girlfriends-friend.JZBR4\""
+    },
+    {
       "id": "1796639885063-hzyxg",
       "timestamp": "2026-12-07T10:38:05.035Z",
       "section": "anime",
@@ -58715,12 +58680,6 @@
       "timestamp": "2026-12-07T10:10:51.443Z",
       "section": "anime",
       "summary": "Indicizzate 1081 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638196607-ver4z",
-      "timestamp": "2026-12-07T10:09:56.590Z",
-      "section": "anime",
-      "summary": "Indicizzate 1031 serie uniche con alias ed errori AI"
     }
   ]
 }
