@@ -391,8 +391,53 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "classicaloid",
+    "mal_id": 31157,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "classroom crisis",
     "mal_id": 30383,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "comet lucifer",
+    "mal_id": 31318,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "concrete revolutio choujin gensou",
+    "mal_id": 31147,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "concrete revolutio choujin gensou 2",
+    "mal_id": 32313,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "cross ange tenshi to ryuu no rondo",
+    "mal_id": 25731,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "crystal blaze",
+    "mal_id": 3840,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "d frag",
+    "mal_id": 20031,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "dagashi kashi",
+    "mal_id": 31636,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "daitoshokan no hitsujikai",
+    "mal_id": 17827,
     "fillerEpisodes": []
   },
   {
@@ -1564,6 +1609,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "fairies albums",
+    "mal_id": 41224,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "firefly wedding",
     "mal_id": 63293,
     "fillerEpisodes": []
@@ -1610,6 +1660,11 @@
       49,
       50
     ]
+  },
+  {
+    "normalizedTitle": "fune wo amu",
+    "mal_id": 32948,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "ghost meets gal",
@@ -1741,8 +1796,18 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "mahou sensou",
+    "mal_id": 19769,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "mar marchen awakens romance",
     "mal_id": 738,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "masou gakuen hxh",
+    "mal_id": 31845,
     "fillerEpisodes": []
   },
   {
@@ -2191,6 +2256,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "qualidea code",
+    "mal_id": 32360,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "ranma 2024 3",
     "mal_id": 63801,
     "fillerEpisodes": []
@@ -2393,6 +2463,11 @@
   {
     "normalizedTitle": "zankyou no terror",
     "mal_id": 23283,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "zetsuen no tempest",
+    "mal_id": 14075,
     "fillerEpisodes": []
   }
 ]
