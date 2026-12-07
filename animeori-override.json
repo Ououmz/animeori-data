@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 237,
-  "updatedAt": "2026-12-07T10:20:04.170Z",
+  "version": 240,
+  "updatedAt": "2026-12-07T10:20:22.912Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -44883,6 +44883,541 @@
         "mirai no mukashi"
       ],
       "updatedAt": "2026-12-07T10:20:04.170Z"
+    },
+    "pompo the cinephile": {
+      "key": "pompo the cinephile",
+      "title": "Pompo: The Cinéphile",
+      "jtitle": "Eiga Daisuki Pompo-san",
+      "aliases": [
+        "Pompo The Cinephile",
+        "Pompo il cinefilo",
+        "Pompo Cinephile",
+        "Pompo San",
+        "Pompo",
+        "Pompothecinephile",
+        "Pompo la cinefila",
+        "Pompo film",
+        "Eiga Daisuki Pompo",
+        "Pompo cinefilo"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "dance dance danseur": {
+      "key": "dance dance danseur",
+      "title": "Dance Dance Danseur",
+      "jtitle": "Dance Dance Danseur",
+      "aliases": [
+        "Dance Dance Dancer",
+        "Dancedancedanseur",
+        "Danse Danse Danseur",
+        "Dance Dance Danzer",
+        "Danse danza",
+        "Dancedance",
+        "Dancedance dancer",
+        "Dance dance danzeur",
+        "Danseur anime",
+        "Dancedancedansur"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "sorairo utility": {
+      "key": "sorairo utility",
+      "title": "Sorairo Utility",
+      "jtitle": "Sorairo Utility",
+      "aliases": [
+        "Sorairo Iutility",
+        "Sorairo",
+        "Soroairo Utility",
+        "Sorairo Utiliti",
+        "Sorairo Yutility",
+        "Sorairoutility",
+        "Utility anime",
+        "Sorairo Utilitiy",
+        "Sorairo utilyti",
+        "Sorayro Utility"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "kaginado": {
+      "key": "kaginado",
+      "title": "Kaginado",
+      "jtitle": "Kaginado",
+      "aliases": [
+        "Kaginado anime",
+        "Caginado",
+        "Kaghinado",
+        "Kaginaddo",
+        "Kaginad",
+        "Kagginaldo",
+        "Kaginaldo",
+        "Kaginado key",
+        "Kagindo",
+        "Kaginadò"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "berserk the golden age arc memorial edition": {
+      "key": "berserk the golden age arc memorial edition",
+      "title": "Berserk: The Golden Age Arc - Memorial Edition",
+      "jtitle": "Berserk: Ougon Jidai-hen - Memorial Edition",
+      "aliases": [
+        "Berserk Memorial Edition",
+        "Berserk Golden Age Memorial",
+        "Berserk Ougon Jidai-hen Memorial",
+        "Berserk L'epoca d'oro memorial",
+        "Berserk memorial",
+        "Berserk golden age memoriale",
+        "Berserk memorial edicion",
+        "Berserk saga golden age memorial",
+        "Berserk golden age arc",
+        "Berserk memoriale",
+        "Berserk edizone memorial"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "3 byougo yajuu goukon de sumi ni ita kare wa midara nikushoku deshita": {
+      "key": "3 byougo yajuu goukon de sumi ni ita kare wa midara nikushoku deshita",
+      "title": "3-byougo, Yajuu.: Goukon de Sumi ni Ita Kare wa Midara Nikushoku deshita",
+      "jtitle": "3 Seconds Later, He Turned Into a Beast",
+      "aliases": [
+        "3 Seconds Later He Turned Into a Beast",
+        "3 Byougo Yajuu",
+        "3 Byougo Yaju",
+        "3 Seconds Later Yajuu",
+        "3 Byougo Yajuu Goukon",
+        "3 Byogo Yajuu",
+        "3 Byougo Yajuu anime",
+        "3 Byougo Yajuu ita",
+        "3 Byougo Yajuu sub",
+        "Tre secondi dopo la bestia",
+        "3 Byougo Yajuu full"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "mori no kuma san toumin chuu": {
+      "key": "mori no kuma san toumin chuu",
+      "title": "Mori no Kuma-san, Toumin-chuu.",
+      "jtitle": "Mori no Kuma-san, Toumin-chuu.",
+      "aliases": [
+        "Mori no Kuma-san Toumin-chuu",
+        "Mori no Kuma-san",
+        "Mori no Kuma san",
+        "Mori no Kuma",
+        "Mori no Kumasan Touminchuu",
+        "Mori no Kumasan",
+        "Mori no Kumasan in ibernazione",
+        "Mori no Kumasam",
+        "Mori no Kuma san toumin chu",
+        "Mori no Kuma toumin",
+        "Mori no Kuma-san Toumin"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "free movie 1 timeless medley kizuna": {
+      "key": "free movie 1 timeless medley kizuna",
+      "title": "Free! Movie 1: Timeless Medley - Kizuna",
+      "jtitle": "Free! The Movie -Timeless Medley- the Bond",
+      "aliases": [
+        "Free Timeless Medley Kizuna",
+        "Free Movie 1",
+        "Free Kizuna",
+        "Free Timeless Medley 1",
+        "Free The Movie Kizuna",
+        "Free Timeless Medley the Bond",
+        "Free Kizuna movie",
+        "Free movie kizuna",
+        "Free timeless medley",
+        "Free timless medley kizuna",
+        "Free kizuna ita"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "free movie 2 timeless medley yakusoku": {
+      "key": "free movie 2 timeless medley yakusoku",
+      "title": "Free! Movie 2: Timeless Medley - Yakusoku",
+      "jtitle": "Free! The Movie -Timeless Medley- the Promise",
+      "aliases": [
+        "Free Timeless Medley Yakusoku",
+        "Free Movie 2",
+        "Free Yakusoku",
+        "Free Timeless Medley 2",
+        "Free The Movie Yakusoku",
+        "Free Timeless Medley the Promise",
+        "Free Yakusoku movie",
+        "Free movie yakusoku",
+        "Free yakosoku",
+        "Free yakusoku ita"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "free movie 3 road to the world yume": {
+      "key": "free movie 3 road to the world yume",
+      "title": "Free! Movie 3: Road to the World - Yume",
+      "jtitle": "Free! -Road to the World- the Dream",
+      "aliases": [
+        "Free Road to the World Yume",
+        "Free Movie 3",
+        "Free Yume",
+        "Free Road to the World",
+        "Free The Movie Yume",
+        "Free Road to the World the Dream",
+        "Free Yume movie",
+        "Free movie yume",
+        "Free road to world yume",
+        "Free yume ita"
+      ],
+      "updatedAt": "2026-12-07T10:20:12.486Z"
+    },
+    "k seven stories movie 4 lost small world ori no mukou ni": {
+      "key": "k seven stories movie 4 lost small world ori no mukou ni",
+      "title": "K: Seven Stories Movie 4 - Lost Small World - Ori no Mukou ni",
+      "jtitle": "K: SEVEN STORIES \"Lost Small World - Outside the Cage - \"",
+      "aliases": [
+        "K Seven Stories 4",
+        "Lost Small World",
+        "K Seven Stories Ori no Mukou ni",
+        "K Seven Stories Lost Small World",
+        "K Project Movie 4",
+        "Lost Small World Outside the Cage",
+        "K Seven Stories 4 Lost Small World",
+        "K 7 Stories Lost Small World",
+        "K Seven Stories movie 4",
+        "K Seven Stories 4th movie"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "k seven stories movie 5 memory of red burn": {
+      "key": "k seven stories movie 5 memory of red burn",
+      "title": "K: Seven Stories Movie 5 - Memory of Red - Burn",
+      "jtitle": "K: SEVEN STORIES \"Memory of RED - BURN -\"",
+      "aliases": [
+        "K Seven Stories 5",
+        "Memory of Red Burn",
+        "K Seven Stories Memory of Red",
+        "K Project Movie 5",
+        "K 7 Stories Memory of Red",
+        "Memory of Red Burn movie",
+        "K Seven Stories 5th movie",
+        "Memory of Red Burn K Seven Stories",
+        "K Seven Stories 5 Memory of Red"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "k seven stories movie 6 circle vision nameless song": {
+      "key": "k seven stories movie 6 circle vision nameless song",
+      "title": "K: Seven Stories Movie 6 - Circle Vision - Nameless Song",
+      "jtitle": "K: SEVEN STORIES \"Circle Vision - Nameless Song - \"",
+      "aliases": [
+        "K Seven Stories 6",
+        "Circle Vision Nameless Song",
+        "K Project Movie 6",
+        "K Seven Stories Circle Vision",
+        "K 7 Stories Circle Vision",
+        "Nameless Song movie",
+        "K Seven Stories 6th movie",
+        "Circle Vision Nameless Song K Seven",
+        "K Seven Stories 6 Circle Vision"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "pokemon 2019 harukanaru aoi sora": {
+      "key": "pokemon 2019 harukanaru aoi sora",
+      "title": "Pokemon (2019): Harukanaru Aoi Sora",
+      "jtitle": "Pocket Monsters: Haruka Naru Aoi Sora",
+      "aliases": [
+        "Pokemon 2019 Harukanaru Aoi Sora",
+        "Pocket Monsters Harukanaru Aoi Sora",
+        "Pokemon Harukanaru Aoi Sora",
+        "Pokemon 2019 movie",
+        "Pokemon Haruka Naru Aoi Sora",
+        "Pokemon Aoi Sora",
+        "Harukanaru Aoi Sora",
+        "Pokemon 2019 speciale",
+        "Pokemon 2019 Aoi Sora",
+        "Pocket Monster Harukanaru Aoi Sora"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "free movie 5 the final stroke kouhen": {
+      "key": "free movie 5 the final stroke kouhen",
+      "title": "Free! Movie 5: The Final Stroke - Kouhen",
+      "jtitle": "Free!: the Final Stroke - Kouhen",
+      "aliases": [
+        "Free The Final Stroke Kouhen",
+        "Free Movie 5",
+        "Free The Final Stroke 2",
+        "Free Final Stroke Kouhen",
+        "Free The Final Stroke parte 2",
+        "Free Kouhen",
+        "Free movie 5 parte 2",
+        "Free final stroke seconda parte",
+        "Free The Final Stroke pt 2"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "the last summoner jap": {
+      "key": "the last summoner jap",
+      "title": "The Last Summoner (JAP)",
+      "jtitle": "Zuihou de Zhaohuan Shi (JAP)",
+      "aliases": [
+        "The Last Summoner",
+        "Zuihou de Zhaohuan Shi",
+        "Last Summoner",
+        "The Last Summoner anime",
+        "The Last Summoner giapponese",
+        "Last Summoner jap",
+        "The Last Sammoner",
+        "Zuihou de Zhaohuan Shi anime",
+        "The Last Summoner serie",
+        "Las Summoner"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "insomniacs after school": {
+      "key": "insomniacs after school",
+      "title": "Insomniacs After School",
+      "jtitle": "Kimi wa Houkago Insomnia",
+      "aliases": [
+        "Insomniac After School",
+        "Kimi wa Hokago Insomnia",
+        "Insomniacs Afterschool",
+        "Kimi wa Houkago Insomnia anime",
+        "Insomniacs After School ita",
+        "Kimi wa Houkago Insomnia sub",
+        "Insomniacs After School sub ita",
+        "Insomniac Afterschool"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "my love story with yamada kun at lv999": {
+      "key": "my love story with yamada kun at lv999",
+      "title": "My Love Story with Yamada-kun at Lv999",
+      "jtitle": "Yamada-kun to Lv999 no Koi wo Suru",
+      "aliases": [
+        "My Love Story with Yamada-kun",
+        "My Love Story with Yamada",
+        "Yamada Lv999",
+        "My Love Story at Lv999",
+        "Yamada kun at Lv999",
+        "Yamada kun lv999",
+        "My Love Story with Yamada kun",
+        "Yamada kun to Lv 999",
+        "My Love Story Yamada"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "housing complex c": {
+      "key": "housing complex c",
+      "title": "Housing Complex C",
+      "jtitle": "C Danchi",
+      "aliases": [
+        "Housing Complex",
+        "C Danchi anime",
+        "Housing Complex C horror",
+        "Housing Complex C serie",
+        "Danchi C",
+        "Housing Complex C ita",
+        "Housing Complex C sub",
+        "C-Danchi"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "itou junji maniac": {
+      "key": "itou junji maniac",
+      "title": "Itou Junji: Maniac",
+      "jtitle": "Junji Ito Maniac: Japanese Tales of the Macabre",
+      "aliases": [
+        "Itou Junji Maniac",
+        "Junji Ito Maniac",
+        "Itou Junji Maniac anime",
+        "Junji Ito Maniac Japanese Tales",
+        "Junji Ito Collection Maniac",
+        "Junji Ito Maniacs",
+        "Ito Junji Maniac",
+        "Junji Ito Maniac serie",
+        "Itou Junji Maniac sub ita",
+        "Junji Ito Maniac sub",
+        "Itou Junji Maniacs"
+      ],
+      "updatedAt": "2026-12-07T10:20:17.762Z"
+    },
+    "honkai impact 3rd golden courtyard new year wishes in winter": {
+      "key": "honkai impact 3rd golden courtyard new year wishes in winter",
+      "title": "Honkai Impact 3rd Golden Courtyard: New Year Wishes in Winter",
+      "jtitle": "Huangjin Tingyuan: Dongri Li de Xinnian Yuanwang",
+      "aliases": [
+        "Honkai Impact 3rd Golden Courtyard",
+        "Honkai Impact Golden Courtyard",
+        "Golden Courtyard New Year Wishes",
+        "Honkai Impact Winter Wishes",
+        "Honkai Impact Cortile Dorato",
+        "Honkai Impact 3rd anime",
+        "Honkai Impact Golden Curyard",
+        "Honkai Impact 3 New Year",
+        "Honkai Impact Chibi anime",
+        "Honkai Golden Courtyard",
+        "Honkai New Year Wishes"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "my clueless first friend": {
+      "key": "my clueless first friend",
+      "title": "My Clueless First Friend",
+      "jtitle": "Jijou wo Shiranai Tenkousei ga Guigui Kuru.",
+      "aliases": [
+        "Jijou wo Shiranai Tenkousei",
+        "Jijou Shiranai Tenkousei",
+        "Il mio primo amico ingenuo",
+        "My Clueles First Friend",
+        "My Clueless Friend",
+        "Jijo wo Shiranai",
+        "Tenkousei ga Guigui Kuru",
+        "Mio primo amico",
+        "Clueless First Friend",
+        "Jio wo Shiranai"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "magical destroyers": {
+      "key": "magical destroyers",
+      "title": "Magical Destroyers",
+      "jtitle": "Mahou Shoujo Magical Destroyers",
+      "aliases": [
+        "Magical Destroiers",
+        "Magical Distroiers",
+        "Majical Destroyers",
+        "Mahou Shojo Magical Destroyers",
+        "Magical Destroyers anime",
+        "Magical Destroi",
+        "Magical Destroyers ITA",
+        "Magical Destroyes",
+        "Mahou Shoujo Destroiers"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "rokudo s bad girls": {
+      "key": "rokudo s bad girls",
+      "title": "Rokudo's Bad Girls",
+      "jtitle": "Rokudou no Onna-tachi",
+      "aliases": [
+        "Rokudo Bad Girls",
+        "Rokudo no Onnatachi",
+        "Le ragazze cattive di Rokudo",
+        "Rokudo s Bad Girls",
+        "Rokudo Onna-tachi",
+        "Rokudos Bad Girls",
+        "Rokudo Bad Girls anime",
+        "Rokudo Onnatachi",
+        "Rokudo Bad Girl"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "skip and loafer": {
+      "key": "skip and loafer",
+      "title": "Skip and Loafer",
+      "jtitle": "Skip to Loafer",
+      "aliases": [
+        "Skip and Lofa",
+        "Skip Loafer",
+        "Skip e Loafer",
+        "Skip and Laufer",
+        "Skip and Loafer anime",
+        "Skip to Lofa",
+        "Skip e Laufer",
+        "Skip and Loufer",
+        "Skipo and Loafer"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "fate kaleid liner prisma illya 2wei": {
+      "key": "fate kaleid liner prisma illya 2wei",
+      "title": "Fate/kaleid liner Prisma Illya 2wei Herz",
+      "jtitle": "Fate/kaleid liner Prisma☆Illya 2wei Herz",
+      "aliases": [
+        "Fate Kaleid Liner Prisma Illya 2wei",
+        "Prisma Illya 2wei",
+        "Fate Illya 2wei",
+        "Fate Kaleid 2wei",
+        "Fate Prisma Illya 2",
+        "Fate Kaleid Liner Prisma Illya",
+        "Prisma Illya 2 wei",
+        "Fate Kaleid Prisma 2wei",
+        "Fate Illya 2wei Herz",
+        "Fate Kaleid 2 wei",
+        "Prisma Illya due wei"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "lupin iii vs occhi di gatto": {
+      "key": "lupin iii vs occhi di gatto",
+      "title": "Lupin III vs. Occhi di gatto",
+      "jtitle": "Lupin the 3rd vs. Cat's Eye",
+      "aliases": [
+        "Lupin III vs Occhi di gatto",
+        "Lupin the 3rd vs Cat's Eye",
+        "Lupin vs Occhi di gatto",
+        "Lupin Terzo vs Occhi di gatto",
+        "Lupin III contro Occhi di gatto",
+        "Lupin e Occhi di gatto",
+        "Lupin 3 vs Occhi di gatto",
+        "Lupin vs Cats Eye",
+        "Lupin III vs Occi di gatto",
+        "Lupin III Occhi di gatto"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "my happy marriage": {
+      "key": "my happy marriage",
+      "title": "My Happy Marriage",
+      "jtitle": "Watashi no Shiawase na Kekkon",
+      "aliases": [
+        "Il mio felice matrimonio",
+        "My Happy Marige",
+        "Watashi no Shiawase",
+        "My Hapi Marriage",
+        "My Happy Mariage",
+        "My Happy Marriage anime",
+        "Shiawase na Kekkon",
+        "Il mio matrimonio felice",
+        "My Hapy Marriage"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "make my day": {
+      "key": "make my day",
+      "title": "Make My Day",
+      "jtitle": "Make My Day",
+      "aliases": [
+        "Make My Day anime",
+        "Make Mai Day",
+        "Meik Mai Dei",
+        "Make My Dei",
+        "Make My Day Netflix",
+        "Make My Day serie",
+        "Make My Day 2023",
+        "Make My Dai",
+        "Make Mi Day",
+        "Make My Day ITA"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
+    },
+    "soaring sky pretty cure": {
+      "key": "soaring sky pretty cure",
+      "title": "Soaring Sky! Pretty Cure",
+      "jtitle": "Hirogaru Sky! Precure",
+      "aliases": [
+        "Soaring Sky Pretty Cure",
+        "Hirogaru Sky Precure",
+        "Hirogaru Sky Pretty Cure",
+        "Soaring Sky Precure",
+        "Pretty Cure Soaring Sky",
+        "Hirogaru Sky",
+        "Soaring Sky Pretty Kure",
+        "Soaring Skai Pretty Cure",
+        "Hirogaru Sky Pretty Cure anime",
+        "Soaring Sky Precure ITA"
+      ],
+      "updatedAt": "2026-12-07T10:20:22.912Z"
     }
   },
   "searchIndex": {},
@@ -44925,6 +45460,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638822931-1po81",
+      "timestamp": "2026-12-07T10:20:22.912Z",
+      "section": "anime",
+      "summary": "Indicizzate 2277 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638804188-15ydp",
       "timestamp": "2026-12-07T10:20:04.170Z",
@@ -45218,12 +45759,6 @@
       "timestamp": "2026-12-07T10:00:11.544Z",
       "section": "anime",
       "summary": "Indicizzate 781 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796637590712-m2tqz",
-      "timestamp": "2026-12-07T09:59:50.704Z",
-      "section": "anime",
-      "summary": "Indicizzate 751 serie uniche con alias ed errori AI"
     }
   ]
 }
