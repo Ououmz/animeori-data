@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 71,
-  "updatedAt": "2026-12-07T09:55:11.247Z",
+  "version": 72,
+  "updatedAt": "2026-12-07T09:55:26.620Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -5653,24 +5653,6 @@
       ],
       "updatedAt": "2026-12-06T02:14:28.443Z"
     },
-    "monster strike mera death shinigami to boku no ijou na koi": {
-      "key": "monster strike mera death shinigami to boku no ijou na koi",
-      "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "aliases": [
-        "Monster Strike Mera Death",
-        "Monster Strike Meradeath",
-        "Mera Death",
-        "Meradeath",
-        "Shinigami to Boku no Ijou na Koi",
-        "Monster Strike Shinigami",
-        "Monster Straik Meradeath",
-        "Monster Strike Mera x Death",
-        "Mera x Death",
-        "Shinigami to Boku",
-        "Monster Strike ita"
-      ],
-      "updatedAt": "2026-12-06T02:17:12.476Z"
-    },
     "magical girl raising project restart": {
       "key": "magical girl raising project restart",
       "title": "Magical Girl Raising Project: Restart",
@@ -5687,23 +5669,6 @@
         "Magical Girl Raising Project"
       ],
       "updatedAt": "2026-12-06T02:25:22.986Z"
-    },
-    "ace of diamond act": {
-      "key": "ace of diamond act",
-      "title": "Ace of Diamond Act",
-      "jtitle": "Diamond no Ace: Act",
-      "aliases": [
-        "Diamond no Ace Act II 2 Part 2",
-        "Ace of Diamond Act 2",
-        "Diamond no Ace Act 2",
-        "Daiya no Ace Act II",
-        "Daiya no A Act 2",
-        "Ace of Diamond",
-        "Diamond no Ace",
-        "Daiya no Ace",
-        "Ace of Diamond Act II"
-      ],
-      "updatedAt": "2026-12-06T02:25:36.480Z"
     },
     "yu gi oh the dark side of dimensions": {
       "key": "yu gi oh the dark side of dimensions",
@@ -6224,6 +6189,41 @@
         "Shokugeki no Soma Second"
       ],
       "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "monster strike": {
+      "key": "monster strike",
+      "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "aliases": [
+        "Monster Strike Mera Death",
+        "Monster Strike Meradeath",
+        "Mera Death",
+        "Meradeath",
+        "Shinigami to Boku no Ijou na Koi",
+        "Monster Strike Shinigami",
+        "Monster Straik Meradeath",
+        "Monster Strike Mera x Death",
+        "Mera x Death",
+        "Shinigami to Boku",
+        "Monster Strike ita"
+      ],
+      "updatedAt": "2026-12-06T02:17:12.476Z"
+    },
+    "ace of diamond": {
+      "key": "ace of diamond",
+      "title": "Ace of Diamond Act",
+      "jtitle": "Diamond no Ace: Act",
+      "aliases": [
+        "Diamond no Ace Act II 2 Part 2",
+        "Ace of Diamond Act 2",
+        "Diamond no Ace Act 2",
+        "Daiya no Ace Act II",
+        "Daiya no A Act 2",
+        "Ace of Diamond",
+        "Diamond no Ace",
+        "Daiya no Ace",
+        "Ace of Diamond Act II"
+      ],
+      "updatedAt": "2026-12-06T02:25:36.480Z"
     }
   },
   "searchIndex": {},
