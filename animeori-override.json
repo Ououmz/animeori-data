@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 341,
-  "updatedAt": "2026-12-07T19:45:45.508Z",
+  "version": 342,
+  "updatedAt": "2026-12-07T19:46:13.258Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-07T19:45:45.508Z",
+    "settings": "2026-12-07T19:46:13.258Z",
     "hero": "2026-12-07T19:45:45.508Z",
     "home": "2026-12-07T19:45:45.508Z",
     "calendar": "2026-12-07T19:45:45.508Z"
@@ -15,7 +15,7 @@
     "announcementText": "",
     "announcementVariant": "info",
     "announcementLink": "",
-    "maintenanceMode": false,
+    "maintenanceMode": true,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
   },
   "animeOverrides": {
@@ -64086,6 +64086,12 @@
   },
   "changelog": [
     {
+      "id": "1796672773276-76rqc",
+      "timestamp": "2026-12-07T19:46:13.258Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni banner e stato sito"
+    },
+    {
       "id": "1796672745509-yluef",
       "timestamp": "2026-12-07T19:45:45.508Z",
       "section": "json",
@@ -64378,12 +64384,6 @@
       "timestamp": "2026-12-07T10:16:41.096Z",
       "section": "anime",
       "summary": "Indicizzate 1996 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638586324-jwwfb",
-      "timestamp": "2026-12-07T10:16:26.302Z",
-      "section": "anime",
-      "summary": "Indicizzate 1415 serie uniche con alias ed errori AI"
     }
   ]
 }
