@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 130,
-  "updatedAt": "2026-12-07T10:02:58.452Z",
+  "version": 132,
+  "updatedAt": "2026-12-07T10:03:11.997Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -20326,6 +20326,558 @@
         "Promised Neverland serie"
       ],
       "updatedAt": "2026-12-07T10:02:58.451Z"
+    },
+    "chuunibyou demo koi ga shitai depth of field ai to nikushimi gekijou": {
+      "key": "chuunibyou demo koi ga shitai depth of field ai to nikushimi gekijou",
+      "title": "Chuunibyou demo Koi ga Shitai! Depth of Field: Ai to Nikushimi Gekijou",
+      "jtitle": "Love, Chunibyo & Other Delusions! Depth of Field: Love and Hate Theater",
+      "aliases": [
+        "Chuunibyou Depth of Field",
+        "Chuunibyou Ai to Nikushimi Gekijou",
+        "Love Chunibyo Love and Hate Theater",
+        "Cunibio Depth of Field",
+        "Chuunibyo Depth of Field",
+        "Cunibyou Ai to Nikushimi",
+        "Chuunibyou Ai to Nikushimi",
+        "Chuunibyou Love and Hate Theater",
+        "Chuunibyou special",
+        "Cunibyo Depth of Field"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "seitokai yakuindomo": {
+      "key": "seitokai yakuindomo",
+      "title": "Seitokai Yakuindomo",
+      "jtitle": "Seitokai Yakuindomo",
+      "aliases": [
+        "Seitokai Iakuindomo",
+        "Seitokai Jakuindomo",
+        "Setokai Yakuindomo",
+        "Seitokai",
+        "Seitokai Iacuin domo",
+        "Seitokai Yakuindomo ita",
+        "Seitokai Yakuin domo",
+        "Seitokai Jakuin domo",
+        "Seitokai Yakindomo"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "shijou saikyou no deshi kenichi": {
+      "key": "shijou saikyou no deshi kenichi",
+      "title": "Shijou Saikyou no Deshi Kenichi",
+      "jtitle": "KenIchi: The Mightiest Disciple",
+      "aliases": [
+        "Kenichi The Mightiest Disciple",
+        "Kenichi il discepolo più forte",
+        "Shijo Saikyo no Deshi Kenichi",
+        "Shijou Saikyo Kenichi",
+        "Kenichi Mightiest Disciple",
+        "Shijou Saikyou no Deshi",
+        "Kenichi",
+        "Kenichi anime",
+        "Shijo Saikyo Kenichi",
+        "Kenichi discepolo"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "xxxholic shunmuki": {
+      "key": "xxxholic shunmuki",
+      "title": "xxxHOLiC Shunmuki",
+      "jtitle": "xxxHOLiC Shunmuki",
+      "aliases": [
+        "xxxHolic Shunmuki OVA",
+        "Holick Shunmuki",
+        "xxx Holic Shunmuki",
+        "Shunmuki xxxHolic",
+        "xxxHolic shunmuki ita",
+        "Holic Shunmuki",
+        "xxxholic shunmuki sub",
+        "xxxholic shunmuki oav",
+        "Shunmuki"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "xxxholic rou": {
+      "key": "xxxholic rou",
+      "title": "xxxHOLiC Rou",
+      "jtitle": "xxxHOLiC Rou",
+      "aliases": [
+        "xxxHolic Ro",
+        "Holic Rou",
+        "xxxHolic Rou OVA",
+        "xxx Holic Rou",
+        "xxxHolic Rou ita",
+        "Rou xxxHolic",
+        "Holic Ro",
+        "xxxHolic Rou sub",
+        "xxxHolic Rou oav"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "kodomo no jikan": {
+      "key": "kodomo no jikan",
+      "title": "Kodomo no Jikan",
+      "jtitle": "Kodomo no Jikan",
+      "aliases": [
+        "Kodomo no Jikan anime",
+        "Kodomo no Jikan ita",
+        "Kodomo no Jikan sub",
+        "Kodomo no Jican",
+        "Kodomo no Jikan OVA",
+        "Kodomo no Jikan 1",
+        "Kodomo no Jikan serie",
+        "Kodomono Jikan",
+        "Kodomo Jikan"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "yamada kun to 7 nin no majo mou hitotsu no suzaku sai": {
+      "key": "yamada kun to 7 nin no majo mou hitotsu no suzaku sai",
+      "title": "Yamada-kun to 7-nin no Majo: Mou Hitotsu no Suzaku-sai",
+      "jtitle": "Yamada-kun to 7-nin no Majo",
+      "aliases": [
+        "Yamada kun to 7 nin no majo",
+        "Yamada kun to 7 nin no majo OVA",
+        "Yamada kun 7 nin",
+        "Yamada kun to 7 nin no majo Mou Hitotsu no Suzaku sai",
+        "Yamada kun to 7 nin",
+        "Yamada kun 7 majo",
+        "Yamada kun 7 nin no majo",
+        "Yamada kun to sette nin no majo",
+        "Yamada kun 7 nin no majo ita",
+        "Yamada kun 7 nin no majo sub"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "isuca gokuraku": {
+      "key": "isuca gokuraku",
+      "title": "Isuca: Gokuraku",
+      "jtitle": "Isuca: Gokuraku",
+      "aliases": [
+        "Isuca Gokuraku",
+        "Isuca Gokuraku OVA",
+        "Isuca Gokuraku ita",
+        "Isuca Gokuraku sub",
+        "Isuca OAD",
+        "Isuca Gokuraku episode",
+        "Isuka Gokuraku",
+        "Isuka Gokuraku OVA",
+        "Isuca Gokuraku special",
+        "Isuca Gokuraku 1"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "shigatsu wa kimi no uso moments": {
+      "key": "shigatsu wa kimi no uso moments",
+      "title": "Shigatsu wa Kimi no Uso: Moments",
+      "jtitle": "Your Lie in April: Moments",
+      "aliases": [
+        "Shigatsu wa Kimi no Uso Moments",
+        "Your Lie in April Moments",
+        "Shigatsu Moments",
+        "Shigatsu wa Kimi no Uso OVA",
+        "Shigatsu wa Kimi no Uso OAD",
+        "Shigatsu wa Kimi no Uso moments ita",
+        "Shigatsu wa Kimi no Uso moments sub",
+        "Shigatsu wa Kimi no Uso Momenti",
+        "Shigatsu wa kimi no uso ova moments",
+        "Your lie in april moments ova"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "dakara boku wa h ga dekinai mie sugi mizugi contest": {
+      "key": "dakara boku wa h ga dekinai mie sugi mizugi contest",
+      "title": "Dakara Boku wa, H ga Dekinai.: Mie Sugi! Mizugi Contest",
+      "jtitle": "So, I Can't Play H! Episode 13",
+      "aliases": [
+        "Dakara Boku wa H ga Dekinai",
+        "Dakara Boku wa H ga Dekinai OVA",
+        "Mie Sugi Mizugi Contest",
+        "Dakara Boku wa H ga Dekinai Mie Sugi Mizugi Contest",
+        "Dakara Boku wa H ga Dekinai 13",
+        "Dakara Boku wa H ga Dekinai ep 13",
+        "Dakara Boku wa H ga Dekinai ita",
+        "Dakara Boku wa H ga Dekinai sub",
+        "Mie Sugi Mizugi Contest OVA",
+        "Dakara Boku wa H ga Dekinai special"
+      ],
+      "updatedAt": "2026-12-07T10:02:59.289Z"
+    },
+    "blood lad wagahai wa neko de wa nai": {
+      "key": "blood lad wagahai wa neko de wa nai",
+      "title": "Blood Lad: Wagahai wa Neko de wa Nai",
+      "jtitle": "Blood Lad",
+      "aliases": [
+        "Blod Lad",
+        "Blood Lad Wagahai",
+        "Wagahai wa Neko de wa Nai",
+        "Blood Lad OVA",
+        "Blud Lad",
+        "Bloodlad",
+        "Blood Lad extra",
+        "Blood Lad special",
+        "Blood Lad gatto",
+        "Blood Lad neko"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "hyakka ryouran samurai bride": {
+      "key": "hyakka ryouran samurai bride",
+      "title": "Hyakka Ryouran: Samurai Bride",
+      "jtitle": "Hyakka Ryouran: Samurai Bride",
+      "aliases": [
+        "Hyakka Ryouran",
+        "Samurai Bride",
+        "Hyakka Ryoran",
+        "Samurai Breid",
+        "Hiakka Rioran",
+        "Hyakka Ryuran Samurai Bride",
+        "Samurai Bride anime",
+        "Hiyakka Rioran",
+        "Hyakka Ryoran Samurai",
+        "Samurai Bride ITA",
+        "Hyakka Ryouran 2"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "shinmai maou no testament toujou basara no hard sweet na nichijou": {
+      "key": "shinmai maou no testament toujou basara no hard sweet na nichijou",
+      "title": "Shinmai Maou no Testament: Toujou Basara no Hard Sweet na Nichijou",
+      "jtitle": "The Testament of Sister New Devil",
+      "aliases": [
+        "Shinmai Maou no Testament",
+        "Shinmai Maou",
+        "Sister New Devil",
+        "Shinmai Maou OVA",
+        "Shinmai Maou Hard Sweet",
+        "Shinmai Maou Nichijou",
+        "Shinmai Maou extra",
+        "Shinmai Maou Special",
+        "The Testament of Sister New Devil OVA",
+        "Shinmai Maou Toujou Basara"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "shinmai maou no testament burst toujou basara no shigoku heiwa na nichijou": {
+      "key": "shinmai maou no testament burst toujou basara no shigoku heiwa na nichijou",
+      "title": "Shinmai Maou no Testament Burst: Toujou Basara no Shigoku Heiwa na Nichijou",
+      "jtitle": "The Testament of Sister New Devil Burst: Tojo Basara’s Perfectly Peaceful Daily Life",
+      "aliases": [
+        "Shinmai Maou Burst",
+        "Shinmai Maou Burst OVA",
+        "Shinmai Maou Burst Nichijou",
+        "The Testament of Sister New Devil Burst",
+        "Shinmai Maou Burst Special",
+        "Shinmai Maou Shigoku Heiwa",
+        "Sister New Devil Burst",
+        "Shinmai Maou Burst Basara",
+        "Shinmai Maou Burst extra",
+        "Shinmai Maou Burst diario",
+        "Shinmai Maou Burst peaceful"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "prison school": {
+      "key": "prison school",
+      "title": "Prison School: Mad Wax",
+      "jtitle": "Prison School: Mad Wax",
+      "aliases": [
+        "Prison School",
+        "Prisonschool",
+        "Prizon School",
+        "Prison Scool",
+        "Prison School Mad Wax",
+        "Prison School OVA",
+        "Scuola prigione",
+        "Prizon Skul",
+        "Prison School special",
+        "Prison School ita",
+        "Prison School anime"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "diabolik lovers": {
+      "key": "diabolik lovers",
+      "title": "Diabolik Lovers",
+      "jtitle": "Diabolik Lovers",
+      "aliases": [
+        "Diabolic Lovers",
+        "Diabolik Lover",
+        "Diabolik Lov",
+        "Diabolik lovers anime",
+        "Diabolik lovers ita",
+        "Diabolic lover",
+        "Diabolik lovers serie",
+        "Diabolik lovers sub",
+        "Diabolik lovers ova",
+        "Diabolik lovers stagioni"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "noblesse": {
+      "key": "noblesse",
+      "title": "Noblesse",
+      "jtitle": "Noblesse",
+      "aliases": [
+        "Nobless",
+        "Nobles",
+        "Noblesse anime",
+        "Noblesse ita",
+        "Noblesse sub",
+        "Noblesse manhwa",
+        "Noblesse serie",
+        "Noblesse awakening",
+        "Noblesse ova",
+        "Noblesse kr"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "is infinite stratos encore koi ni kogareru rokujuusou": {
+      "key": "is infinite stratos encore koi ni kogareru rokujuusou",
+      "title": "IS: Infinite Stratos Encore - Koi ni Kogareru Rokujuusou",
+      "jtitle": "IS: Infinite Stratos Encore: A Sextet Yearning for Love",
+      "aliases": [
+        "Infinite Stratos",
+        "IS Infinite Stratos",
+        "Infinite Stratos Encore",
+        "IS Encore",
+        "IS Sextet Yearning for Love",
+        "Infinite Stratos OVA",
+        "Infinite Stratos extra",
+        "Infinite Stratos special",
+        "IS Koi ni Kogareru",
+        "IS Rokujuusou",
+        "Infinite Stratos Rokujuusou"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "steins gate kyoukaimenjou no missing link divide by zero": {
+      "key": "steins gate kyoukaimenjou no missing link divide by zero",
+      "title": "Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero",
+      "jtitle": "Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero",
+      "aliases": [
+        "Steins Gate",
+        "Steins Gate Missing Link",
+        "Steins Gate 23 Beta",
+        "Steins Gate Divide by Zero",
+        "Steins Gate Kyoukaimenjou",
+        "Steins Gate OVA",
+        "Steins Gate special",
+        "Steins Gate Missing Link anime",
+        "Steinsgate Missing Link",
+        "Steins Gate 23b",
+        "Steins Gate extra"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "shoujo tachi wa kouya wo mezasu": {
+      "key": "shoujo tachi wa kouya wo mezasu",
+      "title": "Shoujo-tachi wa Kouya wo Mezasu",
+      "jtitle": "Girls Beyond the Wasteland",
+      "aliases": [
+        "Shoujo tachi wa Kouya",
+        "Shoujo-tachi wa Koya",
+        "Girls Beyond the Wasteland anime",
+        "Shoujo tachi wa Kouya wo Mezasu ita",
+        "Shoujo-tachi wa Kouya wo Mezasu sub",
+        "Shoujo tachi wa Koya",
+        "Girls Beyond the Wasteland serie",
+        "Shoujotachi wa Kouya wo Mezasu",
+        "Girls Beyond the Wasteland sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:03:05.771Z"
+    },
+    "owari no seraph kyuuketsuki shahar": {
+      "key": "owari no seraph kyuuketsuki shahar",
+      "title": "Owari no Seraph: Kyuuketsuki Shahar",
+      "jtitle": "Owari no Seraph: Kyuuketsuki Shahar",
+      "aliases": [
+        "Owari no Seraph",
+        "Seraph of the End",
+        "Owarino Seraph",
+        "Kyuuketsuki Shahar",
+        "Owari no Seraf",
+        "Seraph of the End Shahar",
+        "Owari no Serap",
+        "Seraf of the End",
+        "Owarinoseraph",
+        "Owari no Seraph Kyuketsuki",
+        "Seraph Shahar",
+        "Owari no Seraph OVA"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "mondaiji tachi ga isekai kara kuru sou desu yo onsen manyuuki": {
+      "key": "mondaiji tachi ga isekai kara kuru sou desu yo onsen manyuuki",
+      "title": "Mondaiji-tachi ga Isekai kara Kuru Sou Desu yo?: Onsen Manyuuki",
+      "jtitle": "Problem Children Are Coming From Another World, Aren't They?",
+      "aliases": [
+        "Mondaiji-tachi",
+        "Problem Children Are Coming From Another World",
+        "Mondaiji",
+        "Mondaijitachi",
+        "Mondaiji tachi ga Isekai",
+        "Problem Children Anime",
+        "Mondaiji Onsen Manyuuki",
+        "Mondaiji tachi",
+        "Problem Children",
+        "Mondaiji ga Isekai",
+        "Mondaiji ta c i",
+        "Problem Children OVA"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "c3 rikan gakkou confussion": {
+      "key": "c3 rikan gakkou confussion",
+      "title": "C3: Rikan Gakkou Confussion",
+      "jtitle": "C³ - CubexCursedxCurious",
+      "aliases": [
+        "C3",
+        "CubexCursedxCurious",
+        "Cube x Cursed x Curious",
+        "C3 Rikan Gakkou",
+        "C3 Confussion",
+        "C3 anime",
+        "C-cubed",
+        "C tre",
+        "Rikan Gakkou Confussion",
+        "CubexCursed",
+        "C3 Rikan Gaku",
+        "C3 Confusion"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "ano natsu de matteru bokutachi wa koukou saigo no natsu wo sugoshinagara ano natsu de matteiru": {
+      "key": "ano natsu de matteru bokutachi wa koukou saigo no natsu wo sugoshinagara ano natsu de matteiru",
+      "title": "Ano Natsu de Matteru: Bokutachi wa Koukou Saigo no Natsu wo Sugoshinagara, Ano Natsu de Matteiru.",
+      "jtitle": "Waiting in the Summer",
+      "aliases": [
+        "Ano Natsu de Matteru",
+        "Ano Natsu",
+        "Ano Natsu de Matteiru",
+        "Anonatsudemitteru",
+        "Waiting in the Summer OVA",
+        "Ano Natsu de Matteru Bokutachi",
+        "Anonatsu",
+        "Ano Natsu de Matere",
+        "Waiting in Summer",
+        "Ano Natsu de Matteiru OVA",
+        "Ano Natsu de Materu"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "kono yo no hate de koi wo utau shoujo yu no": {
+      "key": "kono yo no hate de koi wo utau shoujo yu no",
+      "title": "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO",
+      "jtitle": "YU-NO: A girl who chants love at the bound of this world.",
+      "aliases": [
+        "YU-NO",
+        "Kono Yo no Hate de Koi wo Utau Shoujo",
+        "A girl who chants love at the bound",
+        "Yuno anime",
+        "Kono Yo no Hate",
+        "Konoyo no Hate de Koi wo Utau",
+        "YU-NO A girl who chants",
+        "Kono Yo no Hate de Koi",
+        "Shoujo YU-NO",
+        "Yuno",
+        "Kono Yo no Hate de Koi wo Utau Shoujo YUNO",
+        "Yuno chan"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "fukigen na mononokean": {
+      "key": "fukigen na mononokean",
+      "title": "Fukigen na Mononokean",
+      "jtitle": "The Morose Mononokean",
+      "aliases": [
+        "Fukigen Mononokean",
+        "Mononokean",
+        "Fukighen na Mononokean",
+        "Fukigen na Mononoke",
+        "Morose Mononokean",
+        "Fukigenna Mononokean",
+        "Mononokean anime",
+        "Fukighen Mononokean",
+        "Fukigen na Mononoke an",
+        "Fukigen no Mononokean"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "momokuri": {
+      "key": "momokuri",
+      "title": "Momokuri",
+      "jtitle": "momokuri",
+      "aliases": [
+        "Momo Kuri",
+        "Momokuri anime",
+        "Momo e Kuri",
+        "Momokurry",
+        "Momokuri OVA",
+        "Momokuri serie",
+        "Momo e Kuri anime",
+        "Momokurii",
+        "Momokuri sub ita",
+        "Momokuri episodes",
+        "Momokuri romance"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "yoake mae yori ruriiro na crescent love": {
+      "key": "yoake mae yori ruriiro na crescent love",
+      "title": "Yoake Mae yori Ruriiro na: Crescent Love",
+      "jtitle": "Brighter Than the Dawning Blue",
+      "aliases": [
+        "Yoake Mae yori Ruriiro na",
+        "Crescent Love",
+        "Yoakemae yori Ruriiro na",
+        "Yoake Mae yori Ruri",
+        "Yoake Mae yori Ruriiro",
+        "Yoakemaeyori",
+        "Brighter Than the Dawning Blue anime",
+        "Yoake Mae yori Ruriiro na Crescent Love",
+        "Crescent Love anime",
+        "Yoake Mae yori Ruriiro na OVA",
+        "Yoake Mae Ruriiro na"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "re kan": {
+      "key": "re kan",
+      "title": "Re-Kan",
+      "jtitle": "RE-KAN",
+      "aliases": [
+        "Re kan",
+        "Rekan",
+        "Re Kan anime",
+        "Re-Kan!",
+        "Re Kan horror",
+        "Rekan anime",
+        "Re-Kan serie",
+        "Re-Kan ep",
+        "Re Kan ghost",
+        "Re-Kan sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
+    },
+    "sekaiichi hatsukoi": {
+      "key": "sekaiichi hatsukoi",
+      "title": "Sekaiichi Hatsukoi",
+      "jtitle": "Sekaiichi Hatsukoi",
+      "aliases": [
+        "Sekai Ichi Hatsukoi",
+        "World's Greatest First Love",
+        "Sekaiichi",
+        "Sekaiichi Hatsukoi movie",
+        "Sekai Ichi",
+        "Sekaiichi Hatsukoi OVA",
+        "Sekaiichi Hatsukoi anime",
+        "Sekaiiti Hatsukoi",
+        "Sekaiichi Hatsukoi romance",
+        "Sekaiichi Hatsukoi BL",
+        "Sekaiichi Hatsukoi sub"
+      ],
+      "updatedAt": "2026-12-07T10:03:11.997Z"
     }
   },
   "searchIndex": {},
@@ -20368,6 +20920,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637792011-fpebs",
+      "timestamp": "2026-12-07T10:03:11.997Z",
+      "section": "anime",
+      "summary": "Indicizzate 1037 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637778469-0ze5w",
       "timestamp": "2026-12-07T10:02:58.452Z",
@@ -20661,12 +21219,6 @@
       "timestamp": "2026-12-05T18:46:33.559Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" in calendario"
-    },
-    {
-      "id": "1796496357201-3ejz5",
-      "timestamp": "2026-12-05T18:45:57.201Z",
-      "section": "json",
-      "summary": "Modifica diretta del file JSON"
     }
   ]
 }
