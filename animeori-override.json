@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 85,
-  "updatedAt": "2026-12-07T09:56:53.458Z",
+  "version": 88,
+  "updatedAt": "2026-12-07T09:57:14.243Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -9046,6 +9046,541 @@
         "Buzzer Beater it"
       ],
       "updatedAt": "2026-12-07T09:56:53.457Z"
+    },
+    "mikagura gakuen kumikyoku": {
+      "key": "mikagura gakuen kumikyoku",
+      "title": "Mikagura Gakuen Kumikyoku",
+      "jtitle": "Mikagura School Suite",
+      "aliases": [
+        "Mikagura Gakuen",
+        "Mikagura Kumikyoku",
+        "Mikagura Scuola Suite",
+        "Mikagura Gakuen Kumikioku",
+        "Mikagura Gakuen Kumikoku",
+        "Mikaguragakuen Kumikyoku",
+        "Mikagura School Anime",
+        "Mikagura Gakuen Suite",
+        "Mikagura Gakuen Cumikyoku"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "mahou shoujo lyrical nanoha": {
+      "key": "mahou shoujo lyrical nanoha",
+      "title": "Mahou Shoujo Lyrical Nanoha",
+      "jtitle": "Magical Girl Lyrical Nanoha",
+      "aliases": [
+        "Lyrical Nanoha",
+        "Nanoha",
+        "Mahou Shojo Lyrical Nanoha",
+        "Mahou Shoujo Lirikal Nanoha",
+        "Lirica Nanoha",
+        "Mahoushoujo Lyrical Nanoha",
+        "Magical Girl Nanoha",
+        "Mahou Shojo Nanoha",
+        "Lyrical Nanoha Anime",
+        "Mahou Sciojo Lyrical Nanoha"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "kamisama hajimemashita": {
+      "key": "kamisama hajimemashita",
+      "title": "Kamisama Hajimemashita",
+      "jtitle": "Kamisama Kiss",
+      "aliases": [
+        "Kamisama Ajimemashita",
+        "Kamisama Hasimemashita",
+        "Kamisama Hajimemascita",
+        "Kamisama Kiss Anime",
+        "Kamisama Hajimemashita sub ita",
+        "Kamisama Hajime Mashita",
+        "Kamisama Hajimemasita",
+        "Dio Kamisama"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "hiyokoi": {
+      "key": "hiyokoi",
+      "title": "Hiyokoi",
+      "jtitle": "Hiyokoi",
+      "aliases": [
+        "Hiyo Koi",
+        "Hioyokoi",
+        "Hiyokoi Anime",
+        "Hiyokoi OAV",
+        "Hiyokoi Ita",
+        "Hiyokoi Romance",
+        "Hiyokoi Short",
+        "Hiyokoi School",
+        "Hiyokoi Manga",
+        "HioKoi"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "hakuouki hekketsuroku": {
+      "key": "hakuouki hekketsuroku",
+      "title": "Hakuouki Hekketsuroku",
+      "jtitle": "Hakuoki ~Demon of the Fleeting Blossom~ Record of the Jade Blood",
+      "aliases": [
+        "Hakuoki Hekketsuroku",
+        "Hakuoki Record of the Jade Blood",
+        "Hakuouki Seconda Stagione",
+        "Hakuoki Hekketsuroku Ita",
+        "Hakuoki Heketsuroku",
+        "Hakuouki Heketsuroku",
+        "Hakuoki Hekketsuroku Anime",
+        "Hakuoki Jade Blood",
+        "Hakuouki Hekketsuroku Sub",
+        "Hakuoki Hekketsuroco"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "hakuouki": {
+      "key": "hakuouki",
+      "title": "Hakuouki",
+      "jtitle": "Hakuoki ~Demon of the Fleeting Blossom",
+      "aliases": [
+        "Hakuoki",
+        "Hakuoki Demon of the Fleeting Blossom",
+        "Hakuoki Samurai",
+        "Hakuouki Anime",
+        "Hakuoki Shinsengumi",
+        "Hakuoki Prima Stagione",
+        "Hakuoki Hakuouki",
+        "Hakuoki Demon Blossom",
+        "Hakuoki Serie",
+        "Hakuoki Ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "ano hana": {
+      "key": "ano hana",
+      "title": "Ano Hana",
+      "jtitle": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.",
+      "aliases": [
+        "Anohana",
+        "Ano Hi Mita Hana",
+        "Ano Hana Anime",
+        "Ano Hi Mita Hana no Namae",
+        "Ano Hana Ita",
+        "Anohana Sub Ita",
+        "Anohana il fiore",
+        "Anohana Fiore",
+        "Ano Hana Sub",
+        "Anohana Anime",
+        "Ano Hana Drama"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "hakuouki reimeiroku": {
+      "key": "hakuouki reimeiroku",
+      "title": "Hakuouki Reimeiroku",
+      "jtitle": "Hakuoki ~Demon of the Fleeting Blossom~ Dawn of the Shinsengumi",
+      "aliases": [
+        "Hakuoki Reimeiroku",
+        "Hakuoki Dawn of the Shinsengumi",
+        "Hakuoki Reimeiroku Anime",
+        "Hakuoki Reimeiroku Ita",
+        "Hakuoki Reimeiroco",
+        "Hakuouki Reimeiroco",
+        "Hakuoki Prequel",
+        "Hakuoki Reimeiroku Sub",
+        "Hakuoki Reimei Roku",
+        "Hakuoki Origini"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "hakuouki sekkaroku": {
+      "key": "hakuouki sekkaroku",
+      "title": "Hakuouki Sekkaroku",
+      "jtitle": "Hakuoki ~Demon of the Fleeting Blossom~ A Memory of Snow Flowers",
+      "aliases": [
+        "Hakuoki Sekkaroku",
+        "Hakuoki A Memory of Snow Flowers",
+        "Hakuoki Sekkaroku OAV",
+        "Hakuoki Snow Flowers",
+        "Hakuoki Sekkaroku Ita",
+        "Hakuoki Sekkaroku Anime",
+        "Hakuoki Sekaroku",
+        "Hakuouki Sekaroku",
+        "Hakuoki Sekkaroku Sub",
+        "Hakuoki OVA"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "galilei donna": {
+      "key": "galilei donna",
+      "title": "Galilei Donna",
+      "jtitle": "Galilei Donna: Storia di tre sorelle a caccia di un mistero",
+      "aliases": [
+        "Galilei Donna Anime",
+        "Galilei Donna Storia di tre sorelle",
+        "Galilei Donna Ita",
+        "Galilei Donna Sub",
+        "Galilei Donna Trio",
+        "Galilei Donna Sorelle",
+        "Galilei Dona",
+        "Galilei Donna Mistero",
+        "Galilei Donna A-1",
+        "Galilei Donna Anime Ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:00.444Z"
+    },
+    "katanagatari": {
+      "key": "katanagatari",
+      "title": "Katanagatari",
+      "jtitle": "Katanagatari",
+      "aliases": [
+        "Katana Gatari",
+        "Storia di spade",
+        "Katanaghatari",
+        "Catanagatari",
+        "Katanagatari anime",
+        "Katana gatari serie",
+        "katanagatri",
+        "Katanagatari sub ita",
+        "katana ghatari",
+        "katannagatari"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "non non biyori": {
+      "key": "non non biyori",
+      "title": "Non Non Biyori",
+      "jtitle": "Non Non Biyori",
+      "aliases": [
+        "Nonnonbiyori",
+        "Non non biory",
+        "Non non bijori",
+        "Nnn biyori",
+        "Non non biyori anime",
+        "Nonnon biyori",
+        "Non non byori",
+        "Nonnonbijori",
+        "Non non biorie",
+        "Non non biyory"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "ixion saga dt": {
+      "key": "ixion saga dt",
+      "title": "Ixion Saga DT",
+      "jtitle": "Ixion Saga DT",
+      "aliases": [
+        "Ixion Saga",
+        "Ixion Saga DT anime",
+        "Iksion Saga DT",
+        "IxionSagaDT",
+        "Ixion saga dt ita",
+        "Ixion sagha dt",
+        "Icsion saga dt",
+        "Ixion saga di ti",
+        "Ixion saga dee ti",
+        "Ixionsaga"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "mikakunin de shinkoukei": {
+      "key": "mikakunin de shinkoukei",
+      "title": "Mikakunin de Shinkoukei",
+      "jtitle": "Engaged to the Unidentified",
+      "aliases": [
+        "Mikakunin",
+        "Mikakunin de shinkokei",
+        "Mikakuninde shinkoukei",
+        "Mikakunin de sincoukei",
+        "Engaged to the unidentified anime",
+        "Mikakunindeshinkoukei",
+        "Mikakunin de shinko kei",
+        "Mikakunin de scincoukei",
+        "Mikakunin de shinkukei"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "kiniro mosaic": {
+      "key": "kiniro mosaic",
+      "title": "Kiniro Mosaic",
+      "jtitle": "KINMOZA",
+      "aliases": [
+        "Kiniro mozaic",
+        "Kiniro mosaico",
+        "Kinmoza anime",
+        "Kiniromosaic",
+        "Kiniro mosaique",
+        "Kiniro mosaick",
+        "Kiniro mozaik",
+        "Kinimoza",
+        "Kiniro mosaic sub"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "sakura trick": {
+      "key": "sakura trick",
+      "title": "Sakura Trick",
+      "jtitle": "Sakura Trick",
+      "aliases": [
+        "Sakuratrick",
+        "Sakura trik",
+        "Sakura trik anime",
+        "Sakura trick sub ita",
+        "Sakura trikc",
+        "Sakura trik series",
+        "Sakura trick ita",
+        "Saccura trick",
+        "Sakura trick anime",
+        "Sakura trikk"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "hiiro no kakera": {
+      "key": "hiiro no kakera",
+      "title": "Hiiro no Kakera",
+      "jtitle": "Hiiro no Kakera: The Tamayori Princess Saga",
+      "aliases": [
+        "Hiiro no kakera the tamayori princess saga",
+        "Hiiro nokakera",
+        "Hiro no kakera",
+        "Hiiro no kaquera",
+        "Hiiro no kakera anime",
+        "Hiiro no kakera ita",
+        "Hiiro no cackera",
+        "Hiiro no kakhera",
+        "Hiirono kakera",
+        "Hiiro no kakera sub"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "bakuman": {
+      "key": "bakuman",
+      "title": "Bakuman",
+      "jtitle": "Bakuman.",
+      "aliases": [
+        "Bakuman anime",
+        "Bakuman serie",
+        "Bakuman sub ita",
+        "Bacuman",
+        "Bakuman manga anime",
+        "Bakuman italia",
+        "Bakuman sub",
+        "Baccuman",
+        "Bakuman episode"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "rozen maiden": {
+      "key": "rozen maiden",
+      "title": "Rozen Maiden",
+      "jtitle": "Rozen Maiden",
+      "aliases": [
+        "Rozenmaiden",
+        "Rosen maiden",
+        "Rozen meiden",
+        "Rozen maiden anime",
+        "Rozen maiden ita",
+        "Rozen maiden serie",
+        "Rozen mayden",
+        "Rozen meidan",
+        "Rozen maiden sub",
+        "Rosen maiden anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "nyan koi": {
+      "key": "nyan koi",
+      "title": "Nyan Koi",
+      "jtitle": "Nyan Koi",
+      "aliases": [
+        "Nyankoi",
+        "Nyan koi anime",
+        "Nyan coy",
+        "Nyan koi sub ita",
+        "Nian koi",
+        "Nyan koy",
+        "Nyan koi serie",
+        "Nyankoi anime",
+        "Nyan koi ita",
+        "Nyan koi sub"
+      ],
+      "updatedAt": "2026-12-07T09:57:08.631Z"
+    },
+    "rail wars": {
+      "key": "rail wars",
+      "title": "Rail Wars",
+      "jtitle": "Rail Wars",
+      "aliases": [
+        "Reil Uars",
+        "RailWars",
+        "Reil Wars",
+        "Rail Uars anime",
+        "Railuar",
+        "Rial Wars",
+        "Rail Uars sub ita",
+        "Rail Uars serie",
+        "Rail Wars ita",
+        "Rail Uars streaming"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "the ancient magus bride": {
+      "key": "the ancient magus bride",
+      "title": "The Ancient Magus' Bride",
+      "jtitle": "Mahoutsukai no Yome",
+      "aliases": [
+        "The Ancient Magus Bride",
+        "La sposa dello stregone",
+        "The Ancient Magus Bride ita",
+        "Mahotsukai no Yome",
+        "Mahoutsukai no Iome",
+        "Ancient Magus Bride",
+        "Magus Bride",
+        "Mahoutsukai no Yome sub",
+        "Sposa dello stregone",
+        "Mahoutsukainoyome"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "togainu no chi": {
+      "key": "togainu no chi",
+      "title": "Togainu no Chi",
+      "jtitle": "Togainu no Chi",
+      "aliases": [
+        "Togainu no Ci",
+        "Togainu noqi",
+        "Togainu no Chi sub ita",
+        "Togainunochi",
+        "Togainu no chi anime",
+        "Togainu no cii",
+        "Togainu no gi",
+        "Togainu no chi streaming",
+        "Togainu no chi ita",
+        "Togainu no qi"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "locodol": {
+      "key": "locodol",
+      "title": "Locodol",
+      "jtitle": "Futsuu no Joshikousei ga [Locodol] Yattemita.",
+      "aliases": [
+        "Futsuu no Joshikousei ga Locodol Yattemita",
+        "Locodol anime",
+        "Locodol sub ita",
+        "Futsuu no Joshikousei ga Locodol",
+        "Locodol ita",
+        "Locodoll",
+        "Lokodol",
+        "Locodol streaming",
+        "Futsuu no Locodol",
+        "Locodol serie"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "07 ghost": {
+      "key": "07 ghost",
+      "title": "07-Ghost",
+      "jtitle": "07-Ghost",
+      "aliases": [
+        "07 Ghost",
+        "Zero7 Ghost",
+        "07Ghost",
+        "Zero sette ghost",
+        "07 Ghost ita",
+        "07 Ghost sub",
+        "07 Ghoost",
+        "07 Gost",
+        "Zero 7 Ghost",
+        "07 Ghost anime"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "karneval": {
+      "key": "karneval",
+      "title": "Karneval",
+      "jtitle": "Karneval",
+      "aliases": [
+        "Carneval",
+        "Karneval anime",
+        "Karneval sub ita",
+        "Karneval ita",
+        "Karneval streaming",
+        "Karneval serie",
+        "Karnival",
+        "Karneval subs",
+        "Karneval anime ita",
+        "Karneval completo"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "ai tenchi muyou": {
+      "key": "ai tenchi muyou",
+      "title": "Ai Tenchi Muyou",
+      "jtitle": "Ai Tenchi Muyou",
+      "aliases": [
+        "Ai Tenchi Muyo",
+        "Ai Tenchi Muio",
+        "Ai Tenchi Muyou ita",
+        "Ai Tenchi Muyou sub",
+        "Tenchi Muyo Ai",
+        "Ai Tenchi Muyoo",
+        "Aitenchimuyou",
+        "Ai Tenchi Muio anime",
+        "Ai Tenchi Muyou streaming",
+        "Ai Tenchi Muyo ita"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "puzzle dragons cross": {
+      "key": "puzzle dragons cross",
+      "title": "Puzzle & Dragons Cross",
+      "jtitle": "Puzzle & Dragons",
+      "aliases": [
+        "Puzzle and Dragons Cross",
+        "Puzzle Dragons Cross",
+        "Puzzle and Dragons",
+        "Puzzle Dragons",
+        "Puzzle Dragons Cross ita",
+        "Puzzle & Dragons X",
+        "Puzzle e Dragons Cross",
+        "Puzzle Dragons Cross sub",
+        "Pazuru Doragonzu Kuros",
+        "Puzzle Dragons Cross streaming"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "black butler book of the atlantic": {
+      "key": "black butler book of the atlantic",
+      "title": "Black Butler: Book of the Atlantic",
+      "jtitle": "Kuroshitsuji Movie: Book of the Atlantic",
+      "aliases": [
+        "Black Butler Book of the Atlantic",
+        "Kuroshitsuji Book of the Atlantic",
+        "Black Butler Atlantic Movie",
+        "Book of the Atlantic",
+        "Kuroshitsuji Atlantic",
+        "Black Butler Film Atlantic",
+        "Black Butler Book of Atlantic",
+        "Kuroshitsuji Book of the Atlantic ita",
+        "Black Butler movie ita",
+        "Black Butler Atlantic",
+        "Black Butler Atlantic sub"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
+    },
+    "anime gataris": {
+      "key": "anime gataris",
+      "title": "Anime-Gataris",
+      "jtitle": "Animegataris",
+      "aliases": [
+        "Anime Gataris",
+        "Anime Gataris ita",
+        "Anime Gataris sub",
+        "Anime Gataris streaming",
+        "Anime Gataris serie",
+        "Anime Gataris anime",
+        "AnimeGataris ita",
+        "AnimeGataris sub",
+        "Anime Gataris ita sub"
+      ],
+      "updatedAt": "2026-12-07T09:57:14.243Z"
     }
   },
   "searchIndex": {},
@@ -9088,6 +9623,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637434248-yv1jp",
+      "timestamp": "2026-12-07T09:57:14.243Z",
+      "section": "anime",
+      "summary": "Indicizzate 421 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637413461-vlv01",
       "timestamp": "2026-12-07T09:56:53.458Z",
