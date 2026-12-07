@@ -1756,6 +1756,31 @@
     ]
   },
   {
+    "normalizedTitle": "jinsei",
+    "mal_id": 23121,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "jitsu wa watashi wa",
+    "mal_id": 29785,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "jk meshi",
+    "mal_id": 31578,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "joker game",
+    "mal_id": 31405,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "joukamachi no dandelion",
+    "mal_id": 28387,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "keijo",
     "mal_id": 32686,
     "fillerEpisodes": []
@@ -1811,6 +1836,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "mayo chiki",
+    "mal_id": 10110,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "mirai nikki",
+    "mal_id": 10620,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "mission yozakura family 2 part 2",
     "mal_id": 64503,
     "fillerEpisodes": []
@@ -1821,8 +1856,23 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "mob psycho 100",
+    "mal_id": 32182,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "monster strike mera death shinigami to boku no ijou na koi",
     "mal_id": 65078,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "musaigen no phantom world",
+    "mal_id": 31442,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "mushibugyou",
+    "mal_id": 17505,
     "fillerEpisodes": []
   },
   {
@@ -2131,6 +2181,33 @@
       482,
       483
     ]
+  },
+  {
+    "normalizedTitle": "nisekoi",
+    "mal_id": 18897,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "nisekoi 2",
+    "mal_id": 27787,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "no game no life",
+    "mal_id": 19815,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "noragami",
+    "mal_id": 20507,
+    "fillerEpisodes": [
+      12
+    ]
+  },
+  {
+    "normalizedTitle": "noragami aragoto",
+    "mal_id": 30503,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "one piece",
