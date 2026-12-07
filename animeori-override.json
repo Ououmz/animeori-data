@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 125,
-  "updatedAt": "2026-12-07T10:02:24.980Z",
+  "version": 127,
+  "updatedAt": "2026-12-07T10:02:38.311Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -18708,6 +18708,539 @@
         "Jingai san no yome ep"
       ],
       "updatedAt": "2026-12-07T10:02:24.980Z"
+    },
+    "yumeiro patissiere": {
+      "key": "yumeiro patissiere",
+      "title": "Yumeiro Patissiere",
+      "jtitle": "Yume-iro Pâtissière",
+      "aliases": [
+        "Yumeiro Patissier",
+        "Yumeiro Pâtissière",
+        "Yumeiro Patisere",
+        "Yumeiro Patissier anime",
+        "Yumeiro Pasticcere",
+        "Yumeiro Patissiere ita",
+        "Yumeiro Patisier",
+        "Yumeiro Patissiere streaming",
+        "Yumeiro Patissier sub",
+        "Yumeiro Patissiere sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "totsukuni no shoujo": {
+      "key": "totsukuni no shoujo",
+      "title": "Totsukuni no Shoujo",
+      "jtitle": "The Girl From the Other Side: Siúil, a Rún",
+      "aliases": [
+        "The Girl From the Other Side",
+        "Siúil a Rún",
+        "Totsukuni no Shojo",
+        "La ragazza dell'altro lato",
+        "Totsukuni no Shujo",
+        "Totsukuni no Shoujo sub",
+        "Totsukuni no Shojo anime",
+        "The Girl from the Other Side anime",
+        "Totsukuni no Shoujo streaming"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "bronze zetsuai since 1989": {
+      "key": "bronze zetsuai since 1989",
+      "title": "Bronze: Zetsuai Since 1989",
+      "jtitle": "Bronze: Zetsuai Since 1989",
+      "aliases": [
+        "Bronze Zetsuai Since 1989",
+        "Bronze Zetsuai",
+        "Zetsuai Bronze",
+        "Bronze Zetsuai 1989",
+        "Bronze Zetsuai since",
+        "Bronze Zetsuai anime",
+        "Bronze Zetsuai sub",
+        "Bronze Zetsua",
+        "Zetsuai Bronze 1989",
+        "Bronze Zetsuai streaming"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "zetsuai 1989": {
+      "key": "zetsuai 1989",
+      "title": "Zetsuai 1989",
+      "jtitle": "Zetsuai 1989",
+      "aliases": [
+        "Zetsuai",
+        "Zetsuai 89",
+        "Zetsua 1989",
+        "Zetsuai 1989 anime",
+        "Zetsuai 1989 sub",
+        "Zetsuai 1989 ita",
+        "Zetsuai 1989 ova",
+        "Zetsuai film",
+        "Zetsuai 1989 streaming"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "tamayura": {
+      "key": "tamayura",
+      "title": "Tamayura",
+      "jtitle": "Tamayura",
+      "aliases": [
+        "Tamayura anime",
+        "Tamayura sub",
+        "Tamayura streaming",
+        "Tamayura serie",
+        "Tamayura ita",
+        "Tamayura ova",
+        "Tamayura film",
+        "Tamayura serie tv",
+        "Tamayura sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "zettai karen children the unlimited hyoubu kyousuke": {
+      "key": "zettai karen children the unlimited hyoubu kyousuke",
+      "title": "Zettai Karen Children: The Unlimited - Hyoubu Kyousuke",
+      "jtitle": "Zettai Karen Children: The Unlimited - Hyoubu Kyousuke",
+      "aliases": [
+        "The Unlimited Hyoubu Kyousuke",
+        "Zettai Karen Children The Unlimited",
+        "Hyoubu Kyousuke",
+        "The Unlimited Hyoubu",
+        "Zettai Karen Children Hyoubu",
+        "The Unlimited Hyoubu Kyosuke",
+        "Zettai Karen Children The Unlimited sub",
+        "The Unlimited Hyoubu Kyousuke anime",
+        "Hyoubu Kyousuke streaming",
+        "Zettai Karen Children spin off"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "ozmafia": {
+      "key": "ozmafia",
+      "title": "Ozmafia",
+      "jtitle": "Ozmafia",
+      "aliases": [
+        "Ozmafia anime",
+        "Ozmafia sub",
+        "Ozmafia streaming",
+        "Ozmafia serie",
+        "Ozmafia sub ita",
+        "Ozmafia ita",
+        "Ozmafia corto",
+        "Ozmafia visual novel anime",
+        "Ozmafia serie breve"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "papa no iukoto wo kikinasai": {
+      "key": "papa no iukoto wo kikinasai",
+      "title": "Papa no Iukoto wo Kikinasai",
+      "jtitle": "Listen to Me, Girls. I Am Your Father",
+      "aliases": [
+        "Listen to Me Girls I Am Your Father",
+        "Papa no Iukoto",
+        "Papa Kiki",
+        "Papa no Iukoto wo Kikinasai anime",
+        "Papa no Iukoto wo Kikinasai sub",
+        "Papa no Iukoto wo Kikinasai streaming",
+        "Papa Kiki anime",
+        "Papa no Iukoto wo Kikinasai ita",
+        "Listen to me girls"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "phantasy star online": {
+      "key": "phantasy star online",
+      "title": "Phantasy Star Online",
+      "jtitle": "Phantasy Star Online",
+      "aliases": [
+        "PSO anime",
+        "Phantasy Star Online 2",
+        "Phantasy Star Online episode oracle",
+        "Phantasy Star Online anime",
+        "Phantasy Star Online sub",
+        "Phantasy Star Online streaming",
+        "Phantasy Star Online ita",
+        "Pso episode oracle",
+        "Phantasy Star Online 2 anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "piace watashi no italian": {
+      "key": "piace watashi no italian",
+      "title": "Piace: Watashi no Italian",
+      "jtitle": "Piacevole: My Italian Cooking",
+      "aliases": [
+        "Piace Watashi no Italian",
+        "Piacevole My Italian Cooking",
+        "Piace",
+        "Piacevole",
+        "Piace Watashi no Italian anime",
+        "Piace Watashi no Italian sub",
+        "Piacevole anime",
+        "Piace Watashi no Italian streaming",
+        "Piace anime",
+        "Piace Watashi no Italian sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:02:21.223Z"
+    },
+    "high score girl": {
+      "key": "high score girl",
+      "title": "High Score Girl",
+      "jtitle": "High Score Girl",
+      "aliases": [
+        "highscore girl",
+        "hai score girl",
+        "high scoregarl",
+        "hi score girl",
+        "High Score Giirl",
+        "High Score Ghirl",
+        "hiskore girl",
+        "Highscoregirl",
+        "hai score garl"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "how many kilograms are the dumbbells you lift": {
+      "key": "how many kilograms are the dumbbells you lift",
+      "title": "How Many Kilograms are the Dumbbells You Lift?",
+      "jtitle": "Dumbbell Nan Kilo Moteru?",
+      "aliases": [
+        "Dumbbell Nan Kilo Moteru",
+        "How Many Kilograms are the Dumbbells You Lift",
+        "How Many Kg Are The Dumbbells",
+        "Dumbbell anime",
+        "Dumbel nan kilo moteru",
+        "Dumbbell Nan Chilo Moteru",
+        "How many kg dumbbells",
+        "Dumbbell Nan Kilo",
+        "Dumbell nan kilo",
+        "Dumbbell nan chilo"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "rdg red data girl": {
+      "key": "rdg red data girl",
+      "title": "RDG: Red Data Girl",
+      "jtitle": "Red Data Girl",
+      "aliases": [
+        "RDG Red Data Girl",
+        "Rdg Reddata Girl",
+        "Red Datagirl",
+        "Rdg anime",
+        "Red data garl",
+        "Red data girl anime",
+        "Reddata girl",
+        "Rdg red data ghirl",
+        "Red data gir",
+        "Reddata"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "ristorante paradiso": {
+      "key": "ristorante paradiso",
+      "title": "Ristorante Paradiso",
+      "jtitle": "Ristorante Paradiso",
+      "aliases": [
+        "Ristorante paradiso anime",
+        "Ristorante paradiso ita",
+        "Ristorante paradiso series",
+        "Ristorante parradiso",
+        "Ristorante paradisso",
+        "Ristorante paradiso genco",
+        "Ristorant paradiso",
+        "Ristorante paradiso eng",
+        "Ristorante paradi",
+        "Ristoranteparadiso"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "sekai de ichiban tsuyoku naritai": {
+      "key": "sekai de ichiban tsuyoku naritai",
+      "title": "Sekai de Ichiban Tsuyoku Naritai",
+      "jtitle": "Wanna Be the Strongest in the World",
+      "aliases": [
+        "Sekai de ichiban",
+        "Wanna be the strongest",
+        "Sekai de ichiban tsuyoku",
+        "Sekai de ichiban tsuyoku naritai anime",
+        "Sekai de ichiban tsuyokunaritai",
+        "Wannabe the strongest",
+        "Sekai de ichiban tsuyoku naritai ita",
+        "Sekai de ichiban suiyoku naritai",
+        "Wanna be the strongest in the world anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "sekai seifuku bouryaku no zvezda": {
+      "key": "sekai seifuku bouryaku no zvezda",
+      "title": "Sekai Seifuku: Bouryaku no Zvezda",
+      "jtitle": "World Conquest Zvezda Plot",
+      "aliases": [
+        "Sekai Seifuku Bouryaku no Zvezda",
+        "Sekai Seifuku",
+        "World Conquest Zvezda",
+        "Zvezda Plot",
+        "Sekai seifuku bouryaku no zvezda anime",
+        "Sekai seifuku bouryaku no zvezda ita",
+        "Sekai seifuku zvezda",
+        "World conquest zvezda plot anime",
+        "Sekai seifuku buryaku no zvezda",
+        "Sekai seifuku bouryaku no zvezda series"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "soul buster": {
+      "key": "soul buster",
+      "title": "Soul Buster",
+      "jtitle": "Soul Buster",
+      "aliases": [
+        "Soul buster anime",
+        "Soul buster ita",
+        "Soul busta",
+        "Soulbaster",
+        "Soul buster series",
+        "Soul buster sub",
+        "Soul buster online",
+        "Soul buster watch",
+        "Soul buster streaming",
+        "Sol buster"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "star driver": {
+      "key": "star driver",
+      "title": "Star Driver",
+      "jtitle": "Star Driver",
+      "aliases": [
+        "Star driver kagayaki no takuto",
+        "Star driver anime",
+        "Star driver takuto",
+        "Star driver ita",
+        "Star driver sub",
+        "Star draiver",
+        "Star driver streaming",
+        "Star driver series",
+        "Star draiver takuto",
+        "Stardriver"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "infini t force movie gatchaman saraba tomo yo": {
+      "key": "infini t force movie gatchaman saraba tomo yo",
+      "title": "Infini-T Force Movie: Gatchaman - Saraba Tomo yo",
+      "jtitle": "Infini-T Force Movie: Gatchaman - Saraba Tomo yo",
+      "aliases": [
+        "Infini-T Force Movie",
+        "Gatchaman Saraba Tomo yo",
+        "Infini-T Force Gatchaman",
+        "Infini T Force Movie Gatchaman",
+        "Infini-T Force Saraba Tomo yo",
+        "Infini T Force movie",
+        "Gatchaman movie Infini-T Force",
+        "Infini-T Force film",
+        "Infini-T Force Saraba Tomo yo anime",
+        "Infini T Force saraba tomo yo"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "stella jogakuin koutou ka c bu": {
+      "key": "stella jogakuin koutou ka c bu",
+      "title": "Stella Jogakuin Koutou-ka C³-bu",
+      "jtitle": "Stella Women's Academy, High School Division Class C³",
+      "aliases": [
+        "Stella Jogakuin Koutou-ka C3-bu",
+        "Stella Women's Academy High School Division Class C3",
+        "Stella Jogakuin",
+        "Stella C3-bu",
+        "Stella C3 bu",
+        "Stella Women's Academy",
+        "Stella jogakuin koutouka c3bu",
+        "Stella jogakuin anime",
+        "Stella c3 bu anime",
+        "Stella jogakuin koutou ka cbu",
+        "Stella women's academy anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:31.941Z"
+    },
+    "strange": {
+      "key": "strange",
+      "title": "Strange+",
+      "jtitle": "Strange+",
+      "aliases": [
+        "Strange Plus",
+        "Strange Più",
+        "StrangeP",
+        "Strange Plus Anime",
+        "Strange Plus serie",
+        "Strange pius",
+        "Stranje plus",
+        "Strange pluss",
+        "Strangeplus"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "shin strange": {
+      "key": "shin strange",
+      "title": "Shin Strange+",
+      "jtitle": "Shin Strange+",
+      "aliases": [
+        "Shin Strange Plus",
+        "Shin Strange",
+        "Shin Strange Plus Anime",
+        "Shin StrangePiù",
+        "Shin StrangeP",
+        "ShinStrange Plus",
+        "ShinStrangePlus",
+        "Shin Strane Plus",
+        "Shin Strange Pluss",
+        "Shin StrangeP anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "taifuu no noruda": {
+      "key": "taifuu no noruda",
+      "title": "Taifuu no Noruda",
+      "jtitle": "Typhoon Noruda",
+      "aliases": [
+        "Taifu no Noruda",
+        "Taifuno Noruda",
+        "Taifuu Noruda",
+        "Noruda",
+        "Taifuu no Noruda Anime",
+        "Taifu no Noruda film",
+        "Tifon Noruda",
+        "Typhoon Noruda anime",
+        "Taifoo no Noruda",
+        "Taifuu no Norda"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "tantei team kz jiken note": {
+      "key": "tantei team kz jiken note",
+      "title": "Tantei Team KZ Jiken Note",
+      "jtitle": "Tantei Team KZ Jiken Note",
+      "aliases": [
+        "Tantei Team KZ",
+        "KZ Jiken Note",
+        "Tantei Team K Z",
+        "Tantei Team KZ Jiken",
+        "Tantei Team K Z Jiken Note",
+        "Tantei Team KZ JikenNote",
+        "Tantei team k.z."
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "ushio to tora": {
+      "key": "ushio to tora",
+      "title": "Ushio to Tora",
+      "jtitle": "Ushio and Tora",
+      "aliases": [
+        "Ushio e Tora",
+        "Uscio e Tora",
+        "Ushio to Tora anime",
+        "Ushio tora",
+        "Ushio e Tora serie",
+        "Ucio e Tora",
+        "Ushio to Torra",
+        "Ushio e Tora ITA",
+        "Ushio to Tora sub",
+        "Ushio e Tora streaming"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "sensitive pornograph": {
+      "key": "sensitive pornograph",
+      "title": "Sensitive Pornograph",
+      "jtitle": "Sensitive Pornograph",
+      "aliases": [
+        "Sensitive Pornografo",
+        "Sensitive Pornograph anime",
+        "Sensitive Pornograph ova",
+        "Sensitive Pornograph ita",
+        "Sensitive Pornogaf",
+        "Sensitive Pornograph sub",
+        "Sensitive Pornograph streaming",
+        "SensitivePornograph",
+        "Sensitive Pornogragh",
+        "Sensitive Pornografo anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "nakanohito genome jikkyouchuu": {
+      "key": "nakanohito genome jikkyouchuu",
+      "title": "Nakanohito Genome [Jikkyouchuu]",
+      "jtitle": "The Ones Within",
+      "aliases": [
+        "Nakanohito Genome",
+        "Nakanohito Genome Jikkyouchuu",
+        "Nakanohito Genome Jikkyochuu",
+        "Nakanohito Genoma",
+        "Nakanohito Genome anime",
+        "Nakanohito Genome sub",
+        "Nakanohito Genome ita",
+        "Nakanohito Genome streaming",
+        "Nakanohito Genome Jikkyo",
+        "Nakanohito Genome Jikkyo chuu",
+        "The Ones Within anime"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "papa to kiss in the dark": {
+      "key": "papa to kiss in the dark",
+      "title": "Papa to Kiss in the Dark",
+      "jtitle": "Papa to Kiss in the Dark",
+      "aliases": [
+        "Papa to Kiss",
+        "Papa to Kiss in the Dark anime",
+        "Papa to Kiss in the Dark ova",
+        "Papa to Kiss in the Dark ita",
+        "Papa to Kis in the Dark",
+        "Papa to Kiss Dark",
+        "Papa to Kiss in the Dark sub",
+        "Papa to Kiss in the Dark streaming",
+        "Papa to Kiss the dark",
+        "Papa to Kiss in the Dark bl",
+        "Papa to Kiss in dark"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "mila e shiro due cuori nella pallavolo": {
+      "key": "mila e shiro due cuori nella pallavolo",
+      "title": "Mila e Shiro: Due Cuori nella Pallavolo",
+      "jtitle": "Attacker You",
+      "aliases": [
+        "Mila e Shiro",
+        "Mila e Shiro Due Cuori nella Pallavolo",
+        "Mila e Shiro anime",
+        "Mila e Shiro serie",
+        "Mila e Shiro ITA",
+        "Mila e Shiro streaming",
+        "Mila e Siro",
+        "Mila e Shiro pallavolo",
+        "Attacker You anime",
+        "Mila e Shiro completo",
+        "Mila e Shiro episodi"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
+    },
+    "kuromukuro": {
+      "key": "kuromukuro",
+      "title": "Kuromukuro",
+      "jtitle": "Kuromukuro",
+      "aliases": [
+        "Kuromukuro anime",
+        "Kuromukuro ita",
+        "Kuromukuro sub",
+        "Kuromukuro streaming",
+        "Kuromukuro serie",
+        "Kuromukuro sub ita",
+        "Kuromukuro netflix",
+        "Kuromukuro episode",
+        "Kuromukuro subita",
+        "Kuromukuro stagione",
+        "Kuromukro"
+      ],
+      "updatedAt": "2026-12-07T10:02:38.311Z"
     }
   },
   "searchIndex": {},
@@ -18750,6 +19283,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637758326-0bsgc",
+      "timestamp": "2026-12-07T10:02:38.311Z",
+      "section": "anime",
+      "summary": "Indicizzate 711 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637744988-bdour",
       "timestamp": "2026-12-07T10:02:24.980Z",
