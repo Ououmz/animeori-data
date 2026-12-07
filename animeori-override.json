@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 72,
-  "updatedAt": "2026-12-07T09:55:26.620Z",
+  "version": 74,
+  "updatedAt": "2026-12-07T09:55:29.153Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -6224,6 +6224,553 @@
         "Ace of Diamond Act II"
       ],
       "updatedAt": "2026-12-06T02:25:36.480Z"
+    },
+    "monster strike mera death shinigami to boku no ijou na koi": {
+      "key": "monster strike mera death shinigami to boku no ijou na koi",
+      "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "aliases": [
+        "Monster Strike Mera Death",
+        "Monster Strike Meradeath",
+        "Mera Death",
+        "Meradeath",
+        "Shinigami to Boku no Ijou na Koi",
+        "Monster Strike Shinigami",
+        "Monster Straik Meradeath",
+        "Monster Strike Mera x Death",
+        "Mera x Death",
+        "Shinigami to Boku",
+        "Monster Strike ita"
+      ],
+      "updatedAt": "2026-12-06T02:17:12.476Z"
+    },
+    "ace of diamond act": {
+      "key": "ace of diamond act",
+      "title": "Ace of Diamond Act",
+      "jtitle": "Diamond no Ace: Act",
+      "aliases": [
+        "Diamond no Ace Act II 2 Part 2",
+        "Ace of Diamond Act 2",
+        "Diamond no Ace Act 2",
+        "Daiya no Ace Act II",
+        "Daiya no A Act 2",
+        "Ace of Diamond",
+        "Diamond no Ace",
+        "Daiya no Ace",
+        "Ace of Diamond Act II"
+      ],
+      "updatedAt": "2026-12-06T02:25:36.480Z"
+    },
+    "la ragazza che saltava nel tempo": {
+      "key": "la ragazza che saltava nel tempo",
+      "title": "La ragazza che saltava nel tempo",
+      "jtitle": "Toki wo Kakeru Shoujo",
+      "aliases": [
+        "The Girl Who Leapt Through Time",
+        "Ragazza che saltava nel tempo",
+        "La ragazza che saltava nel tempo film",
+        "Toki o Kakeru Shojo",
+        "Tokiwo Kakerushoujo",
+        "Toki wo Kakeru Sciojo",
+        "La ragaza che saltava nel tempo",
+        "Tokiwo Kakeru Shoujo",
+        "Ragazza che saltava nel tempo anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "rwby volume 01": {
+      "key": "rwby volume 01",
+      "title": "RWBY - Volume 01",
+      "jtitle": "RWBY - Volume 01",
+      "aliases": [
+        "RWBY",
+        "RWBY prima stagione",
+        "RWBY vol 1",
+        "Ruby",
+        "RWBY serie",
+        "R W B Y",
+        "RWBY volume uno",
+        "RWBY sub ita",
+        "RWBY subita",
+        "Rwby anime",
+        "RWBY vol1"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "toriko": {
+      "key": "toriko",
+      "title": "Toriko",
+      "jtitle": "Toriko",
+      "aliases": [
+        "Torico",
+        "Toriko anime",
+        "Toriko ita",
+        "Toryko",
+        "Torikko",
+        "Toriko sub",
+        "Toriko serie completa",
+        "Toriko streaming",
+        "Toriko to",
+        "Toriko ep"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "hetalia the beautiful world": {
+      "key": "hetalia the beautiful world",
+      "title": "Hetalia: The Beautiful World",
+      "jtitle": "Hetalia: The Beautiful World",
+      "aliases": [
+        "Hetalia The Beautiful World",
+        "Hetalia Beautiful World",
+        "Hetalia 5",
+        "Hetalia quinta stagione",
+        "Hetalia TBW",
+        "Etalia The Beautiful World",
+        "Hetalia la bella stagione",
+        "Hetalia BeautifulWorld",
+        "Hetalia bwt",
+        "Hetalia serie",
+        "Hetalia"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "witch craft works": {
+      "key": "witch craft works",
+      "title": "Witch Craft Works",
+      "jtitle": "Witch Craft Works",
+      "aliases": [
+        "Witchcraft Works",
+        "Wich Craft Works",
+        "Witch Craft Works anime",
+        "WitchCraftWorks",
+        "Witc Craft Works",
+        "Witch Craft Worsk",
+        "Witch Craft Works sub ita",
+        "Wichcraft Works",
+        "Witch Craft Work",
+        "Witch Craft Works streaming"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "holy knight": {
+      "key": "holy knight",
+      "title": "Holy Knight",
+      "jtitle": "Holy Knight",
+      "aliases": [
+        "Holy Knigth",
+        "Holy Knight ova",
+        "Oli Knait",
+        "Holy Knight anime",
+        "Holy Knight sub ita",
+        "Holy Knight ita",
+        "Holi Knight",
+        "Holy Knigh",
+        "Holy Knight serie",
+        "Holy Knight full"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "hit wo nerae": {
+      "key": "hit wo nerae",
+      "title": "Hit wo Nerae",
+      "jtitle": "Smash Hit",
+      "aliases": [
+        "Hit wo Nerai",
+        "Hit o Nerae",
+        "Hit wo Nerae anime",
+        "Hit wo Nerae ova",
+        "Hit wo Nerae sub",
+        "Hito Nerae",
+        "Hit wo Nera",
+        "Smash Hit anime",
+        "Hit wo Nerae serie"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "hitsuji no uta": {
+      "key": "hitsuji no uta",
+      "title": "Hitsuji no Uta",
+      "jtitle": "Sheep's Song",
+      "aliases": [
+        "Hitsuji no Uta ova",
+        "Hitsuji no Uta anime",
+        "Hitsuji no Uta sub ita",
+        "Hitsuji no Uta serie",
+        "Hitsuji no Ut",
+        "Hizuji no Uta",
+        "Hitsugi no Uta",
+        "Hitsuji no Uta sub",
+        "Hitsuji no Uta ep"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "endride": {
+      "key": "endride",
+      "title": "Endride",
+      "jtitle": "Endride",
+      "aliases": [
+        "Endride anime",
+        "Endride sub ita",
+        "Endride serie",
+        "End ride",
+        "Endraid",
+        "Endride sub",
+        "Endride streaming",
+        "Endride ita",
+        "Endride ep",
+        "Endride ita sub"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "detective opera milky holmes": {
+      "key": "detective opera milky holmes",
+      "title": "Detective Opera Milky Holmes",
+      "jtitle": "Tantei Opera Milky Holmes",
+      "aliases": [
+        "Milky Holmes",
+        "Detective Opera Milky Holmes anime",
+        "Milky Holmes anime",
+        "Tantei Opera Milky Holmes serie",
+        "Milky Holms",
+        "Detective Opera Milky Holms",
+        "Milky Holmes sub ita",
+        "Milky Holmes ita",
+        "Detective Opera Milky Holmes sub"
+      ],
+      "updatedAt": "2026-12-07T09:55:18.403Z"
+    },
+    "brothers conflict": {
+      "key": "brothers conflict",
+      "title": "Brothers Conflict",
+      "jtitle": "Brothers Conflict",
+      "aliases": [
+        "Brother Conflict",
+        "BrothersConflict",
+        "Brothers Conflit",
+        "Brathers Conflict",
+        "Brothers Conflitt",
+        "Brothers Konflict",
+        "Brothers Konflit",
+        "Brothersconfict",
+        "Fratelli Conflict",
+        "Brothers Conflict anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "bungou stray dogs": {
+      "key": "bungou stray dogs",
+      "title": "Bungou Stray Dogs",
+      "jtitle": "Bungo Stray Dogs",
+      "aliases": [
+        "Bungou Stray Dog",
+        "Bungostraydogs",
+        "Bunjo Stray Dogs",
+        "Bunguo Stray Dogs",
+        "Bungou Strey Dogs",
+        "Bungou Strai Dogs",
+        "Bungou Strai Dog",
+        "Bungoo Stray Dogs",
+        "Bungou Stray Doghs"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "onii chan dakedo ai sae areba kankeinai yo ne": {
+      "key": "onii chan dakedo ai sae areba kankeinai yo ne",
+      "title": "Onii-chan Dakedo Ai Sae Areba Kankeinai yo ne",
+      "jtitle": "OniAi",
+      "aliases": [
+        "Oni Ai",
+        "Onii Chan Dakedo",
+        "Onii-chan Dakedo",
+        "Oniichan Dakedo Ai Sae",
+        "Oniai anime",
+        "Oni chan dakedo ai",
+        "Oniichan dakedo"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "pupa": {
+      "key": "pupa",
+      "title": "Pupa",
+      "jtitle": "Pupa",
+      "aliases": [
+        "Pupa anime",
+        "Pupa ita",
+        "Pupa sub",
+        "Puupa",
+        "Pupa serie",
+        "Pupa horro",
+        "Pupa manga",
+        "Pupa watch",
+        "Pupa streaming"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "mangaka san to assistant san to": {
+      "key": "mangaka san to assistant san to",
+      "title": "Mangaka-san to Assistant-san to",
+      "jtitle": "The Comic Artist and His Assistants",
+      "aliases": [
+        "Mangaka san to Assistant san to",
+        "Mangaka san to Assistant",
+        "Mangakasan",
+        "Mangaka san assistant",
+        "Mangaka san to assistan san",
+        "Mangaka san to assistent",
+        "Mangaka-san to Assistant",
+        "The Comic Artist and Assistants",
+        "Mangaka san to assistant san"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "days": {
+      "key": "days",
+      "title": "Days",
+      "jtitle": "Days",
+      "aliases": [
+        "Days anime",
+        "Days calcio",
+        "Days football",
+        "Days serie",
+        "Deis",
+        "Days sport",
+        "Days streaming",
+        "Days italia",
+        "Days ITA",
+        "Days subs"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "amagami ss": {
+      "key": "amagami ss",
+      "title": "Amagami SS",
+      "jtitle": "Amagami SS",
+      "aliases": [
+        "Amagami",
+        "AmagamiSS",
+        "Amagami S S",
+        "Amagami S.S.",
+        "Amagami serie",
+        "Amagami anime",
+        "Amagami s.s",
+        "Amagami romanza"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "yuyushiki": {
+      "key": "yuyushiki",
+      "title": "Yuyushiki",
+      "jtitle": "Yuyushiki",
+      "aliases": [
+        "Yuyu shiki",
+        "Yuyushyki",
+        "Yuyushichi",
+        "Yuyushiki anime",
+        "Yuyushiki ita",
+        "Yuyushiki serie",
+        "Yuyushiki sub",
+        "Yuyushiky",
+        "Yuyusiki",
+        "Yuyushiki watch"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "the legend of the legendary heroes": {
+      "key": "the legend of the legendary heroes",
+      "title": "The Legend of the Legendary Heroes",
+      "jtitle": "Densetsu no Yuusha no Densetsu",
+      "aliases": [
+        "Legend of the Legendary Heroes",
+        "DenYuDen",
+        "Legendary Heroes",
+        "La leggenda degli eroi leggendari",
+        "The legend of legendary heroes",
+        "Densetsu no yuusha",
+        "Den Yu Den",
+        "Legendary heroes anime",
+        "The legend legendary heroes"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "uchouten kazoku": {
+      "key": "uchouten kazoku",
+      "title": "Uchouten Kazoku",
+      "jtitle": "The Eccentric Family",
+      "aliases": [
+        "UchoutenKazoku",
+        "Uchotencazoku",
+        "Uchoten Kazoku",
+        "Uchouten Kazoku anime",
+        "Eccentric Family",
+        "Uchoten-kazoku",
+        "Uchouten kazoku ita",
+        "Uchouten kazoku sub"
+      ],
+      "updatedAt": "2026-12-07T09:55:24.448Z"
+    },
+    "medaka box": {
+      "key": "medaka box",
+      "title": "Medaka Box",
+      "jtitle": "Medaka Box",
+      "aliases": [
+        "MedakaBox",
+        "Medaka bokusu",
+        "Medaka box anime",
+        "Medakabox ita",
+        "Medaka box sub",
+        "Medaka boks",
+        "Meda kabox",
+        "Medaka box gainax"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "gintama": {
+      "key": "gintama",
+      "title": "Gintama",
+      "jtitle": "Gintama.",
+      "aliases": [
+        "Gin tama",
+        "Gintama ita",
+        "Gintama sub",
+        "Gintama anime",
+        "Gintamaa",
+        "Gintama serie",
+        "Gintama episodio",
+        "Gin-tama",
+        "Gintamaa anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "arcana famiglia": {
+      "key": "arcana famiglia",
+      "title": "Arcana Famiglia",
+      "jtitle": "La storia della Arcana Famiglia",
+      "aliases": [
+        "ArcanaFamiglia",
+        "Arcana famigila",
+        "Arcana famiglia anime",
+        "Arcana famiglia ita",
+        "Arcana famillia",
+        "Arcana famigia",
+        "La storia di arcana famiglia"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "sabage bu": {
+      "key": "sabage bu",
+      "title": "Sabage-bu",
+      "jtitle": "Sabagebu! -Survival Game Club",
+      "aliases": [
+        "Sabagebu",
+        "Sabage bu",
+        "Sabagebu Survival Game Club",
+        "Sabage bu anime",
+        "Sabagebu ita",
+        "Sabagebu sub",
+        "Sabage bu survival game",
+        "Sabagebuu",
+        "Sabagebu anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "sekai no yami zukan": {
+      "key": "sekai no yami zukan",
+      "title": "Sekai no Yami Zukan",
+      "jtitle": "The World YAMIZUKAN",
+      "aliases": [
+        "Sekai no Yamizukan",
+        "Sekai no yami zukan ita",
+        "Sekai no yami zukan anime",
+        "Sekai no yamizukan sub",
+        "Sekainoyami zukan",
+        "Yami zukan",
+        "Sekai no yami zukan horro"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "gatchaman crowds": {
+      "key": "gatchaman crowds",
+      "title": "Gatchaman Crowds",
+      "jtitle": "Gatchaman Crowds",
+      "aliases": [
+        "GatchamanCrowds",
+        "Gatchaman crowds anime",
+        "Gatchaman crowds ita",
+        "Gatchaman crowds sub",
+        "Gatchaman croods",
+        "Gatchaman crwods",
+        "Gatchaman crowds serie",
+        "Gatchaman crowds season",
+        "Gatchaman"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "ajin": {
+      "key": "ajin",
+      "title": "Ajin",
+      "jtitle": "Ajin: Demi-Human",
+      "aliases": [
+        "Ajin Demi-Human",
+        "Ajin demi human",
+        "Ajin anime",
+        "Ajin ita",
+        "Ajin sub",
+        "Ajin serie",
+        "Ajin demihuman",
+        "Aijin",
+        "Ajin demi-human anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "arata kangatari": {
+      "key": "arata kangatari",
+      "title": "Arata Kangatari",
+      "jtitle": "Arata: The Legend",
+      "aliases": [
+        "Arata The Legend",
+        "Arata kangatari anime",
+        "Arata kangatari ita",
+        "Arata kangatari sub",
+        "Arata the legend anime",
+        "Aratakangatari",
+        "Arata kangatari serie",
+        "Arata kangarati",
+        "Arata kangatari ep"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "gangsta": {
+      "key": "gangsta",
+      "title": "Gangsta.",
+      "jtitle": "Gangsta.",
+      "aliases": [
+        "Gangsta",
+        "Gangsta anime",
+        "Gangsta ita",
+        "Gangsta sub",
+        "Gangsta serie",
+        "Gangsta epis",
+        "Gangsta manglobe",
+        "Gangster",
+        "Gangsta manga anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
+    },
+    "nana": {
+      "key": "nana",
+      "title": "Nana",
+      "jtitle": "Nana",
+      "aliases": [
+        "Nana anime",
+        "Nana ita",
+        "Nana sub",
+        "Nana serie",
+        "Nana nana",
+        "Nana ai yazawa",
+        "Nana episodio",
+        "Nana completa",
+        "Nana anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:55:29.153Z"
     }
   },
   "searchIndex": {},
@@ -6266,6 +6813,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637329155-nlj11",
+      "timestamp": "2026-12-07T09:55:29.153Z",
+      "section": "anime",
+      "summary": "Indicizzate 334 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637311250-tfhtm",
       "timestamp": "2026-12-07T09:55:11.247Z",
