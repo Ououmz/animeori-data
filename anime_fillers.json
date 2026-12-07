@@ -32,6 +32,62 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "ao no exorcist",
+    "mal_id": 9919,
+    "fillerEpisodes": [
+      6,
+      11,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ]
+  },
+  {
+    "normalizedTitle": "ao no exorcist kyoto fujouou hen",
+    "mal_id": 33506,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "ao no kanata no four rhythm",
+    "mal_id": 28391,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "baby steps",
+    "mal_id": 21185,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "baby steps 2",
+    "mal_id": 27663,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "bakuon",
+    "mal_id": 30795,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "battery",
+    "mal_id": 32947,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "big order",
+    "mal_id": 31904,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "black bullet",
+    "mal_id": 20787,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "black clover",
     "mal_id": 34572,
     "fillerEpisodes": [
@@ -53,6 +109,16 @@
       147,
       148
     ]
+  },
+  {
+    "normalizedTitle": "blood blockade battlefront",
+    "mal_id": 24439,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "blood c",
+    "mal_id": 10490,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "boku no hero academia",
@@ -188,6 +254,21 @@
       280,
       281
     ]
+  },
+  {
+    "normalizedTitle": "btooom",
+    "mal_id": 14345,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "classroom crisis",
+    "mal_id": 30383,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "deadman wonderland",
+    "mal_id": 6880,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "detective conan",
@@ -745,6 +826,11 @@
     ]
   },
   {
+    "normalizedTitle": "dimension w",
+    "mal_id": 31163,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "dragon ball super",
     "mal_id": 30694,
     "fillerEpisodes": [
@@ -801,6 +887,16 @@
     ]
   },
   {
+    "normalizedTitle": "guilty crown",
+    "mal_id": 10793,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "highschool of the dead",
+    "mal_id": 8074,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "hunter x hunter 2011",
     "mal_id": 11061,
     "fillerEpisodes": []
@@ -848,6 +944,21 @@
       162,
       163
     ]
+  },
+  {
+    "normalizedTitle": "keijo",
+    "mal_id": 32686,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kiseiju l ospite indesiderato",
+    "mal_id": 22535,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "love live school idol project",
+    "mal_id": 15051,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "mar marchen awakens romance",
@@ -1258,5 +1369,30 @@
       1029,
       1030
     ]
+  },
+  {
+    "normalizedTitle": "sword art online 2",
+    "mal_id": 21881,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "taboo tattoo",
+    "mal_id": 29758,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "tamako market",
+    "mal_id": 16417,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "toradora",
+    "mal_id": 4224,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "yuri on ice",
+    "mal_id": 32995,
+    "fillerEpisodes": []
   }
 ]
