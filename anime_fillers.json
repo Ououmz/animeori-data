@@ -447,6 +447,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "angel beats",
+    "mal_id": 6547,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "angel heart",
     "mal_id": 282,
     "fillerEpisodes": []
@@ -855,6 +860,16 @@
   {
     "normalizedTitle": "baja no studio",
     "mal_id": 35965,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "baka to test to shoukanjuu",
+    "mal_id": 6347,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "baka to test to shoukanjuu ni",
+    "mal_id": 8516,
     "fillerEpisodes": []
   },
   {
@@ -1336,6 +1351,16 @@
   {
     "normalizedTitle": "boku wa sonzai shiteinakatta",
     "mal_id": 36191,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "boku wa tomodachi ga sukunai",
+    "mal_id": 10719,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "boku wa tomodachi ga sukunai next",
+    "mal_id": 14967,
     "fillerEpisodes": []
   },
   {
@@ -6427,6 +6452,13 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "kaichou wa maid sama",
+    "mal_id": 7054,
+    "fillerEpisodes": [
+      9
+    ]
+  },
+  {
     "normalizedTitle": "kaina of the great snow sea",
     "mal_id": 50864,
     "fillerEpisodes": []
@@ -6454,6 +6486,21 @@
   {
     "normalizedTitle": "kakushigoto movie",
     "mal_id": 44586,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kami nomi zo shiru sekai",
+    "mal_id": 8525,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kami nomi zo shiru sekai 2",
+    "mal_id": 10080,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kami nomi zo shiru sekai 3",
+    "mal_id": 16706,
     "fillerEpisodes": []
   },
   {
@@ -7309,6 +7356,16 @@
   {
     "normalizedTitle": "locodol",
     "mal_id": 22189,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "log horizon",
+    "mal_id": 17265,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "log horizon 2",
+    "mal_id": 23321,
     "fillerEpisodes": []
   },
   {
@@ -9038,6 +9095,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "nourin",
+    "mal_id": 18095,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "now and then here and there",
     "mal_id": 160,
     "fillerEpisodes": []
@@ -10527,6 +10589,16 @@
   {
     "normalizedTitle": "seisen cerberus ryuukoku no fatalites",
     "mal_id": 32595,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "seitokai no ichizon",
+    "mal_id": 5909,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "seitokai no ichizon lv 2",
+    "mal_id": 10464,
     "fillerEpisodes": []
   },
   {
@@ -12880,6 +12952,26 @@
     "normalizedTitle": "world s end harem",
     "mal_id": 41946,
     "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "world trigger",
+    "mal_id": 24405,
+    "fillerEpisodes": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ]
   },
   {
     "normalizedTitle": "world trigger 2",
