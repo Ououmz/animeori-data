@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 161,
-  "updatedAt": "2026-12-07T10:08:31.122Z",
+  "version": 164,
+  "updatedAt": "2026-12-07T10:09:02.073Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T10:06:30.243Z",
     "hero": "2026-12-07T10:06:30.243Z",
@@ -27626,6 +27626,546 @@
         "Sugar Sugar Rune episodio"
       ],
       "updatedAt": "2026-12-07T10:08:31.122Z"
+    },
+    "bonjour koiaji patisserie": {
+      "key": "bonjour koiaji patisserie",
+      "title": "Bonjour♪Koiaji Pâtisserie",
+      "jtitle": "Bonjour♪Sweet Love Patisserie",
+      "aliases": [
+        "Bonjour Koiaji Patisserie",
+        "Bonjour Sweet Love Patisserie",
+        "Bonjour Patisserie",
+        "Bonjur Koiaji Patisseri",
+        "Bonjour Koiaji",
+        "Bonjour Sweet Love",
+        "Bon giour patisserie",
+        "Bonjour Koi Aji",
+        "Bonjor Koiaji Patisserie",
+        "Bon jor Koiaji",
+        "Bonjour patiserie",
+        "Koiaji Patisserie"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "tejina senpai": {
+      "key": "tejina senpai",
+      "title": "Tejina-senpai",
+      "jtitle": "Tejina-senpai",
+      "aliases": [
+        "Tejina Senpai",
+        "Magical Senpai",
+        "Tejina senpai anime",
+        "Tejinasenpai",
+        "Tejina sempai",
+        "Tezina senpai",
+        "Tegina senpai",
+        "Tejina sensei",
+        "Magical senpai anime",
+        "Tezina sempai",
+        "Teji na senpai"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "are you lost": {
+      "key": "are you lost",
+      "title": "Are You Lost?",
+      "jtitle": "Sounan Desu ka?",
+      "aliases": [
+        "Are You Lost",
+        "Sounan Desu ka",
+        "Are you lost anime",
+        "Sounan desuka",
+        "Sunan desu ka",
+        "Are you lost serie",
+        "Sounandesuka",
+        "Are iu lost",
+        "Sounan deska",
+        "Are you lost ita",
+        "Sounan"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "z x code reunion": {
+      "key": "z x code reunion",
+      "title": "Z/X: Code Reunion",
+      "jtitle": "Z/X: Code Reunion",
+      "aliases": [
+        "Z X Code Reunion",
+        "ZX Code Reunion",
+        "Z X Code",
+        "Z-X Code Reunion",
+        "Z X reunion",
+        "ZX Code",
+        "Z X Cod Reunion",
+        "Z X Code Riunion",
+        "Z X Code Riuinion",
+        "ZXCodeReunion",
+        "Z X Code Reunion anime",
+        "Z X"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "beastars": {
+      "key": "beastars",
+      "title": "Beastars",
+      "jtitle": "Beastars",
+      "aliases": [
+        "Beastars anime",
+        "Bistars",
+        "Beastar",
+        "Bistars anime",
+        "Beastars serie",
+        "Beastars sub",
+        "Beastars ita",
+        "Be stars",
+        "Bistar",
+        "Beastars ita sub",
+        "Bestars"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "fire force": {
+      "key": "fire force",
+      "title": "Fire Force",
+      "jtitle": "Enen no Shouboutai",
+      "aliases": [
+        "Enen no Shoboutai",
+        "Fire Force anime",
+        "Fire Force ita",
+        "Fire Force sub",
+        "Enen no shoubotai",
+        "Fireforce",
+        "Fire foirce",
+        "Fire forse",
+        "Enen"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "isekai cheat magician": {
+      "key": "isekai cheat magician",
+      "title": "Isekai Cheat Magician",
+      "jtitle": "Isekai Cheat Magician",
+      "aliases": [
+        "Isekai Cheat",
+        "Cheat Magician",
+        "Isekai cheet magician",
+        "Isekai ceat magician",
+        "Isekai cheat magican",
+        "Isekai cheat mage",
+        "Isekai cheat magician anime",
+        "Isekai chet magician",
+        "Isekai cheet",
+        "Isekai magican",
+        "Isekai cheat magian"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "cautious hero the hero is overpowered but overly cautious": {
+      "key": "cautious hero the hero is overpowered but overly cautious",
+      "title": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
+      "jtitle": "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru",
+      "aliases": [
+        "Cautious Hero",
+        "Shinchou Yuusha",
+        "The Hero Is Overpowered",
+        "Cautious Hero anime",
+        "Shinchou Yusha",
+        "Cautious Hero ita",
+        "Shinchou Yuusha Kono Yuusha",
+        "Cautious Hero sub",
+        "Cautios Hero",
+        "Cautious Hero overpowered",
+        "Shinchou yuisha",
+        "Cautious Hero serie"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "infinite dendrogram": {
+      "key": "infinite dendrogram",
+      "title": "Infinite Dendrogram",
+      "jtitle": "Infinite Dendrogram",
+      "aliases": [
+        "Infinite Dendrogram anime",
+        "Infinite Dendrogram ita",
+        "Infinte Dendrogram",
+        "Infinite dendogram",
+        "Infinite dendro",
+        "Infinite dendrogram sub",
+        "Infinite dendrograme",
+        "Infinito dendrogram",
+        "Infinite dendrograma",
+        "Infinite dendrogram serie"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "if it s for my daughter i d even defeat a demon lord": {
+      "key": "if it s for my daughter i d even defeat a demon lord",
+      "title": "If It's for My Daughter, I'd Even Defeat a Demon Lord",
+      "jtitle": "Uchi no Ko no Tame naraba, Ore wa Moshikashitara Maou mo Taoseru kamo Shirenai.",
+      "aliases": [
+        "If It's for My Daughter",
+        "Uchi no Ko no Tame naraba",
+        "Uchi no Ko",
+        "If it's for my daughter anime",
+        "Uchi no Ko no Tame",
+        "If it's for my daughter sub",
+        "If it is for my daughter",
+        "If it's for my daughter ita",
+        "Uchi no Ko anime",
+        "Uchi no Ko demon lord"
+      ],
+      "updatedAt": "2026-12-07T10:08:43.783Z"
+    },
+    "in spectre": {
+      "key": "in spectre",
+      "title": "In/Spectre",
+      "jtitle": "Kyokou Suiri",
+      "aliases": [
+        "In Spectre",
+        "InSpectre",
+        "Inspecre",
+        "Kyoko Suiri",
+        "Kiohou Suiri",
+        "Kyokosuiri",
+        "Kyokou Suiri anime",
+        "In/Spectre anime",
+        "In Spectre ita",
+        "Ino Spectre"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "astra lost in space": {
+      "key": "astra lost in space",
+      "title": "Astra Lost in Space",
+      "jtitle": "Kanata no Astra",
+      "aliases": [
+        "Astra Lost InSpace",
+        "Astralostinspace",
+        "Kanata no Astro",
+        "Astra lost in speis",
+        "Kanata no Astra anime",
+        "Astra Lost in Space sub",
+        "Astra lost in spase",
+        "Kanta no Astra",
+        "Astra lost in space ita"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "bem": {
+      "key": "bem",
+      "title": "BEM",
+      "jtitle": "Bem",
+      "aliases": [
+        "Bem anime",
+        "Bem humano monstro",
+        "Bem serie",
+        "Bbem",
+        "Bem anime 2019",
+        "Bem ita",
+        "Bem sub",
+        "Bem human",
+        "Beem",
+        "B em"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "rikei ga koi ni ochita no de shoumei shitemita": {
+      "key": "rikei ga koi ni ochita no de shoumei shitemita",
+      "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita.",
+      "jtitle": "Science Fell in Love, So I Tried to Prove It",
+      "aliases": [
+        "Rikei ga Koi",
+        "Rikei koi",
+        "Science Fell in Love",
+        "Rikei ga koi ni ochita",
+        "Rikei ga koi ni ochita no de",
+        "Rikei koi anime",
+        "Rikei ga koi ni",
+        "Rikei koi ita",
+        "Rikeigakoi",
+        "Rikei ga koi ni ochita no de shoumei",
+        "Science fell in love anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "wasteful days of high school girl": {
+      "key": "wasteful days of high school girl",
+      "title": "Wasteful Days of High School Girl",
+      "jtitle": "Joshikousei no Mudazukai",
+      "aliases": [
+        "Joshikousei no Muda",
+        "Wasteful days",
+        "Wasteful days of high school",
+        "Joshikousei mudazukai",
+        "Wasteful days of high school girls",
+        "Joshi kousei",
+        "Joshikosei no mudazukai",
+        "Wasteful days anime",
+        "Wasteful days of high school girl ita"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "machikado mazoku": {
+      "key": "machikado mazoku",
+      "title": "Machikado Mazoku",
+      "jtitle": "The Demon Girl Next Door",
+      "aliases": [
+        "Machikado Mazoku anime",
+        "Demon Girl Next Door",
+        "Machikado mazoku sub",
+        "Machikado mazuku",
+        "Machikado mazoku ita",
+        "Machikado mazouku",
+        "Machikado",
+        "Mazikado mazoku",
+        "The demon girl next door anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "a destructive god sits next to me": {
+      "key": "a destructive god sits next to me",
+      "title": "A Destructive God Sits Next to Me",
+      "jtitle": "Boku no Tonari ni Ankoku Hakaishin ga Imasu.",
+      "aliases": [
+        "Boku no Tonari ni Ankoku Hakaishin",
+        "Destructive god sits next to me",
+        "Boku no tonari",
+        "Boku no tonari ni ankoku",
+        "Destructive god anime",
+        "Boku no tonari ni ankoku hakaishin ga imasu",
+        "A destructive god",
+        "Boku no tonari ni ankoku hakaishin anime",
+        "Ankoku hakaishin",
+        "A destructive god sits next to me ita"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "muv luv alternative": {
+      "key": "muv luv alternative",
+      "title": "Muv-Luv Alternative",
+      "jtitle": "Muv-Luv Alternative",
+      "aliases": [
+        "Muv Luv Alternative",
+        "Muv Luv",
+        "MuvLuv Alternative",
+        "Muv Luv Alternative anime",
+        "Muv luv alternativa",
+        "Muvluv",
+        "Muv Luv Alternative ita",
+        "Muv Luv Alternative sub",
+        "Muv-Luv",
+        "Muvluv alternative anime"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "nogizaka haruka no himitsu": {
+      "key": "nogizaka haruka no himitsu",
+      "title": "Nogizaka Haruka no Himitsu",
+      "jtitle": "Haruka Nogizaka's Secret",
+      "aliases": [
+        "Nogizaka Haruka",
+        "Nogizaka haruka no himitsu anime",
+        "Haruka Nogizaka",
+        "Nogizaka haruka no himitzu",
+        "Nogizaka haruka no himitsu ita",
+        "Nogizaka haruka no himitsu sub",
+        "Nogizaka haruka no himitsu season",
+        "Haruka no himitsu",
+        "Nogisaka haruka no himitsu"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "nurse witch komugi chan r": {
+      "key": "nurse witch komugi chan r",
+      "title": "Nurse Witch Komugi-chan R",
+      "jtitle": "Nurse Witch Komugi-chan R",
+      "aliases": [
+        "Nurse Witch Komugi R",
+        "Komugi chan R",
+        "Nurse witch komugi",
+        "Nurse witch komugi chan",
+        "Komugi chan R anime",
+        "Nurse witch komugi r ita",
+        "Nurse witch komugi r sub",
+        "Komugi chan"
+      ],
+      "updatedAt": "2026-12-07T10:08:54.323Z"
+    },
+    "onegai twins": {
+      "key": "onegai twins",
+      "title": "Onegai Twins",
+      "jtitle": "Onegai☆Twins",
+      "aliases": [
+        "Please Twins",
+        "Onegai Tuins",
+        "OnegaiTwins",
+        "Onegai Twin",
+        "Onegai Twiins",
+        "Onegai Twns",
+        "Onegai Tins",
+        "Onegai Twing",
+        "Onegai Twins ITA",
+        "Onegai Twins anime"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "trinity seven movie 2 heavens library to crimson lord": {
+      "key": "trinity seven movie 2 heavens library to crimson lord",
+      "title": "Trinity Seven Movie 2: Heavens Library to Crimson Lord",
+      "jtitle": "Trinity Seven: Heavens Library & Crimson Lord",
+      "aliases": [
+        "Trinity Seven Movie 2",
+        "Trinity Seven Heavens Library to Crimson Lord",
+        "Trinity Seven Crimson Lord",
+        "Trinity Seven Movie 2 Heavens Library",
+        "Trinity Seven Heaven Library",
+        "Trinity 7 Movie 2",
+        "Trinity Seven Movie 2 Crimson Lord",
+        "Trinity Seven Heavens Library Crimson Lord",
+        "Triniti Seven Movie 2",
+        "Trinity Seven Movie due",
+        "Trinity Seven film 2"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "try knights": {
+      "key": "try knights",
+      "title": "Try Knights",
+      "jtitle": "Try Knights",
+      "aliases": [
+        "Try Knights anime",
+        "Try Knights ITA",
+        "Trai Knights",
+        "Try Knigths",
+        "Try Knigts",
+        "Try Naits",
+        "Try Knite",
+        "Tri Knights",
+        "Try Knights sub",
+        "Tryknights"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "hoshiai no sora": {
+      "key": "hoshiai no sora",
+      "title": "Hoshiai no Sora",
+      "jtitle": "Stars Align",
+      "aliases": [
+        "Hoshiai no Sora Stars Align",
+        "Hosiai no Sora",
+        "Hoshiai no Sora anime",
+        "Hoshiai no Sora ITA",
+        "Hoshiai",
+        "Hoshiai no Sora subs",
+        "Stars Align anime",
+        "Hoshiai no Sora sub ita",
+        "Hoshiainosora"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "a channel a channel": {
+      "key": "a channel a channel",
+      "title": "A-Channel: +A-Channel",
+      "jtitle": "A-Channel: +A-Channel",
+      "aliases": [
+        "A-Channel",
+        "A Channel",
+        "A Channel Plus A Channel",
+        "A-Channel + A-Channel",
+        "A Channel OVA",
+        "AChannel",
+        "A Channel anime",
+        "A Channel ITA",
+        "A Channel sub",
+        "A Channela",
+        "A-Channel plus"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "the wonderland": {
+      "key": "the wonderland",
+      "title": "The Wonderland",
+      "jtitle": "Birthday Wonderland",
+      "aliases": [
+        "The Wonderland Birthday Wonderland",
+        "Birthday Wonderland anime",
+        "The Wonderland movie",
+        "Birthday Wonderland ITA",
+        "Birthday Wonder Land",
+        "Birthday Wonderland film",
+        "The Wonderland sub",
+        "The Wonderland sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "children of the sea": {
+      "key": "children of the sea",
+      "title": "Children of the Sea",
+      "jtitle": "Kaijuu no Kodomo",
+      "aliases": [
+        "Children of the Sea anime",
+        "Children of the Sea film",
+        "Kaiju no Kodomo",
+        "Children of the Sea ITA",
+        "Children of the Sea sub",
+        "Kaijuu no Kodomo movie",
+        "Children of the Sea sub ita",
+        "Child of the Sea",
+        "Kaijuu no Kodomo film"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "tonari no kaibutsu kun tonari no gokudou kun": {
+      "key": "tonari no kaibutsu kun tonari no gokudou kun",
+      "title": "Tonari no Kaibutsu-kun: Tonari no Gokudou-kun",
+      "jtitle": "My Little Monster",
+      "aliases": [
+        "Tonari no Kaibutsu-kun",
+        "Tonari no Kaibutsu-kun Tonari no Gokudou-kun",
+        "My Little Monster anime",
+        "Tonari no Kaibutsu-kun OVA",
+        "Tonari no Kaibutsu Kun",
+        "My Little Monster ITA",
+        "Tonari no Gokudou-kun",
+        "Tonari no Kaibutsu-kun sub",
+        "My Little Monster sub ita",
+        "Tonari no Kaibutsu-kun sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "sayonara gokko": {
+      "key": "sayonara gokko",
+      "title": "Sayonara Gokko",
+      "jtitle": "Sayonara Gokko",
+      "aliases": [
+        "Sayonara Gokko anime",
+        "Sayonara Gokko ITA",
+        "Sayonara Gokko sub",
+        "Sayonara Gokko sub ita",
+        "Sayonara Goko",
+        "Sayonara Gokko film",
+        "Sayonara Gokko movie",
+        "SayonaraGokko",
+        "Sayonara Gokko completo",
+        "Sayonara Gokko episodi"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
+    },
+    "somali and the forest spirit": {
+      "key": "somali and the forest spirit",
+      "title": "Somali and the Forest Spirit",
+      "jtitle": "Somali to Mori no Kamisama",
+      "aliases": [
+        "Somali and the Forest Spirit anime",
+        "Somali to Mori no Kamisama ITA",
+        "Somali and the Forest Spirit ITA",
+        "Somali and the Forest Spirit sub",
+        "Somali and the Forest Spirit sub ita",
+        "Somali e lo spirito della foresta",
+        "Somali to Mori no Kamisama sub",
+        "Somali to Mori no Kamisama sub ita"
+      ],
+      "updatedAt": "2026-12-07T10:09:02.073Z"
     }
   },
   "searchIndex": {},
@@ -27668,6 +28208,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796638142083-vx8ci",
+      "timestamp": "2026-12-07T10:09:02.073Z",
+      "section": "anime",
+      "summary": "Indicizzate 1410 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796638111130-cea90",
       "timestamp": "2026-12-07T10:08:31.122Z",
@@ -27961,12 +28507,6 @@
       "timestamp": "2026-12-06T01:58:03.678Z",
       "section": "anime",
       "summary": "Auto-memorizzati 30 alias AI per \"My Girlfriend's Friend\""
-    },
-    {
-      "id": "1796522139012-xeozw",
-      "timestamp": "2026-12-06T01:55:39.012Z",
-      "section": "anime",
-      "summary": "Auto-memorizzati 31 alias AI per \"Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!\""
     }
   ]
 }
