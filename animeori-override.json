@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 340,
-  "updatedAt": "2026-12-07T19:04:28.652Z",
+  "version": 341,
+  "updatedAt": "2026-12-07T19:45:45.508Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-07T19:04:28.652Z",
-    "hero": "2026-12-07T19:04:28.652Z",
-    "home": "2026-12-07T19:04:28.652Z",
-    "calendar": "2026-12-07T19:04:28.652Z"
+    "settings": "2026-12-07T19:45:45.508Z",
+    "hero": "2026-12-07T19:45:45.508Z",
+    "home": "2026-12-07T19:45:45.508Z",
+    "calendar": "2026-12-07T19:45:45.508Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -64086,6 +64086,12 @@
   },
   "changelog": [
     {
+      "id": "1796672745509-yluef",
+      "timestamp": "2026-12-07T19:45:45.508Z",
+      "section": "json",
+      "summary": "Modifica diretta del file JSON"
+    },
+    {
       "id": "1796670268652-q0pg1",
       "timestamp": "2026-12-07T19:04:28.652Z",
       "section": "json",
@@ -64378,12 +64384,6 @@
       "timestamp": "2026-12-07T10:16:26.302Z",
       "section": "anime",
       "summary": "Indicizzate 1415 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638566981-duni9",
-      "timestamp": "2026-12-07T10:16:06.957Z",
-      "section": "anime",
-      "summary": "Indicizzate 1385 serie uniche con alias ed errori AI"
     }
   ]
 }
