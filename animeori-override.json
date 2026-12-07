@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 103,
-  "updatedAt": "2026-12-07T09:58:55.053Z",
+  "version": 106,
+  "updatedAt": "2026-12-07T09:59:13.315Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -13954,6 +13954,525 @@
         "Butlers anime ita"
       ],
       "updatedAt": "2026-12-07T09:58:55.053Z"
+    },
+    "magi sinbad no bouken": {
+      "key": "magi sinbad no bouken",
+      "title": "Magi: Sinbad no Bouken",
+      "jtitle": "Magi: Adventure of Sinbad",
+      "aliases": [
+        "Magi Adventure of Sinbad",
+        "Le avventure di Sinbad",
+        "Sinbad no Bouken",
+        "Magi Sinbad",
+        "Magi Sinbad no Bouken",
+        "Le avventure di Sindbad",
+        "Magi le avventure di Sinbad",
+        "Adventure of Sinbad",
+        "Magi Sinbad no Boken",
+        "Magi Sinbad bouken"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "taimadou gakuen 35 shiken shoutai": {
+      "key": "taimadou gakuen 35 shiken shoutai",
+      "title": "Taimadou Gakuen 35 Shiken Shoutai",
+      "jtitle": "Anti-Magic Academy: The 35th Test Platoon",
+      "aliases": [
+        "Anti-Magic Academy 35",
+        "Taimadou Gakuen 35",
+        "Anti Magic Academy 35th Test Platoon",
+        "Taimado Gakuen 35",
+        "Taimadou Gakuen trentacinque",
+        "Anti Magic Academy",
+        "35th Test Platoon",
+        "Taimadou Gakuen 35 Shiken Shotai",
+        "Taimadogakuen 35"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "ikoku meiro no croisee": {
+      "key": "ikoku meiro no croisee",
+      "title": "Ikoku Meiro no Croisée",
+      "jtitle": "Croisée in a Foreign Labyrinth",
+      "aliases": [
+        "Ikoku Meiro no Croise",
+        "Croisee in a Foreign Labyrinth",
+        "Ikoku Meiro no Croisee The Animation",
+        "Ikoku Meiro",
+        "Croisee in a Foreign Labyrinth anime",
+        "Ikoku Meiro no Croisee",
+        "Croise in a Foreign Labyrinth"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "eredi del buio": {
+      "key": "eredi del buio",
+      "title": "Eredi del buio",
+      "jtitle": "Yami no Matsuei",
+      "aliases": [
+        "Descendants of Darkness",
+        "Eredi del buio anime",
+        "Yami no Matsuei anime",
+        "Eredi del buio serie",
+        "Eredi del buio italia",
+        "Yami no matsuei ita",
+        "Eredidelbuio",
+        "Yaminomatsuei"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "one outs": {
+      "key": "one outs",
+      "title": "One Outs",
+      "jtitle": "One Outs",
+      "aliases": [
+        "One Outs anime",
+        "One Outs baseball",
+        "One Outs serie",
+        "One Out",
+        "One Outs Tokuchi",
+        "One Outs sub",
+        "One Outs ita",
+        "Oneouts",
+        "One Outs streaming"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "closers side blacklambs": {
+      "key": "closers side blacklambs",
+      "title": "Closers: Side Blacklambs",
+      "jtitle": "Closers: Side Blacklambs",
+      "aliases": [
+        "Closers Side Blacklambs",
+        "Closers",
+        "Blacklambs",
+        "Closers Black Lambs",
+        "Closers Side Black Lambs",
+        "Closers anime",
+        "Side Blacklambs",
+        "Closers sub",
+        "Closers ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "outbreak company": {
+      "key": "outbreak company",
+      "title": "Outbreak Company",
+      "jtitle": "Outbreak Company",
+      "aliases": [
+        "Outbreak Company anime",
+        "Outbreak Company serie",
+        "Outbreak Company sub",
+        "Outbreak Company ita",
+        "OutbreakCompany",
+        "Outbreack Company",
+        "Outbreak Comany",
+        "Outbrek Company",
+        "Outbreak Company otaku"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "mayoi neko overrun": {
+      "key": "mayoi neko overrun",
+      "title": "Mayoi Neko Overrun",
+      "jtitle": "Mayoi Neko Overrun",
+      "aliases": [
+        "Mayoi Neko Overrun anime",
+        "Mayoi Neko",
+        "Mayoi Neko Overrun serie",
+        "Mayoi Neko Over run",
+        "Mayoi Neko Overrun sub",
+        "Mayoi Neko Overrun ita",
+        "Mayoineko",
+        "Mayoi Neko Overun",
+        "Mayoi Neko Overran"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "steins gate 0": {
+      "key": "steins gate 0",
+      "title": "Steins;Gate 0",
+      "jtitle": "Steins;Gate 0",
+      "aliases": [
+        "Steins Gate 0",
+        "Steins Gate Zero",
+        "SteinsGate 0",
+        "Steins Gate 0 anime",
+        "Steins Gate 0 serie",
+        "Steins Gate Zero anime",
+        "Steins Gate Zero ita",
+        "Steins Gate 0 sub",
+        "Stains Gate 0",
+        "SteinsGateZero"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "persona": {
+      "key": "persona",
+      "title": "Persona",
+      "jtitle": "Persona",
+      "aliases": [
+        "Persona anime",
+        "Persona serie",
+        "Persona ita",
+        "Persona sub",
+        "Persona series",
+        "Persona 3 anime",
+        "Persona 4 anime",
+        "Persona 5 anime",
+        "Persona franchise"
+      ],
+      "updatedAt": "2026-12-07T09:59:01.484Z"
+    },
+    "nil admirari no tenbin": {
+      "key": "nil admirari no tenbin",
+      "title": "Nil Admirari no Tenbin",
+      "jtitle": "Libra of Nil Admirari",
+      "aliases": [
+        "NilAdmirari",
+        "Nil Admirari",
+        "Nil Admirari no Tenbin anime",
+        "Nil Admirari no Tenbin ita",
+        "Nil Admirari no Tenbin sub",
+        "Nil Admirari no tenbinn",
+        "Nil Admirari no Tenbin italia",
+        "Nil Admirari no Tenbin streaming"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "mahou shoujo ore": {
+      "key": "mahou shoujo ore",
+      "title": "Mahou Shoujo Ore",
+      "jtitle": "Magical Girl Ore",
+      "aliases": [
+        "Mahou Shojo Ore",
+        "Mahou Scioio Ore",
+        "Mahou Shoujo Ore anime",
+        "Magical Girl Ore anime",
+        "Mahou Shoujo Ore ita",
+        "Maho Shojo Ore",
+        "Mahou Shoujo Ore streaming",
+        "Magical Girl Ore ita",
+        "Mahoushoujo Ore"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "major 2nd": {
+      "key": "major 2nd",
+      "title": "Major 2nd",
+      "jtitle": "Major 2nd",
+      "aliases": [
+        "Major Second",
+        "Major 2nd anime",
+        "Major 2nd ita",
+        "Major 2nd sub",
+        "Major Second anime",
+        "Major 2nd streaming",
+        "Major 2",
+        "Major Second ita",
+        "Major 2nd italia",
+        "Major 2nd sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "uma musume pretty derby": {
+      "key": "uma musume pretty derby",
+      "title": "Uma Musume: Pretty Derby",
+      "jtitle": "Uma Musume: Pretty Derby",
+      "aliases": [
+        "Uma Musume Pretty Derby",
+        "Uma Musume",
+        "Pretty Derby",
+        "Uma Musume Pretty Derby anime",
+        "Uma Musume ita",
+        "Uma Musume Pretty Derby streaming",
+        "Uma Musume sub",
+        "Uma Musume Pretty Derby ita",
+        "Uma Musume Pretty Derby italia",
+        "Uma Musume PrettyDerby",
+        "Uma Musume Pretty Derby sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "comic girls": {
+      "key": "comic girls",
+      "title": "Comic Girls",
+      "jtitle": "Comic Girls",
+      "aliases": [
+        "Comic Girls anime",
+        "Comic Girls ita",
+        "Comic Girls sub",
+        "Comic Girls streaming",
+        "Comic Girls italia",
+        "Comic Girls sub ita",
+        "ComicGirls",
+        "Comic Girl",
+        "Comik Girls",
+        "Comic Girls serie"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "mahou shoujo site": {
+      "key": "mahou shoujo site",
+      "title": "Mahou Shoujo Site",
+      "jtitle": "Magical Girl Site",
+      "aliases": [
+        "Mahou Shojo Site",
+        "Magical Girl Site anime",
+        "Mahou Shoujo Site anime",
+        "Mahou Shoujo Site ita",
+        "Mahou Shoujo Site sub",
+        "Mahou Shoujo Site streaming",
+        "Maho Shojo Site",
+        "Mahoushoujo Site",
+        "Magical Girl Site ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "3d kanojo real girl": {
+      "key": "3d kanojo real girl",
+      "title": "3D Kanojo: Real Girl",
+      "jtitle": "Real Girl",
+      "aliases": [
+        "3D Kanojo Real Girl",
+        "3D Kanojo",
+        "3D Kanojo Real Girl anime",
+        "3D Kanojo Real Girl ita",
+        "Real Girl anime",
+        "3D Kanojo Real Girl streaming",
+        "3D Kanojo ita",
+        "3D Kanojo Real Girl sub",
+        "3D Kanojo RealGirl",
+        "Real Girl ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "alice or alice": {
+      "key": "alice or alice",
+      "title": "Alice or Alice",
+      "jtitle": "Alice or Alice: Siscon Niisan to Futago no Imouto",
+      "aliases": [
+        "Alice or Alice anime",
+        "Alice or Alice ita",
+        "Alice or Alice sub",
+        "Alice or Alice streaming",
+        "Alice or Alice italia",
+        "Alice or Alice sub ita",
+        "AliceorAlice",
+        "Alice or Alice serie",
+        "Alice o Alice",
+        "Alice or Alice anime ita"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "tachibanakan triangle": {
+      "key": "tachibanakan triangle",
+      "title": "Tachibanakan Triangle",
+      "jtitle": "Love To-LIE-Angle",
+      "aliases": [
+        "Tachibanakan Triangle anime",
+        "Tachibanakan Triangle ita",
+        "Tachibanakan Triangle streaming",
+        "Love To LIE Angle",
+        "Tachibanakan Triangle sub",
+        "Tachibanakan Triangle italia",
+        "Tachibanakan Triangle sub ita",
+        "Tachibanakan Triangle anime ita",
+        "Tachibana kan Triangle"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "cutie honey universe": {
+      "key": "cutie honey universe",
+      "title": "Cutie Honey Universe",
+      "jtitle": "Cutie Honey Universe",
+      "aliases": [
+        "Cutie Honey Universe anime",
+        "Cutie Honey Universe ita",
+        "Cutie Honey Universe sub",
+        "Cutie Honey Universe streaming",
+        "Cutie Honey Universe italia",
+        "Cutie Honey Universe sub ita",
+        "Cutie Honey Universe serie",
+        "Cutie HoneyUniverse",
+        "Cutie Honey Universe 2018",
+        "Cutie Honey"
+      ],
+      "updatedAt": "2026-12-07T09:59:08.413Z"
+    },
+    "gundam build divers": {
+      "key": "gundam build divers",
+      "title": "Gundam Build Divers",
+      "jtitle": "Gundam Build Divers",
+      "aliases": [
+        "GBD",
+        "Gundam Bild Divers",
+        "Gundam Build Diver",
+        "Gundambuilddivers",
+        "Build Divers",
+        "Gundam Bild Diver",
+        "Gundam Diver",
+        "Gundam Buid Divers",
+        "Gundam BildDaivers",
+        "Gunndam Build Divers"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "rokuhoudou yotsuiro biyori": {
+      "key": "rokuhoudou yotsuiro biyori",
+      "title": "Rokuhoudou Yotsuiro Biyori",
+      "jtitle": "Yotsuiro Biyori",
+      "aliases": [
+        "Rokuhodo Yotsuiro Biyori",
+        "Rokuhoudou",
+        "Rokudou Yotsuiro",
+        "Rokuhoudou Yotsuiro",
+        "Rocuhodo Yotsuiro Biyori",
+        "Yotsuiro Biori",
+        "Rokuhodu Yotsuiro",
+        "Rokuhoudo",
+        "RokuhoudouYotsuiroBiyori"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "gurazeni money pitch": {
+      "key": "gurazeni money pitch",
+      "title": "Gurazeni: Money Pitch",
+      "jtitle": "Gurazeni",
+      "aliases": [
+        "Gurazeni Money Pitch",
+        "Gura Zeni",
+        "Gurazeni Money",
+        "Gurazeni Pitch",
+        "Guraseni",
+        "Gurazenni",
+        "Guraseni Money Pitch",
+        "Gurazeni Anime",
+        "Gura Zeni Money Pitch",
+        "Gurazeni Sport"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "aikatsu friends": {
+      "key": "aikatsu friends",
+      "title": "Aikatsu Friends",
+      "jtitle": "Aikatsu Friends",
+      "aliases": [
+        "AikatsuFurendozu",
+        "Aikatsu Friend",
+        "Aicatsu Friends",
+        "Aikatsu",
+        "AikatsuFrends",
+        "AikatsuFriend",
+        "AikatsuFurenzu",
+        "AikatsuFriends",
+        "Aykatsu Friends",
+        "Aikatsu Friendz"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "uchuu senkan tiramisu": {
+      "key": "uchuu senkan tiramisu",
+      "title": "Uchuu Senkan Tiramisù",
+      "jtitle": "Space Battleship Tiramisu",
+      "aliases": [
+        "Uchuu Senkan Tiramisu",
+        "Uchu Senkan Tiramisu",
+        "Tiramisu",
+        "Uchu Senkan Tiramisu Anime",
+        "Uchu Senkan",
+        "Space Battleship Tiramisù",
+        "Uchusenkan Tiramisu",
+        "UchuSenkanTiramisu"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "fumikiri jikan": {
+      "key": "fumikiri jikan",
+      "title": "Fumikiri Jikan",
+      "jtitle": "Crossing Time",
+      "aliases": [
+        "FumikiriJikan",
+        "Fumikiri Gikan",
+        "Fumiciri Jikan",
+        "Fumikiri Jican",
+        "Fumikiri Jikan Crossing Time",
+        "Fumikiri",
+        "FumikiriJikanAnime",
+        "Fumikiri Yikan",
+        "Fumikiri Ikan"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "last period the journey to the end of the despair": {
+      "key": "last period the journey to the end of the despair",
+      "title": "Last Period: The Journey to the End of the Despair",
+      "jtitle": "Last Period: Owarinaki Rasen no Monogatari",
+      "aliases": [
+        "Last Period",
+        "Last Period Owarinaki",
+        "Last Period Anime",
+        "Last Period The Journey",
+        "LastPeriod",
+        "Last Period Despair",
+        "Last Period Journey",
+        "Last Peryod",
+        "Last Period The Journey To The End",
+        "Last Period Owarinaki Rasen",
+        "Las Period"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "you don t know gunma yet": {
+      "key": "you don t know gunma yet",
+      "title": "You Don't Know Gunma Yet",
+      "jtitle": "Omae wa Mada Gunma wo Shiranai",
+      "aliases": [
+        "You Dont Know Gunma Yet",
+        "Omae wa Mada Gunma",
+        "Gunma Yet",
+        "You Don't Know Gunma",
+        "Omaewa Mada Gunma",
+        "You Dont Know Gunma",
+        "Gunma Anime",
+        "Omae wa Mada Gunma wo Shiranai Anime",
+        "You Dont Know GunmaYet"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "amai choubatsu watashi wa kanshu senyou pet": {
+      "key": "amai choubatsu watashi wa kanshu senyou pet",
+      "title": "Amai Choubatsu: Watashi wa Kanshu Senyou Pet",
+      "jtitle": "Amai Choubatsu: Watashi wa Kanshu Senyou Pet",
+      "aliases": [
+        "Amai Choubatsu",
+        "Watashi wa Kanshu Senyou Pet",
+        "Amai Choubatsu Anime",
+        "Amai Choubatsu Watashi wa",
+        "Kanshu Senyou Pet",
+        "Amai Chobatsu",
+        "Amai Choubatsu Pet",
+        "Amai Choubatsu Watashi Wa Kanshu",
+        "AmaiChoubatsu",
+        "Amai Chubatsu"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
+    },
+    "banana fish": {
+      "key": "banana fish",
+      "title": "Banana Fish",
+      "jtitle": "Banana Fish",
+      "aliases": [
+        "BananaFish",
+        "Banana Fisc",
+        "Banana Fish Anime",
+        "Banana Fish ITA",
+        "Banana Fish Sub",
+        "Banana Fis",
+        "Banana Fih",
+        "Banana Fish Series"
+      ],
+      "updatedAt": "2026-12-07T09:59:13.315Z"
     }
   },
   "searchIndex": {},
@@ -13996,6 +14515,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637553322-ig1ex",
+      "timestamp": "2026-12-07T09:59:13.315Z",
+      "section": "anime",
+      "summary": "Indicizzate 691 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637535059-2rv6y",
       "timestamp": "2026-12-07T09:58:55.053Z",
