@@ -1,5 +1,10 @@
 [
   {
+    "normalizedTitle": "3 gatsu no lion",
+    "mal_id": 31646,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "a certain dark item",
     "mal_id": 61014,
     "fillerEpisodes": []
@@ -40,6 +45,11 @@
     "fillerEpisodes": [
       24
     ]
+  },
+  {
+    "normalizedTitle": "akiba s trip the animation",
+    "mal_id": 34051,
+    "fillerEpisodes": []
   },
   {
     "normalizedTitle": "amagi brilliant park",
@@ -1599,6 +1609,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "elfen lied",
+    "mal_id": 226,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "even the student council has its holes",
     "mal_id": 61578,
     "fillerEpisodes": []
@@ -1667,8 +1682,35 @@
     ]
   },
   {
+    "normalizedTitle": "fullmetal alchemist brotherhood",
+    "mal_id": 5114,
+    "fillerEpisodes": [
+      1
+    ]
+  },
+  {
     "normalizedTitle": "fune wo amu",
     "mal_id": 32948,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "fuuka",
+    "mal_id": 33743,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "gabriel dropout",
+    "mal_id": 33731,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "gate",
+    "mal_id": 28907,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "gate 2",
+    "mal_id": 31637,
     "fillerEpisodes": []
   },
   {
@@ -1856,6 +1898,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "kill la kill",
+    "mal_id": 18679,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "kiseiju l ospite indesiderato",
     "mal_id": 22535,
     "fillerEpisodes": []
@@ -1868,6 +1915,21 @@
   {
     "normalizedTitle": "kono subarashii sekai ni shukufuku wo",
     "mal_id": 30831,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kono subarashii sekai ni shukufuku wo 2",
+    "mal_id": 32937,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "koutetsujou no kabaneri",
+    "mal_id": 28623,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "kuzu no honkai",
+    "mal_id": 32949,
     "fillerEpisodes": []
   },
   {
@@ -1908,6 +1970,11 @@
   {
     "normalizedTitle": "mar marchen awakens romance",
     "mal_id": 738,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "masamune kun no revenge",
+    "mal_id": 33487,
     "fillerEpisodes": []
   },
   {
@@ -2495,6 +2562,11 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "rewrite 2",
+    "mal_id": 34126,
+    "fillerEpisodes": []
+  },
+  {
     "normalizedTitle": "rilakkuma",
     "mal_id": 60153,
     "fillerEpisodes": []
@@ -2522,6 +2594,11 @@
   {
     "normalizedTitle": "schwarzesmarken",
     "mal_id": 30806,
+    "fillerEpisodes": []
+  },
+  {
+    "normalizedTitle": "seiren",
+    "mal_id": 33836,
     "fillerEpisodes": []
   },
   {
