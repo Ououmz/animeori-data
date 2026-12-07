@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 68,
-  "updatedAt": "2026-12-07T09:54:53.600Z",
+  "version": 71,
+  "updatedAt": "2026-12-07T09:55:11.247Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-06T12:28:11.269Z",
     "hero": "2026-12-06T11:51:08.108Z",
@@ -5722,6 +5722,508 @@
         "Yu-gi-oh dark side ita"
       ],
       "updatedAt": "2026-12-06T10:06:11.565Z"
+    },
+    "saiunkoku monogatari": {
+      "key": "saiunkoku monogatari",
+      "title": "Saiunkoku Monogatari",
+      "jtitle": "The Story of Saiunkoku",
+      "aliases": [
+        "Saiunkoku",
+        "Saiun koku",
+        "Saiunkoku Monogatary",
+        "Saiuncoku",
+        "Saiunkoku monogatari sub ita",
+        "Storia di Saiunkoku",
+        "Saiunkoku Anime"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "sakurako san no ashimoto ni wa shitai ga umatteiru": {
+      "key": "sakurako san no ashimoto ni wa shitai ga umatteiru",
+      "title": "Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru",
+      "jtitle": "Beautiful Bones -Sakurako's Investigation",
+      "aliases": [
+        "Sakurako-san",
+        "Beautiful Bones",
+        "Sakurako san no ashimoto",
+        "Sakurako san",
+        "Sakurako-san no Ashimoto",
+        "Beautiful Bones Sakurako",
+        "Sakurako Investigation",
+        "Sakurakos",
+        "Sakurako san no asimoto",
+        "Sakurako-san sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "frame arms girl": {
+      "key": "frame arms girl",
+      "title": "Frame Arms Girl",
+      "jtitle": "Frame Arms Girl",
+      "aliases": [
+        "Frame Arms",
+        "FrameArmsGirl",
+        "Frame Arm Girl",
+        "Frame arms girls",
+        "Frame Arm",
+        "Furemu Amu Garu",
+        "Frame Arms Girl anime",
+        "Frame Arms Girl ita"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "monster musume no iru nichijou": {
+      "key": "monster musume no iru nichijou",
+      "title": "Monster Musume no Iru Nichijou",
+      "jtitle": "Monster Musume: Everyday Life with Monster Girls",
+      "aliases": [
+        "Monster Musume",
+        "MonMusu",
+        "Everyday Life with Monster Girls",
+        "Monster Musume anime",
+        "Monster Musume ita",
+        "Mon Musu",
+        "Monster Musume no Iru Nichijo",
+        "Monster Musume no Iru Nichigiu",
+        "Monster Musume sub"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "air gear": {
+      "key": "air gear",
+      "title": "Air Gear",
+      "jtitle": "Air Gear",
+      "aliases": [
+        "AirGear",
+        "Aia Gear",
+        "Air Gher",
+        "Air Gear anime",
+        "Air Gear ita",
+        "Aria Gear",
+        "Air Gear sub",
+        "AirGear anime"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "maken ki": {
+      "key": "maken ki",
+      "title": "Maken-Ki",
+      "jtitle": "Maken-Ki! Battling Venus",
+      "aliases": [
+        "Maken Ki",
+        "Maken Ki Battling Venus",
+        "Makenki",
+        "Maken Ki anime",
+        "Maken-Ki ita",
+        "Maken Ki sub",
+        "Makenki Battling Venus",
+        "Maken Chi",
+        "Maken Ki sub ita"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "maken ki two": {
+      "key": "maken ki two",
+      "title": "Maken-Ki! Two",
+      "jtitle": "Maken-Ki! Battling Venus",
+      "aliases": [
+        "Maken-Ki Two",
+        "Maken-Ki 2",
+        "Maken Ki Two",
+        "Maken Ki 2",
+        "Makenki 2",
+        "Maken Ki Two anime",
+        "Maken-Ki Two sub",
+        "Makenki Two",
+        "Maken Ki 2 ita",
+        "Maken-Ki II"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "soul eater": {
+      "key": "soul eater",
+      "title": "Soul Eater NOT",
+      "jtitle": "Soul Eater NOT",
+      "aliases": [
+        "Soul Eater",
+        "Soul Eater Not anime",
+        "Soul Eater Not ita",
+        "SoulEater Not",
+        "Soul Eater Not sub",
+        "Soul Eter Not",
+        "Soul Eater Not sub ita",
+        "Soul Eater Not serie"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "new game": {
+      "key": "new game",
+      "title": "New Game",
+      "jtitle": "New Game",
+      "aliases": [
+        "NewGame",
+        "New Game anime",
+        "New Game ita",
+        "New Game sub",
+        "New Game sub ita",
+        "NewGame anime",
+        "New Game serie",
+        "New Game eng"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "chocotto sister": {
+      "key": "chocotto sister",
+      "title": "Chocotto Sister",
+      "jtitle": "Chocotto Sister",
+      "aliases": [
+        "ChocottoSister",
+        "Chocotto Sistar",
+        "Chocoto Sister",
+        "Chocotto Sister anime",
+        "Chocotto Sister ita",
+        "Chocotto Sister sub",
+        "Chocoto Sistar",
+        "Chocotto Sister sub ita",
+        "Chocotto Sister eng"
+      ],
+      "updatedAt": "2026-12-07T09:54:59.230Z"
+    },
+    "honobono log": {
+      "key": "honobono log",
+      "title": "Honobono Log",
+      "jtitle": "Honobono Log",
+      "aliases": [
+        "HonobonoLog",
+        "Onobono Log",
+        "Honobono Rog",
+        "Honobono",
+        "Hono Bono Log",
+        "Onobono",
+        "Honobono Lock",
+        "Honobono Log Anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "mahouka koukou no rettousei": {
+      "key": "mahouka koukou no rettousei",
+      "title": "Mahouka Koukou no Rettousei",
+      "jtitle": "The Irregular at Magic High School",
+      "aliases": [
+        "Mahouka",
+        "Mahoka",
+        "Mahouka Koukou",
+        "Mahouka Rettousei",
+        "Mahoka Koko no Rettousei",
+        "Irregular at Magic High School",
+        "Mahouka Kokou",
+        "Mahoka Koukou no Retousei",
+        "Mahouka Koukou no Rettosei"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "sora no otoshimono": {
+      "key": "sora no otoshimono",
+      "title": "Sora no Otoshimono",
+      "jtitle": "Heaven's Lost Property",
+      "aliases": [
+        "Sora no Otoschimono",
+        "Sorano Otoshimono",
+        "Sora Otoshimono",
+        "Sora no Otoshimo",
+        "Sora no Otoshimono ITA",
+        "Heavens Lost Property",
+        "Sora no Othoshimono"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "toaru majutsu no index": {
+      "key": "toaru majutsu no index",
+      "title": "Toaru Majutsu no Index",
+      "jtitle": "A Certain Magical Index",
+      "aliases": [
+        "Toaru Index",
+        "To Aru Majutsu",
+        "Toaru Majutsu",
+        "Toaru Majutsu no Indeks",
+        "Toaru Majutsu no Indice",
+        "Toaru Index ITA",
+        "Toaru Magutsu no Index"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "urara meirochou": {
+      "key": "urara meirochou",
+      "title": "Urara Meirochou",
+      "jtitle": "Urara Meirocho",
+      "aliases": [
+        "Urara Meirochuo",
+        "Urara Meiro Chou"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "kokoro ga sakebitagatterunda": {
+      "key": "kokoro ga sakebitagatterunda",
+      "title": "Kokoro ga Sakebitagatterunda.",
+      "jtitle": "The Anthem of the Heart",
+      "aliases": [
+        "Kokoro ga Sakebitagatterunda",
+        "Anthem of the Heart",
+        "Kokoro ga Sakebi",
+        "Kokoro ga Sakebitagatterund",
+        "Kokoro ga Sakebita"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "slam dunk": {
+      "key": "slam dunk",
+      "title": "Slam Dunk",
+      "jtitle": "Slam Dunk",
+      "aliases": [
+        "Slamdunk",
+        "Slam Dunk ITA",
+        "Slam Dank",
+        "Slam Dunc",
+        "Slan Dunk",
+        "Slam Dunk Anime",
+        "Slam Dunk Italia"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "kancolle": {
+      "key": "kancolle",
+      "title": "KanColle",
+      "jtitle": "Fleet Girls Collection KanColle Movie Sequence",
+      "aliases": [
+        "Fleet Girls Collection",
+        "Kantai Collection",
+        "Kan Colle",
+        "Kancolle ITA",
+        "Kancole"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "marginal 4 kiss kara tsukuru big bang": {
+      "key": "marginal 4 kiss kara tsukuru big bang",
+      "title": "Marginal#4: Kiss kara Tsukuru Big Bang",
+      "jtitle": "MARGINAL #4",
+      "aliases": [
+        "Marginal#4",
+        "Marginal 4",
+        "Kiss kara Tsukuru Big Bang",
+        "Marginal 4 Kiss kara",
+        "Marginal4",
+        "Marginal 4 Kiss kara Tsukuru",
+        "Marginal 4 Big Bang",
+        "Marginal Four",
+        "Marginal 4 Kiss kara Tsukuru Big Bang",
+        "Marginal4 Kiss kara Tsukuru Big Bang"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "prince of tennis": {
+      "key": "prince of tennis",
+      "title": "Prince of Tennis",
+      "jtitle": "Tennis no Ouji-sama",
+      "aliases": [
+        "The Prince of Tennis",
+        "Prince of Tennis ITA",
+        "Tennis no Ouji Sama",
+        "Prince of Tenis",
+        "Prince of Tennis Anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:05.024Z"
+    },
+    "rakuen tsuihou": {
+      "key": "rakuen tsuihou",
+      "title": "Rakuen Tsuihou",
+      "jtitle": "Expelled from Paradise",
+      "aliases": [
+        "Rakuen Tsuisho",
+        "Rakuen Tsuivo",
+        "Rakuentsuihou",
+        "Rakuen Tsuho",
+        "Paradise Anime",
+        "Expelled from Paradies",
+        "Rakuen Zuihou",
+        "Rakuen Tsuivou",
+        "Rakuentsuho",
+        "Rakuen Tsuishou"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "garo honoo no kokuin": {
+      "key": "garo honoo no kokuin",
+      "title": "Garo: Honoo no Kokuin",
+      "jtitle": "GARO",
+      "aliases": [
+        "Garo Honoo no Kokuin",
+        "Garo The Animation",
+        "Garo Honno no Kokuin",
+        "Garo Hono no Kokuin",
+        "Garo Honoo",
+        "Garo Honoo no Kokuin ITA",
+        "Garo Fuoco",
+        "Garo Anime",
+        "Garo Honoo no Kokin",
+        "Garo Honoo no Qcoin",
+        "Garo Honoo no Kocuin",
+        "Garo Hono"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "garo movie divine flame": {
+      "key": "garo movie divine flame",
+      "title": "Garo Movie: Divine Flame",
+      "jtitle": "Garo Movie: Divine Flame",
+      "aliases": [
+        "Garo Divine Flame",
+        "Garo Movie Divine Flame",
+        "Garo Divain Fleim",
+        "Garo Film Divine Flame",
+        "Garo Divine Fleim",
+        "Garo Divine Flame Movie",
+        "Garo Devine Flame",
+        "Garo Movie",
+        "Garo Divine Flame Ita",
+        "Garo Divin Fleim",
+        "Garo Divina Fiamma",
+        "Garo Divine Flame Film"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "aquarion logos": {
+      "key": "aquarion logos",
+      "title": "Aquarion Logos",
+      "jtitle": "Aquarion Logos",
+      "aliases": [
+        "Aquarion Logoss",
+        "Acquarion Logos",
+        "Aquarion Loqos",
+        "Aquarion Logo",
+        "AquarionLogos",
+        "Aquarion Loogos",
+        "Aquarion Logus",
+        "Aquarion Lojos",
+        "Aquarion Logosh",
+        "Acquarion",
+        "Aquarion Logos Anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "she and her cat everything flows": {
+      "key": "she and her cat everything flows",
+      "title": "She and Her Cat: Everything Flows",
+      "jtitle": "Kanojo to Kanojo no Neko: Everything Flows",
+      "aliases": [
+        "She and Her Cat Everything Flows",
+        "Kanojo to Kanojo no Neko",
+        "She and Her Cat",
+        "Lei e il suo gatto",
+        "Kanojo to Kanojo no Neko Everything Flows",
+        "She and Her Cat Flows",
+        "She and Her Cat Anime",
+        "Kanojo to Kanojo no Neko ITA",
+        "Kanojo to Kanojo",
+        "She and Her Cat Everything",
+        "She and Her Cat Flow",
+        "She and Her Cat EverythingFlows"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "harukanaru toki no naka de hachiyou shou": {
+      "key": "harukanaru toki no naka de hachiyou shou",
+      "title": "Harukanaru Toki no Naka de: Hachiyou Shou",
+      "jtitle": "Haruka: Beyond the Stream of Time – A Tale of the Eight Guardians",
+      "aliases": [
+        "Harukanaru Toki no Naka de",
+        "Harukanaru Toki no Naka de Hachiyou Shou",
+        "Haruka Hachiyou Shou",
+        "Harukanaru",
+        "Haruka Beyond the Stream of Time",
+        "Harukanaru Toki no Naka de Hachiyo Shou",
+        "Harukanaru Toki no Naka de Hachiyosho",
+        "Harukanaru Hachiyou Shou",
+        "Harukanaru Toki",
+        "Harukanaru Toki no Nakade",
+        "Harukanaru Toki no Naka de Hachiyousho",
+        "Haruka Anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "denpa onna to seishun otoko": {
+      "key": "denpa onna to seishun otoko",
+      "title": "Denpa Onna to Seishun Otoko",
+      "jtitle": "Ground Control to Psychoelectric Girl",
+      "aliases": [
+        "Denpa Onna",
+        "Denpa Onna to Seishun",
+        "Denpa Onna to Seishunotoko",
+        "Denpa Onna to Seishun Otoko ITA",
+        "Denpa Onna e Seishun Otoko",
+        "Denpa Ouna to Seishun Otoko",
+        "Denpa Onna to Sciesun Otoko",
+        "Denpa Onna to Seishun Otoco",
+        "Denpa Onna Anime"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "oregairu": {
+      "key": "oregairu",
+      "title": "Oregairu",
+      "jtitle": "Yahari Ore no Seishun Love Comedy wa Machigatteiru.",
+      "aliases": [
+        "Yahari Ore no Seishun Love Comedy",
+        "Yahari",
+        "OreGairu Anime",
+        "Ore Gairu",
+        "Oregairu ITA",
+        "Oregairu Yahari",
+        "Oregairu Love Comedy",
+        "Oregairu Seishun",
+        "Oregairu Ore no Seishun",
+        "Oreigairu"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "food wars shokugeki no soma": {
+      "key": "food wars shokugeki no soma",
+      "title": "Food Wars! Shokugeki no Soma",
+      "jtitle": "Shokugeki no Souma",
+      "aliases": [
+        "Food Wars",
+        "Shokugeki no Soma",
+        "Food Wars Shokugeki no Soma",
+        "Food Wars Soma",
+        "Food Wars ITA",
+        "Shokugeki no Soma ITA",
+        "Shokugeki no Souma ITA",
+        "Food Wars Anime",
+        "Shokugeki no Somma",
+        "Shokugeki no Soma Anime",
+        "Shokugeki no Soma Food Wars"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
+    },
+    "food wars the second plate": {
+      "key": "food wars the second plate",
+      "title": "Food Wars! The Second Plate",
+      "jtitle": "Shokugeki no Souma: Ni no Sara",
+      "aliases": [
+        "Food Wars The Second Plate",
+        "Shokugeki no Soma Ni no Sara",
+        "Food Wars Second Plate",
+        "Shokugeki no Soma Second Plate",
+        "Shokugeki no Souma Ni no Sara",
+        "Food Wars 2",
+        "Shokugeki no Soma 2",
+        "Shokugeki no Souma 2",
+        "Food Wars Second Plate ITA",
+        "Shokugeki no Soma Ni no Sara ITA",
+        "Food Wars Ni no Sara",
+        "Shokugeki no Soma Second"
+      ],
+      "updatedAt": "2026-12-07T09:55:11.247Z"
     }
   },
   "searchIndex": {},
@@ -5764,6 +6266,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796637311250-tfhtm",
+      "timestamp": "2026-12-07T09:55:11.247Z",
+      "section": "anime",
+      "summary": "Indicizzate 304 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796637170299-a4l17",
       "timestamp": "2026-12-07T09:52:50.295Z",
