@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 455,
-  "updatedAt": "2026-12-08T13:25:07.751Z",
+  "version": 456,
+  "updatedAt": "2026-12-08T13:26:16.610Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T13:10:33.048Z",
@@ -76537,7 +76537,7 @@
         "Turma do Barulho",
         "うる星やつら"
       ],
-      "updatedAt": "2026-12-08T13:25:02.429Z"
+      "updatedAt": "2026-12-08T13:26:16.610Z"
     }
   },
   "searchIndex": {},
@@ -81538,6 +81538,12 @@
   },
   "changelog": [
     {
+      "id": "1796736376663-ugv9s",
+      "timestamp": "2026-12-08T13:26:16.610Z",
+      "section": "anime",
+      "summary": "Aggiornati 7 alias per la serie \"Urusei Yatsura\""
+    },
+    {
       "id": "1796736307781-5fh94",
       "timestamp": "2026-12-08T13:25:07.751Z",
       "section": "anime",
@@ -81828,12 +81834,6 @@
     {
       "id": "1796701375659-mij8j",
       "timestamp": "2026-12-08T03:42:55.629Z",
-      "section": "anime",
-      "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
-    },
-    {
-      "id": "1796701346611-02q2l",
-      "timestamp": "2026-12-08T03:42:26.570Z",
       "section": "anime",
       "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
     }
