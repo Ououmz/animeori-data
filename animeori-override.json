@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 400,
-  "updatedAt": "2026-12-08T10:17:56.126Z",
+  "version": 403,
+  "updatedAt": "2026-12-08T10:18:20.547Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -69076,6 +69076,535 @@
         "Mermaid Melody mermaid melody"
       ],
       "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "cencoroll connect": {
+      "key": "cencoroll connect",
+      "title": "Cencoroll Connect",
+      "jtitle": "Cencoroll",
+      "aliases": [
+        "Cenco Roll Connect",
+        "Cencorol",
+        "Cencoroll Connect ITA",
+        "Cencoroll Movie",
+        "Senkoroll",
+        "Cencoroll Connect Sub",
+        "Cencoroll Connect Film",
+        "CencorollConnect",
+        "Cencoroll Series",
+        "Cenco Roll",
+        "Cencoroll Connect streaming"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "ame wo matsu": {
+      "key": "ame wo matsu",
+      "title": "Ame wo Matsu,",
+      "jtitle": "Ame wo Matsu",
+      "aliases": [
+        "Amewomatsu",
+        "Ame o Matsu",
+        "Ame wo Matsu comma",
+        "Ame wo Matsu anime",
+        "Ame wo Matsu ITA",
+        "Ame wo Matsu sub",
+        "Ame wo Matsu streaming",
+        "Amewo matsu",
+        "Ame wo Matsu OAV",
+        "Ame wo Matsu film"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "the perfect world": {
+      "key": "the perfect world",
+      "title": "The Perfect World",
+      "jtitle": "The Perfect World",
+      "aliases": [
+        "Perfect World",
+        "The Perfect World anime",
+        "ThePerfectWorld",
+        "Perfect World anime",
+        "The Perfect World ITA",
+        "The Perfect World Sub",
+        "The Perfect World streaming",
+        "The Perfect World movie",
+        "Perfect World ITA",
+        "The Perfect World serie",
+        "The PerfectWorld"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "hollowness": {
+      "key": "hollowness",
+      "title": "Hollowness",
+      "jtitle": "Hollowness",
+      "aliases": [
+        "Holloness",
+        "Hollowness anime",
+        "Hollowness ITA",
+        "Hollowness sub",
+        "Hollowness streaming",
+        "Holowness",
+        "Hollowness film",
+        "Hollowness serie",
+        "Hollowness OAV",
+        "Hollowness anime ita",
+        "Hollowness sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "kokoro yohou": {
+      "key": "kokoro yohou",
+      "title": "Kokoro Yohou",
+      "jtitle": "Heart Forecast",
+      "aliases": [
+        "Kokoroyohou",
+        "Kokoro Yofou",
+        "Kokoro Yohou anime",
+        "Kokoro Yohou ITA",
+        "Kokoro Yohou sub",
+        "Kokoro Yohou streaming",
+        "Kokoro Yohou video",
+        "Heart Forecast anime",
+        "Kokoro Yohou movie",
+        "Kokoro Yohou song"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "lilac": {
+      "key": "lilac",
+      "title": "Lilac",
+      "jtitle": "Lilac",
+      "aliases": [
+        "Lilac anime",
+        "Lilac serie",
+        "Lilac ITA",
+        "Lilac sub",
+        "Lilac streaming",
+        "Lilac video",
+        "Lillac",
+        "Lilac anime ita",
+        "Lilac ep",
+        "Lilac film",
+        "Lilac OAV"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "additional memory": {
+      "key": "additional memory",
+      "title": "Additional Memory",
+      "jtitle": "Additional Memory",
+      "aliases": [
+        "AdditionalMemory",
+        "Additional Memory anime",
+        "Additional Memory ITA",
+        "Additional Memory sub",
+        "Additional Memory streaming",
+        "Addizionale Memory",
+        "Additional Memory film",
+        "Additional Memory video",
+        "Additional Memory serie",
+        "Additional Memory ep",
+        "Additional Memory ita sub"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "no doubt": {
+      "key": "no doubt",
+      "title": "No Doubt",
+      "jtitle": "No Doubt",
+      "aliases": [
+        "Nodoubt",
+        "No Doubt anime",
+        "No Doubt ITA",
+        "No Doubt sub",
+        "No Doubt streaming",
+        "No Doubt serie",
+        "No Doubt movie",
+        "No Doubt video",
+        "NoDoubt anime",
+        "No Doubt anime ita",
+        "No Doubt episodio"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "main actor": {
+      "key": "main actor",
+      "title": "Main Actor",
+      "jtitle": "Main Actor",
+      "aliases": [
+        "MainActor",
+        "Main Actor anime",
+        "Main Actor ITA",
+        "Main Actor sub",
+        "Main Actor streaming",
+        "Main Actor film",
+        "Main Actor movie",
+        "Main Actor serie",
+        "Main Actor video",
+        "Main Actor anime ita",
+        "Main Actor sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "mudai": {
+      "key": "mudai",
+      "title": "Mudai",
+      "jtitle": "Mudai",
+      "aliases": [
+        "Mudai anime",
+        "Mudai ITA",
+        "Mudai sub",
+        "Mudai streaming",
+        "Mudai film",
+        "Mudai movie",
+        "Mudai video",
+        "Mudai serie",
+        "Mudai ep",
+        "Mudai anime ita",
+        "Mudai sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:06.258Z"
+    },
+    "inochi no tabekata": {
+      "key": "inochi no tabekata",
+      "title": "Inochi no Tabekata",
+      "jtitle": "Inochi no Tabekata",
+      "aliases": [
+        "Come mangiare la vita",
+        "Inochi no Tabekata ita",
+        "Inochi no tabecata",
+        "Inochino tabekata",
+        "Inochi no tabekatta",
+        "Inoci no tabekata",
+        "Inochi tabekata",
+        "Inoci no tabecata",
+        "Inochi no tabekata anime"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "mr affection": {
+      "key": "mr affection",
+      "title": "Mr. Affection",
+      "jtitle": "Mr.AFFECTiON",
+      "aliases": [
+        "Mr Affection",
+        "Mister Affection",
+        "Mr Afection",
+        "Mr Affecion",
+        "Mr Affectin",
+        "Mr Affetion",
+        "Mr Afecion",
+        "Mr Affection ita",
+        "MrAFFECTiON anime"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "ruru chan no jisatsu haishin": {
+      "key": "ruru chan no jisatsu haishin",
+      "title": "Ruru-chan no Jisatsu Haishin",
+      "jtitle": "Ruru's Suicide Show on a Livestream",
+      "aliases": [
+        "Rurus Suicide Show on a Livestream",
+        "Ruru chan no jisatsu haishin",
+        "Ruru chan suicidio",
+        "Ruru chan suicide show",
+        "Ruru chan jisatsu",
+        "Ruru chan no jisatsu haisin",
+        "Ruru chan no jisacu haishin",
+        "Ruru chan jisatsu haishin",
+        "Ruru chan haishin",
+        "Ruru-chan"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "otona nya koi no shikata ga wakaranee": {
+      "key": "otona nya koi no shikata ga wakaranee",
+      "title": "Otona nya Koi no Shikata ga Wakaranee",
+      "jtitle": "Otokoi",
+      "aliases": [
+        "Otona nya Koi",
+        "Otona ni koi no shikata ga wakaranee",
+        "Otonanya koi no shikata ga wakarane",
+        "Otokoi anime",
+        "Otona nya koi no shikata",
+        "Otona nya koi wakaranee",
+        "Otonanya koino shikata",
+        "Otona nya koi no sikata ga wakaranee"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "kawaiku naritai": {
+      "key": "kawaiku naritai",
+      "title": "Kawaiku Naritai",
+      "jtitle": "Kawaiku Naritai",
+      "aliases": [
+        "Voglio diventare carina",
+        "Kawaiku naritai anime",
+        "Kawaiku naritay",
+        "Kawaicu naritai",
+        "Kawaiko naritai",
+        "Kawaiku naritai sub",
+        "Kawaikunaritai",
+        "Kawaiku narai",
+        "Kawaiku naritai ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "kakkoyoku naritai": {
+      "key": "kakkoyoku naritai",
+      "title": "Kakkoyoku Naritai",
+      "jtitle": "Kakkoyoku Naritai",
+      "aliases": [
+        "Voglio diventare figo",
+        "Kakkoyoku naritay",
+        "Kakoyoku naritai",
+        "Kakkoyoku naritai anime",
+        "Kakkoyoku naritai sub",
+        "Kakkoyoku naritai ita",
+        "Kakoyoku naritay",
+        "Kakkoyoku naritaii"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "suiyoubi no yakusoku": {
+      "key": "suiyoubi no yakusoku",
+      "title": "Suiyoubi no Yakusoku",
+      "jtitle": "Suiyoubi no Yakusoku",
+      "aliases": [
+        "Appuntamento del mercoledì",
+        "Suiyoubi no yakusoku anime",
+        "Suiyobi no yakusoku",
+        "Suiyoubi no iakusoku",
+        "Suiyoubi yakusoku",
+        "Suiyobi no yakusoku ita",
+        "Suiyoubi no yakusoku sub",
+        "Suiyobi yakusoku",
+        "Suiyoubi no yakusoko"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "fansa": {
+      "key": "fansa",
+      "title": "Fansa",
+      "jtitle": "Fansa",
+      "aliases": [
+        "Fan Service",
+        "Fansa HoneyWorks",
+        "Fansa anime",
+        "Fansa sub",
+        "Fansa ita",
+        "Fansa canzone",
+        "Fansa video",
+        "Fansa musical",
+        "Fansa fannsa"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "watashi no tenshi": {
+      "key": "watashi no tenshi",
+      "title": "Watashi no Tenshi",
+      "jtitle": "My Angel",
+      "aliases": [
+        "Watashi no tenshi anime",
+        "Watashi no tenshi sub",
+        "Watashi no tenshi ita",
+        "Watashi no tenshi film",
+        "Watashi no tenshi 2024",
+        "Watashi no tenshi serie",
+        "Watashi no tenshi trailer",
+        "Watashino tenshi"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "harmony": {
+      "key": "harmony",
+      "title": "Harmony",
+      "jtitle": "Harmony",
+      "aliases": [
+        "Harmony anime",
+        "Harmony film",
+        "Harmony sub ita",
+        "Harmony ita",
+        "Harmony project itoh",
+        "Harmony film anime",
+        "Harmony movie",
+        "Harmoni",
+        "Harmony anime film"
+      ],
+      "updatedAt": "2026-12-08T10:18:12.040Z"
+    },
+    "that is the bottleneck": {
+      "key": "that is the bottleneck",
+      "title": "That is the Bottleneck",
+      "jtitle": "Sore dake ga Neck",
+      "aliases": [
+        "Soredake ga Neck",
+        "Sore dake ga Nek",
+        "Sore dake ganek",
+        "Sore dake ga neck anime",
+        "Sore dake ga Nekku",
+        "Soredakeganeck",
+        "Sore dakega neck",
+        "Soredake ga Nek"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "bem movie become human": {
+      "key": "bem movie become human",
+      "title": "BEM Movie: Become Human",
+      "jtitle": "Bem Movie: Become Human",
+      "aliases": [
+        "BEM Movie Become Human",
+        "BEM Become Human",
+        "Bem Movie",
+        "Bem il film",
+        "Bem film ita",
+        "Bem movie ita",
+        "BEM BecomeHuman",
+        "Bem beccom human",
+        "Bem movie becomehuman",
+        "Bem anime film",
+        "Bem movie eng"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "dragon s dogma": {
+      "key": "dragon s dogma",
+      "title": "Dragon's Dogma",
+      "jtitle": "Dragon's Dogma",
+      "aliases": [
+        "Dragons Dogma",
+        "Dragon Dogma",
+        "Dragons Dogma Netflix",
+        "Dragon s Dogma anime",
+        "Dragons Dogma serie",
+        "Dragon dogmma",
+        "Dragons dogma serie ita",
+        "Dragons Dogma ita",
+        "Dragon sDogma",
+        "DragonsDogma"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "chuan shu zijiu zhinan": {
+      "key": "chuan shu zijiu zhinan",
+      "title": "Chuan Shu Zijiu Zhinan",
+      "jtitle": "Scumbag System",
+      "aliases": [
+        "The Scum Villain s Self-Saving System",
+        "Scum Villain",
+        "SVSSS",
+        "Cuan shu zijiu zhinan",
+        "Scum villain system",
+        "Chuan shu zijiu",
+        "Scumbag system anime",
+        "Scum villain ita",
+        "Chuan shu zijiu zinan"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "gekidol": {
+      "key": "gekidol",
+      "title": "Gekidol",
+      "jtitle": "Gekidol",
+      "aliases": [
+        "Gekidoru",
+        "Gekidoll",
+        "Gekidol anime",
+        "Gekidol serie",
+        "Gekidol ita",
+        "Gekidol sub",
+        "Gekidoll anime",
+        "Gekidol sub ita",
+        "Gekidolo"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "la stella della senna il tulipano nero": {
+      "key": "la stella della senna il tulipano nero",
+      "title": "La Stella della Senna - Il Tulipano Nero",
+      "jtitle": "La Seine no Hoshi",
+      "aliases": [
+        "La Stella della Senna",
+        "Il Tulipano Nero",
+        "La stella della senna anime",
+        "Tulipano nero anime",
+        "La stella della sena",
+        "Stella della senna",
+        "Il tulipano nero serie",
+        "La seine no hoshi ita",
+        "Tulipano nero vecchio anime"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "anche se il mondo finisse domani": {
+      "key": "anche se il mondo finisse domani",
+      "title": "Anche Se Il Mondo Finisse Domani",
+      "jtitle": "Ashita Sekai ga Owaru toshitemo",
+      "aliases": [
+        "The Relative Worlds",
+        "Anche se il mondo finisse",
+        "Ashita sekai ga owaru",
+        "Anche se il mondo finisse domani film",
+        "Anche se il mondo finisse domani ita",
+        "Ashita sekai ga owaru toshitemo ita",
+        "Mondo finisse domani anime",
+        "Ashita sekai ga owaru toshitemo film"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "sayonara watashi no cramer": {
+      "key": "sayonara watashi no cramer",
+      "title": "Sayonara Watashi no Cramer",
+      "jtitle": "Farewell, My Dear Cramer",
+      "aliases": [
+        "Farewell My Dear Cramer",
+        "Sayonara watashi no kramer",
+        "Sayonara watashi no cramer anime",
+        "Sayonara watashi no cramer ita",
+        "Sayonara no cramer",
+        "Watashi no cramer",
+        "Sayonara watashi no kramer ita",
+        "Sayonara watashi no cramer sub",
+        "Farewell my dear cramer anime"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "wixoss diva a live": {
+      "key": "wixoss diva a live",
+      "title": "WIXOSS DIVA(A)LIVE",
+      "jtitle": "WIXOSS DIVA (A) LIVE",
+      "aliases": [
+        "WIXOSS DIVA A LIVE",
+        "Wixoss Diva Alive",
+        "Wixoss Diva",
+        "Wixoss Diva A Live anime",
+        "Wixoss Diva A Live ita",
+        "Wixoss 5",
+        "Wixoss quinta stagione",
+        "Wixoss Diva A Live sub",
+        "Wixoss divaalive",
+        "Wixoss diva a live sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "k seven stories movie 2 side blue tenrou no gotoku": {
+      "key": "k seven stories movie 2 side blue tenrou no gotoku",
+      "title": "K: Seven Stories Movie 2 - Side:Blue - Tenrou no Gotoku",
+      "jtitle": "K: SEVEN STORIES \"SIDE:BLUE - Sirius - \"",
+      "aliases": [
+        "K Seven Stories Side Blue",
+        "K Seven Stories Side Blue Tenrou no Gotoku",
+        "K Project Side Blue",
+        "K Seven Stories movie 2",
+        "K Seven Stories Side Blue Tenrou",
+        "K Seven Stories Side:Blue",
+        "K Project film",
+        "K Seven Stories 2",
+        "K side blue tenrou no gotoku",
+        "K Seven Stories movie 2 ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:20.547Z"
     }
   },
   "searchIndex": {},
@@ -69119,6 +69648,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796725100586-6tr2w",
+      "timestamp": "2026-12-08T10:18:20.547Z",
+      "section": "anime",
+      "summary": "Indicizzate 3679 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796725076165-74z41",
       "timestamp": "2026-12-08T10:17:56.126Z",
@@ -69412,12 +69947,6 @@
       "timestamp": "2026-12-07T10:42:49.931Z",
       "section": "anime",
       "summary": "Indicizzate 3074 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796640063156-cjwfz",
-      "timestamp": "2026-12-07T10:41:03.117Z",
-      "section": "anime",
-      "summary": "Indicizzate 3024 serie uniche con alias ed errori AI"
     }
   ]
 }
