@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 471,
-  "updatedAt": "2026-12-08T21:31:57.262Z",
+  "version": 472,
+  "updatedAt": "2026-12-08T21:42:07.778Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T21:03:57.438Z",
@@ -70678,7 +70678,7 @@
         "No Doubt in Us Season 2",
         "两不疑 第二季"
       ],
-      "updatedAt": "2026-12-08T21:31:57.312Z"
+      "updatedAt": "2026-12-08T21:42:07.777Z"
     },
     "deji meets girl": {
       "key": "deji meets girl",
@@ -76291,6 +76291,12 @@
   },
   "changelog": [
     {
+      "id": "1796766127825-2u8su",
+      "timestamp": "2026-12-08T21:42:07.778Z",
+      "section": "anime",
+      "summary": "Aggiornati 11 alias per la serie \"No Doubt In Us\""
+    },
+    {
       "id": "1796765517312-3habw",
       "timestamp": "2026-12-08T21:31:57.262Z",
       "section": "anime",
@@ -76583,12 +76589,6 @@
       "timestamp": "2026-12-08T10:13:56.494Z",
       "section": "anime",
       "summary": "Indicizzate 3499 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796724810592-54unm",
-      "timestamp": "2026-12-08T10:13:30.553Z",
-      "section": "anime",
-      "summary": "Indicizzate 3469 serie uniche con alias ed errori AI"
     }
   ]
 }
