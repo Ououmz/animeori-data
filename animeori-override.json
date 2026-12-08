@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 372,
-  "updatedAt": "2026-12-08T03:52:35.174Z",
+  "version": 373,
+  "updatedAt": "2026-12-08T03:52:47.442Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -144,11 +144,6 @@
         "Kanojo no Tomdachi",
         "Kanojo no Tomodchi"
       ]
-    },
-    "mar-marchen-awakens-romance-ita.BNESr": {
-      "slug": "mar-marchen-awakens-romance-ita.BNESr",
-      "updatedAt": "2026-12-08T03:52:18.733Z",
-      "hidden": false
     }
   },
   "seriesAliases": {
@@ -64273,6 +64268,12 @@
   },
   "changelog": [
     {
+      "id": "1796701967500-nzcjq",
+      "timestamp": "2026-12-08T03:52:47.442Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"mar-marchen-awakens-romance-ita.BNESr\""
+    },
+    {
       "id": "1796701955218-waxo8",
       "timestamp": "2026-12-08T03:52:35.174Z",
       "section": "anime",
@@ -64565,12 +64566,6 @@
       "timestamp": "2026-12-07T10:37:48.054Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"one-piece-ita.d5nahE\""
-    },
-    {
-      "id": "1796639849765-nu6ee",
-      "timestamp": "2026-12-07T10:37:29.741Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W\""
     }
   ]
 }
