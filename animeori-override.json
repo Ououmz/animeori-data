@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 442,
-  "updatedAt": "2026-12-08T12:36:44.660Z",
+  "version": 443,
+  "updatedAt": "2026-12-08T13:00:12.235Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
-    "hero": "2026-12-08T12:35:07.380Z",
-    "home": "2026-12-08T12:36:29.943Z",
+    "hero": "2026-12-08T13:00:12.276Z",
+    "home": "2026-12-08T13:00:12.276Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -75311,68 +75311,7 @@
   },
   "searchIndex": {},
   "uploadedVideos": {},
-  "customAnime": [
-    {
-      "title": "Urusei Yatsura",
-      "jtitle": "うる星やつら",
-      "slug": "urusei-yatsura",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1293-XmAkK3xVNmQh.jpg",
-      "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
-      "type": "TV",
-      "year": "1981",
-      "releaseDate": "14 Ottobre 1981",
-      "season": "Autunno",
-      "studio": "Studio Pierrot",
-      "duration": "25 min",
-      "totalEpisodes": "195",
-      "episodeId": "anime-srv-1-ep-1-mxeon2m3",
-      "episodeLabel": "Ep 1",
-      "status": "Terminato",
-      "rating": "7.4",
-      "audio": "Giapponese",
-      "malUrl": "https://myanimelist.net/anime/1293",
-      "anilistUrl": "https://anilist.co/anime/1293",
-      "genres": [
-        "Commedia",
-        "Drammatico",
-        "Sentimentale",
-        "Fantascienza",
-        "Slice of Life"
-      ],
-      "isDub": false,
-      "searchAliases": [
-        "Those Obnoxious Aliens",
-        "Lum the Invader Girl",
-        "The Return of Lum",
-        "Lamu",
-        "Lamù",
-        "Turma do Barulho"
-      ],
-      "servers": [
-        {
-          "id": "srv-1",
-          "name": "Server Principale",
-          "type": "mp4",
-          "episodes": [
-            {
-              "episodeId": "anime-srv-1-ep-1-mxeon2m3",
-              "episodeNum": "1",
-              "title": "Ep 1",
-              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_001.mp4",
-              "isDirectMp4": false,
-              "episodeKind": "normal"
-            }
-          ]
-        }
-      ],
-      "showInLatest": true,
-      "showInNewest": true,
-      "showInHero": false,
-      "createdAt": "2026-12-08T12:36:29.611Z",
-      "updatedAt": "2026-12-08T12:36:29.695Z"
-    }
-  ],
+  "customAnime": [],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -75381,71 +75320,9 @@
   },
   "homeOverrides": {
     "hiddenLatestSlugs": [],
-    "pinnedLatestItems": [
-      {
-        "title": "Urusei Yatsura",
-        "jtitle": "うる星やつら",
-        "slug": "urusei-yatsura",
-        "episodeId": "anime-srv-1-ep-1-mxeon2m3",
-        "episodeLabel": "Ep 1",
-        "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-        "type": "TV",
-        "year": "1981",
-        "genres": [
-          "Commedia",
-          "Drammatico",
-          "Sentimentale",
-          "Fantascienza",
-          "Slice of Life"
-        ],
-        "duration": "25 min",
-        "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
-        "status": "Terminato",
-        "rating": "7.4",
-        "isDub": false,
-        "searchAliases": [
-          "Those Obnoxious Aliens",
-          "Lum the Invader Girl",
-          "The Return of Lum",
-          "Lamu",
-          "Lamù",
-          "Turma do Barulho"
-        ]
-      }
-    ],
+    "pinnedLatestItems": [],
     "hiddenNewestSlugs": [],
-    "pinnedNewestItems": [
-      {
-        "title": "Urusei Yatsura",
-        "jtitle": "うる星やつら",
-        "slug": "urusei-yatsura",
-        "episodeId": "anime-srv-1-ep-1-mxeon2m3",
-        "episodeLabel": "Ep 1",
-        "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-        "type": "TV",
-        "year": "1981",
-        "genres": [
-          "Commedia",
-          "Drammatico",
-          "Sentimentale",
-          "Fantascienza",
-          "Slice of Life"
-        ],
-        "duration": "25 min",
-        "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
-        "status": "Terminato",
-        "rating": "7.4",
-        "isDub": false,
-        "searchAliases": [
-          "Those Obnoxious Aliens",
-          "Lum the Invader Girl",
-          "The Return of Lum",
-          "Lamu",
-          "Lamù",
-          "Turma do Barulho"
-        ]
-      }
-    ],
+    "pinnedNewestItems": [],
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
@@ -75473,6 +75350,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796734812276-15235",
+      "timestamp": "2026-12-08T13:00:12.235Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
+    },
     {
       "id": "1796733404696-kyl72",
       "timestamp": "2026-12-08T12:36:44.660Z",
@@ -75764,12 +75647,6 @@
     {
       "id": "1796700355608-1qrit",
       "timestamp": "2026-12-08T03:25:55.586Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"lamu\""
-    },
-    {
-      "id": "1796700347196-rmqfa",
-      "timestamp": "2026-12-08T03:25:47.174Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"lamu\""
     }
