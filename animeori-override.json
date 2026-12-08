@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 391,
-  "updatedAt": "2026-12-08T10:14:45.284Z",
+  "version": 394,
+  "updatedAt": "2026-12-08T10:15:19.677Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -67437,6 +67437,560 @@
         "Cencoroll 1 2"
       ],
       "updatedAt": "2026-12-08T10:14:45.284Z"
+    },
+    "araiso private high school student council executive committee": {
+      "key": "araiso private high school student council executive committee",
+      "title": "Araiso Private High School Student Council Executive Committee",
+      "jtitle": "Shiritsu Araiso Koutougakkou Seitokai Shikkoubu",
+      "aliases": [
+        "Araiso High School Council",
+        "Araiso Seitokai",
+        "Araiso Shikkoubu",
+        "Araiso Private High School",
+        "Araiso Executive Committee",
+        "Shiritsu Araiso",
+        "Araiso School Council",
+        "Araiso Private High School Student Council",
+        "Araiso Private High School Seitokai",
+        "Araiso student council",
+        "Araiso"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "super seisyun brothers": {
+      "key": "super seisyun brothers",
+      "title": "Super Seisyun Brothers",
+      "jtitle": "Super Seisyun Brothers",
+      "aliases": [
+        "Super Seishun Brothers",
+        "Super Seisyun",
+        "SSB",
+        "Super Seishun",
+        "Seisyun Brothers",
+        "Super Seiyun Brothers",
+        "Super Seisun Brothers",
+        "Super Seishun Brother",
+        "S S B anime",
+        "Seishun Brothers",
+        "Superseisyun"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "arrietty il mondo segreto sotto il pavimento": {
+      "key": "arrietty il mondo segreto sotto il pavimento",
+      "title": "Arrietty - Il mondo segreto sotto il pavimento",
+      "jtitle": "Karigurashi no Arrietty",
+      "aliases": [
+        "Arrietty",
+        "Il mondo segreto sotto il pavimento",
+        "Arrietty Ghibli",
+        "Arrietty il mondo segreto",
+        "Arriety",
+        "Arietti",
+        "Arrieti il mondo segreto",
+        "Karigurashi no Arietti",
+        "Arrietty il piccolo mondo",
+        "Arrietti",
+        "Il mondo segreto"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "metropolis": {
+      "key": "metropolis",
+      "title": "Metropolis",
+      "jtitle": "Metropolis",
+      "aliases": [
+        "Metropolis film",
+        "Metropolis anime",
+        "Metropolis Osamu Tezuka",
+        "Metropoli",
+        "Metropoliss",
+        "Metropolis 2001",
+        "Metropolis movie",
+        "Film Metropolis",
+        "Metropollis",
+        "Metropoli anime",
+        "Metropolis sci-fi",
+        "Metropolis Ghibli"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "mary e il fiore della strega": {
+      "key": "mary e il fiore della strega",
+      "title": "Mary e il fiore della strega",
+      "jtitle": "Mary to Majo no Hana",
+      "aliases": [
+        "Mary e il fiore",
+        "Mary e il fiore della strega anime",
+        "Mary e il fiore strega",
+        "Mary and the Witch's Flower",
+        "Mari e il fiore della strega",
+        "Mary e la strega",
+        "Mary e il fiore della strega film",
+        "Majo no Hana",
+        "Mary strega",
+        "Mari e la strega",
+        "Il fiore della strega"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "la tartaruga rossa": {
+      "key": "la tartaruga rossa",
+      "title": "La tartaruga rossa",
+      "jtitle": "The Red Turtle",
+      "aliases": [
+        "Red Turtle",
+        "La tartaruga rossa film",
+        "Tartaruga rossa",
+        "La tartartuga rossa",
+        "Tartaruga rossa anime",
+        "Red Turtle Ghibli",
+        "La tartaruga rossa Ghibli",
+        "The Red Turtle film",
+        "La tartaruga rossa film ghibli",
+        "Tartaruga rossa movie",
+        "Red Turtle anime"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "nausicaa della valle del vento": {
+      "key": "nausicaa della valle del vento",
+      "title": "Nausicaä della Valle del Vento",
+      "jtitle": "Kaze no Tani no Nausicaä",
+      "aliases": [
+        "Nausicaa",
+        "Kaze no Tani no Nausicaa",
+        "Nausicaa della valle",
+        "Nausicaa valle del vento",
+        "Nausicaa del vento",
+        "Nausica",
+        "Nausica della valle",
+        "Nausicaa film",
+        "Nausicaa anime",
+        "Nausicaa Ghibli",
+        "Nausicaa Kaze no Tani",
+        "Nausikaa"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "princess princess": {
+      "key": "princess princess",
+      "title": "Princess Princess",
+      "jtitle": "Princess Princess",
+      "aliases": [
+        "Princess Princess anime",
+        "Principe Princess",
+        "Princess Princess serie",
+        "Princess Princess J-drama",
+        "Princess Princess manga",
+        "Prinsses Princess",
+        "Princess Princess anime ita",
+        "Principess Princess",
+        "Puri Puri",
+        "Princess Princess anime 2006",
+        "Princess Princess anime series",
+        "Princess Princess full"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "michiko to hatchin": {
+      "key": "michiko to hatchin",
+      "title": "Michiko to Hatchin",
+      "jtitle": "Michiko & Hatchin",
+      "aliases": [
+        "Michiko e Hatchin",
+        "Michiko to Hachin",
+        "Michiko e Hachin",
+        "Michiko and Hatchin",
+        "Mitchiko to Hatchin",
+        "Michiko Hatchin",
+        "Michiko to Hatchin anime",
+        "Michiko to Hatchin sub",
+        "Michiko to Hatchin ita",
+        "Michiko to Hatchin serie",
+        "Michiko e Hatchin anime"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "mutsu enmei ryuu gaiden shura no toki": {
+      "key": "mutsu enmei ryuu gaiden shura no toki",
+      "title": "Mutsu Enmei Ryuu Gaiden: Shura no Toki",
+      "jtitle": "Time of Shura",
+      "aliases": [
+        "Shura no Toki",
+        "Mutsu Enmei Ryuu",
+        "Shura no Toki anime",
+        "Mutsu Enmei Ryu",
+        "Shura no Toki gaiden",
+        "Mutsu Enmei",
+        "Shura no Toki ita",
+        "Shura no toki serie",
+        "Shura no Toki sub",
+        "Mutsu Enmei Ryuu Shura no Toki",
+        "Mutsu Enmei Ryu Gaiden"
+      ],
+      "updatedAt": "2026-12-08T10:14:54.974Z"
+    },
+    "tales of symphonia the animation sylvarant hen": {
+      "key": "tales of symphonia the animation sylvarant hen",
+      "title": "Tales of Symphonia The Animation: Sylvarant-hen",
+      "jtitle": "Tales of Symphonia The Animation: Sylvarant-hen",
+      "aliases": [
+        "Tales of Symphonia Sylvarant",
+        "Tales of Symphonia OVA",
+        "Tales of Symphonia Sylvarant Hen",
+        "Tales of Sinfonia",
+        "Tales of Symphonia parte 1",
+        "Tales of Symphonia Sylvaranthen",
+        "Tales of Symphonia anime",
+        "Tales of Symphonia 1",
+        "Symphonia Sylvarant",
+        "Tales of Sinfonia Sylvarant"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "tales of symphonia the animation tethe alla hen": {
+      "key": "tales of symphonia the animation tethe alla hen",
+      "title": "Tales of Symphonia The Animation: Tethe'alla-hen",
+      "jtitle": "Tales of Symphonia The Animation: Tethe'alla-hen",
+      "aliases": [
+        "Tales of Symphonia Tethealla",
+        "Tales of Symphonia Tethealla Hen",
+        "Tales of Symphonia serie 2",
+        "Tethealla Hen",
+        "Tales of Symphonia parte 2",
+        "Tales of Sinfonia Tethealla",
+        "Tales of Symphonia tethe-alla",
+        "Tales of Symphonia tetheallahen",
+        "Symphonia Tethealla",
+        "Tales of Symphonia Tetealla"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "tales of symphonia the animation sekai tougou hen": {
+      "key": "tales of symphonia the animation sekai tougou hen",
+      "title": "Tales of Symphonia The Animation: Sekai Tougou-hen",
+      "jtitle": "Tales of Symphonia The Animation: Sekai Tougou-hen",
+      "aliases": [
+        "Tales of Symphonia Sekai Tougou",
+        "Tales of Symphonia Sekai Tougou Hen",
+        "Tales of Symphonia finale",
+        "Tales of Symphonia capitolo finale",
+        "Sekai Tougou Hen",
+        "Tales of Sinfonia Sekai Tougou",
+        "Tales of Symphonia sekaitougo",
+        "Tales of Symphonia sekaitougouhen",
+        "Symphonia Sekai Tougou",
+        "Tales of Symphonia 3"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "gifuu doudou kanetsugu to keiji": {
+      "key": "gifuu doudou kanetsugu to keiji",
+      "title": "Gifuu Doudou!!: Kanetsugu to Keiji",
+      "jtitle": "Gifu Dodo!! Kanetsugu and Keiji",
+      "aliases": [
+        "Gifuu Doudou",
+        "Gifu Dodo",
+        "Gifuu Doudou Kanetsugu to Keiji",
+        "Gifudodo",
+        "Gifuu Dodo",
+        "Gifu Doudou Kanetsugu to Keiji",
+        "Gifu Dodo Kanetsugu",
+        "Gifuu Doudou Keiji",
+        "Gifuu Dodo anime",
+        "Gifu Dodo serie"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "kamikaze kaitou jeanne": {
+      "key": "kamikaze kaitou jeanne",
+      "title": "Kamikaze Kaitou Jeanne",
+      "jtitle": "Kamikaze Kaitou Jeanne",
+      "aliases": [
+        "Kaitou Jeanne",
+        "Kamikaze Jeanne",
+        "Jeanne ladra del vento",
+        "Kamikaze Kaito Jeanne",
+        "Kamikaze Kaitou Jean",
+        "Kamikaze Jeane",
+        "Kaitou Janne",
+        "Kamikase Kaitou Jeanne",
+        "Kaito Jeanne"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "gokujo gokurakuin joshikou ryou monogatari": {
+      "key": "gokujo gokurakuin joshikou ryou monogatari",
+      "title": "Gokujo.: Gokurakuin Joshikou Ryou Monogatari",
+      "jtitle": "Gokujo.: Gokurakuin Joshikou Ryou Monogatari",
+      "aliases": [
+        "Gokujo",
+        "Gokujo Gokurakuin",
+        "Gokujo anime",
+        "Gokurakuin Joshikou",
+        "Gokujo Ryou Monogatari",
+        "Gokujo Gokurakuin Joshiko",
+        "Gokujo serie",
+        "Gokujo scolastico",
+        "Gokujo comedy",
+        "Gokujo ryou"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "blue drop": {
+      "key": "blue drop",
+      "title": "Blue Drop",
+      "jtitle": "Blue Drop: Tenshi-tachi no Gikyoku",
+      "aliases": [
+        "Blue Drop Tenshi-tachi no Gikyoku",
+        "Blue Drop Tenshi",
+        "Blue Drop anime",
+        "Blue Drop Gikyoku",
+        "Bluedrop",
+        "Blue Drop serie",
+        "Blue Drop Tenshitachi",
+        "Blue Drop fantascienza",
+        "Blue Drop storia"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "rahxephon": {
+      "key": "rahxephon",
+      "title": "RahXephon",
+      "jtitle": "RahXephon",
+      "aliases": [
+        "Rah Zephon",
+        "Rahxephoon",
+        "Raxefon",
+        "Rahxephon anime",
+        "Rahxephon serie",
+        "Rahxephon film",
+        "Ra xephon",
+        "Rahxephon mecha",
+        "Rahxephon robot"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "porco rosso": {
+      "key": "porco rosso",
+      "title": "Porco Rosso",
+      "jtitle": "Kurenai no Buta",
+      "aliases": [
+        "Porco Rosso Studio Ghibli",
+        "Porco Rosso film",
+        "Porco Rosso Miyazaki",
+        "PorcoRoso",
+        "Porco Rosso ITA",
+        "Kurenai no Buta film",
+        "Il maiale pilota",
+        "Porco Rosso anime"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "basilisk kouga ninpou chou": {
+      "key": "basilisk kouga ninpou chou",
+      "title": "Basilisk: Kouga Ninpou Chou",
+      "jtitle": "Basilisk: Kouga Ninpou Chou",
+      "aliases": [
+        "Basilisk",
+        "Basilisk Kouga Ninpou Chou",
+        "Basilisk Kouga",
+        "Basilisk Ninpou Chou",
+        "Basilisk anime",
+        "Basilisk serie",
+        "Basilisco",
+        "Basilisk ninjutsu",
+        "Basilisk Koga",
+        "Basilisk kouga ninpo chou",
+        "Basilisk ninpo"
+      ],
+      "updatedAt": "2026-12-08T10:15:03.233Z"
+    },
+    "kono minikuku mo utsukushii sekai": {
+      "key": "kono minikuku mo utsukushii sekai",
+      "title": "Kono Minikuku mo Utsukushii Sekai",
+      "jtitle": "This Ugly Yet Beautiful World",
+      "aliases": [
+        "Kono Minikuku",
+        "Konominikukumo Utsukushii Sekai",
+        "Kono Minikumo Utsukushii Sekai",
+        "Kono Minikuku mo Utsukushi Sekai",
+        "Ugly Yet Beautiful World",
+        "Kono Minikuku mo",
+        "This Ugly Beautiful World",
+        "Kono Minikuku mo Utsukushii",
+        "Kono Minikuku mo Utsukushii Sekai anime"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "soukihei md geist": {
+      "key": "soukihei md geist",
+      "title": "Soukihei MD Geist",
+      "jtitle": "Soukihei MD Geist",
+      "aliases": [
+        "MD Geist",
+        "Sokihei MD Geist",
+        "Soukihei Mdgeist",
+        "Md Geist Soukihei",
+        "Soukihei Md Geyst",
+        "Md Geis",
+        "Soukihei MD Geist anime",
+        "Md Geist serie",
+        "MD Geist OAV"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "md geist ii death force": {
+      "key": "md geist ii death force",
+      "title": "MD Geist II: Death Force",
+      "jtitle": "MD Geist II: Death Force",
+      "aliases": [
+        "MD Geist II Death Force",
+        "MD Geist 2",
+        "MD Geist Death Force",
+        "MD Geist II",
+        "Md Geist 2 Death Force",
+        "Md Geis 2",
+        "Death Force MD Geist",
+        "MD Geist II Deathforce",
+        "MD Geist 2 Deathforce",
+        "Mdgeist 2",
+        "MD Geist II Death Force anime",
+        "Md Geist due Death Force"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "kage kara mamoru": {
+      "key": "kage kara mamoru",
+      "title": "Kage kara Mamoru",
+      "jtitle": "Guardian Ninja Mamoru",
+      "aliases": [
+        "Kagekara Mamoru",
+        "Kage kara Mamoro",
+        "Kagekara Mamoro",
+        "Kage kara Mamoru anime",
+        "Kage kara",
+        "Mamoru Kage kara",
+        "Kage kara Mamoru ita",
+        "Kage kara Mamoru sub",
+        "Kagekara Mamoru serie",
+        "Kage kara Mamoru sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "uta kata": {
+      "key": "uta kata",
+      "title": "Uta∽Kata",
+      "jtitle": "Utakata",
+      "aliases": [
+        "Uta Kata",
+        "Uta-Kata",
+        "Uta kata anime",
+        "Uta kata serie",
+        "Utakata anime",
+        "Uta kata ita",
+        "Uta kata sub",
+        "Uta kata sub ita",
+        "Uta kata ep",
+        "Uta kata complet",
+        "Uta kata streaming"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "fantastic children": {
+      "key": "fantastic children",
+      "title": "Fantastic Children",
+      "jtitle": "Fantastic Children",
+      "aliases": [
+        "Fantasic Children",
+        "Fantastic Children anime",
+        "Fantastic Children ita",
+        "Fantastic Children sub",
+        "Fantastic Children serie",
+        "Fantasic Children anime",
+        "Fantastic Child",
+        "Fantastic Children sub ita",
+        "Fantastic Children streaming",
+        "Fantastic Children complet",
+        "Fanstatic Children"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "the third aoi hitomi no shoujo": {
+      "key": "the third aoi hitomi no shoujo",
+      "title": "The Third: Aoi Hitomi no Shoujo",
+      "jtitle": "The Third: Aoi Hitomi no Shoujo",
+      "aliases": [
+        "The Third Aoi Hitomi no Shoujo",
+        "The Third",
+        "Aoi Hitomi no Shoujo",
+        "The Third Aoi Hitomi",
+        "The Third anime",
+        "The Third Aoi Hitomi no Shoujo ita",
+        "The Third Aoi Hitomi no Shoujo sub",
+        "The Third Aoi Hitomi no Shojo",
+        "The Third Aoi Hitomi no Shoujo streaming",
+        "The Third Aoi Hitomi no Shoujo serie",
+        "The Third serie"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "blue dragon": {
+      "key": "blue dragon",
+      "title": "Blue Dragon",
+      "jtitle": "Blue Dragon",
+      "aliases": [
+        "Blue Dragon anime",
+        "Blue Dragon ita",
+        "Blue Dragon sub",
+        "Blue Dragon serie",
+        "Blue Dragon streaming",
+        "Blu Dragon",
+        "Blue Drago",
+        "Blue Dragon completo",
+        "Blue Dragon sub ita",
+        "Blue Dragon episodi",
+        "Blue Dragon Italia"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "erementar gerad": {
+      "key": "erementar gerad",
+      "title": "Erementar Gerad",
+      "jtitle": "Elemental Gelade",
+      "aliases": [
+        "Erementar Gerard",
+        "Elemental Gerad",
+        "Erementar Gerad anime",
+        "Erementar Gerad ita",
+        "Erementar Gerad sub",
+        "Elemental Gelade anime",
+        "Erementar Gerad serie",
+        "Erementar Gerad sub ita",
+        "Erementar Gerad streaming",
+        "Erementar Gerard anime"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "mobile suit zeta gundam": {
+      "key": "mobile suit zeta gundam",
+      "title": "Mobile Suit Zeta Gundam",
+      "jtitle": "Mobile Suit Gundam ZZ",
+      "aliases": [
+        "Zeta Gundam",
+        "Mobile Suit Gundam Z",
+        "Mobile Suit Z Gundam",
+        "Z Gundam",
+        "Mobile Suit Zeta Gundam anime",
+        "Mobile Suit Zeta Gundam ita",
+        "Mobile Suit Zeta Gundam sub",
+        "Gundam Zeta",
+        "Zeta Gundam serie",
+        "Zeta Gundam sub ita",
+        "Mobile Suit Zeta Gundam streaming"
+      ],
+      "updatedAt": "2026-12-08T10:15:19.677Z"
     }
   },
   "searchIndex": {},
@@ -67480,6 +68034,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796724919712-gp9o1",
+      "timestamp": "2026-12-08T10:15:19.677Z",
+      "section": "anime",
+      "summary": "Indicizzate 3589 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796724885314-6cawn",
       "timestamp": "2026-12-08T10:14:45.284Z",
@@ -67773,12 +68333,6 @@
       "timestamp": "2026-12-07T10:39:43.395Z",
       "section": "json",
       "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796639978486-blghe",
-      "timestamp": "2026-12-07T10:39:38.464Z",
-      "section": "anime",
-      "summary": "Indicizzate 2965 serie uniche con alias ed errori AI"
     }
   ]
 }
