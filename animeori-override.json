@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 369,
-  "updatedAt": "2026-12-08T03:52:12.488Z",
+  "version": 370,
+  "updatedAt": "2026-12-08T03:52:13.276Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -152,6 +152,11 @@
       "isDub": false,
       "hidden": false,
       "featured": false
+    },
+    "mar-marchen-awakens-romance-ita.BNESr": {
+      "slug": "mar-marchen-awakens-romance-ita.BNESr",
+      "updatedAt": "2026-12-08T03:52:13.299Z",
+      "hidden": true
     }
   },
   "seriesAliases": {
@@ -64276,6 +64281,12 @@
   },
   "changelog": [
     {
+      "id": "1796701933299-n7e82",
+      "timestamp": "2026-12-08T03:52:13.276Z",
+      "section": "anime",
+      "summary": "Nascosto \"MaR - Märchen Awakens Romance (ITA)\" da AnimeOri"
+    },
+    {
       "id": "1796701932514-mqzns",
       "timestamp": "2026-12-08T03:52:12.488Z",
       "section": "anime",
@@ -64568,12 +64579,6 @@
       "timestamp": "2026-12-07T10:33:30.938Z",
       "section": "anime",
       "summary": "Indicizzate 2836 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796639456396-5l1y0",
-      "timestamp": "2026-12-07T10:30:56.371Z",
-      "section": "anime",
-      "summary": "Indicizzate 2766 serie uniche con alias ed errori AI"
     }
   ]
 }
