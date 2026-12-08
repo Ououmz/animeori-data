@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 366,
-  "updatedAt": "2026-12-08T03:50:49.544Z",
+  "version": 367,
+  "updatedAt": "2026-12-08T03:50:50.961Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -64276,6 +64276,12 @@
   },
   "changelog": [
     {
+      "id": "1796701850990-pb09t",
+      "timestamp": "2026-12-08T03:50:50.961Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"lamu\""
+    },
+    {
       "id": "1796701849590-g28lk",
       "timestamp": "2026-12-08T03:50:49.544Z",
       "section": "anime",
@@ -64568,12 +64574,6 @@
       "timestamp": "2026-12-07T10:30:09.447Z",
       "section": "json",
       "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796639352573-djpru",
-      "timestamp": "2026-12-07T10:29:12.542Z",
-      "section": "anime",
-      "summary": "Indicizzate 2698 serie uniche con alias ed errori AI"
     }
   ]
 }
