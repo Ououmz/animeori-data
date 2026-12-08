@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 449,
-  "updatedAt": "2026-12-08T13:10:28.027Z",
+  "version": 450,
+  "updatedAt": "2026-12-08T13:10:33.020Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
-    "hero": "2026-12-08T13:10:28.083Z",
-    "home": "2026-12-08T13:10:28.083Z",
+    "hero": "2026-12-08T13:10:33.048Z",
+    "home": "2026-12-08T13:10:33.048Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -77326,6 +77326,12 @@
   },
   "changelog": [
     {
+      "id": "1796735433048-jt9rp",
+      "timestamp": "2026-12-08T13:10:33.020Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
+    },
+    {
       "id": "1796735428084-1awze",
       "timestamp": "2026-12-08T13:10:28.027Z",
       "section": "anime",
@@ -77618,12 +77624,6 @@
       "timestamp": "2026-12-08T03:30:46.908Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Lamù\" (1 episodi)"
-    },
-    {
-      "id": "1796700411510-1hw78",
-      "timestamp": "2026-12-08T03:26:51.472Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"mar-marchen-awakens-romance-ita.BNESr\""
     }
   ]
 }
