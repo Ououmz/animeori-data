@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 423,
-  "updatedAt": "2026-12-08T10:24:57.022Z",
+  "version": 425,
+  "updatedAt": "2026-12-08T10:25:15.771Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -73171,6 +73171,376 @@
         "Muchu sa kimi ni"
       ],
       "updatedAt": "2026-12-08T10:24:57.022Z"
+    },
+    "brain powerd": {
+      "key": "brain powerd",
+      "title": "Brain Powerd",
+      "jtitle": "Brain Powerd",
+      "aliases": [
+        "Brain Powered",
+        "Brein Powerd",
+        "Brain Pawerd",
+        "Brain Power",
+        "Burein Pawado",
+        "BrainPowd",
+        "Brain Powerd Anime",
+        "Brain Powerd serie",
+        "BrainPowerd",
+        "Burein Pawaado"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "heroman": {
+      "key": "heroman",
+      "title": "Heroman",
+      "jtitle": "Heroman",
+      "aliases": [
+        "Hero Man",
+        "Heroman Stan Lee",
+        "Hiro Man",
+        "Heromann",
+        "Heroman anime",
+        "Heroman serie",
+        "Heroman ITA",
+        "Eroman",
+        "Heroman serie completa",
+        "Heroman sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "caro fratello": {
+      "key": "caro fratello",
+      "title": "Caro fratello",
+      "jtitle": "Oniisama e...",
+      "aliases": [
+        "Oniisama e",
+        "Caro Fratello anime",
+        "Caro Fratello serie",
+        "CaroFratello",
+        "Oniisama e anime",
+        "Caro Fratello Riyoko Ikeda",
+        "Caro Fratello sottotitoli",
+        "Caro Fratello ITA",
+        "Onisama e",
+        "Caro Fratello serie completa"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "eureka seven ao": {
+      "key": "eureka seven ao",
+      "title": "Eureka Seven AO: Jungfrau no Hanabana-tachi",
+      "jtitle": "Eureka Seven AO: Jungfrau no Hanabana-tachi",
+      "aliases": [
+        "Eureka Seven AO",
+        "Eureka 7 AO",
+        "Eureka Seven AO Jungfrau",
+        "Eureka Seven Astral Ocean",
+        "Eureka Seven AO anime",
+        "Eureka 7 Astral Ocean",
+        "Eureka Seven AO ITA",
+        "Eureka Seven AO serie",
+        "Eureka AO",
+        "Eureka Seven AO sub ita",
+        "Eureca Seven AO",
+        "Eureka Seven AO completa"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "eureka seven hi evolution": {
+      "key": "eureka seven hi evolution",
+      "title": "Eureka Seven Hi-Evolution 1",
+      "jtitle": "Koukyoushihen Eureka Seven Hi-Evolution 1",
+      "aliases": [
+        "Eureka Seven Hi-Evolution",
+        "Eureka Seven Hi Evolution",
+        "Eureka 7 Hi-Evolution",
+        "Hi-Evolution Eureka Seven",
+        "Eureka Seven Film",
+        "Eureka Seven Hi-Evolution anime",
+        "Eureka Seven HiEvolution",
+        "Eureka Seven Hi-Evolution ITA",
+        "Eureka Seven Hi-Evolution sub ita",
+        "Eureca Seven Hi-Evolution",
+        "Eureka Seven Hi-Evolution serie film"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "anemone eureka seven hi evolution": {
+      "key": "anemone eureka seven hi evolution",
+      "title": "Anemone: Eureka Seven Hi-Evolution",
+      "jtitle": "Koukyoushihen Eureka Seven Hi-Evolution 2: Anemone",
+      "aliases": [
+        "Anemone Eureka Seven",
+        "Anemone Eureka Seven Hi-Evolution",
+        "Eureka Seven Hi-Evolution 2",
+        "Anemone Film",
+        "Anemone Eureka Seven film",
+        "Anemone Eureka Seven anime",
+        "Anemone Eureka Seven ITA",
+        "Anemone Eureka Seven sub ita",
+        "Eureka Seven Anemone",
+        "Anemone Hi-Evolution",
+        "Anemone Eureka Seven serie",
+        "Anemone Eureka Seven 2"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "ozma": {
+      "key": "ozma",
+      "title": "Ozma",
+      "jtitle": "Ozma",
+      "aliases": [
+        "Ozma anime",
+        "Ozma Leiji Matsumoto",
+        "Ozma serie",
+        "Ozma serie completa",
+        "Ozma ITA",
+        "Ozma sub ita",
+        "Ossma",
+        "Ozma anime online",
+        "Ozma anime ita",
+        "Ozma serie tv"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "key the metal idol": {
+      "key": "key the metal idol",
+      "title": "Key the Metal Idol",
+      "jtitle": "Key the Metal Idol",
+      "aliases": [
+        "Key Metal Idol",
+        "Key the Metal Idol anime",
+        "Key the Metal Idol serie",
+        "Key the Metal Idol OAV",
+        "Key Metal Idol ITA",
+        "Key the Metal Idol sub ita",
+        "Kei the Metal Idol",
+        "Key the Metal Idol completa",
+        "Key Metal Idol anime",
+        "Key the Metal Idol serie completa"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "miyori s forest": {
+      "key": "miyori s forest",
+      "title": "Miyori's Forest",
+      "jtitle": "Miyori no Mori",
+      "aliases": [
+        "Miyoris Forest",
+        "Miyori no Mori anime",
+        "Miyori's Forest anime",
+        "Miyori no Mori film",
+        "Miyori's Forest ITA",
+        "Miyori's Forest sub ita",
+        "Miyori no Mori serie",
+        "Miori no Mori",
+        "Miyori's Forest film",
+        "Miyori no Mori ITA"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "five numbers": {
+      "key": "five numbers",
+      "title": "Five Numbers",
+      "jtitle": "Norageki",
+      "aliases": [
+        "Five Numbers anime",
+        "Norageki anime",
+        "Five Numbers OAV",
+        "Five Numbers serie",
+        "Norageki ITA",
+        "Five Numbers sub ita",
+        "5 Numbers",
+        "Five Numbers completa",
+        "Norageki sub ita",
+        "Five Numbers anime online"
+      ],
+      "updatedAt": "2026-12-08T10:25:07.066Z"
+    },
+    "pugyuru": {
+      "key": "pugyuru",
+      "title": "Pugyuru",
+      "jtitle": "Pugyuru",
+      "aliases": [
+        "Pugiuru",
+        "Pugiuru anime",
+        "Pugyuru serie",
+        "Pugiru",
+        "Pugyuru sub",
+        "Pugyuru ita",
+        "Pugyuru streaming",
+        "Pugyuru ep",
+        "Pugyuru watch",
+        "Pugyuru ita sub",
+        "Puguru"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "bird s song": {
+      "key": "bird s song",
+      "title": "Bird's Song",
+      "jtitle": "Tori no Uta",
+      "aliases": [
+        "Birds Song",
+        "Bird Song",
+        "Tori no Uta anime",
+        "Tori no Uta sub",
+        "Bird s song streaming",
+        "Bird song ita",
+        "Birds song sub",
+        "Tori no uta ita",
+        "Birdsong",
+        "Tori no Uta ep"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "di gi charat winter garden": {
+      "key": "di gi charat winter garden",
+      "title": "Di Gi Charat: Winter Garden",
+      "jtitle": "Winter Garden",
+      "aliases": [
+        "Di Gi Charat Winter Garden",
+        "Di Gi Charat",
+        "Dijicharato",
+        "Winter Garden anime",
+        "Di Gi Charat Garden",
+        "Di Gi Charat winter",
+        "Di Gi Charat sub",
+        "Di gi charat ita",
+        "Di gi charat streaming",
+        "Winter garden sub",
+        "Dijicharat"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "kite liberator": {
+      "key": "kite liberator",
+      "title": "Kite Liberator",
+      "jtitle": "Kite Liberator",
+      "aliases": [
+        "Kite Liberator anime",
+        "Kite Liberator sub",
+        "Kite Liberator ita",
+        "Kite liberator streaming",
+        "Kite lib",
+        "Kite 2",
+        "Kite film",
+        "Kite liberator ep",
+        "Kite liberetor",
+        "Kite libarator",
+        "Kite liberator full"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "marvel future avengers": {
+      "key": "marvel future avengers",
+      "title": "Marvel Future Avengers",
+      "jtitle": "Marvel Future Avengers",
+      "aliases": [
+        "Future Avengers",
+        "Marvel Avengers",
+        "Marvel Future Avengers anime",
+        "Future avengers sub",
+        "Marvel future avengers ita",
+        "Marvel future avengers streaming",
+        "Future avengers ita",
+        "Marvel avengers anime",
+        "Marvel future avengers ep",
+        "Future avengers series",
+        "Marvel future avengers watch"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "don t give up": {
+      "key": "don t give up",
+      "title": "Don't Give Up",
+      "jtitle": "Wuliao Jiu Wanjie",
+      "aliases": [
+        "Dont Give Up",
+        "Don t give up anime",
+        "Don t give up sub",
+        "Wuliao jiu wanjie sub",
+        "Dont give up ita",
+        "Don t give up streaming",
+        "Don t give up ep",
+        "Wuliao jiu wanjie anime",
+        "Dont give up series",
+        "Dont giveup"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "electromagnetic girlfriend": {
+      "key": "electromagnetic girlfriend",
+      "title": "Electromagnetic Girlfriend",
+      "jtitle": "Denpa-teki na Kanojo",
+      "aliases": [
+        "Denpa teki na kanojo",
+        "Electromagnetic girlfriend anime",
+        "Denpa teki na kanojo sub",
+        "Electromagnetic girlfriend sub",
+        "Electromagnetic girlfriend ita",
+        "Electromagnetic girlfriend streaming",
+        "Denpa teki na kanojo ita",
+        "Electromagnetic girlfriend ep",
+        "Denpa teki na kanojo watch",
+        "Electromagnetic girfriend"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "the good witch of the west": {
+      "key": "the good witch of the west",
+      "title": "The Good Witch Of The West",
+      "jtitle": "Nishi no Yoki Majo: Astraea Testament",
+      "aliases": [
+        "Nishi no Yoki Majo",
+        "Astraea Testament",
+        "Good Witch Of The West",
+        "Nishi no yoki majo anime",
+        "The good witch of the west anime",
+        "Good witch of the west sub",
+        "The good witch of the west ita",
+        "Good witch of the west streaming",
+        "Good witch of the west ep",
+        "Nishi no yoki majo sub",
+        "The good witch of west"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "binan koukou chikyuu bouei bu haikara": {
+      "key": "binan koukou chikyuu bouei bu haikara",
+      "title": "Binan Koukou Chikyuu Bouei-bu Haikara",
+      "jtitle": "Cute High Earth Defense Club Haikara",
+      "aliases": [
+        "Binan Koukou",
+        "Cute High Earth Defense Club",
+        "Binan koukou haikara",
+        "Binan koukou chikyuu bouei bu",
+        "Cute high earth defense",
+        "Binan koukou anime",
+        "Binan koukou sub",
+        "Binan koukou ita",
+        "Binan koukou streaming",
+        "Cute high haikara"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
+    },
+    "with you and the rain": {
+      "key": "with you and the rain",
+      "title": "With You and the Rain",
+      "jtitle": "Ame to Kimi to",
+      "aliases": [
+        "Ame to Kimi to anime",
+        "With you and the rain sub",
+        "With you and the rain ita",
+        "Ame to kimi to sub",
+        "Ame to kimi to ita",
+        "With you and the rain streaming",
+        "Ame to kimi to watch",
+        "With you and the rain ep",
+        "Ame to kimi to series",
+        "With you and the rain manga"
+      ],
+      "updatedAt": "2026-12-08T10:25:15.771Z"
     }
   },
   "searchIndex": {},
