@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 371,
-  "updatedAt": "2026-12-08T03:52:18.706Z",
+  "version": 372,
+  "updatedAt": "2026-12-08T03:52:35.174Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -144,14 +144,6 @@
         "Kanojo no Tomdachi",
         "Kanojo no Tomodchi"
       ]
-    },
-    "lamu": {
-      "slug": "lamu",
-      "updatedAt": "2026-12-08T03:43:55.097Z",
-      "status": "Finito",
-      "isDub": false,
-      "hidden": false,
-      "featured": false
     },
     "mar-marchen-awakens-romance-ita.BNESr": {
       "slug": "mar-marchen-awakens-romance-ita.BNESr",
@@ -64281,6 +64273,12 @@
   },
   "changelog": [
     {
+      "id": "1796701955218-waxo8",
+      "timestamp": "2026-12-08T03:52:35.174Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"lamu\""
+    },
+    {
       "id": "1796701938733-zfgud",
       "timestamp": "2026-12-08T03:52:18.706Z",
       "section": "anime",
@@ -64573,12 +64571,6 @@
       "timestamp": "2026-12-07T10:37:29.741Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W\""
-    },
-    {
-      "id": "1796639704681-6mevg",
-      "timestamp": "2026-12-07T10:35:04.665Z",
-      "section": "anime",
-      "summary": "Indicizzate 2876 serie uniche con alias ed errori AI"
     }
   ]
 }
