@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 357,
-  "updatedAt": "2026-12-08T03:31:18.168Z",
+  "version": 358,
+  "updatedAt": "2026-12-08T03:36:15.707Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -64221,9 +64221,10 @@
         "The Return of Lum",
         "Lamu",
         "Lamù",
-        "Turma do Barulho"
+        "Turma do Barulho",
+        "Urusei Yatsura"
       ],
-      "updatedAt": "2026-12-08T03:30:46.941Z"
+      "updatedAt": "2026-12-08T03:36:15.746Z"
     }
   },
   "searchIndex": {},
@@ -64263,7 +64264,8 @@
         "The Return of Lum",
         "Lamu",
         "Lamù",
-        "Turma do Barulho"
+        "Turma do Barulho",
+        "Urusei Yatsura"
       ],
       "servers": [
         {
@@ -64275,7 +64277,7 @@
               "episodeId": "lamu-srv-1-ep-1-mxe55mqc",
               "episodeNum": "1",
               "streamUrl": "https://animeunity.cv/episode-videos/90647/download?quality=1080",
-              "isDirectMp4": true
+              "isDirectMp4": false
             }
           ]
         }
@@ -64284,7 +64286,7 @@
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T03:30:46.621Z",
-      "updatedAt": "2026-12-08T03:30:46.738Z"
+      "updatedAt": "2026-12-08T03:36:15.530Z"
     }
   ],
   "heroOverrides": {
@@ -64325,6 +64327,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796700975747-j66wa",
+      "timestamp": "2026-12-08T03:36:15.707Z",
+      "section": "anime",
+      "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
+    },
     {
       "id": "1796700678168-5mksq",
       "timestamp": "2026-12-08T03:31:18.168Z",
@@ -64618,12 +64626,6 @@
       "timestamp": "2026-12-07T10:22:30.306Z",
       "section": "anime",
       "summary": "Indicizzate 1672 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638894305-8iekg",
-      "timestamp": "2026-12-07T10:21:34.287Z",
-      "section": "anime",
-      "summary": "Indicizzate 1641 serie uniche con alias ed errori AI"
     }
   ]
 }
