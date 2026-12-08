@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 460,
-  "updatedAt": "2026-12-08T13:34:46.177Z",
+  "version": 461,
+  "updatedAt": "2026-12-08T13:45:04.892Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T13:34:46.177Z",
-    "home": "2026-12-08T13:34:46.177Z",
+    "home": "2026-12-08T13:45:04.950Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1319,7 +1319,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-08T13:26:35.074Z"
+      "updatedAt": "2026-12-08T13:45:04.950Z"
     }
   },
   "seriesAliases": {
@@ -76483,7 +76483,7 @@
         "Turma do Barulho",
         "うる星やつら"
       ],
-      "updatedAt": "2026-12-08T13:26:30.338Z"
+      "updatedAt": "2026-12-08T13:45:04.950Z"
     }
   },
   "searchIndex": {},
@@ -76493,33 +76493,39 @@
       "title": "Urusei Yatsura",
       "jtitle": "うる星やつら",
       "slug": "urusei-yatsura",
-      "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
-      "bannerImage": "https://api.animeunion.tv/uploads/banners/cmtbprst40ubcnx012mosguzf.webp?v=1787846715537",
-      "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1293-XmAkK3xVNmQh.jpg",
+      "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
       "type": "TV",
       "year": "1981",
-      "releaseDate": "1981",
+      "releaseDate": "14 Ottobre 1981",
       "season": "Autunno",
       "studio": "Studio Pierrot",
       "duration": "25 min",
       "totalEpisodes": "195",
       "episodeId": "urusei-yatsura-sub_ita-ep-195",
       "episodeLabel": "Ep 195",
-      "status": "Completato",
+      "status": "Terminato",
       "rating": "7.4",
       "audio": "DUB ITA / SUB ITA",
       "malUrl": "https://myanimelist.net/anime/1293",
       "anilistUrl": "https://anilist.co/anime/1293",
       "genres": [
         "Commedia",
-        "Dramma",
+        "Drammatico",
         "Sentimentale",
         "Fantascienza",
-        "Vita Quotidiana"
+        "Slice of Life"
       ],
       "isDub": false,
       "searchAliases": [
-        "うる星やつら"
+        "うる星やつら",
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho"
       ],
       "servers": [
         {
@@ -81266,8 +81272,7 @@
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T13:11:53.286Z",
-      "updatedAt": "2026-12-08T13:26:35.074Z",
-      "hidden": false
+      "updatedAt": "2026-12-08T13:45:04.669Z"
     }
   ],
   "heroOverrides": {
@@ -81287,23 +81292,29 @@
         "slug": "urusei-yatsura",
         "episodeId": "urusei-yatsura-sub_ita-ep-195",
         "episodeLabel": "Ep 195",
-        "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
+        "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
         "type": "TV",
         "year": "1981",
         "genres": [
           "Commedia",
-          "Dramma",
+          "Drammatico",
           "Sentimentale",
           "Fantascienza",
-          "Vita Quotidiana"
+          "Slice of Life"
         ],
         "duration": "25 min",
-        "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
-        "status": "Completato",
+        "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
+        "status": "Terminato",
         "rating": "7.4",
         "isDub": false,
         "searchAliases": [
-          "うる星やつら"
+          "うる星やつら",
+          "Those Obnoxious Aliens",
+          "Lum the Invader Girl",
+          "The Return of Lum",
+          "Lamu",
+          "Lamù",
+          "Turma do Barulho"
         ]
       }
     ],
@@ -81334,6 +81345,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796737504951-pbvtt",
+      "timestamp": "2026-12-08T13:45:04.892Z",
+      "section": "anime",
+      "summary": "Aggiornata scheda \"Urusei Yatsura\" (195 episodi)"
+    },
     {
       "id": "1796736395075-gueyg",
       "timestamp": "2026-12-08T13:26:35.041Z",
@@ -81627,12 +81644,6 @@
       "timestamp": "2026-12-08T03:50:49.544Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"lamu\""
-    },
-    {
-      "id": "1796701700693-1tgzf",
-      "timestamp": "2026-12-08T03:48:20.656Z",
-      "section": "anime",
-      "summary": "Aggiornata scheda \"Lamù\" (12 episodi)"
     }
   ]
 }
