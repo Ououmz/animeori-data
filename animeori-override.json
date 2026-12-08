@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 373,
-  "updatedAt": "2026-12-08T03:52:47.442Z",
+  "version": 376,
+  "updatedAt": "2026-12-08T10:12:31.849Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -64225,9 +64225,554 @@
         "Urusei Yatsura"
       ],
       "updatedAt": "2026-12-08T03:48:20.693Z"
+    },
+    "durarara x2 ketsu": {
+      "key": "durarara x2 ketsu",
+      "title": "Durarara!!x2 Ketsu",
+      "jtitle": "Durarara!! x2 Ketsu",
+      "aliases": [
+        "Durarara x2 Ketsu",
+        "Durarara Ketsu",
+        "Drrr Ketsu",
+        "Durarara 2",
+        "Durarara x 2",
+        "Durara x2",
+        "Durarara x2 Ketsu sub ita",
+        "Durarara Ketsu anime",
+        "Durarara x2Ketsu",
+        "Durarara x due Ketsu"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "yu gi oh duel monsters": {
+      "key": "yu gi oh duel monsters",
+      "title": "Yu-Gi-Oh! Duel Monsters",
+      "jtitle": "Yu☆Gi☆Oh! Duel Monsters",
+      "aliases": [
+        "Yu-Gi-Oh Duel Monsters",
+        "YuGiOh Duel Monsters",
+        "Yugioh serie originale",
+        "Yugioh DM",
+        "Yugi Oh DM",
+        "Yu Gi Oh!",
+        "YuGiOh classico",
+        "Iugioh duel monsters",
+        "Yu ghi oh",
+        "Yu gi oh duel monster",
+        "Yu-gi-oh prima serie"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "flying witch": {
+      "key": "flying witch",
+      "title": "Flying Witch",
+      "jtitle": "Flying Witch",
+      "aliases": [
+        "Fliing Witch",
+        "Flain Witch",
+        "Flying Wicch",
+        "Flyng Witch",
+        "Flying Witch anime",
+        "Flying Witc",
+        "FlyingWitch",
+        "La strega volante",
+        "Flying Witch sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "yuusha ni narenakatta ore wa shibushibu shuushoku wo ketsui shimashita": {
+      "key": "yuusha ni narenakatta ore wa shibushibu shuushoku wo ketsui shimashita",
+      "title": "Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita.",
+      "jtitle": "Yusibu: I couldnt become a hero, so I reluctantly decided to get a job.",
+      "aliases": [
+        "Yusibu",
+        "Yuusha ni narenakatta",
+        "I couldnt become a hero",
+        "Yusibu anime",
+        "Yusha ni narenakatta ore",
+        "Yusibu sub ita",
+        "Yushibu",
+        "Yuusha ni narenakatta ore wa",
+        "Yusibu i decided to get a job",
+        "Yuusha ni narenakatta shibushibu",
+        "Yushibu anime ita"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "magi the labyrinth of magic": {
+      "key": "magi the labyrinth of magic",
+      "title": "Magi: The Labyrinth of Magic",
+      "jtitle": "Magi: The Labyrinth of Magic",
+      "aliases": [
+        "Magi The Labyrinth of Magic",
+        "Magi prima serie",
+        "Magi 1",
+        "Magi Labyrinth of Magic",
+        "Magi anime",
+        "Magi the labyrinth",
+        "Maji the labyrinth",
+        "Magi serie 1",
+        "Magi labyrinth",
+        "Magi la serie"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "magi the kingdom of magic": {
+      "key": "magi the kingdom of magic",
+      "title": "Magi: The Kingdom of Magic",
+      "jtitle": "Magi: The Kingdom of Magic",
+      "aliases": [
+        "Magi The Kingdom of Magic",
+        "Magi seconda serie",
+        "Magi 2",
+        "Magi Kingdom of Magic",
+        "Magi kingdom",
+        "Magi 2 serie",
+        "Magi la seconda serie",
+        "Maji the kingdom of magic",
+        "Magi kingdom of magic sub ita",
+        "Magi kingdom 2"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "ichiban ushiro no daimaou": {
+      "key": "ichiban ushiro no daimaou",
+      "title": "Ichiban Ushiro no Daimaou",
+      "jtitle": "Demon King Daimao",
+      "aliases": [
+        "Ichiban Ushiro no Daimao",
+        "Daimaou anime",
+        "Ichiban ushiro",
+        "Demon King Daimao sub ita",
+        "Ichiban ushiro no daimou",
+        "Demon King Daimao ita",
+        "Ichiban ushiro no daimau"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "b gata h kei": {
+      "key": "b gata h kei",
+      "title": "B-gata H-kei",
+      "jtitle": "Yamada's First Time: B Gata H Kei",
+      "aliases": [
+        "B gata H kei",
+        "Yamada First Time",
+        "Bgata Hkei",
+        "B gata hkei",
+        "Yamadas First Time",
+        "B gata H kei anime",
+        "Be gata h kei",
+        "B gata h kei sub ita",
+        "Yamada prima volta"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "oreshura": {
+      "key": "oreshura",
+      "title": "OreShura",
+      "jtitle": "Ore no Kanojo to Osananajimi ga Shuraba Sugiru",
+      "aliases": [
+        "Ore kanojo to osananajimi",
+        "Oreshura anime",
+        "Oreshura sub ita",
+        "Ore shura",
+        "Oreshura ita",
+        "Oreshura serie",
+        "Oreshura light novel anime",
+        "Ore no kanojo"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "punch line": {
+      "key": "punch line",
+      "title": "Punch Line",
+      "jtitle": "Punch Line",
+      "aliases": [
+        "Punchline",
+        "Punch Line anime",
+        "Punch Line sub ita",
+        "Punch Line ita",
+        "Panci lain",
+        "Punch lain",
+        "Punch Line serie",
+        "Punch Line map",
+        "Punch line anime ita"
+      ],
+      "updatedAt": "2026-12-08T10:12:02.994Z"
+    },
+    "tanaka kun wa itsumo kedaruge": {
+      "key": "tanaka kun wa itsumo kedaruge",
+      "title": "Tanaka-kun wa Itsumo Kedaruge",
+      "jtitle": "Tanaka-kun is Always Listless",
+      "aliases": [
+        "Tanaka-kun",
+        "Tanaka kun is always listless",
+        "Tanaka kun anime",
+        "Tanaka kun kedaruge",
+        "Tanaka kun wa itsumo kederuge",
+        "Tanaka kun semprecansato",
+        "Tanaka kun ita",
+        "Tanaka-kun wa itsumo kedarugue",
+        "Tanaka kun wa itsumo cederuge",
+        "Tanaka kun",
+        "Tanaka kun wa itsumo kedaruge sub"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "sket dance": {
+      "key": "sket dance",
+      "title": "SKET Dance",
+      "jtitle": "SKET Dance",
+      "aliases": [
+        "SketDens",
+        "Sket Dence",
+        "Sket Danc",
+        "SketDance",
+        "Scket Dance",
+        "Sket Dance sub ita",
+        "Sket Dance anime",
+        "Sket Danse",
+        "Sket Denss",
+        "Sket Dance completo"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "kanojo ga flag wo oraretara": {
+      "key": "kanojo ga flag wo oraretara",
+      "title": "Kanojo ga Flag wo Oraretara",
+      "jtitle": "If Her Flag Breaks",
+      "aliases": [
+        "Kanojo ga flag",
+        "Kanojo ga flag o oraretara",
+        "Kanojo ga flag wo oraretara ita",
+        "Kanojo ga flag wo oraretara anime",
+        "Kanojo ga frag wo oraretara",
+        "Kanojo ga flag wo oraretara sub",
+        "If Her Flag Breaks anime",
+        "Kanojo ga flag wo oraretara eng",
+        "Kanojo ga flag oraretara"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "okusama wa joshikousei": {
+      "key": "okusama wa joshikousei",
+      "title": "Okusama wa Joshikousei",
+      "jtitle": "My Wife is a High School Girl",
+      "aliases": [
+        "Okusama wa josikousei",
+        "Okusama wa joshikosei",
+        "Okusama wa joshikousei ita",
+        "Okusama wa joshikousei anime",
+        "Okusama wa joshikosei sub",
+        "Okusama joshikousei",
+        "Okusama wa josikosei",
+        "Okusama wa joshikousei sub ita",
+        "Okusama wa joshikousei serie"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "watashi ga motenai no wa dou kangaetemo omaera ga warui": {
+      "key": "watashi ga motenai no wa dou kangaetemo omaera ga warui",
+      "title": "Watashi ga Motenai no wa Dou Kangaetemo Omaera ga Warui",
+      "jtitle": "WataMote: No Matter How I Look At It, It's You Guys' Fault I'm Unpopular",
+      "aliases": [
+        "Watamote",
+        "Watashi ga motenai",
+        "Watashi ga motenai no wa",
+        "Watamote ita",
+        "Watamote anime",
+        "Watamote sub ita",
+        "Watashi ga motenai no wa dou kangaetemo",
+        "Wata mote",
+        "Watashi ga motenai no wa do kangaetemo",
+        "Watashi ga motenai no wa dou kangaetemo omaera"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "danna ga nani wo itteiru ka wakaranai ken": {
+      "key": "danna ga nani wo itteiru ka wakaranai ken",
+      "title": "Danna ga Nani wo Itteiru ka Wakaranai Ken",
+      "jtitle": "I Can't Understand What My Husband Is Saying",
+      "aliases": [
+        "Danna ga nani",
+        "Danna ga nani wo itteiru",
+        "Danna ga nani wo itteiru ka",
+        "Danna ga nani wo itteiru ka wakaranai",
+        "Danna ga nani wo itteiru ka wakaranai ken ita",
+        "Danna ga nani wo itteiru ka wakaranai ken sub",
+        "Danna ga nani o itteiru",
+        "Danna ga nani wa itteiru ka wakaranai ken",
+        "Danna ga nani wo itteiru ka wakaranai ken anime",
+        "Danna ga nani anime"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "bokusatsu tenshi dokuro chan": {
+      "key": "bokusatsu tenshi dokuro chan",
+      "title": "Bokusatsu Tenshi Dokuro-chan",
+      "jtitle": "Bludgeoning Angel Dokuro-chan",
+      "aliases": [
+        "Bokusatsu tenshi dokuro chan",
+        "Dokuro chan",
+        "Bokusatsu tenshi dokuro chan ita",
+        "Bokusatsu tenshi dokuro chan anime",
+        "Bokusatsu tenshi dokurochan",
+        "Bokusatsu tenshi dokuro chan sub",
+        "Bokusatsu tenshi dokuro-chan ita",
+        "Bokusatsu tenshi docuro chan",
+        "Bokusatsu tenshi dokuro chan serie"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "servamp": {
+      "key": "servamp",
+      "title": "Servamp",
+      "jtitle": "SERVAMP",
+      "aliases": [
+        "Servamp anime",
+        "Servamp ita",
+        "Servamp sub",
+        "Servamp serie",
+        "Servamp sub ita",
+        "Servamp episodio",
+        "Servamp stagione",
+        "Servamp ita anime",
+        "Servamp anime sub",
+        "Servamp subs"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "seiken tsukai no world break": {
+      "key": "seiken tsukai no world break",
+      "title": "Seiken Tsukai no World Break",
+      "jtitle": "World Break: Aria of Curse for a Holy Swordsman",
+      "aliases": [
+        "World Break",
+        "Seiken tsukai no world break ita",
+        "Seiken tsukai no world break anime",
+        "Seiken tsukai no world break sub",
+        "Seiken tsukai no world break sub ita",
+        "Seiken tsukai no world break serie",
+        "Seiken tsukai world break",
+        "Seiken tsukai no world break completo",
+        "Seiken tsukai no world break ep"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "donten ni warau": {
+      "key": "donten ni warau",
+      "title": "Donten ni Warau",
+      "jtitle": "Laughing Under the Clouds",
+      "aliases": [
+        "Donten ni warau ita",
+        "Donten ni warau anime",
+        "Donten ni warau sub",
+        "Donten ni warau sub ita",
+        "Donten ni warau serie",
+        "Donten ni warau ep",
+        "Donten ni warau completo",
+        "Donten ni warau ita anime",
+        "Donten ni warau sub ita anime"
+      ],
+      "updatedAt": "2026-12-08T10:12:26.229Z"
+    },
+    "d gray man": {
+      "key": "d gray man",
+      "title": "D.Gray-man",
+      "jtitle": "D.Gray-man",
+      "aliases": [
+        "D Grayman",
+        "DGray man",
+        "D Gray-man",
+        "DGrey man",
+        "DGrayman",
+        "D Grey man",
+        "D Gray Man anime",
+        "D Gray-man ita",
+        "D Grayman sub",
+        "D Grayman streaming",
+        "DGrayman serie",
+        "D Gray man hallow"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "nobunaga the fool": {
+      "key": "nobunaga the fool",
+      "title": "Nobunaga the Fool",
+      "jtitle": "Nobunaga the Fool",
+      "aliases": [
+        "Nobunaga the Ful",
+        "Nobunaga the Full",
+        "Nobunaga Fool",
+        "Il folle di Nobunaga",
+        "Nobunaga no Fool",
+        "Nobunaga za ful",
+        "Nobunaga the fool anime",
+        "Nobunaga the fool ita",
+        "Nobunaga the fool sub",
+        "Nobunaga the fool streaming",
+        "Nobunaga the fool serie",
+        "Nobunagathefool"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "yosuga no sora": {
+      "key": "yosuga no sora",
+      "title": "Yosuga no Sora",
+      "jtitle": "Yosuga no Sora: In Solitude, Where We Are Least Alone.",
+      "aliases": [
+        "Yosuga Sora",
+        "Yosuga nosora",
+        "Yosuga",
+        "Iosuga no sora",
+        "Yosuga no sora anime",
+        "Yosuga no sora ita",
+        "Yosuga no sora sub",
+        "Yosuga no sora streaming",
+        "Yosuga no sora uncensored",
+        "Yosuga no sora serie",
+        "Yosuga no sora hentai",
+        "Yosuganosora"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "maiden rose": {
+      "key": "maiden rose",
+      "title": "Maiden Rose",
+      "jtitle": "Hyakujitsu no Bara",
+      "aliases": [
+        "MaidenRose",
+        "Hyakujitsu no Bara anime",
+        "La rosa della fanciulla",
+        "Maiden rose ita",
+        "Maiden rose sub",
+        "Maiden rose streaming",
+        "Hyakujitsu no bara ita",
+        "Hyakujitsu no bara sub",
+        "Maiden rose serie",
+        "Maiden rose ova",
+        "Hyakujitsu no bara ova"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "aki sora": {
+      "key": "aki sora",
+      "title": "Aki-Sora",
+      "jtitle": "Aki Sora",
+      "aliases": [
+        "Akisora",
+        "Aki Sora anime",
+        "Aki Sora ova",
+        "Aki Sora sub",
+        "Aki Sora ita",
+        "Aki Sora streaming",
+        "Aki sora serie",
+        "Aki sora uncensored",
+        "Aki sora ep",
+        "Akisora ova",
+        "Akisora anime"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "myself yourself": {
+      "key": "myself yourself",
+      "title": "Myself; Yourself",
+      "jtitle": "Myself; Yourself",
+      "aliases": [
+        "Myself Yourself",
+        "Myself-Yourself",
+        "MyselfYourself",
+        "Maisefu iorself",
+        "Myself yourself anime",
+        "Myself yourself ita",
+        "Myself yourself sub",
+        "Myself yourself streaming",
+        "Myself yourself serie",
+        "Myself yourself ep",
+        "Mayself yourself"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "nagi no asu kara": {
+      "key": "nagi no asu kara",
+      "title": "Nagi no Asu kara",
+      "jtitle": "A Lull in the Sea",
+      "aliases": [
+        "Nagi no Asukara",
+        "NagiAsu",
+        "Nagi no asu kara anime",
+        "Nagi no asu kara ita",
+        "Nagi no asu kara sub",
+        "Nagi no asu kara streaming",
+        "Nagi no asu kara serie",
+        "Nagiasu anime",
+        "Nagi no asukara ita",
+        "Nagi no asukara sub",
+        "Lull in the sea"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "kyoukaisenjou no horizon": {
+      "key": "kyoukaisenjou no horizon",
+      "title": "Kyoukaisenjou no Horizon",
+      "jtitle": "Horizon in the Middle of Nowhere",
+      "aliases": [
+        "Kyokaisenjou no Horizon",
+        "Horizon anime",
+        "Kyoukaisenjou no Horizon ita",
+        "Kyoukaisenjou no Horizon sub",
+        "Kyoukaisenjou no Horizon streaming",
+        "Horizon in the middle of nowhere ita",
+        "Horizon in the middle of nowhere sub",
+        "Kyoukaisenjou no horizon serie",
+        "Kyoukaisenjou no horizon s1",
+        "Kyoukaisenjou no horizon s2"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "high school dxd born": {
+      "key": "high school dxd born",
+      "title": "High School DxD BorN: Yomigaeranai Fushichou",
+      "jtitle": "High School DxD BorN: Yomigaeranai Fushichou",
+      "aliases": [
+        "High School DxD BorN",
+        "DxD Born",
+        "High school dxd 3",
+        "Highschool dxd born",
+        "High school dxd born ita",
+        "High school dxd born sub",
+        "High school dxd born streaming",
+        "High school dxd terza stagione",
+        "High school dxd born serie",
+        "High school dxd born ep",
+        "Highschool dxd 3",
+        "High school dxd born anime"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
+    },
+    "high school dxd new": {
+      "key": "high school dxd new",
+      "title": "High School DxD New: Oppai, Tsutsumimasu",
+      "jtitle": "High School DxD New: Oppai, Tsutsumimasu",
+      "aliases": [
+        "High School DxD New",
+        "DxD New",
+        "High school dxd 2",
+        "High school dxd new ita",
+        "High school dxd new sub",
+        "High school dxd new streaming",
+        "High school dxd seconda stagione",
+        "High school dxd new serie",
+        "High school dxd new ep",
+        "Highschool dxd new",
+        "Highschool dxd 2",
+        "High school dxd new anime"
+      ],
+      "updatedAt": "2026-12-08T10:12:31.849Z"
     }
   },
   "searchIndex": {},
+  "uploadedVideos": {},
   "customAnime": [],
   "heroOverrides": {
     "replaceAll": false,
@@ -64267,6 +64812,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796724751881-z30uo",
+      "timestamp": "2026-12-08T10:12:31.849Z",
+      "section": "anime",
+      "summary": "Indicizzate 3409 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796701967500-nzcjq",
       "timestamp": "2026-12-08T03:52:47.442Z",
@@ -64560,12 +65111,6 @@
       "timestamp": "2026-12-07T10:38:02.761Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"my-girlfriends-friend.JZBR4\""
-    },
-    {
-      "id": "1796639868083-lh2ap",
-      "timestamp": "2026-12-07T10:37:48.054Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"one-piece-ita.d5nahE\""
     }
   ]
 }
