@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 362,
-  "updatedAt": "2026-12-08T03:42:55.629Z",
+  "version": 363,
+  "updatedAt": "2026-12-08T03:43:51.230Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -64224,7 +64224,7 @@
         "Turma do Barulho",
         "Urusei Yatsura"
       ],
-      "updatedAt": "2026-12-08T03:42:55.659Z"
+      "updatedAt": "2026-12-08T03:43:51.230Z"
     }
   },
   "searchIndex": {},
@@ -64327,6 +64327,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796701431282-0wycw",
+      "timestamp": "2026-12-08T03:43:51.230Z",
+      "section": "anime",
+      "summary": "Aggiornati 7 alias per la serie \"Lamù\""
+    },
     {
       "id": "1796701375659-mij8j",
       "timestamp": "2026-12-08T03:42:55.629Z",
@@ -64620,12 +64626,6 @@
       "timestamp": "2026-12-07T10:24:17.249Z",
       "section": "anime",
       "summary": "Indicizzate 2546 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796639041260-w7f1v",
-      "timestamp": "2026-12-07T10:24:01.230Z",
-      "section": "anime",
-      "summary": "Indicizzate 1792 serie uniche con alias ed errori AI"
     }
   ]
 }
