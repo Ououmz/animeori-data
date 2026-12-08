@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T12:08:15.224Z",
+  "fetchedAt": "2026-12-08T12:43:53.954Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -4962,6 +4962,16 @@
       "slug": "yowamushi-pedal.sPGLJ",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdaf1RVBU9YQFU.jpg",
       "type": "TV",
+      "year": "2013",
+      "status": "Finito",
+      "rating": "7.84",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Drammatico",
+        "Shounen",
+        "Sport"
+      ],
       "isDub": false
     },
     {
@@ -7757,7 +7767,7 @@
       "type": "TV",
       "year": "2005",
       "status": "Finito",
-      "rating": "7.31",
+      "rating": "7.30",
       "episodesInfo": "Finito",
       "genres": [
         "Horror",
@@ -17684,6 +17694,15 @@
       "slug": "godzilla-1-kaijuu-wakusei.umYR5",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtafV1VBU9YQFU.jpg",
       "type": "Movie",
+      "year": "2017",
+      "status": "Finito",
+      "rating": "6.58",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Sci-Fi"
+      ],
       "isDub": false
     },
     {
@@ -21234,6 +21253,17 @@
       "slug": "spice-and-wolf-2.xQ1Dh",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdQflxdBU9YQFU.jpg",
       "type": "TV",
+      "year": "2009",
+      "status": "Finito",
+      "rating": "8.33",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Fantasy",
+        "Romantico",
+        "Sentimentale",
+        "Storico"
+      ],
       "isDub": false
     },
     {
@@ -24184,6 +24214,18 @@
       "slug": "piano-no-mori-ita.kKCVF",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEJcdEsOGQY.jpg",
       "type": "TV",
+      "year": "2018",
+      "status": "Finito",
+      "rating": "7.93",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Drammatico",
+        "Musicale",
+        "Scolastico",
+        "Seinen"
+      ],
       "isDub": true
     },
     {
@@ -24212,6 +24254,21 @@
       "slug": "trinity-seven-movie-1-eternity-library-to-alchemic-girl.WvPu_E",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpafFJWBU9YQFU.jpg",
       "type": "Movie",
+      "year": "2017",
+      "status": "Finito",
+      "rating": "8.11",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Magia",
+        "Romantico",
+        "Scolastico",
+        "Shounen"
+      ],
       "isDub": false
     },
     {
@@ -31506,6 +31563,16 @@
       "slug": "ookami-kakushi.UFDydE",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENQdFVWBU9YQFU.jpg",
       "type": "TV",
+      "year": "2010",
+      "status": "Finito",
+      "rating": "6.98",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Horror",
+        "Mistero",
+        "Soprannaturale"
+      ],
       "isDub": false
     },
     {
@@ -35049,6 +35116,14 @@
       "slug": "jashin-chan-dropkick-2.tRWAz",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBdeVBRWU9YQFU.jpg",
       "type": "ONA",
+      "year": "2020",
+      "status": "Finito",
+      "rating": "7.75",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Soprannaturale"
+      ],
       "isDub": false
     },
     {
@@ -38218,6 +38293,15 @@
       "slug": "black-and-white-warriors.gsYMh",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpRfVxQBU9YQFU.jpg",
       "type": "ONA",
+      "year": "2015",
+      "status": "Finito",
+      "rating": "6.01",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Soprannaturale"
+      ],
       "isDub": false
     },
     {
@@ -54734,6 +54818,16 @@
       "slug": "regalia-the-three-sacred-stars.vmYTq",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbfFNVBU9YQFU.jpg",
       "type": "TV",
+      "year": "2016",
+      "status": "Finito",
+      "rating": "6.08",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Fantasy",
+        "Mecha",
+        "Sci-Fi"
+      ],
       "isDub": false
     },
     {
@@ -56494,7 +56588,7 @@
       "type": "OVA",
       "year": "2012",
       "status": "Finito",
-      "rating": "7.42",
+      "rating": "7.43",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -57582,6 +57676,18 @@
       "slug": "beywarriors-beyraiderz-ita.kEp-B",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFdKFVUCFVXA1MFcFkIVFN-Rgp4VgVeAApTBA53CFwISyUCDg.jpg",
       "type": "TV",
+      "year": "2014",
+      "status": "Finito",
+      "rating": "5.41",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Commedia",
+        "Sci-Fi",
+        "Shounen",
+        "Sport"
+      ],
       "isDub": true
     },
     {
@@ -57630,6 +57736,19 @@
       "slug": "karin-piccola-dea-ita.v3oVm",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVff1xTBU9YQFU.jpg",
       "type": "TV",
+      "year": "2007",
+      "status": "Finito",
+      "rating": "7.24",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Fantasy",
+        "Magia",
+        "Romantico",
+        "Scolastico",
+        "Sentimentale",
+        "Shoujo"
+      ],
       "isDub": true
     },
     {
@@ -57638,6 +57757,18 @@
       "slug": "kono-naka-ni-hitori-imouto-ga-iru-ani-imouto-koibito.LkX4BA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdYeVBdBU9YQFU.jpg",
       "type": "OVA",
+      "year": "2013",
+      "status": "Finito",
+      "rating": "7.31",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Ecchi",
+        "Harem",
+        "Romantico",
+        "Scolastico",
+        "Sentimentale"
+      ],
       "isDub": false
     },
     {
@@ -57646,6 +57777,16 @@
       "slug": "welcome-to-irabus-office.b1UJD",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENRfl1SBU9YQFU.jpg",
       "type": "TV",
+      "year": "2009",
+      "status": "Finito",
+      "rating": "6.40",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Drammatico",
+        "Psicologico",
+        "Seinen"
+      ],
       "isDub": false
     },
     {
@@ -57743,6 +57884,19 @@
       "slug": "ghost-in-the-shell-stand-alone-complex-2nd-gig-ita.Te-hU",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdYeVNRBU9YQFU.jpg",
       "type": "TV",
+      "year": "2004",
+      "status": "Finito",
+      "rating": "7.85",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Mecha",
+        "Militari",
+        "Mistero",
+        "Polizia",
+        "Sci-Fi",
+        "Seinen"
+      ],
       "isDub": true
     },
     {
@@ -58384,6 +58538,17 @@
       "slug": "detective-conan-movie-17-il-grande-detective-del-mare.Mw-5b",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZeeVRdBU9YQFU.jpg",
       "type": "Movie",
+      "year": "2013",
+      "status": "Finito",
+      "rating": "8.60",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Mistero",
+        "Polizia",
+        "Shounen"
+      ],
       "isDub": false
     },
     {
@@ -62518,6 +62683,17 @@
       "slug": "mars-red.XCRIa",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCoqHywFRwtCVw0G.jpg",
       "type": "TV",
+      "year": "2021",
+      "status": "Finito",
+      "rating": "6.85",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Militari",
+        "Soprannaturale",
+        "Storico",
+        "Vampiri"
+      ],
       "isDub": false
     },
     {
@@ -62564,6 +62740,18 @@
       "slug": "boruto-jump-festa-2016-special.hw6SI",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBoeezYtRwtCVw.jpg",
       "type": "Special",
+      "year": "2016",
+      "status": "Finito",
+      "rating": "6.87",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Arti Marziali",
+        "Avventura",
+        "Azione",
+        "Commedia",
+        "Shounen",
+        "Superpoteri"
+      ],
       "isDub": false
     },
     {
@@ -66273,6 +66461,18 @@
       "slug": "the-seven-deadly-sins-judgement-of-fury-ita.h-qbq",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAI_IVMzRwtCVw.jpg",
       "type": "TV",
+      "year": "2021",
+      "status": "Finito",
+      "rating": "7.74",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Magia",
+        "Shounen",
+        "Soprannaturale"
+      ],
       "isDub": true
     },
     {
@@ -66317,6 +66517,16 @@
       "slug": "godzilla-sp-ita.hd-nH",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsfGw0PRwtCVw0G.jpg",
       "type": "TV",
+      "year": "2021",
+      "status": "Finito",
+      "rating": "7.07",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Mecha",
+        "Mistero",
+        "Sci-Fi"
+      ],
       "isDub": true
     },
     {
@@ -67987,7 +68197,7 @@
       "type": "TV",
       "year": "2022",
       "status": "Finito",
-      "rating": "8.88",
+      "rating": "8.87",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -68862,6 +69072,14 @@
       "slug": "the-orbital-children.HHj9C",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDohJ1wnRwtCVw.jpg",
       "type": "ONA",
+      "year": "2022",
+      "status": "Finito",
+      "rating": "7.12",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Sci-Fi",
+        "Spazio"
+      ],
       "isDub": false
     },
     {
@@ -68982,7 +69200,7 @@
       "type": "TV",
       "year": "2014",
       "status": "Finito",
-      "rating": "8.10",
+      "rating": "8.11",
       "episodesInfo": "Finito",
       "genres": [
         "Mistero",
@@ -69155,6 +69373,14 @@
       "slug": "kaginado-2.dA8Ol",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBgiegYmRwtCVw.jpg",
       "type": "TV",
+      "year": "2022",
+      "status": "Finito",
+      "rating": "6.98",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Slice of Life"
+      ],
       "isDub": false
     },
     {
@@ -71047,6 +71273,15 @@
       "slug": "kyoukai-senki-part-2.eyD0b",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBcQCVUGRwtCVw.jpg",
       "type": "TV",
+      "year": "2022",
+      "status": "Finito",
+      "rating": "6.70",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Mecha",
+        "Sci-Fi"
+      ],
       "isDub": false
     },
     {
@@ -71093,6 +71328,16 @@
       "slug": "ultraman-2-ita.6gAVz",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBwnLAQDRwtCVw.jpg",
       "type": "ONA",
+      "year": "2022",
+      "status": "Finito",
+      "rating": "6.15",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Sci-Fi",
+        "Seinen",
+        "Superpoteri"
+      ],
       "isDub": true
     },
     {
@@ -71101,6 +71346,16 @@
       "slug": "koukyuu-no-karasu.9c6ln",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsKewkKRwtCVw.jpg",
       "type": "TV",
+      "year": "2022",
+      "status": "Finito",
+      "rating": "8.06",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Fantasy",
+        "Josei",
+        "Mistero",
+        "Storico"
+      ],
       "isDub": false
     },
     {
@@ -78343,6 +78598,17 @@
       "slug": "overlord-ple-ple-pleiades-ita.KWWAm",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENZfVNdXQ0cWkJR.jpg",
       "type": "Special",
+      "year": "2015",
+      "status": "Finito",
+      "rating": "7.11",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Fantasy",
+        "Isekai",
+        "Magia"
+      ],
       "isDub": true
     },
     {
@@ -78374,6 +78640,16 @@
       "slug": "fumetsu-no-anata-e-ita.4pzdO",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYwdCkXRwtCVw.jpg",
       "type": "TV",
+      "year": "2021",
+      "status": "Finito",
+      "rating": "7.81",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Drammatico",
+        "Shounen",
+        "Soprannaturale"
+      ],
       "isDub": true
     },
     {
@@ -82666,7 +82942,7 @@
       "type": "TV",
       "year": "2006",
       "status": "Finito",
-      "rating": "8.57",
+      "rating": "8.55",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -84101,6 +84377,19 @@
       "slug": "scissor-seven-4.kYMUa",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkwADAFRxFcVw.jpg",
       "type": "ONA",
+      "year": "2023",
+      "status": "Finito",
+      "rating": "7.86",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Arti Marziali",
+        "Avventura",
+        "Azione",
+        "Commedia",
+        "Drammatico",
+        "Mistero",
+        "Superpoteri"
+      ],
       "isDub": false
     },
     {
@@ -87749,6 +88038,18 @@
       "slug": "battle-athletess-daiundoukai.4v8nN",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEYfdQsqRwtCVw.jpg",
       "type": "TV",
+      "year": "1997",
+      "status": "Finito",
+      "rating": "6.14",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Commedia",
+        "Sci-Fi",
+        "Scolastico",
+        "Sport"
+      ],
       "isDub": false
     },
     {
@@ -92380,6 +92681,15 @@
       "slug": "nierautomata-ver11a-part-2.tp3VB",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYZfjMmRwtCVw.jpg",
       "type": "TV",
+      "year": "2024",
+      "status": "Finito",
+      "rating": "7.99",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Sci-Fi"
+      ],
       "isDub": false
     },
     {
@@ -94585,6 +94895,17 @@
       "slug": "beastars-final-season-part-1.21VU1",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBYGzBVRwtCVw0G.jpg",
       "type": "ONA",
+      "year": "2024",
+      "status": "Finito",
+      "rating": "7.99",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Drammatico",
+        "Psicologico",
+        "Scolastico",
+        "Shounen",
+        "Slice of Life"
+      ],
       "isDub": false
     },
     {
@@ -95130,6 +95451,20 @@
       "slug": "dan-da-dan-ita.wPokf",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDQ-egNRRwtCVw.jpg",
       "type": "TV",
+      "year": "2024",
+      "status": "Finito",
+      "rating": "8.30",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Horror",
+        "Romantico",
+        "Sci-Fi",
+        "Sentimentale",
+        "Shounen",
+        "Soprannaturale"
+      ],
       "isDub": true
     },
     {
@@ -98091,6 +98426,18 @@
       "slug": "le-bizzarre-avventure-di-jojo-ita.OT2RN",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD09fzcqRwtCVw.jpg",
       "type": "TV",
+      "year": "2012",
+      "status": "Finito",
+      "rating": "8.30",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Shounen",
+        "Soprannaturale",
+        "Storico",
+        "Vampiri"
+      ],
       "isDub": true
     },
     {
@@ -98901,6 +99248,15 @@
       "slug": "the-dinner-table-detective-ita.AFT0g",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDMvGVUDRwtCVw.jpg",
       "type": "TV",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "4.99",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Mistero",
+        "Polizia"
+      ],
       "isDub": true
     },
     {
@@ -98909,6 +99265,15 @@
       "slug": "from-old-country-bumpkin-to-master-swordsman-ita.mWmOF",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD4AHy9dRwtCVw.jpg",
       "type": "TV",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "7.67",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy"
+      ],
       "isDub": true
     },
     {
@@ -98951,6 +99316,18 @@
       "slug": "bloody-escape-bats-out-of-hell.gcqf1",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBUKPANVRwtCVw.jpg",
       "type": "Movie",
+      "year": "2024",
+      "status": "Finito",
+      "rating": "6.02",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Drammatico",
+        "Sci-Fi",
+        "Soprannaturale",
+        "Thriller",
+        "Vampiri"
+      ],
       "isDub": false
     },
     {
@@ -104619,6 +104996,15 @@
       "slug": "chuuzenji-sensei-mini-anime.FHSn7",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDQhHgtTRxFcVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "4.89",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Mistero",
+        "Scolastico"
+      ],
       "isDub": false
     },
     {
@@ -104627,6 +105013,15 @@
       "slug": "marry-me-lets-have-a-baby.qkOoh",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAMCAgoMRxFcVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "5.89",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Hentai",
+        "Romantico",
+        "Sentimentale"
+      ],
       "isDub": false
     },
     {
@@ -104635,6 +105030,14 @@
       "slug": "dragon-raja-2-the-mourners-eyes-.zmEvt",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAgECBMQRxFcVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "7.07",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Fantasy"
+      ],
       "isDub": false
     },
     {
@@ -104661,6 +105064,15 @@
       "slug": "my-melody-and-kuromi.F2849",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRbdVFdRwtCVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "4.39",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Bambini",
+        "Fantasy",
+        "Slice of Life"
+      ],
       "isDub": false
     },
     {
@@ -104669,6 +105081,15 @@
       "slug": "my-melody-and-kuromi-ita.MlNMP",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRbdVFdRwtCVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "7.65",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Bambini",
+        "Fantasy",
+        "Slice of Life"
+      ],
       "isDub": true
     },
     {
@@ -104698,6 +105119,17 @@
       "slug": "rent-a-girlfriend-ita.U40u8",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBdelJVXE9YQFU.jpg",
       "type": "TV",
+      "year": "2020",
+      "status": "Finito",
+      "rating": "6.84",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Romantico",
+        "Scolastico",
+        "Sentimentale",
+        "Shounen"
+      ],
       "isDub": true
     },
     {
@@ -110296,6 +110728,15 @@
       "slug": "princess-principal-crown-handler-movie-4.uOcss",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAcmLhYXRxFcVw.jpg",
       "type": "Movie",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "6.88",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Mistero",
+        "Storico"
+      ],
       "isDub": false
     },
     {
@@ -112613,6 +113054,10 @@
       "slug": "star-detective-precure.quYaR",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAMcFAQ2RwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "6.95",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Mistero"
@@ -112663,6 +113108,10 @@
       "slug": "a-tale-of-the-secret-saint.QTLvI",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCM9ARMtRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.76",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -113249,6 +113698,15 @@
       "slug": "strange-love-ita.YIIYA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCsgBDwlRxFcVw.jpg",
       "type": "OVA",
+      "year": "1997",
+      "status": "Finito",
+      "rating": "6.25",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Ecchi",
+        "Shoujo Ai"
+      ],
       "isDub": true
     },
     {
@@ -115482,6 +115940,15 @@
       "slug": "dokidoki-pretty-cure.pbyQB",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAILNDQmRwtCVw.jpg",
       "type": "TV",
+      "year": "2013",
+      "status": "Finito",
+      "rating": "7.17",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Magia"
+      ],
       "isDub": false
     },
     {
@@ -115490,6 +115957,15 @@
       "slug": "dokidoki-pretty-cure-il-film-mana-si-sposa-labito-della-speranza-che-si-collega-al-futuro.qEv8o",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAMsO10LRxFcVw.jpg",
       "type": "Movie",
+      "year": "2013",
+      "status": "Finito",
+      "rating": "6.25",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Magia"
+      ],
       "isDub": false
     },
     {
@@ -115950,6 +116426,17 @@
       "slug": "corazzata-spaziale-yamato-the-movie-2-addio-yamato-ita.6Yfsn",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEQwKxYKRwtCVw.jpg",
       "type": "Movie",
+      "year": "1978",
+      "status": "Finito",
+      "rating": "5.50",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Drammatico",
+        "Militari",
+        "Spazio"
+      ],
       "isDub": true
     },
     {
@@ -116035,6 +116522,10 @@
       "slug": "hotel-inhumans-2.c1pc8",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBFYPQZcRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "5.95",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Drammatico"
@@ -116067,6 +116558,19 @@
       "slug": "tougen-anki-ita-ag.IpGhg",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBUaOAkQRwtCVw.jpg",
       "type": "TV",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "4.64",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Drammatico",
+        "Fantasy",
+        "Mistero",
+        "Shounen",
+        "Soprannaturale"
+      ],
       "isDub": true
     },
     {
@@ -116728,6 +117232,19 @@
       "slug": "that-time-i-got-reincarnated-as-a-slime-4-ita.5CT3e",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDMcOTJTRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "8.26",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Commedia",
+        "Demoni",
+        "Fantasy",
+        "Isekai",
+        "Magia"
+      ],
       "isDub": true
     },
     {
@@ -116770,6 +117287,17 @@
       "slug": "daemons-of-the-shadow-realm-ita.zdURk",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAECBDwdRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "7.57",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Shounen",
+        "Soprannaturale"
+      ],
       "isDub": true
     },
     {
@@ -116986,10 +117514,6 @@
       "slug": "rilakkuma.UDw7r",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCctOlIWRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.08",
-      "episodesInfo": "In corso",
       "genres": [
         "Slice of Life"
       ],
@@ -118696,10 +119220,6 @@
       "slug": "anatolia-story.aLRxA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBMlHx0lRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "5.66",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -118868,6 +119388,16 @@
       "slug": "questa-allegra-gioventu-unestate-lunga-un-sogno-ita.Wd4Df",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCUNeSECRxFcVw.jpg",
       "type": "Movie",
+      "year": "1988",
+      "status": "Finito",
+      "rating": "4.00",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Drammatico",
+        "Romantico",
+        "Sentimentale"
+      ],
       "isDub": true
     },
     {
@@ -118895,6 +119425,17 @@
       "slug": "tenchi-muyou-gxp.a3LYZ",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBNaATw-RwtCVw.jpg",
       "type": "TV",
+      "year": "2002",
+      "status": "Finito",
+      "rating": "5.88",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Harem",
+        "Mecha",
+        "Sci-Fi",
+        "Spazio"
+      ],
       "isDub": false
     },
     {
@@ -118992,6 +119533,13 @@
       "slug": "karna-the-guardian.7nUIH",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAgjChU3RxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "5.73",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Soprannaturale"
+      ],
       "isDub": false
     },
     {
@@ -119060,6 +119608,18 @@
       "slug": "wandance-ita.A6S56",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYsLCA0RxFcVw.jpg",
       "type": "TV",
+      "year": "2025",
+      "status": "Finito",
+      "rating": "7.08",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Romantico",
+        "Scolastico",
+        "Seinen",
+        "Sentimentale",
+        "Slice of Life",
+        "Sport"
+      ],
       "isDub": true
     },
     {
@@ -119116,10 +119676,6 @@
       "slug": "uchi-no-otouto-domo-ga-sumimasen.xXQtu",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAoxHBERRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.02",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Romantico",
@@ -120294,10 +120850,6 @@
       "slug": "im-looking-for-zombie.PuzK7",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.79",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Commedia",
@@ -120313,6 +120865,10 @@
       "slug": "ao-ashi-2.RaLLQ",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCAIASk1RwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "8.41",
+      "episodesInfo": "In corso",
       "genres": [
         "Seinen",
         "Sport"
@@ -120325,6 +120881,10 @@
       "slug": "blue-box-2.3Jh2F",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEEjJVciRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "8.28",
+      "episodesInfo": "In corso",
       "genres": [
         "Romantico",
         "Scolastico",
@@ -120412,6 +120972,10 @@
       "slug": "black-clover-2.tYyeV",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYwNAAyRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "9.06",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Commedia",
@@ -120850,10 +121414,6 @@
       "slug": "the-apothecary-diaries-3.Zj5rt",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCgDeBcQRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "8.60",
-      "episodesInfo": "In corso",
       "genres": [
         "Drammatico",
         "Mistero",
@@ -121448,10 +122008,6 @@
       "slug": "the-ramparts-of-ice-2.lufxq",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4cKx0VRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "8.62",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Romantico",
@@ -121467,6 +122023,10 @@
       "slug": "ranma-2024-3.F4TdE",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRdGQEhRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "8.12",
+      "episodesInfo": "In corso",
       "genres": [
         "Arti Marziali",
         "Azione",
@@ -121561,10 +122121,6 @@
       "slug": "the-ramparts-of-ice-2-ita.tIRf9",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4cKx0VRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "8.51",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Romantico",
@@ -121580,10 +122136,6 @@
       "slug": "fx-fighter-kurumi-chan.M32Ff",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD9afyMCRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.39",
-      "episodesInfo": "In corso",
       "genres": [
         "Psicologico",
         "Seinen",
@@ -121597,10 +122149,6 @@
       "slug": "tokyo-revengers-war-of-the-three-titan-arc.kZBdr",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "8.29",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Drammatico",
@@ -121616,6 +122164,10 @@
       "slug": "there-is-also-a-hole-in-the-student-organization.TA0Wy",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYofTIdRxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.85",
+      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Scolastico",
@@ -121629,6 +122181,10 @@
       "slug": "uncles-obsession-with-cute-things.XThk0",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCo9JQ5URxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "6.19",
+      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Slice of Life"
@@ -121641,6 +122197,10 @@
       "slug": "from-far-away.Rg8nh",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCAOdQsMRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "6.13",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -121712,10 +122272,6 @@
       "slug": "magical-girl-raising-project-restart.aT5Oj",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBM9eCoORxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "5.84",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Fantasy",
@@ -121731,10 +122287,6 @@
       "slug": "nia-liston-the-merciless-maiden.VVpfI",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCQ_PQMtRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.57",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -121749,6 +122301,10 @@
       "slug": "dragon-ball-super-beerus.Lmyxo",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD4ENB0LRwtCVw0G.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.99",
+      "episodesInfo": "In corso",
       "genres": [
         "Arti Marziali",
         "Avventura",
@@ -121764,10 +122320,6 @@
       "slug": "choujun-choujou-senpai.fspzM",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBQaPR8pRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.44",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Sci-Fi",
@@ -121782,10 +122334,6 @@
       "slug": "magic-knight-rayearth-2026.vPQng",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAQ5HAsDRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.88",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Commedia",
@@ -121806,10 +122354,6 @@
       "slug": "the-iceblade-sorcerer-shall-rule-the-world-2.fFixi",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBQvJB0NRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.84",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Fantasy",
@@ -121838,10 +122382,6 @@
       "slug": "toaru-anbu-no-item.8V1z9",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEo_fB9dRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.40",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Fantasy",
@@ -121857,10 +122397,6 @@
       "slug": "chitose-is-in-the-ramune-bottle-part-2.OTwWK",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD09OjIvRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.18",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Harem",
@@ -121876,10 +122412,6 @@
       "slug": "dark-machine-the-animation.-LU-T",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYF8lGEgwRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "5.51",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Mecha"
@@ -121892,10 +122424,6 @@
       "slug": "demons-crest.Qipbr",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCMAPQcWRxFcVw.jpg",
       "type": "ONA",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.44",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -121958,6 +122486,10 @@
       "slug": "ace-of-diamond-act-ii-2-part-2.2LM67",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAlAFNTRxFcVw0G.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.93",
+      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Scolastico",
@@ -121972,10 +122504,6 @@
       "slug": "im-a-witch-whos-crush-requested-a-love-potion.AGegB",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDMuKAImRxFcVw0G.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.94",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Fantasy",
@@ -121992,10 +122520,6 @@
       "slug": "suikoden-the-anime.j3VlW",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBhaGwkzRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.12",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122153,6 +122677,10 @@
       "slug": "as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-3.niEU1",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBwACDBVRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.72",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122168,6 +122696,10 @@
       "slug": "magical-sisters-lulutto-lilly-part-2.3q3PA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEEYfjUlRxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "4.40",
+      "episodesInfo": "In corso",
       "genres": [
         "Magia",
         "Musicale"
@@ -122180,10 +122712,6 @@
       "slug": "the-detective-is-already-dead-2.9d0Kh",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsNfS4MRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.16",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Drammatico",
@@ -122199,6 +122727,10 @@
       "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers.KyvEO",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDkQOyArRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "6.89",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Commedia",
@@ -122216,10 +122748,6 @@
       "slug": "beast-king-war-god-dandivine.iuwjg",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBscOg8DRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "5.72",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Mecha",
@@ -122233,6 +122761,10 @@
       "slug": "magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAUHe1UzRxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.20",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122246,10 +122778,6 @@
       "slug": "a-returners-magic-should-be-special-2.psLV9",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAIaATNdRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.40",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122266,6 +122794,10 @@
       "slug": "horror-collector.C8ntg",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDFRIxEDRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "5.60",
+      "episodesInfo": "In corso",
       "genres": [
         "Bambini",
         "Horror",
@@ -122280,6 +122812,10 @@
       "slug": "magicalexplorer.5jpUp",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEcDPTAURxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.28",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Commedia",
@@ -122296,6 +122832,10 @@
       "slug": "the-seven-knights-of-the-marronnier-kingdom.LUyZr",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD48ND8WRxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "5.69",
+      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Josei",
@@ -122311,6 +122851,10 @@
       "slug": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDAbKlc3RxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.62",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Commedia",
@@ -122328,10 +122872,6 @@
       "slug": "psyren.3pGZY",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEEZCj89RwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.20",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Psicologico",
@@ -122350,6 +122890,10 @@
       "slug": "romelia-war-chronicle.L1Qk-",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD5YHA5JRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.61",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122364,10 +122908,6 @@
       "slug": "sasaki-and-peeps-2.Mymqz",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD8QIBQeRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.53",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122400,10 +122940,6 @@
       "slug": "the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBswJRESRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "4.92",
-      "episodesInfo": "In corso",
       "genres": [
         "Scolastico",
         "Shounen",
@@ -122417,10 +122953,6 @@
       "slug": "the-salty-koharu-has-a-soft-spot-for-me.bgXwK",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBAOFRIvRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.73",
-      "episodesInfo": "In corso",
       "genres": [
         "Commedia",
         "Romantico",
@@ -122524,6 +123056,10 @@
       "slug": "tank-chair.61EWe",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERYCDIBRxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "5.77",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Superpoteri"
@@ -122536,6 +123072,10 @@
       "slug": "overgeared.0fShh",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEIPHg0MRxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.91",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122550,10 +123090,6 @@
       "slug": "so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCcqfiwJRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.06",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Commedia",
@@ -122569,10 +123105,6 @@
       "slug": "tougen-anki-nikko-kegon-falls-arc.Oyije",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD0QJA8BRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.29",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Commedia",
@@ -122590,10 +123122,6 @@
       "slug": "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life.4SaIK",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEY6LCwvRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.13",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122608,6 +123136,10 @@
       "slug": "vertex-force.9NQVh",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsnHDMMRwtCVw0G.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "6.24",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Sci-Fi"
@@ -122620,6 +123152,10 @@
       "slug": "a-wild-last-boss-appeared-2.tf6DO",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYPeyErRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.56",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -122634,6 +123170,10 @@
       "slug": "even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance.lfTrq",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4PGRcVRxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.03",
+      "episodesInfo": "In corso",
       "genres": [
         "Fantasy",
         "Isekai",
@@ -122649,6 +123189,10 @@
       "slug": "mission-yozakura-family-2-part-2.tiNG2",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYAAyJWRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.89",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Commedia",
@@ -123831,7 +124375,7 @@
       "type": "TV",
       "year": "2026",
       "status": "In corso",
-      "rating": "8.06",
+      "rating": "8.08",
       "episodesInfo": "In corso",
       "genres": [
         "Arti Marziali",
@@ -124460,10 +125004,6 @@
       "slug": "super-cube-ita.keAcA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFQHlU9RwtCVw.jpg",
       "type": "ONA",
-      "year": "2025",
-      "status": "In corso",
-      "rating": "6.98",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
