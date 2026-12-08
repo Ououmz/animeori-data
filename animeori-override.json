@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 343,
-  "updatedAt": "2026-12-07T19:46:44.529Z",
+  "version": 344,
+  "updatedAt": "2026-12-08T00:42:54.388Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T19:46:44.529Z",
     "hero": "2026-12-07T19:45:45.508Z",
@@ -64043,6 +64043,173 @@
         "Uta no prince sama revoluctions"
       ],
       "updatedAt": "2026-12-07T14:10:53.000Z"
+    },
+    "uta no prince sama maji love legend star": {
+      "key": "uta no prince sama maji love legend star",
+      "title": "Uta no Prince-sama: Maji Love Legend Star",
+      "jtitle": "Uta no Prince Sama Legend Star",
+      "aliases": [
+        "Uta no Prince Sama",
+        "UtaPri Legend Star",
+        "Uta no Prince-sama Legend Star",
+        "Uta no Prince Sama LegendStar",
+        "UtanoPrinceSama",
+        "Uta no Prince Sama Maji Love",
+        "Uta no Prince Sama Legend Ster",
+        "Uta no Prince Sama Legend Star ITA",
+        "Utapri"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "tsukiuta": {
+      "key": "tsukiuta",
+      "title": "Tsukiuta.",
+      "jtitle": "TSUKIUTA.",
+      "aliases": [
+        "Tsukiuta",
+        "Tsuki Uta",
+        "Tsukiuta The Animation",
+        "Tsukiuta anime",
+        "Tsukiu ta",
+        "Tsukiuta project",
+        "Tsukiuta Series"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "katte ni kaizou": {
+      "key": "katte ni kaizou",
+      "title": "Katte ni Kaizou",
+      "jtitle": "Katte ni Kaizou",
+      "aliases": [
+        "Katte ni Kaizo",
+        "Katteni Kaizou",
+        "Katte ni Kaizoo",
+        "Katte ni Kayzo",
+        "Katte ni Caizo",
+        "KatteniKaizou",
+        "Katte ni Kaizo anime",
+        "Kaizou"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "sousei no onmyouji": {
+      "key": "sousei no onmyouji",
+      "title": "Sousei no Onmyouji",
+      "jtitle": "Twin Star Exorcists",
+      "aliases": [
+        "Sosei no Onmyoji",
+        "Sousei no Onmyoji",
+        "Sousei no Omnyouji",
+        "Twin Star Exorcist",
+        "Sousei no Onmyouji ITA",
+        "SouseinoOnmyouji",
+        "TwinStarExorcists",
+        "Sosei no Onmyoji ITA"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "oshiete galko chan": {
+      "key": "oshiete galko chan",
+      "title": "Oshiete! Galko-chan",
+      "jtitle": "Please tell me! Galko-chan",
+      "aliases": [
+        "Oshiete Galko-chan",
+        "Oshiete Galko chan",
+        "Please tell me Galko-chan",
+        "Galko-chan",
+        "Galko chan",
+        "Oshiete Galko",
+        "Oshiete Galkochan",
+        "Oshiete Galco-chan",
+        "Galko chan anime",
+        "Oshiete Galko chan ITA"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "coppelion": {
+      "key": "coppelion",
+      "title": "Coppelion",
+      "jtitle": "Coppelion",
+      "aliases": [
+        "Copelion",
+        "Coppelion anime",
+        "Copellion",
+        "Coppelion ITA",
+        "Coppelion sub ita",
+        "Coppellion",
+        "Coperion",
+        "Coppelion serie",
+        "Coppelion streaming"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "beyblade burst": {
+      "key": "beyblade burst",
+      "title": "Beyblade Burst",
+      "jtitle": "Beyblade Burst",
+      "aliases": [
+        "BeybladeBurst",
+        "Beiblaid Burst",
+        "Beyblade Burst ITA",
+        "Beyblade Burst serie",
+        "Bey blade burst",
+        "BeybladeBurst ITA",
+        "Beyblade Burst stagione",
+        "Beblade Burst",
+        "Beiblade Burst"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "durarara": {
+      "key": "durarara",
+      "title": "Durarara",
+      "jtitle": "Durarara",
+      "aliases": [
+        "Durarara!!",
+        "Drrr",
+        "Durara",
+        "Durarara anime",
+        "Durarara ITA",
+        "Durarara sub",
+        "Dura rara",
+        "Durarara primo",
+        "Durarara series"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "durarara x2 shou": {
+      "key": "durarara x2 shou",
+      "title": "Durarara!!x2 Shou",
+      "jtitle": "Durarara!! x2 Shou",
+      "aliases": [
+        "Durarara x2 Shou",
+        "Durarara x2 Sho",
+        "Durarara x2 Shou ITA",
+        "Durarara x2 Shou sub",
+        "Durarara second season",
+        "Durarara x2 Shou anime",
+        "Durarara 2 Shou",
+        "Durarara x 2 Shou",
+        "Drrr x2 Shou"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "durarara x2 ten": {
+      "key": "durarara x2 ten",
+      "title": "Durarara!!x2 Ten",
+      "jtitle": "Durarara!! x2 Ten",
+      "aliases": [
+        "Durarara x2 Ten",
+        "Durarara x2 Ten ITA",
+        "Durarara x2 Ten sub",
+        "Durarara second season part 2",
+        "Durarara x2 Ten anime",
+        "Durarara 2 Ten",
+        "Durarara x 2 Ten",
+        "Drrr x2 Ten",
+        "Durarara ten"
+      ],
+      "updatedAt": "2026-12-08T00:42:54.388Z"
     }
   },
   "searchIndex": {},
