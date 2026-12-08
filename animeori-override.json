@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 459,
-  "updatedAt": "2026-12-08T13:26:35.041Z",
+  "version": 460,
+  "updatedAt": "2026-12-08T13:34:46.177Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
-    "hero": "2026-12-08T13:10:33.048Z",
-    "home": "2026-12-08T13:22:52.860Z",
+    "hero": "2026-12-08T13:34:46.177Z",
+    "home": "2026-12-08T13:34:46.177Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -147,7 +147,6 @@
     },
     "urusei-yatsura": {
       "slug": "urusei-yatsura",
-      "updatedAt": "2026-12-08T13:26:35.074Z",
       "episodeOverrides": {
         "urusei-yatsura-sub_ita-ep-1": {
           "episodeNum": "1",
@@ -1320,60 +1319,7 @@
           "episodeKind": "normal"
         }
       },
-      "isDub": false,
-      "hidden": false,
-      "featured": false,
-      "seasons": [
-        {
-          "title": "Lamù - Urusei Yatsura (2022)",
-          "jtitle": "Urusei Yatsura (2022)",
-          "slug": "lamu-urusei-yatsura-2022.yOjDmE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
-          "type": "TV",
-          "year": "2022",
-          "releaseDate": "2022",
-          "releaseTimestamp": 1640995200000,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Lamù - Urusei Yatsura (2022) (ITA)",
-          "jtitle": "Urusei Yatsura (2022) (ITA)",
-          "slug": "lamu-urusei-yatsura-2022-ita.PjtZoE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
-          "type": "TV",
-          "year": "2022",
-          "releaseDate": "2022",
-          "releaseTimestamp": 1640995200000,
-          "isDub": true,
-          "isCurrent": false
-        },
-        {
-          "title": "Lamù - Urusei Yatsura (2022) 2",
-          "jtitle": "Urusei Yatsura (2022) 2",
-          "slug": "lamu-urusei-yatsura-2022-2.ljpSb",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
-          "type": "TV",
-          "year": "2024",
-          "releaseDate": "2024",
-          "releaseTimestamp": 1704067200000,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Lamù - Urusei Yatsura (2022) 2 (ITA)",
-          "jtitle": "Urusei Yatsura (2022) 2 (ITA)",
-          "slug": "lamu-urusei-yatsura-2022-2-ita.8JUu1",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
-          "type": "TV",
-          "year": "2024",
-          "releaseDate": "2024",
-          "releaseTimestamp": 1704067200000,
-          "isDub": true,
-          "isCurrent": false
-        }
-      ],
-      "recommendations": []
+      "updatedAt": "2026-12-08T13:26:35.074Z"
     }
   },
   "seriesAliases": {
@@ -81268,209 +81214,60 @@
       ],
       "seasons": [
         {
-          "title": "Urusei Yatsura: Itsudatte My Darling",
-          "slug": "urusei-yatsura-itsudatte-my-darling",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu1kts5519rwpn01dslbm5wt.webp?v=1789410528629",
-          "type": "MOVIE",
-          "year": "1991",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura: Haru da, Tobidase!",
-          "slug": "urusei-yatsura-haru-da-tobidase",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu254yys1nqrpn01f5wg7q7x.webp?v=1789444642951",
-          "type": "SPECIAL",
-          "year": "1982",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura: Only You",
-          "slug": "urusei-yatsura-only-you",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu2b39nh1pq0pn01bx392kg2.webp?v=1789454641306",
-          "type": "MOVIE",
-          "year": "1983",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura 4: Lum the Forever",
-          "slug": "urusei-yatsura-4-lum-the-forever",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu393gdb2d30pn01unlxlktd.webp?v=1789511756807",
-          "type": "MOVIE",
-          "year": "1986",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura: Kanketsu-hen",
-          "slug": "urusei-yatsura-kanketsu-hen",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu38hlf92cndpn014deje8m8.webp?v=1789510736999",
-          "type": "MOVIE",
-          "year": "1988",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura: The Shougaibutsu Suieitaikai",
-          "slug": "urusei-yatsura-the-shougaibutsu-suieitaikai",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu22yjzo1n2spn012udzbm91.webp?v=1789440984290",
-          "type": "SPECIAL",
-          "year": "2008",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura OVA",
-          "slug": "urusei-yatsura-ova",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu12a71j0wjipn01uxf0zu6u.webp?v=1789379381876",
-          "type": "OVA",
-          "year": "1985",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura 2: Beautiful Dreamer",
-          "slug": "urusei-yatsura-2-beautiful-dreamer",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu3ad6qo2duzpn0182dw47tx.webp?v=1789513890510",
-          "type": "MOVIE",
-          "year": "1984",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Urusei Yatsura 3: Remember My Love",
-          "slug": "urusei-yatsura-3-remember-my-love",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmu37b75k2bsxpn01du8bqti9.webp?v=1789508758920",
-          "type": "MOVIE",
-          "year": "1985",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
           "title": "Lamù - Urusei Yatsura (2022)",
+          "jtitle": "Urusei Yatsura (2022)",
           "slug": "lamu-urusei-yatsura-2022.yOjDmE",
           "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
           "type": "TV",
           "year": "2022",
-          "releaseTimestamp": 0,
+          "releaseDate": "2022",
+          "releaseTimestamp": 1640995200000,
           "isDub": false,
           "isCurrent": false
-        }
-      ],
-      "recommendations": [
+        },
         {
-          "title": "The Ramparts of Ice 2",
-          "slug": "the-ramparts-of-ice-2.lufxq",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4cKx0VRxFcVw.jpg",
+          "title": "Lamù - Urusei Yatsura (2022) (ITA)",
+          "jtitle": "Urusei Yatsura (2022) (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-ita.PjtZoE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
           "type": "TV",
-          "rating": "8.5",
-          "isDub": false
+          "year": "2022",
+          "releaseDate": "2022",
+          "releaseTimestamp": 1640995200000,
+          "isDub": true,
+          "isCurrent": false
         },
         {
-          "title": "Oregairu",
-          "slug": "yahari-ore-no-seishun-love-comedy-wa-machigatteiru.B-8DXE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZQeVBdBU9YQFU.jpg",
+          "title": "Lamù - Urusei Yatsura (2022) 2",
+          "jtitle": "Urusei Yatsura (2022) 2",
+          "slug": "lamu-urusei-yatsura-2022-2.ljpSb",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
           "type": "TV",
-          "rating": "8.1",
-          "isDub": false
+          "year": "2024",
+          "releaseDate": "2024",
+          "releaseTimestamp": 1704067200000,
+          "isDub": false,
+          "isCurrent": false
         },
         {
-          "title": "Oregairu 3",
-          "slug": "oregairu-3.bUF2DE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEBddVVUXk9YQFU.jpg",
+          "title": "Lamù - Urusei Yatsura (2022) 2 (ITA)",
+          "jtitle": "Urusei Yatsura (2022) 2 (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-2-ita.8JUu1",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
           "type": "TV",
-          "rating": "8.6",
-          "isDub": false
-        },
-        {
-          "title": "Honey and Clover Specials",
-          "slug": "honey-and-clover-specials.OZmRa",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD0zIDcFRxFcVw.jpg",
-          "type": "SPECIAL",
-          "rating": "8.3",
-          "isDub": false
-        },
-        {
-          "title": "Golden Time",
-          "slug": "golden-time.C-QxTA",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDFEHB0wKE9YQFU.jpg",
-          "type": "TV",
-          "rating": "8.1",
-          "isDub": false
-        },
-        {
-          "title": "Plastic Memories",
-          "slug": "plastic-memories.07IwK",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVbelBUBU9YQFU.jpg",
-          "type": "TV",
-          "rating": "8.4",
-          "isDub": false
-        },
-        {
-          "title": "Hanasaku Iroha: Home Sweet Home",
-          "slug": "hanasaku-iroha-home-sweet-home.gbrFh",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVZelVVBU9YQFU.jpg",
-          "type": "MOVIE",
-          "rating": "8",
-          "isDub": false
-        },
-        {
-          "title": "Fune wo Amu",
-          "slug": "fune-wo-amu.cppHO",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpYe1dQBU9YQFU.jpg",
-          "type": "TV",
-          "rating": "7.1",
-          "isDub": false
-        },
-        {
-          "title": "Oreimo 2",
-          "slug": "oreimo-2.6Qcj6",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZcelNdBU9YQFU.jpg",
-          "type": "TV",
-          "rating": "7.1",
-          "isDub": false
-        },
-        {
-          "title": "Osake wa Fuufu ni Natte kara",
-          "slug": "osake-wa-fuufu-ni-natte-kara.0i9S3",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpReVZXBU9YQFU.jpg",
-          "type": "TV",
-          "rating": "7.3",
-          "isDub": false
-        },
-        {
-          "title": "Senpai ga Uzai Kouhai no Hanashi",
-          "slug": "senpai-ga-uzai-kouhai-no-hanashi.b6Mi7",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBBfAAxTRwtCVw0G.jpg",
-          "type": "TV",
-          "rating": "7.7",
-          "isDub": false
-        },
-        {
-          "title": "Little Busters!: Refrain",
-          "slug": "little-busters-refrain.dEqqcA",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVce1JXBU9YQFU.jpg",
-          "type": "TV",
-          "rating": "8.2",
-          "isDub": false
+          "year": "2024",
+          "releaseDate": "2024",
+          "releaseTimestamp": 1704067200000,
+          "isDub": true,
+          "isCurrent": false
         }
       ],
       "showInLatest": false,
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T13:11:53.286Z",
-      "updatedAt": "2026-12-08T13:22:52.630Z"
+      "updatedAt": "2026-12-08T13:26:35.074Z",
+      "hidden": false
     }
   ],
   "heroOverrides": {
