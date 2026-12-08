@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 368,
-  "updatedAt": "2026-12-08T03:51:01.833Z",
+  "version": 369,
+  "updatedAt": "2026-12-08T03:52:12.488Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -144,6 +144,14 @@
         "Kanojo no Tomdachi",
         "Kanojo no Tomodchi"
       ]
+    },
+    "lamu": {
+      "slug": "lamu",
+      "updatedAt": "2026-12-08T03:43:55.097Z",
+      "status": "Finito",
+      "isDub": false,
+      "hidden": false,
+      "featured": false
     }
   },
   "seriesAliases": {
@@ -64268,6 +64276,12 @@
   },
   "changelog": [
     {
+      "id": "1796701932514-mqzns",
+      "timestamp": "2026-12-08T03:52:12.488Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"lamu\""
+    },
+    {
       "id": "1796701861881-zujiv",
       "timestamp": "2026-12-08T03:51:01.833Z",
       "section": "anime",
@@ -64560,12 +64574,6 @@
       "timestamp": "2026-12-07T10:30:56.371Z",
       "section": "anime",
       "summary": "Indicizzate 2766 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796639418719-w8eon",
-      "timestamp": "2026-12-07T10:30:18.701Z",
-      "section": "anime",
-      "summary": "Indicizzate 2737 serie uniche con alias ed errori AI"
     }
   ]
 }
