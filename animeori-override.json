@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 394,
-  "updatedAt": "2026-12-08T10:15:19.677Z",
+  "version": 397,
+  "updatedAt": "2026-12-08T10:15:54.889Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -67991,6 +67991,561 @@
         "Mobile Suit Zeta Gundam streaming"
       ],
       "updatedAt": "2026-12-08T10:15:19.677Z"
+    },
+    "mobile suit victory gundam": {
+      "key": "mobile suit victory gundam",
+      "title": "Mobile Suit Victory Gundam",
+      "jtitle": "Mobile Suit V Gundam",
+      "aliases": [
+        "V Gundam",
+        "Victory Gundam",
+        "Mobile Suit Victory G",
+        "Mobail Suit Victory Gundam",
+        "Viktori Gundam",
+        "Mobilesuit Victory Gundam",
+        "Mobile Suit V-Gundam",
+        "V-Gundam",
+        "Mobile Suit Victory Gundan",
+        "Victory Gundam serie"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "mobile fighter g gundam": {
+      "key": "mobile fighter g gundam",
+      "title": "Mobile Fighter G Gundam",
+      "jtitle": "Mobile Fighter G Gundam",
+      "aliases": [
+        "G Gundam",
+        "Mobile Fighter Gundam G",
+        "Mobile Fighter G-Gundam",
+        "Gundam G",
+        "Mobile Faiter G Gundam",
+        "Mobail Faiter G Gundam",
+        "Mobile Fighter Gi Gundam",
+        "G Gundam serie",
+        "G-Gundam",
+        "Mobile Fighter G Gundan",
+        "Fighter G Gundam"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "h2o footprints in the sand": {
+      "key": "h2o footprints in the sand",
+      "title": "H2O: Footprints in the Sand",
+      "jtitle": "H2O: Footprints in the Sand",
+      "aliases": [
+        "H2O",
+        "H2O Footprints",
+        "Footprints in the Sand",
+        "H2O Footprints in the Sand anime",
+        "H2O Foot print in the sand",
+        "H2O Futprints in the sand",
+        "H2O anime",
+        "H 2 O Footprints in the sand",
+        "H2O Footprints in the sond",
+        "H2O serie",
+        "H2O Footprints in the sand sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "id 0": {
+      "key": "id 0",
+      "title": "ID-0",
+      "jtitle": "ID-0",
+      "aliases": [
+        "ID 0",
+        "ID0",
+        "ID Zero",
+        "ID-0 anime",
+        "ID 0 serie",
+        "ID0 anime",
+        "ID Zero anime",
+        "ID 0 sub ita",
+        "ID-Zero",
+        "ID 0 hd",
+        "ID Zero serie"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "kaiba": {
+      "key": "kaiba",
+      "title": "Kaiba",
+      "jtitle": "Kaiba",
+      "aliases": [
+        "Kaiba anime",
+        "Kaiba serie",
+        "Kaiba sub ita",
+        "Kaiba serie anime",
+        "Kaiba completa",
+        "Kaiba anime ita",
+        "Caiba",
+        "Kaiba streaming",
+        "Kaiba ep",
+        "Kaiba serie completa",
+        "Kaiba sub"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "level e": {
+      "key": "level e",
+      "title": "Level E",
+      "jtitle": "Level E",
+      "aliases": [
+        "Level E anime",
+        "Level E serie",
+        "Level E sub ita",
+        "Level E anime ita",
+        "Levèl E",
+        "Level E completa",
+        "Level E ep",
+        "Level E streaming",
+        "Level E serie completa",
+        "Lével E"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "turn a gundam": {
+      "key": "turn a gundam",
+      "title": "Turn A Gundam",
+      "jtitle": "∀ Gundam",
+      "aliases": [
+        "Turn A",
+        "Turn A Gundam anime",
+        "Turn A Gundam sub ita",
+        "Turn A Gundam serie",
+        "Turn A Gundan",
+        "Turn A Gundam ita",
+        "Turn A Gundam streaming",
+        "Turn A Gundam completa",
+        "Turn A Gundam ep"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "un go": {
+      "key": "un go",
+      "title": "Un-Go",
+      "jtitle": "UN-GO",
+      "aliases": [
+        "Un Go anime",
+        "Un-Go serie",
+        "Un Go sub ita",
+        "Un-Go streaming",
+        "Un Go completa",
+        "Un-Go ep",
+        "Un Go serie completa",
+        "Un-Go anime ita",
+        "Un Go ita"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "after war gundam": {
+      "key": "after war gundam",
+      "title": "After War Gundam",
+      "jtitle": "After War Gundam",
+      "aliases": [
+        "After War Gundam X",
+        "Gundam X",
+        "After War Gundan",
+        "After War Gundam anime",
+        "After War Gundam serie",
+        "Gundam X anime",
+        "After War Gundam sub ita",
+        "After War Gundam streaming",
+        "After War Gundam ep",
+        "After War Gundam completa"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "scorching ping pong girls": {
+      "key": "scorching ping pong girls",
+      "title": "Scorching Ping Pong Girls",
+      "jtitle": "Shakunetsu no Takkyuu Musume",
+      "aliases": [
+        "Ping Pong Girls",
+        "Scorching Ping Pong Girls anime",
+        "Shakunetsu no Takkyuu Musume anime",
+        "Scorching Ping Pong Girls sub ita",
+        "Scorching Ping Pong Girls serie",
+        "Ping Pong Girls anime",
+        "Scorching Ping Pong Girls completa",
+        "Scorching Ping Pong Girls streaming",
+        "Scorching Ping Pong Girls ita"
+      ],
+      "updatedAt": "2026-12-08T10:15:34.802Z"
+    },
+    "mobile suit gundam seed destiny": {
+      "key": "mobile suit gundam seed destiny",
+      "title": "Mobile Suit Gundam SEED Destiny Final Plus: The Chosen Future",
+      "jtitle": "Mobile Suit Gundam SEED Destiny Final Plus: The Chosen Future",
+      "aliases": [
+        "Gundam Seed Destiny",
+        "Mobile Suit Gundam Seed",
+        "Gundam Seed Destiny Final Plus",
+        "Gundam Sid Destiny",
+        "Gundam Seed Destini",
+        "Gundam Seed Destyny",
+        "Gundam Sid Destini",
+        "GS Destiny",
+        "Gundam Seed Destiny Ita",
+        "Mobile Suit Gundam Seed Destini",
+        "Gundam Sed Destiny",
+        "GundamSeedDestiny"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "over drive": {
+      "key": "over drive",
+      "title": "Over Drive",
+      "jtitle": "Over Drive",
+      "aliases": [
+        "OverDrive",
+        "Over Draiv",
+        "OverDraiv",
+        "Over Drayv",
+        "Over Drive Anime",
+        "Over Drive Manga",
+        "Over Drive Ciclimo",
+        "Over Drive Ciclismo",
+        "OverDraive",
+        "Over Driv",
+        "Over Drive Serie"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "tokyo majin gakuen kenpucho tou": {
+      "key": "tokyo majin gakuen kenpucho tou",
+      "title": "Tokyo Majin Gakuen Kenpucho: Tou",
+      "jtitle": "Tokyo Majin",
+      "aliases": [
+        "Tokyo Majin Gakuen",
+        "Tokyo Majin Kenpucho",
+        "Tokyo Majin Gakuen Kenpucho",
+        "Tokyo Majin Gakuen Kenpucho Tou",
+        "Tokio Majin",
+        "Tokyo Magin",
+        "Tokyo Majin Gakuen Kenpucho Tau",
+        "Tokyo Majin Gakuen Kenpucho To",
+        "Tokio Magin Gakuen",
+        "Tokyo Majin Anime",
+        "Tokyo Majin Gakuen KenpuchoTou"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "mobile suit gundam age": {
+      "key": "mobile suit gundam age",
+      "title": "Mobile Suit Gundam AGE: Memory of Eden",
+      "jtitle": "Mobile Suit Gundam AGE: Memory of Eden",
+      "aliases": [
+        "Gundam AGE",
+        "Mobile Suit Gundam AGE",
+        "Gundam Age Memory of Eden",
+        "Gundam Aje",
+        "Gundam Age Ita",
+        "Gundam Age Anime",
+        "Gundam Agie",
+        "Mobile Suit Gundam Age Eden",
+        "Gundam Age Series",
+        "Gundam Age Memory",
+        "Gundam Edge",
+        "Gundam AgeMemory"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "uchuu kyoudai fratelli nello spazio": {
+      "key": "uchuu kyoudai fratelli nello spazio",
+      "title": "Uchuu Kyoudai - Fratelli nello spazio",
+      "jtitle": "Uchuu Kyoudai",
+      "aliases": [
+        "Fratelli nello spazio",
+        "Uchuu Kiodai",
+        "Uchu Kyodai",
+        "Uchuu Kyodai",
+        "Space Brothers",
+        "Uchuu Kyoudai Fratelli",
+        "Uchuu Kioudai",
+        "Uchu Kiodai",
+        "Uchuu Kyoudai Ita",
+        "UchuuKyodai",
+        "Fratelli nello Spazio Anime"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "gundam build fighters": {
+      "key": "gundam build fighters",
+      "title": "Gundam Build Fighters",
+      "jtitle": "Gundam Build Fighters",
+      "aliases": [
+        "Build Fighters",
+        "Gundam Bild Fighters",
+        "Gundam Build Faiters",
+        "Gundam Build Faiter",
+        "Gundam Bild Faiters",
+        "GBF",
+        "Gundam Build Fighter",
+        "Gundam BuildFighters",
+        "Gundam Build Faiters Ita",
+        "Gundam Build Fighers",
+        "Gundam Build Faiteres"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "gundam build fighters try": {
+      "key": "gundam build fighters try",
+      "title": "Gundam Build Fighters Try: Island Wars",
+      "jtitle": "Gundam Build Fighters Try: Island Wars",
+      "aliases": [
+        "Gundam Build Fighters Try",
+        "Build Fighters Try",
+        "Gundam Build Fighters Try Island Wars",
+        "Gundam Build Fighters Tri",
+        "GBF Try",
+        "Gundam Bild Fighters Try",
+        "Gundam Build Faiters Try",
+        "Gundam Build Fighters Trai",
+        "Gundam Build Fighters Tri Island Wars",
+        "Gundam BuildFightersTry",
+        "Gundam Build Fighters Try Ita",
+        "Gundam Build Fighers Try"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "gundam reconguista in g": {
+      "key": "gundam reconguista in g",
+      "title": "Gundam Reconguista in G",
+      "jtitle": "Gundam: G no Reconguista",
+      "aliases": [
+        "G no Reconguista",
+        "Gundam G no Reconguista",
+        "Gundam Reconguista",
+        "Reconguista in G",
+        "Gundam Rekonguista",
+        "Gundam Reconquista in G",
+        "Gundam Reconguista in Ji",
+        "Gundam G no Rekonguista",
+        "Gundam Reconguista in G Ita",
+        "Gundam ReconguistaInG",
+        "G-Reconguista"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "mobile suit gundam unicorn": {
+      "key": "mobile suit gundam unicorn",
+      "title": "Mobile Suit Gundam Unicorn RE:0096",
+      "jtitle": "Mobile Suit Gundam Unicorn RE:0096",
+      "aliases": [
+        "Gundam Unicorn",
+        "Mobile Suit Gundam Unicorn",
+        "Gundam Unicorn RE 0096",
+        "Gundam Unicorno",
+        "Gundam Unicorn Ita",
+        "Gundam Unicorn Serie",
+        "Gundam Unikorn",
+        "Gundam Unicorn RE0096",
+        "Mobile Suit Gundam Unicorno",
+        "Gundam Unicorn Anime",
+        "GundamUnicorn",
+        "Gundam Unicorno RE0096"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "mobile suit gundam thunderbolt": {
+      "key": "mobile suit gundam thunderbolt",
+      "title": "Mobile Suit Gundam Thunderbolt: December Sky",
+      "jtitle": "Mobile Suit Gundam Thunderbolt: December Sky",
+      "aliases": [
+        "Gundam Thunderbolt",
+        "Mobile Suit Gundam Thunderbolt",
+        "Gundam Thunderbolt December Sky",
+        "Gundam Tanderbolt",
+        "Gundam Thunder Bolt",
+        "Gundam Thunderbolt Ita",
+        "Gundam Thunderbolt Anime",
+        "Gundam Thunderbolt December",
+        "Gundam Tanderbol",
+        "Mobile Suit Gundam Tanderbolt",
+        "Gundam Thunderbolt Sky",
+        "GundamThunderbolt"
+      ],
+      "updatedAt": "2026-12-08T10:15:41.147Z"
+    },
+    "mobile suit gundam wing": {
+      "key": "mobile suit gundam wing",
+      "title": "Mobile Suit Gundam Wing: Endless Waltz",
+      "jtitle": "Mobile Suit Gundam Wing: Endless Waltz",
+      "aliases": [
+        "Gundam Wing",
+        "Mobile Suit Gundam W",
+        "Gundam W",
+        "Endless Waltz",
+        "Mobile Suit Gundan Wing",
+        "Gundam Wing Endless Waltz",
+        "Gundam Vin",
+        "Mobile Suit GundamW",
+        "Gundam Wing OAV",
+        "Gundam Wing Film"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "beyond creation": {
+      "key": "beyond creation",
+      "title": "Beyond Creation",
+      "jtitle": "Beyond Creation",
+      "aliases": [
+        "BeyondCreation",
+        "Beiond Creation",
+        "Beyond Creashon",
+        "Biond Creation",
+        "Beyond Crashion",
+        "Beyond Creation Anime",
+        "Biond Creascion",
+        "Beyond Creazion",
+        "Beyond Cration"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "super danganronpa 2 5 komaeda nagito to sekai no hakaimono": {
+      "key": "super danganronpa 2 5 komaeda nagito to sekai no hakaimono",
+      "title": "Super Danganronpa 2.5: Komaeda Nagito to Sekai no Hakaimono",
+      "jtitle": "Super Danganronpa 2.5: Komaeda Nagito to Sekai no Hakaimono",
+      "aliases": [
+        "Danganronpa 2.5",
+        "Komaeda Nagito to Sekai no Hakaimono",
+        "Super Danganronpa 2.5",
+        "Danganronpa 25",
+        "Komaeda Nagito",
+        "Danganronpa Komaeda",
+        "Danganronpa due punto cinque",
+        "Super Dangan Ronpa 2.5",
+        "Danganronpa due e mezzo",
+        "Komaeda Nagito sekai no hakaimono",
+        "Danganronpa Komaeda Nagito"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "monster girl doctor": {
+      "key": "monster girl doctor",
+      "title": "Monster Girl Doctor",
+      "jtitle": "Monster Musume no Oishasan",
+      "aliases": [
+        "Monster Musume Oishasan",
+        "Monster Girl Doctore",
+        "Monster Musume no Oiscasan",
+        "Monster Girl Doc",
+        "Monster Musume no Oishasan ITA",
+        "Monster Girl Dotter",
+        "Monster Musume Doctor",
+        "Monster Girl Oishasan",
+        "Monster Musume no Oisassan"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "kakushigoto": {
+      "key": "kakushigoto",
+      "title": "Kakushigoto",
+      "jtitle": "Kakushigoto",
+      "aliases": [
+        "Kakushigotto",
+        "Kacusigoto",
+        "Kakkushigoto",
+        "Kakushigoto Anime",
+        "Kakusigoto",
+        "Kacusigotto",
+        "Kakushigoto serie",
+        "Kakhushigoto",
+        "Kakushigoto ep",
+        "Kaccushigoto"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "rwby volume 02": {
+      "key": "rwby volume 02",
+      "title": "RWBY - Volume 02",
+      "jtitle": "RWBY - Volume 02",
+      "aliases": [
+        "RWBY 2",
+        "RWBY Volume 2",
+        "RWBY Vol 2",
+        "RWBY Seconda Stagione",
+        "RUBY 2",
+        "RWBY Vol Due",
+        "RWBY Vol2",
+        "RWBY Season 2",
+        "RWBY due",
+        "RUBY Volume 2"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "rwby volume 03": {
+      "key": "rwby volume 03",
+      "title": "RWBY - Volume 03",
+      "jtitle": "RWBY - Volume 03",
+      "aliases": [
+        "RWBY 3",
+        "RWBY Volume 3",
+        "RWBY Vol 3",
+        "RWBY Terza Stagione",
+        "RUBY 3",
+        "RWBY Vol Tre",
+        "RWBY Vol3",
+        "RWBY Season 3",
+        "RWBY tre",
+        "RUBY Volume 3"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "rwby volume 04": {
+      "key": "rwby volume 04",
+      "title": "RWBY - Volume 04",
+      "jtitle": "RWBY - Volume 04",
+      "aliases": [
+        "RWBY 4",
+        "RWBY Volume 4",
+        "RWBY Vol 4",
+        "RWBY Quarta Stagione",
+        "RUBY 4",
+        "RWBY Vol Quattro",
+        "RWBY Vol4",
+        "RWBY Season 4",
+        "RWBY quattro",
+        "RUBY Volume 4"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "rwby volume 05": {
+      "key": "rwby volume 05",
+      "title": "RWBY - Volume 05",
+      "jtitle": "RWBY - Volume 05",
+      "aliases": [
+        "RWBY 5",
+        "RWBY Volume 5",
+        "RWBY Vol 5",
+        "RWBY Quinta Stagione",
+        "RUBY 5",
+        "RWBY Vol Cinque",
+        "RWBY Vol5",
+        "RWBY Season 5",
+        "RWBY cinque",
+        "RUBY Volume 5"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "rwby volume 06": {
+      "key": "rwby volume 06",
+      "title": "RWBY - Volume 06",
+      "jtitle": "RWBY - Volume 06",
+      "aliases": [
+        "RWBY 6",
+        "RWBY Volume 6",
+        "RWBY Vol 6",
+        "RWBY Sesta Stagione",
+        "RUBY 6",
+        "RWBY Vol Sei",
+        "RWBY Vol6",
+        "RWBY Season 6",
+        "RWBY sei",
+        "RUBY Volume 6"
+      ],
+      "updatedAt": "2026-12-08T10:15:54.889Z"
     }
   },
   "searchIndex": {},
@@ -68034,6 +68589,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796724954924-cnyjw",
+      "timestamp": "2026-12-08T10:15:54.889Z",
+      "section": "anime",
+      "summary": "Indicizzate 3619 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796724919712-gp9o1",
       "timestamp": "2026-12-08T10:15:19.677Z",
@@ -68327,12 +68888,6 @@
       "timestamp": "2026-12-07T10:40:18.026Z",
       "section": "anime",
       "summary": "Indicizzate 2995 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796639983395-iup1k",
-      "timestamp": "2026-12-07T10:39:43.395Z",
-      "section": "json",
-      "summary": "Modifica diretta del file JSON"
     }
   ]
 }
