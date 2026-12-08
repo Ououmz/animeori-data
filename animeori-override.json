@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 364,
-  "updatedAt": "2026-12-08T03:43:55.065Z",
+  "version": 365,
+  "updatedAt": "2026-12-08T03:48:20.656Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -64232,7 +64232,7 @@
         "Turma do Barulho",
         "Urusei Yatsura"
       ],
-      "updatedAt": "2026-12-08T03:43:51.230Z"
+      "updatedAt": "2026-12-08T03:48:20.693Z"
     }
   },
   "searchIndex": {},
@@ -64282,10 +64282,76 @@
           "type": "mp4",
           "episodes": [
             {
-              "episodeId": "lamu-srv-1-ep-1-mxe55mqc",
+              "episodeId": "lamu-srv-1-ep-1",
               "episodeNum": "1",
-              "streamUrl": "https://loritrainingstate.com/e/h3ttvnifg879",
-              "isDirectMp4": true
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-2",
+              "episodeNum": "2",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-3",
+              "episodeNum": "3",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-4",
+              "episodeNum": "4",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-5",
+              "episodeNum": "5",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-6",
+              "episodeNum": "6",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-7",
+              "episodeNum": "7",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-8",
+              "episodeNum": "8",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-9",
+              "episodeNum": "9",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-10",
+              "episodeNum": "10",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-11",
+              "episodeNum": "11",
+              "streamUrl": "",
+              "isDirectMp4": false
+            },
+            {
+              "episodeId": "lamu-srv-1-ep-12",
+              "episodeNum": "12",
+              "streamUrl": "",
+              "isDirectMp4": false
             }
           ]
         }
@@ -64294,7 +64360,7 @@
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T03:30:46.621Z",
-      "updatedAt": "2026-12-08T03:42:55.438Z"
+      "updatedAt": "2026-12-08T03:48:20.469Z"
     }
   ],
   "heroOverrides": {
@@ -64335,6 +64401,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796701700693-1tgzf",
+      "timestamp": "2026-12-08T03:48:20.656Z",
+      "section": "anime",
+      "summary": "Aggiornata scheda \"Lamù\" (12 episodi)"
+    },
     {
       "id": "1796701435097-q5w5t",
       "timestamp": "2026-12-08T03:43:55.065Z",
@@ -64628,12 +64700,6 @@
       "timestamp": "2026-12-07T10:27:18.083Z",
       "section": "anime",
       "summary": "Indicizzate 1882 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796639142095-u4xzu",
-      "timestamp": "2026-12-07T10:25:42.069Z",
-      "section": "anime",
-      "summary": "Indicizzate 1842 serie uniche con alias ed errori AI"
     }
   ]
 }
