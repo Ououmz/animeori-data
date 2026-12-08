@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 403,
-  "updatedAt": "2026-12-08T10:18:20.547Z",
+  "version": 406,
+  "updatedAt": "2026-12-08T10:18:48.685Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -69605,6 +69605,523 @@
         "K Seven Stories movie 2 ita"
       ],
       "updatedAt": "2026-12-08T10:18:20.547Z"
+    },
+    "gotcha": {
+      "key": "gotcha",
+      "title": "Gotcha",
+      "jtitle": "Gotcha",
+      "aliases": [
+        "Gotcia",
+        "Gocia",
+        "Gocha",
+        "Got cha",
+        "Gotcia anime",
+        "Gocia anime",
+        "Gotcia serie",
+        "Gocha serie",
+        "Got cha anime",
+        "Gotcia sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "hige wo soru soshite joshikousei wo hirou": {
+      "key": "hige wo soru soshite joshikousei wo hirou",
+      "title": "Hige wo Soru. Soshite Joshikousei wo Hirou.",
+      "jtitle": "Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway",
+      "aliases": [
+        "Higehiro",
+        "Hige wo Soru",
+        "Higehiro After Being Rejected",
+        "I Shaved and Took in a High School Runaway",
+        "Higehiro anime",
+        "Hige wo Soru anime",
+        "Higehiro ita",
+        "Higehiro sub ita",
+        "Hige wosoru",
+        "Higehiro serie",
+        "Higehiro streaming"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "shakunetsu kabaddi": {
+      "key": "shakunetsu kabaddi",
+      "title": "Shakunetsu Kabaddi",
+      "jtitle": "Burning Kabaddi",
+      "aliases": [
+        "Shakunetsu Kabbadi",
+        "Shakunetsu Cabaddi",
+        "Scakunetsu Kabaddi",
+        "Burning Kabadi",
+        "Burning Cabaddi",
+        "Shakunetsu Kabaddi anime",
+        "Shakunetsu Kabaddi ita",
+        "Burning Kabaddi anime",
+        "Shakunetsu Kabaddi streaming"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "hack tasogare no udewa densetsu": {
+      "key": "hack tasogare no udewa densetsu",
+      "title": ".hack//Tasogare no Udewa Densetsu",
+      "jtitle": ".hack//Legend Of The Twilight",
+      "aliases": [
+        "Hack Legend of the Twilight",
+        "Hack Tasogare",
+        "Tasogare no Udewa Densetsu",
+        "Hack Legend of the Twilight anime",
+        "Hack Tasogare no Udewa",
+        "Hack Legend of the Twilight ita",
+        "Hack Twilight",
+        "Hack Legend",
+        "Hack Tasogare anime",
+        "Hack legend of the twilight sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "animation kapibara san": {
+      "key": "animation kapibara san",
+      "title": "Animation Kapibara-san",
+      "jtitle": "Animation KAPIBARASAN",
+      "aliases": [
+        "Animation Kapibara San",
+        "Kapibara-san",
+        "Kapibara San",
+        "Kapibarasan",
+        "Kapibara-san anime",
+        "Kapibara san anime",
+        "Animation Kapibara San ita",
+        "Kapibara san streaming",
+        "Kapibara san serie"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "date a bullet dead or bullet": {
+      "key": "date a bullet dead or bullet",
+      "title": "Date A Bullet: Dead or Bullet",
+      "jtitle": "Date A Bullet: Dead or Bullet",
+      "aliases": [
+        "Date A Bullet",
+        "Date A Bullet Dead or Bullet",
+        "Date a Bullet anime",
+        "Date a Bullet movie",
+        "Date a Bullet ita",
+        "Date a Bullet sub ita",
+        "Date A Bullet Dead or Bullet anime",
+        "Date a bullet film",
+        "Date a bullet streaming",
+        "Date a bullet ita sub"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "kimi wa kanata": {
+      "key": "kimi wa kanata",
+      "title": "Kimi wa Kanata",
+      "jtitle": "Over the Sky",
+      "aliases": [
+        "Kimi wa Kanata anime",
+        "Kimi wa Kanata movie",
+        "Kimi wa Kanata film",
+        "Kimi wa Kanata ita",
+        "Kimi wa Kanata sub ita",
+        "Over the Sky anime",
+        "Kimi va Kanata",
+        "Kimi wa Canata",
+        "Kimi wa Kanata streaming"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "kyuukyoku shinka shita full dive rpg ga genjitsu yori mo kusoge dattara": {
+      "key": "kyuukyoku shinka shita full dive rpg ga genjitsu yori mo kusoge dattara",
+      "title": "Kyuukyoku Shinka shita Full Dive RPG ga Genjitsu yori mo Kusoge Dattara",
+      "jtitle": "Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life",
+      "aliases": [
+        "Full Dive",
+        "Full Dive RPG",
+        "Kyuukyoku Shinka shita Full Dive",
+        "Full Dive anime",
+        "Full Dive RPG anime",
+        "Full Dive ita",
+        "Full Dive sub ita",
+        "Full Dive serie",
+        "Full Dive streaming",
+        "Full Dive RPG sub ita",
+        "Kyuukyoku Shinka shita Full Dive RPG"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "koroshi ai": {
+      "key": "koroshi ai",
+      "title": "Koroshi Ai",
+      "jtitle": "Love of Kill",
+      "aliases": [
+        "Koroshi Ai anime",
+        "Love of Kill anime",
+        "Koroshi Ai ita",
+        "Koroshi Ai sub ita",
+        "Koroshi Ai streaming",
+        "Koroshi Ai serie",
+        "Love of Kill ita",
+        "Love of Kill sub ita",
+        "Koroshi Ai sub"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "imawa no kuni no alice": {
+      "key": "imawa no kuni no alice",
+      "title": "Imawa no Kuni no Alice",
+      "jtitle": "Alice in Borderland",
+      "aliases": [
+        "Imawa no Kuni no Alice anime",
+        "Alice in Borderland anime",
+        "Imawa no Kuni no Alice ita",
+        "Alice in Borderland ita",
+        "Imawa no Kuni no Alice sub ita",
+        "Alice in Borderland sub ita",
+        "Imawa no Kuni no Alice ova",
+        "Alice in Borderland ova",
+        "Imawa no Kuni no Alice streaming"
+      ],
+      "updatedAt": "2026-12-08T10:18:32.816Z"
+    },
+    "platinum end": {
+      "key": "platinum end",
+      "title": "Platinum End",
+      "jtitle": "Platinum End",
+      "aliases": [
+        "Platinium End",
+        "Platinim End",
+        "Platinun End",
+        "Platnum End",
+        "Platinuem End",
+        "PlatinumEnd",
+        "Platynum End",
+        "Platinum End Anime",
+        "PlatinumEnd ITA"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "jimihen jimiko wo kaechau jun isei kouyuu": {
+      "key": "jimihen jimiko wo kaechau jun isei kouyuu",
+      "title": "Jimihen!!: Jimiko wo Kaechau Jun Isei Kouyuu",
+      "jtitle": "Jimihen!!: Jimiko wo Kaechau Jun Isei Kouyuu",
+      "aliases": [
+        "Jimihen",
+        "Jimihen Jimiko",
+        "Jimiko wo Kaechau",
+        "Jimihen Jun Isei Kouyuu",
+        "Jimihen anime",
+        "Gimihen",
+        "Jimi hen",
+        "Jimihenn",
+        "Jimiko Kaechau",
+        "Jimihen Jun Isei"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "is infinite stratos 2 world purge hen": {
+      "key": "is infinite stratos 2 world purge hen",
+      "title": "IS: Infinite Stratos 2 - World Purge-hen",
+      "jtitle": "IS: Infinite Stratos 2 - World Purge-hen",
+      "aliases": [
+        "Infinite Stratos 2",
+        "IS 2",
+        "IS Infinite Stratos",
+        "Infinite Stratos World Purge",
+        "IS World Purge Hen",
+        "Infinite Stratos 2 World Purge",
+        "Infinit Stratos",
+        "Infinite Stratus",
+        "IS 2 World Purge",
+        "Infinite Stratos 2 ITA"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "fate grand carnival": {
+      "key": "fate grand carnival",
+      "title": "Fate/Grand Carnival",
+      "jtitle": "Fate/Grand Carnival",
+      "aliases": [
+        "Fate Grand Carnival",
+        "Fate Carnival",
+        "Fate Gran Carnival",
+        "FateGrand Carnival",
+        "Fate GrandCarnival",
+        "Fate Grand Carnivale",
+        "Fate Grancarnival",
+        "FGC",
+        "Fate Grand Carnival Sub"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "sentouin hakenshimasu": {
+      "key": "sentouin hakenshimasu",
+      "title": "Sentouin, Hakenshimasu",
+      "jtitle": "Combatants Will Be Dispatched",
+      "aliases": [
+        "Sentouin Hakenshimasu",
+        "Combatants Will Be Dispatched ITA",
+        "Sentouin Haken",
+        "Sentoin Hakenshimasu",
+        "Sentouin Hakenshimasu anime",
+        "Sentou in Hakenshimasu",
+        "Sentouin Hakenshimas",
+        "Combatants Dispatched"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "shi yi chang an ming yue ji shi you": {
+      "key": "shi yi chang an ming yue ji shi you",
+      "title": "Shi Yi Chang An: Ming Yue Ji Shi You",
+      "jtitle": "Shi Yi Chang An: Ming Yue Ji Shi You",
+      "aliases": [
+        "Shi Yi Chang An",
+        "Ming Yue Ji Shi You",
+        "Shi Yi Chang An anime",
+        "Shi Yi Chang An Ming Yue",
+        "Shyi Chang An",
+        "Shi Yi Chang An Sub",
+        "Ming Yue Ji",
+        "Shi Yi Chang An Ming",
+        "ShiYi Chang An"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "saezuru doubutsu wa yarushikanai": {
+      "key": "saezuru doubutsu wa yarushikanai",
+      "title": "Saezuru Doubutsu wa Yarushikanai",
+      "jtitle": "Saezuru Doubutsu wa Yarushikanai",
+      "aliases": [
+        "Saezuru Doubutsu",
+        "Saezuru",
+        "Saezuru Doubutsu wa",
+        "Saezuru Doubutsu wa Yarusikanai",
+        "Saezuru Dobutsu wa Yarushikanai",
+        "Saezuru Doubutsu Yarushikanai",
+        "Sazuru Doubutsu wa Yarushikanai",
+        "Saezuru Doubutsu wa Yaru shikanai",
+        "Saezuru Doubutsu wa Yarushikany"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "abciee working diary": {
+      "key": "abciee working diary",
+      "title": "ABCiee Working Diary",
+      "jtitle": "Abciee Shuugyou Nikki",
+      "aliases": [
+        "ABCiee",
+        "Abciee Working Diary anime",
+        "ABCiee Working",
+        "Abciee Diary",
+        "Abciee Shuugyou",
+        "Abcie Working Diary",
+        "ABCiee Working Diary ITA",
+        "Abciee Schugyou Nikki"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "idolls": {
+      "key": "idolls",
+      "title": "Idolls",
+      "jtitle": "Idolls",
+      "aliases": [
+        "Idolls!",
+        "Idols",
+        "Idolls anime",
+        "Idolls ITA",
+        "Idoll",
+        "Idolls Sub",
+        "Idolls series",
+        "Idolss",
+        "Idolls anime series"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "k seven stories movie 3 side green uwagaki sekai": {
+      "key": "k seven stories movie 3 side green uwagaki sekai",
+      "title": "K: Seven Stories Movie 3 - Side:Green - Uwagaki Sekai",
+      "jtitle": "K: SEVEN STORIES \"SIDE:GREEN - Overwrite World - \"",
+      "aliases": [
+        "K Seven Stories",
+        "K Seven Stories Side Green",
+        "K Side Green",
+        "K Seven Stories Movie 3",
+        "Side Green Uwagaki Sekai",
+        "K Seven Stories Uwagaki Sekai",
+        "K Seven Stories Side Green Uwagaki",
+        "K Seven Stories Green",
+        "K Movie 3 Side Green",
+        "K Seven Stories Movie"
+      ],
+      "updatedAt": "2026-12-08T10:18:38.506Z"
+    },
+    "seven days war": {
+      "key": "seven days war",
+      "title": "Seven Days War",
+      "jtitle": "Bokura no Nanokakan Sensou",
+      "aliases": [
+        "7 Days War",
+        "The Seven Days War",
+        "I sette giorni di guerra",
+        "Bokura no Nanoka Kan Sensou",
+        "Nanokakan Sensou",
+        "Bokura no Nanoka kan",
+        "Seven Days War anime",
+        "7dayswar",
+        "Bokura no Nanokakan"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "kiyo in kyoto from the maiko house": {
+      "key": "kiyo in kyoto from the maiko house",
+      "title": "Kiyo in Kyoto: From the Maiko House",
+      "jtitle": "Maiko-san Chi no Makanai-san",
+      "aliases": [
+        "Kiyo in Kyoto",
+        "Kiyo in Kyoto From the Maiko House",
+        "Kiyo in Kyoto The Maiko House",
+        "Makanai-san",
+        "Maiko san chi no makanai san",
+        "Kiyo in Kioto",
+        "Maiko house",
+        "Maiko san chi",
+        "Kiyo in Kyoto anime"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "remake our life": {
+      "key": "remake our life",
+      "title": "Remake our Life",
+      "jtitle": "Bokutachi no Remake",
+      "aliases": [
+        "Bokurema",
+        "Boku no Remake",
+        "Remake our life anime",
+        "Bokutachi no Remake ITA",
+        "Remake our life sub",
+        "Bokurem",
+        "Bokutachi no remeke",
+        "Remake of our life"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "for whom the alchemist exists": {
+      "key": "for whom the alchemist exists",
+      "title": "For Whom the Alchemist Exists",
+      "jtitle": "Ta ga Tame no Alchemist",
+      "aliases": [
+        "Tagatame",
+        "Tagatame no Alchemist",
+        "Alchemist anime",
+        "Ta ga Tame no Arukemisuto",
+        "For whom the alchemist exists anime",
+        "Tagatame anime",
+        "For whom the alchemist",
+        "Alchemist exists"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "saezuru tori wa habatakanai don t stay gold": {
+      "key": "saezuru tori wa habatakanai don t stay gold",
+      "title": "Saezuru Tori wa Habatakanai: Don't Stay Gold",
+      "jtitle": "Saezuru Tori wa Habatakanai: Don't Stay Gold",
+      "aliases": [
+        "Saezuru Tori wa Habatakanai",
+        "Don't Stay Gold",
+        "Saezuru Tori",
+        "Saezuru",
+        "Saezuru Tori Don't Stay Gold",
+        "Saezuru Tori wa Habatakanai OVA",
+        "Saezuru Tori wa Habatakanai Dont Stay Gold",
+        "Saezuru Tori wa Habatakanai ITA",
+        "Saezuru anime",
+        "Tori wa Habatakanai"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "marudase kintarou": {
+      "key": "marudase kintarou",
+      "title": "Marudase Kintarou",
+      "jtitle": "Marudase Kintarou",
+      "aliases": [
+        "Marudase Kintaro",
+        "Marudase Kintaroo",
+        "Marudase Kintaru",
+        "Marudase Kintarou anime",
+        "Marudase Kintaro OVA",
+        "Marudase Kintaro eng",
+        "Marudase Kintarou sub",
+        "Kintaro anime",
+        "Marudase"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "requiem of the rose king": {
+      "key": "requiem of the rose king",
+      "title": "Requiem of the Rose King",
+      "jtitle": "Baraou no Souretsu",
+      "aliases": [
+        "Rose King anime",
+        "Baraou no Souretsu anime",
+        "Baraou no Souretsu ITA",
+        "Requiem of the Rose King ITA",
+        "Barao no Souretsu",
+        "Baraou no Soiretsu",
+        "Rose King",
+        "Requiem of rose king"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "night head 2041": {
+      "key": "night head 2041",
+      "title": "Night Head 2041",
+      "jtitle": "Night Head 2041",
+      "aliases": [
+        "Night Head",
+        "Night Head 2041 anime",
+        "Night Head 2041 ITA",
+        "Nighthead 2041",
+        "Naitto Heddo 2041",
+        "Night Head 2041 sub",
+        "Night Head 2041 serie",
+        "Night head 20",
+        "Night head anime"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "scarlet nexus": {
+      "key": "scarlet nexus",
+      "title": "Scarlet Nexus",
+      "jtitle": "Scarlet Nexus",
+      "aliases": [
+        "Scarlet Nexus anime",
+        "Skarlet Nexus",
+        "Scarlet Nexus ITA",
+        "Scarlet Nexus sub",
+        "Scarlet Nexus serie",
+        "Scarlet Nexsus",
+        "Skarlet Nexas",
+        "Scarlet Nexus game anime",
+        "Scarlet nexus full"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
+    },
+    "puraore pride of orange": {
+      "key": "puraore pride of orange",
+      "title": "Puraore! Pride of Orange",
+      "jtitle": "Puraore! Pride of Orange",
+      "aliases": [
+        "Puraore",
+        "Pride of Orange",
+        "Puraore Pride of Orange",
+        "Puraore Pride of Orange anime",
+        "Puraore ITA",
+        "Pride of Orange anime",
+        "Puraore sub",
+        "Puraore Puraido obu Orenji",
+        "Pride of orange hockey",
+        "Puraore anime"
+      ],
+      "updatedAt": "2026-12-08T10:18:48.685Z"
     }
   },
   "searchIndex": {},
@@ -69648,6 +70165,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796725128717-2094t",
+      "timestamp": "2026-12-08T10:18:48.685Z",
+      "section": "anime",
+      "summary": "Indicizzate 3709 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796725100586-6tr2w",
       "timestamp": "2026-12-08T10:18:20.547Z",
@@ -69941,12 +70464,6 @@
       "timestamp": "2026-12-07T10:43:22.721Z",
       "section": "anime",
       "summary": "Indicizzate 3103 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796640169955-kujin",
-      "timestamp": "2026-12-07T10:42:49.931Z",
-      "section": "anime",
-      "summary": "Indicizzate 3074 serie uniche con alias ed errori AI"
     }
   ]
 }
