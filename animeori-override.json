@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 467,
-  "updatedAt": "2026-12-08T13:47:38.230Z",
+  "version": 468,
+  "updatedAt": "2026-12-08T21:03:43.631Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
-    "hero": "2026-12-08T13:47:32.788Z",
-    "home": "2026-12-08T13:47:32.788Z",
+    "hero": "2026-12-08T21:03:43.674Z",
+    "home": "2026-12-08T21:03:43.674Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1319,7 +1319,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-08T13:26:35.074Z"
+      "updatedAt": "2026-12-08T21:03:43.674Z"
     }
   },
   "seriesAliases": {
@@ -81335,6 +81335,12 @@
   },
   "changelog": [
     {
+      "id": "1796763823675-vhl7s",
+      "timestamp": "2026-12-08T21:03:43.631Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
+    },
+    {
       "id": "1796737658265-nbydz",
       "timestamp": "2026-12-08T13:47:38.230Z",
       "section": "anime",
@@ -81627,12 +81633,6 @@
       "timestamp": "2026-12-08T03:52:47.442Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"mar-marchen-awakens-romance-ita.BNESr\""
-    },
-    {
-      "id": "1796701955218-waxo8",
-      "timestamp": "2026-12-08T03:52:35.174Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"lamu\""
     }
   ]
 }
