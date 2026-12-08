@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 345,
-  "updatedAt": "2026-12-08T03:22:21.021Z",
+  "version": 346,
+  "updatedAt": "2026-12-08T03:24:12.693Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T19:46:44.529Z",
     "hero": "2026-12-07T19:45:45.508Z",
@@ -64223,7 +64223,7 @@
         "Lamù",
         "Turma do Barulho"
       ],
-      "updatedAt": "2026-12-08T03:22:21.049Z"
+      "updatedAt": "2026-12-08T03:24:12.733Z"
     }
   },
   "searchIndex": {},
@@ -64270,15 +64270,22 @@
         {
           "id": "srv-1",
           "name": "Server Principale",
-          "type": "embed",
-          "episodes": []
+          "type": "mp4",
+          "episodes": [
+            {
+              "episodeId": "lamu-srv-1-ep-1-mxe4xc4u",
+              "episodeNum": "1",
+              "streamUrl": "https://animeunity.cv/episode-videos/90647/download?quality=1080",
+              "isDirectMp4": false
+            }
+          ]
         }
       ],
       "showInLatest": true,
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T03:22:20.183Z",
-      "updatedAt": "2026-12-08T03:22:20.834Z"
+      "updatedAt": "2026-12-08T03:24:12.518Z"
     }
   ],
   "heroOverrides": {
@@ -64319,6 +64326,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796700252733-3civo",
+      "timestamp": "2026-12-08T03:24:12.693Z",
+      "section": "anime",
+      "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
+    },
     {
       "id": "1796700141049-1j59q",
       "timestamp": "2026-12-08T03:22:21.021Z",
@@ -64612,12 +64625,6 @@
       "timestamp": "2026-12-07T10:18:12.682Z",
       "section": "anime",
       "summary": "Indicizzate 1476 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638672246-ed6ua",
-      "timestamp": "2026-12-07T10:17:52.227Z",
-      "section": "anime",
-      "summary": "Indicizzate 1446 serie uniche con alias ed errori AI"
     }
   ]
 }
