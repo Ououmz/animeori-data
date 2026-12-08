@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 385,
-  "updatedAt": "2026-12-08T10:13:56.494Z",
+  "version": 388,
+  "updatedAt": "2026-12-08T10:14:18.125Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -66364,6 +66364,528 @@
         "Kodomo no omocha ita"
       ],
       "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "dead leaves": {
+      "key": "dead leaves",
+      "title": "Dead Leaves",
+      "jtitle": "Dead Leaves",
+      "aliases": [
+        "Ded Levs",
+        "DeadLeves",
+        "Dead Leves",
+        "Ded Leves",
+        "DeadLevs",
+        "Ded Leaves",
+        "Dead Laves",
+        "Dhed Leaves",
+        "Ded Leavs",
+        "Dead Livs"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "i racconti di terramare": {
+      "key": "i racconti di terramare",
+      "title": "I racconti di Terramare",
+      "jtitle": "Gedo Senki",
+      "aliases": [
+        "Terramare",
+        "Tales from Earthsea",
+        "I racconti di Teramare",
+        "I raconti di Terramare",
+        "Teramare",
+        "GedoSenki",
+        "Jedo Senki",
+        "I racconti di Terra mare",
+        "Tales of Earthsea"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "tokyo esp": {
+      "key": "tokyo esp",
+      "title": "Tokyo ESP",
+      "jtitle": "Tokyo ESP",
+      "aliases": [
+        "Tokio ESP",
+        "Tokio E S P",
+        "Tokyo E S P",
+        "TokyoEsp",
+        "TokioEsp",
+        "Tokio E.S.P.",
+        "Tokyo E.S.P.",
+        "Tokio E. S. P."
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "mushishi zoku shou": {
+      "key": "mushishi zoku shou",
+      "title": "Mushishi Zoku Shou",
+      "jtitle": "MUSHI-SHI -Next Passage",
+      "aliases": [
+        "Mushishi Next Passage",
+        "Mushi Shi Zoku Shou",
+        "Mushishi Zoku Sho",
+        "Mushishi Zokushu",
+        "Mushi Shi Next Passage",
+        "Mushishizokushou",
+        "Mushishi Zoku Show",
+        "Mushishi 2",
+        "Mushi Shi 2",
+        "Mushishi Zoku Shuo"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "mushishi": {
+      "key": "mushishi",
+      "title": "Mushishi",
+      "jtitle": "Mushi-Shi",
+      "aliases": [
+        "Mushi Shi",
+        "Musi shi",
+        "Mushis",
+        "Mushi-shi serie",
+        "Musi shi anime",
+        "Mushishi anime",
+        "Mushi xi"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "yamiyo": {
+      "key": "yamiyo",
+      "title": "Yamiyo",
+      "jtitle": "Yamiyo",
+      "aliases": [
+        "Yami yo",
+        "Yamiio",
+        "Yami yo anime",
+        "Yamio",
+        "Yamyio",
+        "Yamijo",
+        "Yami yo serie",
+        "Yami yo ita",
+        "Yami yo sub",
+        "Jamiyo"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "xl joushi": {
+      "key": "xl joushi",
+      "title": "XL Joushi.",
+      "jtitle": "XL Joushi.",
+      "aliases": [
+        "XL Joushi",
+        "XL Joshi",
+        "XL Gioshi",
+        "XL Josh",
+        "XL Joushi anime",
+        "XL Joushi ita",
+        "XL Joushi sub",
+        "X L Joushi",
+        "XL Jioshi",
+        "XL Jousi"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "gundam vs hello kitty": {
+      "key": "gundam vs hello kitty",
+      "title": "Gundam vs Hello Kitty",
+      "jtitle": "Gundam vs Hello Kitty",
+      "aliases": [
+        "Gundam vs Kitty",
+        "Gundam Hello Kitty",
+        "Gundam contro Hello Kitty",
+        "Gundam vs Hello Kiti",
+        "Gundam vs HelloKity",
+        "Gundam versus Hello Kitty",
+        "Gundam vs Kitty anime",
+        "Hello Kitty Gundam",
+        "Gundam vs Hello Citty",
+        "Gundam vs Helo Kiti"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "days of urashimasakatasen": {
+      "key": "days of urashimasakatasen",
+      "title": "Days of Urashimasakatasen",
+      "jtitle": "Urashimasakatasen no Nichijou",
+      "aliases": [
+        "Urashimasakatasen",
+        "Days of Urashima Sakatasen",
+        "Urashimasakatasen Nichijou",
+        "Days of Urashimasakatasen anime",
+        "Urashimasakatasen no Nichijo",
+        "Urashima Sakatasen no Nichijou",
+        "Days of Urashimasakatasen ita",
+        "Urashimasakatasen anime"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "black fox": {
+      "key": "black fox",
+      "title": "Black Fox",
+      "jtitle": "Black Fox",
+      "aliases": [
+        "BlackFox",
+        "BlackFoks",
+        "Black Foks",
+        "Blak Fox",
+        "Black Fox anime",
+        "Black Fox ita",
+        "Black Fox sub",
+        "BlackFox anime",
+        "BlakFoks",
+        "Black Fochs"
+      ],
+      "updatedAt": "2026-12-08T10:14:07.205Z"
+    },
+    "the case files of jeweler richard": {
+      "key": "the case files of jeweler richard",
+      "title": "The Case Files of Jeweler Richard",
+      "jtitle": "Housekishou Richard-shi no Nazo Kantei",
+      "aliases": [
+        "Jeweler Richard",
+        "Il Gioielliere Richard",
+        "Case files jeweler richard",
+        "Housekisho Richard",
+        "I casi del gioielliere Richard",
+        "Gioielliere Richard anime",
+        "Housekisho Richard shi no nazo",
+        "Juweler Richard",
+        "Housekiscio Richard"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "so i m a spider so what": {
+      "key": "so i m a spider so what",
+      "title": "So I'm a Spider, so What?",
+      "jtitle": "Kumo Desu ga, Nani ka?",
+      "aliases": [
+        "So I'm a Spider so What",
+        "Kumo Desu ga Nani ka",
+        "Sono un ragno e quindi",
+        "Kumo desuga",
+        "So im a spider",
+        "So i am a spider",
+        "Sono un ragno",
+        "So i m a spider so wat",
+        "Ragno anime",
+        "Kumo desuga nanika"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "tsugu tsugumomo": {
+      "key": "tsugu tsugumomo",
+      "title": "Tsugu Tsugumomo",
+      "jtitle": "Tsugu Tsugumomo",
+      "aliases": [
+        "Tsugumomo",
+        "Tsugumomo 2",
+        "Cugu cugumomo",
+        "Tsugumomo serie",
+        "Tsugumono",
+        "Tzugumomo",
+        "Cugumomo",
+        "Tsugumomo 2nd season",
+        "Tsugu tsugumomo anime",
+        "Tsugumomo sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "yu gi oh sevens": {
+      "key": "yu gi oh sevens",
+      "title": "Yu-Gi-Oh! Sevens",
+      "jtitle": "Yu☆Gi☆Oh!: Sevens",
+      "aliases": [
+        "Yu Gi Oh Sevens",
+        "Yugioh Sevens",
+        "Yugiho Sevens",
+        "Yu Gi Oh 7",
+        "Sevens anime",
+        "Iugiò Sevens",
+        "Yugio Sevens",
+        "Yu-Gi-Oh 7",
+        "Yu gi oh sevens ita",
+        "Yugi oh sevens"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "the 8th son are you kidding me": {
+      "key": "the 8th son are you kidding me",
+      "title": "The 8th Son? Are You Kidding Me?",
+      "jtitle": "Hachi-nan tte, Sore wa Nai deshou",
+      "aliases": [
+        "The 8th Son Are You Kidding Me",
+        "Hachi-nan tte Sore wa Nai deshou",
+        "The Eighth Son",
+        "8th Son anime",
+        "Hachi nan tte",
+        "L'ottavo figlio",
+        "Hachinan tte",
+        "8th son are you kidding me",
+        "Hachinan",
+        "The 8th son",
+        "Ottavo figlio anime"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "lbx girls": {
+      "key": "lbx girls",
+      "title": "LBX Girls",
+      "jtitle": "Soukou Musume Senki",
+      "aliases": [
+        "Lbx girls anime",
+        "Sokou musume senki",
+        "Soukou musume",
+        "LBX girls serie",
+        "Soukou musume senki ita",
+        "Lbx girls sub ita",
+        "Soku musume",
+        "Lbx girls combattimento",
+        "Soukou musume anime"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "princess resurrection": {
+      "key": "princess resurrection",
+      "title": "Princess Resurrection",
+      "jtitle": "Kaibutsu Oujo",
+      "aliases": [
+        "Principessa Resurrezione",
+        "Kaibutsu oujo anime",
+        "Princess resurrection ita",
+        "Princess resurrection anime",
+        "Kaibutsuojo",
+        "Kaibutsu oujo sub ita",
+        "Principessa della resurrezione",
+        "Kaibutsu ojou"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "dennou coil": {
+      "key": "dennou coil",
+      "title": "Dennou Coil",
+      "jtitle": "Den-noh Coil",
+      "aliases": [
+        "Denno Coil",
+        "Dennou koil",
+        "Denno koil",
+        "Dennou coil anime",
+        "Coil anime",
+        "Dennou coil ita",
+        "Den noh coil",
+        "Denno coill",
+        "Dennoucoil"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "the princess and the pilot": {
+      "key": "the princess and the pilot",
+      "title": "The Princess and the Pilot",
+      "jtitle": "Toaru Hikuushi e no Tsuioku",
+      "aliases": [
+        "Principessa e il pilota",
+        "Toaru hikuushi e no tsuioku anime",
+        "The princess and pilot",
+        "La principessa e il pilota",
+        "Princess and pilot",
+        "Toaru hikuushi",
+        "Pilot and princess",
+        "Toaru hikuushi e no tsuioku ita",
+        "Principessa pilota"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "amaenaide yo": {
+      "key": "amaenaide yo",
+      "title": "Amaenaide yo",
+      "jtitle": "Ah My Buddha",
+      "aliases": [
+        "Amaenaideyo",
+        "Amaenaide yo anime",
+        "Ah my budda",
+        "Amaenaideyo anime",
+        "Ammaenaide yo",
+        "Ah my buddha anime",
+        "Amaenaide yo ita",
+        "Amanaide yo",
+        "Amaenaide"
+      ],
+      "updatedAt": "2026-12-08T10:14:12.521Z"
+    },
+    "subete ga f ni naru": {
+      "key": "subete ga f ni naru",
+      "title": "Subete ga F ni Naru",
+      "jtitle": "The Perfect Insider",
+      "aliases": [
+        "Subete ga F",
+        "Everything Becomes F",
+        "Subete ga Efe ni Naru",
+        "Subete ga F ni Narru",
+        "Subete ga FniNaru",
+        "Perfect Insider",
+        "Sube te ga F ni Naru",
+        "Subete ga Fni Naru"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "haikyuu quest picture drama": {
+      "key": "haikyuu quest picture drama",
+      "title": "Haikyuu!! Quest Picture Drama",
+      "jtitle": "Haikyuu!! Quest Picture Drama",
+      "aliases": [
+        "Haikyuu Quest",
+        "Haikyuu!! Quest",
+        "Haikyu Quest Picture Drama",
+        "Haikyuu Quest Picture Drama",
+        "Haikyuu Quest OAV",
+        "Haikyuu Fantasy",
+        "Haikyuu Quest Special",
+        "Aikyū Quest",
+        "Haikyu Quest Drama",
+        "Haikyuu Quest Pictures"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "la ricompensa del gatto": {
+      "key": "la ricompensa del gatto",
+      "title": "La Ricompensa Del Gatto",
+      "jtitle": "Neko no Ongaeshi",
+      "aliases": [
+        "The Cat Returns",
+        "Il gatto che ricambia",
+        "Ricompensa del gatto",
+        "Neko no Ongeshi",
+        "La ricompensa del gato",
+        "Neko no Ongaeshi Ghibli",
+        "NekonoOngaeshi",
+        "La ricompensa del gatto Studio Ghibli"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "nobunagun": {
+      "key": "nobunagun",
+      "title": "Nobunagun",
+      "jtitle": "Nobunagun",
+      "aliases": [
+        "Nobuna Gun",
+        "Nobunagunn",
+        "Nobunagan",
+        "Nobunagun Anime",
+        "Nobunagun Serie",
+        "Nobunagon",
+        "Nobunagun ita",
+        "Nobunagun sub",
+        "Nobunagun sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "fuse memoirs of a huntress": {
+      "key": "fuse memoirs of a huntress",
+      "title": "Fusé: Memoirs of a Huntress",
+      "jtitle": "Fuse: Teppou Musume no Torimonochou",
+      "aliases": [
+        "Fuse Memoirs of a Huntress",
+        "Fusè",
+        "Fuse Teppou Musume",
+        "Fuse Teppo Musume no Torimonochou",
+        "Fuse Memoirs of Huntress",
+        "Fuse",
+        "Fusè Memoirs",
+        "Fuse Anime",
+        "Teppou Musume",
+        "Fuse: Memoirs of a Huntress"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "il poema del vento e degli alberi": {
+      "key": "il poema del vento e degli alberi",
+      "title": "Il poema del vento e degli alberi",
+      "jtitle": "Kaze to Ki no Uta Sanctus: Sei Naru Kana",
+      "aliases": [
+        "Kaze to Ki no Uta",
+        "Poema del vento e alberi",
+        "Sei Naru Kana",
+        "Kaze to Ki no Uta Sanctus",
+        "Il poema del vento",
+        "Kaze to Ki no Uta Anime",
+        "Il poema del vento e degli alberi OAV",
+        "Kaze to Kino Uta",
+        "Poema del vento e degli alberi"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "shonan junai gumi": {
+      "key": "shonan junai gumi",
+      "title": "Shonan Junai Gumi",
+      "jtitle": "Shonan Junai Gumi",
+      "aliases": [
+        "GTO Shonan Junai Gumi",
+        "Shonan Junai Gumi OAV",
+        "Shonan Junai Gumi Anime",
+        "Shonan Junai Gumi ITA",
+        "Shonan Junai Gumi sub",
+        "Shonan Junai Gumi serie",
+        "Shonan Junai Gumi Eikichi Onizuka",
+        "Shonan Junaigumi",
+        "Shonan Junai Gumi Manga",
+        "Scionan Junai Gumi",
+        "Shonan Giunai Gumi"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "fushigi yuugi": {
+      "key": "fushigi yuugi",
+      "title": "Fushigi Yuugi",
+      "jtitle": "Mysterious Play",
+      "aliases": [
+        "Fushigi Yugi",
+        "Fushigi Yugi ITA",
+        "Fushigi Yuugi OAV",
+        "Fushigi Yugi serie",
+        "Fushigi Yugi anime",
+        "Fushigi Yugi sub ita",
+        "Fushigi Yu gi",
+        "Fushigiyugi",
+        "Fushigi Yugi completo",
+        "Fushigi Yuugi saga"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "hetalia axis powers": {
+      "key": "hetalia axis powers",
+      "title": "Hetalia Axis Powers",
+      "jtitle": "Hetalia Axis Powers",
+      "aliases": [
+        "Hetalia",
+        "Hetalia Anime",
+        "Hetalia Axis Power",
+        "Hetalia ITA",
+        "Hetalia sub",
+        "Hetalia serie",
+        "Hetalia A.P.",
+        "Etalia",
+        "Hetalia World Series",
+        "Hetalia Axis Powers sub ita",
+        "Hetalia Axis Powers ITA"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
+    },
+    "true cooking master boy": {
+      "key": "true cooking master boy",
+      "title": "True Cooking Master Boy",
+      "jtitle": "Shin Chuuka Ichiban",
+      "aliases": [
+        "Cooking Master Boy",
+        "Shin Chuka Ichiban",
+        "True Cooking Master Boy anime",
+        "True Cooking Master Boy ITA",
+        "Cooking Master Boy 2019",
+        "Shin Chuka Ichiban 2019",
+        "True Cooking Master Boy sub",
+        "True Cooking Masterboy",
+        "Shin Chuka Ichiban sub ita",
+        "True Cooking Master Boy sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:14:18.125Z"
     }
   },
   "searchIndex": {},
@@ -66407,6 +66929,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796724858156-ktcz3",
+      "timestamp": "2026-12-08T10:14:18.125Z",
+      "section": "anime",
+      "summary": "Indicizzate 3529 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796724836532-2bbns",
       "timestamp": "2026-12-08T10:13:56.494Z",
@@ -66700,12 +67228,6 @@
       "timestamp": "2026-12-07T10:39:22.169Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"one-piece-ita.d5nahE\""
-    },
-    {
-      "id": "1796639943789-94q4n",
-      "timestamp": "2026-12-07T10:39:03.752Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W\""
     }
   ]
 }
