@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 452,
-  "updatedAt": "2026-12-08T13:11:53.954Z",
+  "version": 453,
+  "updatedAt": "2026-12-08T13:22:52.818Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T13:10:33.048Z",
-    "home": "2026-12-08T13:11:53.999Z",
+    "home": "2026-12-08T13:22:52.860Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -147,7 +147,7 @@
     },
     "urusei-yatsura": {
       "slug": "urusei-yatsura",
-      "updatedAt": "2026-12-08T13:11:53.998Z",
+      "updatedAt": "2026-12-08T13:22:52.860Z",
       "episodeOverrides": {
         "urusei-yatsura-sub_ita-ep-1": {
           "episodeNum": "1",
@@ -76483,7 +76483,7 @@
         "Turma do Barulho",
         "うる星やつら"
       ],
-      "updatedAt": "2026-12-08T13:11:53.999Z"
+      "updatedAt": "2026-12-08T13:22:52.860Z"
     }
   },
   "searchIndex": {},
@@ -76498,6 +76498,7 @@
       "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
       "type": "TV",
       "year": "1981",
+      "releaseDate": "1981",
       "season": "Autunno",
       "studio": "Studio Pierrot",
       "duration": "25 min",
@@ -81311,46 +81312,6 @@
           "releaseTimestamp": 0,
           "isDub": false,
           "isCurrent": false
-        },
-        {
-          "title": "Detective Conan",
-          "slug": "detective-conan.sebIq",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDcADCw0W09YQFU.jpg",
-          "type": "TV",
-          "year": "1996",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Ken il guerriero",
-          "slug": "hokuto-no-ken",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmo61yaes0j16pc010tw0z9bk.webp",
-          "type": "TV",
-          "year": "1984",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Maison Ikkoku - Cara dolce Kyoko",
-          "slug": "maison-ikkoku-cara-dolce-kyoko.DFogl",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENeeFJSBU9YQFU.jpg",
-          "type": "TV",
-          "year": "1986",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Ranma ½ - Un incubo! Incenso di primavera!",
-          "slug": "ranma-un-incubo-incenso-di-primavera.3Z-HJ",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEEzYC0uRxFcVw.jpg",
-          "type": "OVA",
-          "year": "2008",
-          "releaseTimestamp": 0,
-          "isDub": false,
-          "isCurrent": false
         }
       ],
       "recommendations": [
@@ -81455,7 +81416,7 @@
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T13:11:53.286Z",
-      "updatedAt": "2026-12-08T13:11:53.768Z"
+      "updatedAt": "2026-12-08T13:22:52.630Z"
     }
   ],
   "heroOverrides": {
@@ -81522,6 +81483,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796736172860-b3mmy",
+      "timestamp": "2026-12-08T13:22:52.818Z",
+      "section": "anime",
+      "summary": "Aggiornata scheda \"Urusei Yatsura\" (195 episodi)"
+    },
     {
       "id": "1796735513999-6zjvy",
       "timestamp": "2026-12-08T13:11:53.954Z",
@@ -81813,12 +81780,6 @@
     {
       "id": "1796701183987-ga9ab",
       "timestamp": "2026-12-08T03:39:43.939Z",
-      "section": "anime",
-      "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
-    },
-    {
-      "id": "1796700975747-j66wa",
-      "timestamp": "2026-12-08T03:36:15.707Z",
       "section": "anime",
       "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
     }
