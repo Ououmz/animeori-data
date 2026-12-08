@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 437,
-  "updatedAt": "2026-12-08T11:35:21.564Z",
+  "version": 438,
+  "updatedAt": "2026-12-08T11:37:13.469Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
-    "hero": "2026-12-08T03:31:18.168Z",
-    "home": "2026-12-08T11:35:21.678Z",
+    "hero": "2026-12-08T11:37:13.531Z",
+    "home": "2026-12-08T11:37:13.531Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -75297,74 +75297,7 @@
   },
   "searchIndex": {},
   "uploadedVideos": {},
-  "customAnime": [
-    {
-      "title": "Lamù",
-      "jtitle": "うる星やつら",
-      "slug": "lamu",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1293-XmAkK3xVNmQh.jpg",
-      "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
-      "type": "TV",
-      "year": "1981",
-      "releaseDate": "14 Ottobre 1981",
-      "season": "Autunno",
-      "studio": "Studio Pierrot",
-      "duration": "25 min",
-      "totalEpisodes": "195",
-      "episodeId": "anime-srv-1-ep-2-mxemgvs3",
-      "episodeLabel": "Ep 2",
-      "status": "Terminato",
-      "rating": "7.4",
-      "audio": "Giapponese",
-      "malUrl": "https://myanimelist.net/anime/1293",
-      "anilistUrl": "https://anilist.co/anime/1293",
-      "genres": [
-        "Commedia",
-        "Drammatico",
-        "Sentimentale",
-        "Fantascienza",
-        "Slice of Life"
-      ],
-      "isDub": false,
-      "searchAliases": [
-        "Those Obnoxious Aliens",
-        "Lum the Invader Girl",
-        "The Return of Lum",
-        "Lamu",
-        "Lamù",
-        "Turma do Barulho"
-      ],
-      "servers": [
-        {
-          "id": "srv-1",
-          "name": "Server Principale",
-          "type": "embed",
-          "episodes": [
-            {
-              "episodeId": "anime-srv-1-ep-1-mxemgumk",
-              "episodeNum": "1",
-              "streamUrl": "https://voe.sx/api2/session/generate-token",
-              "isDirectMp4": false,
-              "episodeKind": "normal"
-            },
-            {
-              "episodeId": "anime-srv-1-ep-2-mxemgvs3",
-              "episodeNum": "2",
-              "streamUrl": "https://voe.sx/session/sync?token=${encodeURIComponent",
-              "isDirectMp4": false,
-              "episodeKind": "normal"
-            }
-          ]
-        }
-      ],
-      "showInLatest": true,
-      "showInNewest": true,
-      "showInHero": false,
-      "createdAt": "2026-12-08T11:35:20.933Z",
-      "updatedAt": "2026-12-08T11:35:21.376Z"
-    }
-  ],
+  "customAnime": [],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -75373,71 +75306,9 @@
   },
   "homeOverrides": {
     "hiddenLatestSlugs": [],
-    "pinnedLatestItems": [
-      {
-        "title": "Lamù",
-        "jtitle": "うる星やつら",
-        "slug": "lamu",
-        "episodeId": "anime-srv-1-ep-2-mxemgvs3",
-        "episodeLabel": "Ep 2",
-        "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-        "type": "TV",
-        "year": "1981",
-        "genres": [
-          "Commedia",
-          "Drammatico",
-          "Sentimentale",
-          "Fantascienza",
-          "Slice of Life"
-        ],
-        "duration": "25 min",
-        "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
-        "status": "Terminato",
-        "rating": "7.4",
-        "isDub": false,
-        "searchAliases": [
-          "Those Obnoxious Aliens",
-          "Lum the Invader Girl",
-          "The Return of Lum",
-          "Lamu",
-          "Lamù",
-          "Turma do Barulho"
-        ]
-      }
-    ],
+    "pinnedLatestItems": [],
     "hiddenNewestSlugs": [],
-    "pinnedNewestItems": [
-      {
-        "title": "Lamù",
-        "jtitle": "うる星やつら",
-        "slug": "lamu",
-        "episodeId": "anime-srv-1-ep-2-mxemgvs3",
-        "episodeLabel": "Ep 2",
-        "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-        "type": "TV",
-        "year": "1981",
-        "genres": [
-          "Commedia",
-          "Drammatico",
-          "Sentimentale",
-          "Fantascienza",
-          "Slice of Life"
-        ],
-        "duration": "25 min",
-        "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
-        "status": "Terminato",
-        "rating": "7.4",
-        "isDub": false,
-        "searchAliases": [
-          "Those Obnoxious Aliens",
-          "Lum the Invader Girl",
-          "The Return of Lum",
-          "Lamu",
-          "Lamù",
-          "Turma do Barulho"
-        ]
-      }
-    ],
+    "pinnedNewestItems": [],
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
@@ -75465,6 +75336,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796729833532-cztkb",
+      "timestamp": "2026-12-08T11:37:13.469Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"lamu\""
+    },
     {
       "id": "1796729721678-5pdrz",
       "timestamp": "2026-12-08T11:35:21.564Z",
@@ -75758,12 +75635,6 @@
       "timestamp": "2026-12-08T03:22:21.021Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Lamù\""
-    },
-    {
-      "id": "1796672804553-um01g",
-      "timestamp": "2026-12-07T19:46:44.529Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
     }
   ]
 }
