@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 344,
-  "updatedAt": "2026-12-08T00:42:54.388Z",
+  "version": 345,
+  "updatedAt": "2026-12-08T03:22:21.021Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T19:46:44.529Z",
     "hero": "2026-12-07T19:45:45.508Z",
@@ -64210,10 +64210,77 @@
         "Durarara ten"
       ],
       "updatedAt": "2026-12-08T00:42:54.388Z"
+    },
+    "lamu": {
+      "key": "lamu",
+      "title": "Lamù",
+      "jtitle": "うる星やつら",
+      "aliases": [
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho"
+      ],
+      "updatedAt": "2026-12-08T03:22:21.049Z"
     }
   },
   "searchIndex": {},
-  "customAnime": [],
+  "customAnime": [
+    {
+      "title": "Lamù",
+      "jtitle": "うる星やつら",
+      "slug": "lamu",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1293-XmAkK3xVNmQh.jpg",
+      "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un'astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un'unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover \"toccare\" la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
+      "type": "TV",
+      "year": "1981",
+      "releaseDate": "14 Ottobre 1981",
+      "season": "Autunno",
+      "studio": "Studio Pierrot",
+      "duration": "25 min",
+      "totalEpisodes": "195",
+      "episodeLabel": "Ep 1",
+      "status": "Terminato",
+      "rating": "7.4",
+      "audio": "Giapponese",
+      "malUrl": "https://myanimelist.net/anime/1293",
+      "anilistUrl": "https://anilist.co/anime/1293",
+      "genres": [
+        "Commedia",
+        "Drammatico",
+        "Fantascienza",
+        "Slice of Life",
+        "Romantico",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "isDub": false,
+      "searchAliases": [
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho"
+      ],
+      "servers": [
+        {
+          "id": "srv-1",
+          "name": "Server Principale",
+          "type": "embed",
+          "episodes": []
+        }
+      ],
+      "showInLatest": true,
+      "showInNewest": true,
+      "showInHero": false,
+      "createdAt": "2026-12-08T03:22:20.183Z",
+      "updatedAt": "2026-12-08T03:22:20.834Z"
+    }
+  ],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -64252,6 +64319,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796700141049-1j59q",
+      "timestamp": "2026-12-08T03:22:21.021Z",
+      "section": "anime",
+      "summary": "Creato nuovo anime \"Lamù\""
+    },
     {
       "id": "1796672804553-um01g",
       "timestamp": "2026-12-07T19:46:44.529Z",
@@ -64545,12 +64618,6 @@
       "timestamp": "2026-12-07T10:17:52.227Z",
       "section": "anime",
       "summary": "Indicizzate 1446 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638622255-6ybu0",
-      "timestamp": "2026-12-07T10:17:02.239Z",
-      "section": "anime",
-      "summary": "Indicizzate 2026 serie uniche con alias ed errori AI"
     }
   ]
 }
