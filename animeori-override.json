@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 350,
-  "updatedAt": "2026-12-08T03:25:55.586Z",
+  "version": 351,
+  "updatedAt": "2026-12-08T03:25:56.570Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T19:46:44.529Z",
     "hero": "2026-12-07T19:45:45.508Z",
@@ -144,6 +144,11 @@
         "Kanojo no Tomdachi",
         "Kanojo no Tomodchi"
       ]
+    },
+    "mar-marchen-awakens-romance-ita.BNESr": {
+      "slug": "mar-marchen-awakens-romance-ita.BNESr",
+      "updatedAt": "2026-12-08T03:25:56.596Z",
+      "hidden": true
     }
   },
   "seriesAliases": {
@@ -64267,6 +64272,12 @@
   },
   "changelog": [
     {
+      "id": "1796700356596-r07hl",
+      "timestamp": "2026-12-08T03:25:56.570Z",
+      "section": "anime",
+      "summary": "Nascosto \"MaR - Märchen Awakens Romance (ITA)\" da AnimeOri"
+    },
+    {
       "id": "1796700355608-1qrit",
       "timestamp": "2026-12-08T03:25:55.586Z",
       "section": "anime",
@@ -64559,12 +64570,6 @@
       "timestamp": "2026-12-07T10:19:46.290Z",
       "section": "anime",
       "summary": "Indicizzate 1518 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638773969-rsk0i",
-      "timestamp": "2026-12-07T10:19:33.952Z",
-      "section": "anime",
-      "summary": "Indicizzate 2207 serie uniche con alias ed errori AI"
     }
   ]
 }
