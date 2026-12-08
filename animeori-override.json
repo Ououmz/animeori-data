@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 346,
-  "updatedAt": "2026-12-08T03:24:12.693Z",
+  "version": 347,
+  "updatedAt": "2026-12-08T03:24:27.182Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-07T19:46:44.529Z",
     "hero": "2026-12-07T19:45:45.508Z",
@@ -64223,7 +64223,7 @@
         "Lamù",
         "Turma do Barulho"
       ],
-      "updatedAt": "2026-12-08T03:24:12.733Z"
+      "updatedAt": "2026-12-08T03:24:27.181Z"
     }
   },
   "searchIndex": {},
@@ -64326,6 +64326,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796700267214-b3inn",
+      "timestamp": "2026-12-08T03:24:27.182Z",
+      "section": "anime",
+      "summary": "Aggiornati 6 alias per la serie \"Lamù\""
+    },
     {
       "id": "1796700252733-3civo",
       "timestamp": "2026-12-08T03:24:12.693Z",
@@ -64619,12 +64625,6 @@
       "timestamp": "2026-12-07T10:18:34.106Z",
       "section": "anime",
       "summary": "Indicizzate 2116 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638692705-29lmv",
-      "timestamp": "2026-12-07T10:18:12.682Z",
-      "section": "anime",
-      "summary": "Indicizzate 1476 serie uniche con alias ed errori AI"
     }
   ]
 }
