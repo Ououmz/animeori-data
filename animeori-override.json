@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 428,
-  "updatedAt": "2026-12-08T10:27:34.956Z",
+  "version": 431,
+  "updatedAt": "2026-12-08T10:28:09.413Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -74039,6 +74039,547 @@
         "Legend of Basara serie completa"
       ],
       "updatedAt": "2026-12-08T10:27:34.956Z"
+    },
+    "binchou tan": {
+      "key": "binchou tan",
+      "title": "Binchou-tan",
+      "jtitle": "Binchou-tan",
+      "aliases": [
+        "Binchoutan",
+        "Bincho tan",
+        "Binchotan",
+        "Bincho-tan",
+        "Bincio tan",
+        "Binciotan",
+        "Bincio-tan",
+        "Bincio",
+        "Binchotan anime",
+        "Bincho tan ita",
+        "Bincio tan serie"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "detonator orgun": {
+      "key": "detonator orgun",
+      "title": "Detonator Orgun",
+      "jtitle": "Detonator Orgun",
+      "aliases": [
+        "Detonator Organ",
+        "Detonetor Orgun",
+        "Detonator Orgum",
+        "Detonator Orgen",
+        "Detonator Oar gun",
+        "Detonator Orgun ita",
+        "Detonator Orgun serie",
+        "Detonator OAV",
+        "Detonator Orgun sub",
+        "Detonator"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "dokkoida": {
+      "key": "dokkoida",
+      "title": "Dokkoida?",
+      "jtitle": "Sumeba Miyako no Cosmos-sou Suttoko Taisen Dokkoida",
+      "aliases": [
+        "Dokkoida",
+        "Dokkoida sub",
+        "Sumeba Miyako no Cosmos-sou",
+        "Cosmos-sou",
+        "Dokoida",
+        "Dokoida?",
+        "Dokkoyda",
+        "Sumeba Miyako",
+        "Dokkoida anime",
+        "Dokkoida ita",
+        "Cosmos-sou Suttoko Taisen"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "viper s creed": {
+      "key": "viper s creed",
+      "title": "Viper's Creed",
+      "jtitle": "Viper's Creed",
+      "aliases": [
+        "Vipers Creed",
+        "Viper Creed",
+        "Viper s Creed",
+        "Vipers Cried",
+        "Viper Creed anime",
+        "Viper s Creed ita",
+        "Viper Creed sub",
+        "Viper s Creid",
+        "Vipers Crede",
+        "Viper s Creed serie"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "saishuu shiken kujira": {
+      "key": "saishuu shiken kujira",
+      "title": "Saishuu Shiken Kujira",
+      "jtitle": "Saishuu Shiken Kujira",
+      "aliases": [
+        "Saishu Shiken Kujira",
+        "Saishuu Siken Kujira",
+        "Saishu Siken Kujira",
+        "Saishuu Shiken Kuira",
+        "Kujira anime",
+        "Saishu Shiken Kujira ita",
+        "Saishuu Shiken Kujira sub",
+        "Saishu Shiken",
+        "Saishuu Siken",
+        "Kujira serie"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "kurau phantom memory": {
+      "key": "kurau phantom memory",
+      "title": "Kurau Phantom Memory",
+      "jtitle": "Kurau Phantom Memory",
+      "aliases": [
+        "Kurau",
+        "Phantom Memory",
+        "Kurau Phantom",
+        "Klau Phantom Memory",
+        "Kurau Fantom Memory",
+        "Kurau Phantom Memory ita",
+        "Kurau Phantom Memory sub",
+        "Kurau Phantom Memori",
+        "Kurau Fandom Memory",
+        "Kurau Memory"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "chi s new address": {
+      "key": "chi s new address",
+      "title": "Chi's New Address",
+      "jtitle": "Chi's Sweet Home: Atarashii Ouchi",
+      "aliases": [
+        "Chis New Address",
+        "Chi's Sweet Home Atarashii Ouchi",
+        "Chis Sweet Home",
+        "Chi no New Address",
+        "Chi Atarashii Ouchi",
+        "Chi's New Adress",
+        "Chi s New Adress",
+        "Chis New Addres",
+        "Chi New Address",
+        "Chi's Sweet Home ita"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "mezzo dsa": {
+      "key": "mezzo dsa",
+      "title": "Mezzo DSA",
+      "jtitle": "Mezzo DSA",
+      "aliases": [
+        "Mezzo D.S.A.",
+        "Mezo DSA",
+        "Mezzo DSA anime",
+        "Mezzo DSA ita",
+        "Mezzo DSA sub",
+        "Mezzo D.S.A",
+        "Mezzo DSA serie",
+        "Mezo D.S.A.",
+        "Mezzo"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "one off": {
+      "key": "one off",
+      "title": "One Off",
+      "jtitle": "One Off",
+      "aliases": [
+        "OneOff",
+        "One Of",
+        "One Off anime",
+        "One Off ita",
+        "One Off sub",
+        "One Off OAV",
+        "One Off serie",
+        "One Off anime ita",
+        "One Off sub ita",
+        "OneOff anime",
+        "One Off streaming"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "final fantasy unlimited": {
+      "key": "final fantasy unlimited",
+      "title": "Final Fantasy: Unlimited",
+      "jtitle": "Final Fantasy: Unlimited",
+      "aliases": [
+        "Final Fantasy Unlimited",
+        "Final Fantasy Unlimited anime",
+        "Final Fantasy Unlimited ita",
+        "Final Fantasy Unlimited sub",
+        "FF Unlimited",
+        "FFU",
+        "Final Fantasy Unlimted",
+        "Final Fantasy Unlimitid",
+        "Final Fantasy Unlimeted",
+        "Final Fantasy Unlimited serie",
+        "Final Fantasy Unlimited OAV"
+      ],
+      "updatedAt": "2026-12-08T10:27:43.808Z"
+    },
+    "argento soma": {
+      "key": "argento soma",
+      "title": "Argento Soma",
+      "jtitle": "Argento Soma",
+      "aliases": [
+        "ArgentoSoma",
+        "Argento Soma anime",
+        "Argiento Soma",
+        "Argento Sōma",
+        "Argento Soma serie",
+        "Argenteo Soma",
+        "Argento Soma ita",
+        "Argento Somma",
+        "Arjento Soma",
+        "ArgentoSoma anime",
+        "Argento Soma sottotitolato"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "tailenders": {
+      "key": "tailenders",
+      "title": "Tailenders",
+      "jtitle": "Tailenders",
+      "aliases": [
+        "Tail Enders",
+        "Tailenders anime",
+        "Taillenders",
+        "Tailender",
+        "Tailanders",
+        "Tailenders movie",
+        "Taielenders",
+        "Tailenders film",
+        "Tailenders ita",
+        "Tailnders"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "spring and chaos": {
+      "key": "spring and chaos",
+      "title": "Spring and Chaos",
+      "jtitle": "Ihatov Gensou: Kenji no Haru",
+      "aliases": [
+        "Ihatov Gensou Kenji no Haru",
+        "Ihatov Gensou",
+        "Kenji no Haru",
+        "Spring and Chaos anime",
+        "Spring and Chaos ita",
+        "Ihatov Genso",
+        "Ihatov Gensou Kenji no Haru anime",
+        "Spring and Chaos movie",
+        "Ihatov gensho",
+        "Spring and Chaos sottotitolato"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "kaichuu": {
+      "key": "kaichuu",
+      "title": "Kaichuu",
+      "jtitle": "Kaichuu",
+      "aliases": [
+        "Kaichu",
+        "Kaichuu anime",
+        "Kaichuu ita",
+        "Kaichuu serie",
+        "Kaicuu",
+        "Kaichuu sub",
+        "Kaichuu sottotitolato",
+        "Kaichu anime",
+        "Kaichuu episodio",
+        "Kaichuu streaming"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "toku touken ranbu hanamaru setsugetsuka": {
+      "key": "toku touken ranbu hanamaru setsugetsuka",
+      "title": "Toku: Touken Ranbu - Hanamaru - Setsugetsuka",
+      "jtitle": "Touken Ranbu - Hanamaru",
+      "aliases": [
+        "Toku Touken Ranbu Hanamaru Setsugetsuka",
+        "Touken Ranbu Hanamaru",
+        "Touken Ranbu Hanamaru Setsugetsuka",
+        "Toku Touken Ranbu",
+        "Touken Ranbu film",
+        "Hanamaru Setsugetsuka",
+        "Touken Ranbu Hanamaru movie",
+        "Toku Touken Ranbu Hanamaru",
+        "Token Ranbu Hanamaru",
+        "Touken Ranbu Hanamaru anime",
+        "Toku Touken Ranbu Setsugetsuka"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "noir": {
+      "key": "noir",
+      "title": "Noir",
+      "jtitle": "Noir",
+      "aliases": [
+        "Noir anime",
+        "Noir serie",
+        "Noir ita",
+        "Noir sub",
+        "Noire",
+        "Noir anime streaming",
+        "Noir sottotitolato",
+        "Noir serie tv",
+        "Noir integrale",
+        "Noir episodes"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "gilgamesh": {
+      "key": "gilgamesh",
+      "title": "Gilgamesh",
+      "jtitle": "Gilgamesh",
+      "aliases": [
+        "Gilgamesh anime",
+        "Gilgamesh serie",
+        "Gilgamesh ita",
+        "Gilgamesh sub",
+        "Gilgamesh anime serie",
+        "Gilgamesh sottotitolato",
+        "Gilgamesh animazione",
+        "Gilgamesh serie tv",
+        "Gilgamesh streaming"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "umi monogatari": {
+      "key": "umi monogatari",
+      "title": "Umi Monogatari",
+      "jtitle": "Umi Monogatari: Anata ga Ite Kureta Koto",
+      "aliases": [
+        "Umi Monogatari Anata ga Ite Kureta Koto",
+        "Umi Monogatari anime",
+        "Umi Monogatari serie",
+        "Umi Monogatari ita",
+        "Umi Monogatari sub",
+        "Umi Monogatari sottotitolato",
+        "Umi Monogatari serie completa",
+        "Umi Monogatari anime italia",
+        "Umimonogatari",
+        "Umi Monogatari sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "koi ken watashitachi anime ni nacchatta": {
+      "key": "koi ken watashitachi anime ni nacchatta",
+      "title": "Koi-ken!: Watashitachi Anime ni Nacchatta",
+      "jtitle": "Koi-ken!: Watashitachi Anime ni Nacchatta",
+      "aliases": [
+        "Koi-ken! Watashitachi Anime ni Nacchatta",
+        "Koiken",
+        "Koi ken",
+        "Watashitachi Anime ni Nacchatta",
+        "Koiken anime",
+        "Koi ken anime",
+        "Koiken ita",
+        "Koi-ken serie",
+        "Koiken sub",
+        "Koiken sottotitolato",
+        "Koi ken sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "the devil lady": {
+      "key": "the devil lady",
+      "title": "The Devil Lady",
+      "jtitle": "Devilman Lady",
+      "aliases": [
+        "The Devil Lady anime",
+        "The Devil Lady serie",
+        "The Devil Lady ita",
+        "The Devil Lady sub",
+        "Devilman Lady anime",
+        "The Devil Lady sottotitolato",
+        "The Devil Lady serie tv",
+        "Devil lady anime",
+        "The Devil Lady sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:27:51.558Z"
+    },
+    "rockman exe": {
+      "key": "rockman exe",
+      "title": "Rockman.EXE",
+      "jtitle": "MegaMan NT Warrior",
+      "aliases": [
+        "Megaman",
+        "Rockman EXE",
+        "Mega Man NT Warrior",
+        "Megaman EXE",
+        "Rokman Exe",
+        "Megaman NT",
+        "Mega Man NT",
+        "RockmanExe",
+        "MegaManNTWarrior",
+        "MegamanNT"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "seishun buta yarou wa santa claus no yume wo minai": {
+      "key": "seishun buta yarou wa santa claus no yume wo minai",
+      "title": "Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
+      "jtitle": "Rascal Does Not Dream of Santa Claus",
+      "aliases": [
+        "Seishun Buta Yarou",
+        "Bunny Girl Senpai Santa",
+        "Rascal Does Not Dream",
+        "Seishun Buta Yarou Santa",
+        "Seishun Butayarou Santa",
+        "Rascal Santa",
+        "Seishun Buta Yarou Christmas",
+        "Aobuta Santa",
+        "Rascal Doesnt Dream Santa",
+        "Seishun Buta Santa"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "turkey time to strike": {
+      "key": "turkey time to strike",
+      "title": "Turkey! Time to Strike",
+      "jtitle": "Turkey",
+      "aliases": [
+        "Turkey Anime",
+        "Turkey Time to Strike",
+        "Turkey Series",
+        "Turkey Time",
+        "TurkeyStrike",
+        "Turkey Time Strike",
+        "Turchia Anime",
+        "Turkey TV",
+        "Turkey Anime Serie"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "watari kun s is about to collapse": {
+      "key": "watari kun s is about to collapse",
+      "title": "Watari-kun's ****** Is About to Collapse",
+      "jtitle": "Watari-kun no xx ga Houkai Sunzen",
+      "aliases": [
+        "Watari-kun",
+        "Watari Kun",
+        "Watari kun is about to collapse",
+        "Watarikun",
+        "Watari kun collapse",
+        "Watari kun manga",
+        "Watari kun anime",
+        "Watarikun no houkai",
+        "Watarikun anime",
+        "Watari kun xx"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "welcome to the outcast s restaurant": {
+      "key": "welcome to the outcast s restaurant",
+      "title": "Welcome to the Outcast's Restaurant",
+      "jtitle": "Tsuihousha Shokudou e Youkoso",
+      "aliases": [
+        "Outcast Restaurant",
+        "Welcome to Outcast Restaurant",
+        "Tsuihousha Shokudou",
+        "Il ristorante degli emarginati",
+        "Welcome to the Outcast Restaurant",
+        "Outcast Restaurant Anime",
+        "Tsuihousha Shokudo",
+        "Tsuihosha Shokudou",
+        "Benvenuti al ristorante degli emarginati"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "onmyo kaiten re birth verse": {
+      "key": "onmyo kaiten re birth verse",
+      "title": "Onmyo Kaiten Re:Birth Verse",
+      "jtitle": "Onmyou Kaiten Re:Birth",
+      "aliases": [
+        "Onmyo Kaiten",
+        "Onmyou Kaiten",
+        "Onmyo Kaiten Rebirth",
+        "Onmyou Kaiten Rebirth Verse",
+        "Onmyo Rebirth",
+        "Onmyo Kaiten Anime",
+        "Onmyoukaiten",
+        "Onmyo Kaiten Re Birth",
+        "Onmyo Kaiten Verse"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "the idolm ster shiny colors": {
+      "key": "the idolm ster shiny colors",
+      "title": "The iDOLM@STER Shiny Colors 2: SHHis",
+      "jtitle": "The iDOLM@STER Shiny Colors 2: SHHis",
+      "aliases": [
+        "The iDOLM@STER Shiny Colors",
+        "Idolmster Shiny Colors",
+        "Shiny Colors",
+        "Idolmaster Shiny Colors",
+        "The Idolmaster",
+        "Shiny Colors Anime",
+        "Idolm@ster Shiny Colors",
+        "Idolmaster Shiny",
+        "ShinyColors",
+        "Idolmster Shiny",
+        "Idolmaster Shiny Colors Anime"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "pass the monster meat milady": {
+      "key": "pass the monster meat milady",
+      "title": "Pass the Monster Meat, Milady",
+      "jtitle": "Akujiki Reijou to Kyouketsu Koushaku",
+      "aliases": [
+        "Pass the Monster Meat Milady",
+        "Monster Meat Milady",
+        "Akujiki Reijou",
+        "Pass the monster meat",
+        "Monster Meat Milady Anime",
+        "Akujiki Reijou to Kyouketsu",
+        "Kyouketsu Koushaku",
+        "Pass the monster meat Milady anime",
+        "Akujiki Reijo",
+        "Monster Meat Milady manga"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "plastic little the adventures of captain tita": {
+      "key": "plastic little the adventures of captain tita",
+      "title": "Plastic Little: The Adventures of Captain Tita",
+      "jtitle": "Plastic Little",
+      "aliases": [
+        "The Adventures of Captain Tita",
+        "Plastic Little Adventures",
+        "Plastic Little Tita",
+        "Captain Tita",
+        "Plastic Little Anime",
+        "Plastic Little Captain Tita",
+        "PlasticLittle",
+        "Plastic Little 90s",
+        "Plastic Little OAV",
+        "Plastic Little Capitan Tita"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
+    },
+    "my awkward senpai": {
+      "key": "my awkward senpai",
+      "title": "My Awkward Senpai",
+      "jtitle": "Bukiyou na Senpai.",
+      "aliases": [
+        "Bukiyou na Senpai",
+        "Awkward Senpai",
+        "Bukiyou na Senpai Anime",
+        "Bukiyouna Senpai",
+        "My Awkward Senpai Anime",
+        "Bukiyou na Senpai manga",
+        "Bukiyou na Senpai ita",
+        "Bukiyou na senpai series",
+        "La mia senpai imbranata"
+      ],
+      "updatedAt": "2026-12-08T10:28:09.413Z"
     }
   },
   "searchIndex": {},
@@ -74082,6 +74623,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796725689441-pq530",
+      "timestamp": "2026-12-08T10:28:09.413Z",
+      "section": "anime",
+      "summary": "Indicizzate 3959 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796725654986-w6kl6",
       "timestamp": "2026-12-08T10:27:34.956Z",
@@ -74373,12 +74920,6 @@
     {
       "id": "1796672745509-yluef",
       "timestamp": "2026-12-07T19:45:45.508Z",
-      "section": "json",
-      "summary": "Modifica diretta del file JSON"
-    },
-    {
-      "id": "1796670268652-q0pg1",
-      "timestamp": "2026-12-07T19:04:28.652Z",
       "section": "json",
       "summary": "Modifica diretta del file JSON"
     }
