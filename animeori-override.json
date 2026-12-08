@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 456,
-  "updatedAt": "2026-12-08T13:26:16.610Z",
+  "version": 457,
+  "updatedAt": "2026-12-08T13:26:21.027Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T13:10:33.048Z",
@@ -147,7 +147,7 @@
     },
     "urusei-yatsura": {
       "slug": "urusei-yatsura",
-      "updatedAt": "2026-12-08T13:25:07.781Z",
+      "updatedAt": "2026-12-08T13:26:21.056Z",
       "episodeOverrides": {
         "urusei-yatsura-sub_ita-ep-1": {
           "episodeNum": "1",
@@ -81538,6 +81538,12 @@
   },
   "changelog": [
     {
+      "id": "1796736381056-5hmru",
+      "timestamp": "2026-12-08T13:26:21.027Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Urusei Yatsura\""
+    },
+    {
       "id": "1796736376663-ugv9s",
       "timestamp": "2026-12-08T13:26:16.610Z",
       "section": "anime",
@@ -81830,12 +81836,6 @@
       "timestamp": "2026-12-08T03:43:51.230Z",
       "section": "anime",
       "summary": "Aggiornati 7 alias per la serie \"Lamù\""
-    },
-    {
-      "id": "1796701375659-mij8j",
-      "timestamp": "2026-12-08T03:42:55.629Z",
-      "section": "anime",
-      "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
     }
   ]
 }
