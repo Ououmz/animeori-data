@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 397,
-  "updatedAt": "2026-12-08T10:15:54.889Z",
+  "version": 400,
+  "updatedAt": "2026-12-08T10:17:56.126Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -68546,6 +68546,536 @@
         "RUBY Volume 6"
       ],
       "updatedAt": "2026-12-08T10:15:54.889Z"
+    },
+    "rwby volume 07": {
+      "key": "rwby volume 07",
+      "title": "RWBY - Volume 07",
+      "jtitle": "RWBY - Volume 07",
+      "aliases": [
+        "RWBY",
+        "Ruby",
+        "RWBY series",
+        "RWBY anime",
+        "R U B Y",
+        "Rubi",
+        "Ruwby",
+        "RWBYita",
+        "RWBY sub",
+        "RWBY serie",
+        "Ruwby anime"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "heya camp": {
+      "key": "heya camp",
+      "title": "Heya Camp△",
+      "jtitle": "Room Camp",
+      "aliases": [
+        "Heya Camp",
+        "Heya Campu",
+        "Heyacamp",
+        "Heya Campo",
+        "Room Camp anime",
+        "Eya Camp",
+        "Heya kamp",
+        "Heya Cam",
+        "Heya campu anime",
+        "Heyacampo"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "kaifuku jutsushi no yarinaoshi": {
+      "key": "kaifuku jutsushi no yarinaoshi",
+      "title": "Kaifuku Jutsushi no Yarinaoshi",
+      "jtitle": "Redo of Healer",
+      "aliases": [
+        "Kaifuku",
+        "Kaifuku Jutsushi",
+        "Kaifuku no Yarinaoshi",
+        "Redo of Healer anime",
+        "Caifuku Jutsushi",
+        "Kaifuku giutsushi",
+        "Redo of healer ita",
+        "Kaifuku yarinaoshi",
+        "Kaifuku giustushi",
+        "Redo of Healer sub"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "happy go lucky days": {
+      "key": "happy go lucky days",
+      "title": "Happy-Go-Lucky Days",
+      "jtitle": "Dounika Naru Hibi",
+      "aliases": [
+        "Happy Go Lucky Days",
+        "Happy Go Lucky",
+        "Dounika Naru Hibi anime",
+        "HappyGolucky Days",
+        "Happy Go Lucky Day",
+        "Dounika NaruHibi",
+        "Happy go lucky d",
+        "Donika Naru Hibi",
+        "Happy go lucky days sub",
+        "Happy-Go-Lucky-Days"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "natsunagu": {
+      "key": "natsunagu",
+      "title": "Natsunagu",
+      "jtitle": "Natsunagu",
+      "aliases": [
+        "Natsunagu anime",
+        "Natsunago",
+        "Natsunag",
+        "Natsu nagu",
+        "Natsunagu ita",
+        "Natzunagu",
+        "Natsunagu sub",
+        "Natsunaku",
+        "Natsunagú",
+        "Natsunagu serie"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "smile at the runway": {
+      "key": "smile at the runway",
+      "title": "Smile at the Runway",
+      "jtitle": "Runway de Waratte",
+      "aliases": [
+        "Smile at Runway",
+        "Runway de Waratte anime",
+        "Smileat the Runway",
+        "Smile at the runay",
+        "Runway de warate",
+        "Smile at the runway sub",
+        "Smile at the runway ita",
+        "Runway de waratte ita",
+        "Smile at runway anime"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "overflow": {
+      "key": "overflow",
+      "title": "Overflow",
+      "jtitle": "Overflow",
+      "aliases": [
+        "Overflow anime",
+        "Overflow ita",
+        "Overflow sub",
+        "Overflow serie",
+        "Overflo",
+        "Over flow",
+        "Overflow anim",
+        "Overflow episodio",
+        "Owerflow",
+        "Overflow video"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "crystal sky of yesterday": {
+      "key": "crystal sky of yesterday",
+      "title": "Crystal Sky of Yesterday",
+      "jtitle": "Zuori Qing Kong",
+      "aliases": [
+        "Crystal sky",
+        "Crystal sky of yesterday anime",
+        "Cristal Sky of Yesterday",
+        "Zuori QingKong",
+        "Crystal sky of yesterday sub",
+        "Crystal sky of yesterdy",
+        "Crystal sky of yesterday ita",
+        "Zuori qing kong anime",
+        "Crystal sky of yestarday"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "another world": {
+      "key": "another world",
+      "title": "Another World",
+      "jtitle": "Another World",
+      "aliases": [
+        "Another World anime",
+        "Another World serie",
+        "Another world sub",
+        "Another World ita",
+        "Anather World",
+        "AnotherWorld",
+        "Another worl",
+        "Another world serie anime",
+        "Another word",
+        "Another world ita sub"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "murenase seton gakuen": {
+      "key": "murenase seton gakuen",
+      "title": "Murenase! Seton Gakuen",
+      "jtitle": "Seton Academy: Join the Pack",
+      "aliases": [
+        "Murenase Seton Gakuen",
+        "Seton Academy",
+        "Seton Academy Join the Pack",
+        "Murenase Seton",
+        "Seton Gakuen",
+        "Murenase seton gakuen anime",
+        "Murenase seton gakuen ita",
+        "Seton academy join the pack anime",
+        "Murenase seton gakuen sub",
+        "Murenase setongakuen"
+      ],
+      "updatedAt": "2026-12-08T10:17:27.593Z"
+    },
+    "assault lily bouquet": {
+      "key": "assault lily bouquet",
+      "title": "Assault Lily: Bouquet",
+      "jtitle": "Assault Lily: BOUQUET",
+      "aliases": [
+        "Assault Lily Bouquet",
+        "Assault Lily",
+        "Asalto Lilii",
+        "Assalt Lily",
+        "Asault Lilli",
+        "Assault Lilli Bouquet",
+        "Assault Lily Buket",
+        "Assault Lily Bucquet",
+        "Lily Bouquet",
+        "AssaultLily",
+        "Asolto Lili"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "bloody code": {
+      "key": "bloody code",
+      "title": "Bloody Code",
+      "jtitle": "Xue Se Cang Qiong",
+      "aliases": [
+        "BloodyCode",
+        "Blodi Code",
+        "Bloddy Code",
+        "Blody Code",
+        "Bloody Cod",
+        "BloodyKode",
+        "Bloody Coda",
+        "Sangue Code",
+        "Bloody Cood"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "cyborg 009": {
+      "key": "cyborg 009",
+      "title": "Cyborg 009",
+      "jtitle": "Cyborg 009",
+      "aliases": [
+        "Saiborg 009",
+        "Ciborg 009",
+        "Cyborg Zero Zero Nove",
+        "Cyborg Zero09",
+        "Cyborg009",
+        "Cibor 009",
+        "Ciborg009",
+        "Saiborg009",
+        "Cyborg nove",
+        "Ciborg zerouno",
+        "Cyborg zeroceronove"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "fantasista doll": {
+      "key": "fantasista doll",
+      "title": "Fantasista Doll",
+      "jtitle": "Fantasista Doll",
+      "aliases": [
+        "FantasistaDol",
+        "FantasistaDolls",
+        "Fantazista Doll",
+        "Fantasista Dol",
+        "Fantasistadoll",
+        "Fantasista Dolle",
+        "Fantasista Dole",
+        "Fantastica Doll",
+        "Fantasista Dool"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "omoi omoware furi furare": {
+      "key": "omoi omoware furi furare",
+      "title": "Omoi, Omoware, Furi, Furare",
+      "jtitle": "Love Me, Love Me Not",
+      "aliases": [
+        "Omoi Omoware Furi Furare",
+        "Love Me Love Me Not",
+        "Omoi Omoware",
+        "Furi Furare",
+        "Omoiomoware Furifurare",
+        "Omoi omoware furi furare anime",
+        "Omoiomoware",
+        "Omoi Omoware FuriFurare",
+        "Love Me Love Me Not anime",
+        "Omoi omoware furi furare ita",
+        "Omoi Omoware Furi Furare film"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "hetalia world series": {
+      "key": "hetalia world series",
+      "title": "Hetalia World Series",
+      "jtitle": "Hetalia World Series",
+      "aliases": [
+        "Hetalia",
+        "Hetalia World",
+        "Etalia World Series",
+        "Hetalia WorldS",
+        "Hetalia World Serie",
+        "Hetalia WorldSeris",
+        "Etalia",
+        "HetaliaWS",
+        "Hetalia World Series anime",
+        "Hetalia Word Series"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "hetalia the world twinkle": {
+      "key": "hetalia the world twinkle",
+      "title": "Hetalia: The World Twinkle",
+      "jtitle": "Hetalia: The World Twinkle",
+      "aliases": [
+        "Hetalia The World Twinkle",
+        "Hetalia World Twinkle",
+        "World Twinkle",
+        "Hetalia Twinkle",
+        "Hetalia The WorldTinkle",
+        "Hetalia WorldTinkle",
+        "Hetalia TheWorld Twinkle",
+        "Etalia The World Twinkle",
+        "Hetalia The World Twincle",
+        "Hetalia TWT",
+        "Hetalia World Twincle"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "kyou no 5 no": {
+      "key": "kyou no 5 no",
+      "title": "Kyou no 5 no",
+      "jtitle": "Kyou no 5 no",
+      "aliases": [
+        "Kyou no Go no",
+        "Kyo no 5 no",
+        "Kyou no 5no",
+        "Kyo no 5no",
+        "Kyonno 5 no",
+        "Kyou no cinque no",
+        "Kyo no cinque no",
+        "Kyou no 5 no anime",
+        "Kyono 5no",
+        "Kyou no Go no Ni"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "shin sakura taisen": {
+      "key": "shin sakura taisen",
+      "title": "Shin Sakura Taisen",
+      "jtitle": "Sakura Wars",
+      "aliases": [
+        "Shin Sakura Wars",
+        "Sakura Taisen",
+        "Shin SakuraTaisen",
+        "Shinsakura Taisen",
+        "Shin Sakura Wars Anime",
+        "Sakura Wars Shin",
+        "Shin Sakura Taisen the Animation",
+        "Sakura Taisen Shin",
+        "Shin Sakura Taishen"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "otoboku": {
+      "key": "otoboku",
+      "title": "Otoboku",
+      "jtitle": "Otome wa Boku ni Koishiteru: Futari no Elder",
+      "aliases": [
+        "Otome wa Boku ni Koishiteru",
+        "Otome wa Boku ni Koishiteru Futari no Elder",
+        "Otoboku Futari no Elder",
+        "Otoboku anime",
+        "Otome wa Boku",
+        "Otome wa Boku ni Koishiteru 2",
+        "Otoboku 2",
+        "Otoboku Futari no Elder anime",
+        "Otoboku Ita",
+        "Otome wa Boku ni Koishiteru Futari"
+      ],
+      "updatedAt": "2026-12-08T10:17:33.080Z"
+    },
+    "hidamari sketch": {
+      "key": "hidamari sketch",
+      "title": "Hidamari Sketch",
+      "jtitle": "Hidamari Sketch",
+      "aliases": [
+        "HidamariSkech",
+        "Hidamary Sketch",
+        "Hidamarisketch",
+        "Hidamari",
+        "Hidamari Skec",
+        "Hidamari Sketc",
+        "Hidamaris ketch",
+        "Idamari Sketch"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "argevollen": {
+      "key": "argevollen",
+      "title": "Argevollen",
+      "jtitle": "Shirogane no Ishi: Argevollen",
+      "aliases": [
+        "Shirogane no Ishi Argevollen",
+        "Argevolen",
+        "Arge vollen",
+        "Shirogane no Ishi",
+        "Argevollen anime",
+        "Argevolle",
+        "Shirogane no Ishi Argevolen",
+        "Argevolln",
+        "Argevollan"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "gyakusatsu kikan": {
+      "key": "gyakusatsu kikan",
+      "title": "Gyakusatsu Kikan",
+      "jtitle": "Genocidal Organ",
+      "aliases": [
+        "GyakusatsuKikan",
+        "Giacusatsu Kikan",
+        "Gyakusatsu Kican",
+        "GenocidalOrgan",
+        "Giacusatsu",
+        "GiacusatsuKican",
+        "Gyakusatu Kikan",
+        "Gyakusatzu Kikan"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "future gpx cyber formula": {
+      "key": "future gpx cyber formula",
+      "title": "Future GPX Cyber Formula",
+      "jtitle": "Future GPX Cyber Formula",
+      "aliases": [
+        "Cyber Formula",
+        "Future GPX",
+        "Futuregpxcyberformula",
+        "CyberFormula",
+        "Saiba Formula",
+        "Future GPX CyberFormula",
+        "Cyber Formula anime",
+        "Saiba Formula anime",
+        "Future GPX Cyber",
+        "Cyba Formula"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "taiso samurai": {
+      "key": "taiso samurai",
+      "title": "Taiso Samurai",
+      "jtitle": "Taisou Zamurai",
+      "aliases": [
+        "TaisoSamurai",
+        "Taisou Samurai",
+        "Taiso Zamurai",
+        "Taiso Samuray",
+        "Taiso samurrai",
+        "Taiso samurai anime",
+        "TaisouZamurai",
+        "Taisozamurai"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "la corda d oro blue sky": {
+      "key": "la corda d oro blue sky",
+      "title": "La Corda d'Oro: Blue Sky",
+      "jtitle": "Kiniro no Corda: Blue♪Sky",
+      "aliases": [
+        "La Corda d'Oro Blue Sky",
+        "Kiniro no Corda Blue Sky",
+        "La Corda doro Blue Sky",
+        "La Corda d'Oro",
+        "Corda d'Oro Blue Sky",
+        "Kiniro no Corda",
+        "La Corda doro",
+        "La corda blue sky",
+        "Kiniro no Corda BlueSky",
+        "La corda doro bluesky",
+        "Lacorda d'oro"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "kokoro magic a to z": {
+      "key": "kokoro magic a to z",
+      "title": "Kokoro Magic \"A to Z\"",
+      "jtitle": "Kokoro Magic \"A to Z\"",
+      "aliases": [
+        "Kokoro Magic A to Z",
+        "Kokoro Magic A-Z",
+        "Kokoro Magic A toZ",
+        "Kokoro Magic",
+        "Kokoro Magic AtoZ",
+        "KokoroMagicAtoZ",
+        "Kokoro Magic A to Z anime",
+        "Kokoro Magik A to Z",
+        "Kokoro Majic A to Z",
+        "Kokoro Magic A 2 Z"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "soredemo machi wa mawatteiru": {
+      "key": "soredemo machi wa mawatteiru",
+      "title": "Soredemo Machi wa Mawatteiru",
+      "jtitle": "And Yet The Town Moves",
+      "aliases": [
+        "Soredemo Machi",
+        "Soredemo Machiwa Mawatteiru",
+        "Soredemo machi wa mawateiru",
+        "Soredemo machi wa mavatteiru",
+        "Soredemomachi",
+        "Soredemo machi wa mawatte iru",
+        "Soredemo machi wa mawatteiru anime",
+        "Soredemo machiwa"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "penguin musume heart": {
+      "key": "penguin musume heart",
+      "title": "Penguin Musume Heart",
+      "jtitle": "Penguin Musume♥Heart",
+      "aliases": [
+        "Penguin Musume",
+        "Penguin Musume Heart anime",
+        "Penguin MusumeHaato",
+        "Penguin Musume Hato",
+        "Penguin MusumeHeart",
+        "PenguinMusume",
+        "Penguin Musume Heart OVA",
+        "Penguin musume hart",
+        "Penguin musme heart"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
+    },
+    "principesse sirene mermaid melody": {
+      "key": "principesse sirene mermaid melody",
+      "title": "Principesse sirene - Mermaid Melody",
+      "jtitle": "Mermaid Melody",
+      "aliases": [
+        "Principesse sirene",
+        "Mermaid Melody Pichi Pichi Pitch",
+        "Principesse sirene Mermaid Melody",
+        "Principesse sirene anime",
+        "Mermaid Melody anime",
+        "Principessesirene",
+        "Mermaid Melody italia",
+        "Principesse sirene mermaid melody ita",
+        "Mermaid Melody mermaid melody"
+      ],
+      "updatedAt": "2026-12-08T10:17:56.126Z"
     }
   },
   "searchIndex": {},
@@ -68589,6 +69119,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796725076165-74z41",
+      "timestamp": "2026-12-08T10:17:56.126Z",
+      "section": "anime",
+      "summary": "Indicizzate 3649 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796724954924-cnyjw",
       "timestamp": "2026-12-08T10:15:54.889Z",
@@ -68882,12 +69418,6 @@
       "timestamp": "2026-12-07T10:41:03.117Z",
       "section": "anime",
       "summary": "Indicizzate 3024 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796640018048-3043o",
-      "timestamp": "2026-12-07T10:40:18.026Z",
-      "section": "anime",
-      "summary": "Indicizzate 2995 serie uniche con alias ed errori AI"
     }
   ]
 }
