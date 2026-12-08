@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 438,
-  "updatedAt": "2026-12-08T11:37:13.469Z",
+  "version": 439,
+  "updatedAt": "2026-12-08T12:32:37.368Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T11:37:13.531Z",
-    "home": "2026-12-08T11:37:13.531Z",
+    "home": "2026-12-08T12:32:37.430Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -75293,11 +75293,358 @@
         "Yes Precure 5 GoGo happy birthday"
       ],
       "updatedAt": "2026-12-08T10:30:01.708Z"
+    },
+    "urusei yatsura": {
+      "key": "urusei yatsura",
+      "title": "Urusei Yatsura",
+      "jtitle": "うる星やつら",
+      "aliases": [
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho"
+      ],
+      "updatedAt": "2026-12-08T12:32:37.430Z"
     }
   },
   "searchIndex": {},
   "uploadedVideos": {},
-  "customAnime": [],
+  "customAnime": [
+    {
+      "title": "Urusei Yatsura",
+      "jtitle": "うる星やつら",
+      "slug": "urusei-yatsura",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1293-XmAkK3xVNmQh.jpg",
+      "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
+      "type": "TV",
+      "year": "1981",
+      "releaseDate": "14 Ottobre 1981",
+      "season": "Autunno",
+      "studio": "Studio Pierrot",
+      "duration": "25 min",
+      "totalEpisodes": "195",
+      "episodeId": "anime-srv-1-ep-40-mxeoii32",
+      "episodeLabel": "Ep 40",
+      "status": "Terminato",
+      "rating": "7.4",
+      "audio": "Giapponese",
+      "malUrl": "https://myanimelist.net/anime/1293",
+      "anilistUrl": "https://anilist.co/anime/1293",
+      "genres": [
+        "Commedia",
+        "Drammatico",
+        "Sentimentale",
+        "Fantascienza",
+        "Slice of Life"
+      ],
+      "isDub": false,
+      "searchAliases": [
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho"
+      ],
+      "servers": [
+        {
+          "id": "srv-1",
+          "name": "Server Principale",
+          "type": "mp4",
+          "episodes": [
+            {
+              "episodeId": "anime-srv-1-ep-1-mxeoeknu",
+              "episodeNum": "1",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_001.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-2-mxeofaq9",
+              "episodeNum": "2",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_002.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-3-mxeofdv1",
+              "episodeNum": "3",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_003.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-4-mxeoffun",
+              "episodeNum": "4",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_004.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-5-mxeofhuw",
+              "episodeNum": "5",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_005.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-6-mxeogmog",
+              "episodeNum": "6",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_006.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-7-mxeogors",
+              "episodeNum": "7",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_007.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-8-mxeogq49",
+              "episodeNum": "8",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_008.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-9-mxeogrmx",
+              "episodeNum": "9",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_009.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-10-mxeogslp",
+              "episodeNum": "10",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_010.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-11-mxeogtjg",
+              "episodeNum": "11",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_011.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-12-mxeoguhx",
+              "episodeNum": "12",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_012.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-13-mxeogvoc",
+              "episodeNum": "13",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_013.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-14-mxeogwis",
+              "episodeNum": "14",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_014.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-15-mxeogxcj",
+              "episodeNum": "15",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_015.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-16-mxeogy92",
+              "episodeNum": "16",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_016.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-17-mxeogz4g",
+              "episodeNum": "17",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_017.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-18-mxeogzxt",
+              "episodeNum": "18",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_018.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-19-mxeoh0r3",
+              "episodeNum": "19",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_019.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-20-mxeoh1ky",
+              "episodeNum": "20",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_020.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-21-mxeoh2hb",
+              "episodeNum": "21",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_021.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-22-mxeoh3bj",
+              "episodeNum": "22",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_022.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-23-mxeoh46u",
+              "episodeNum": "23",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_023.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-24-mxeoh4xu",
+              "episodeNum": "24",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_024.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-25-mxeoh5o8",
+              "episodeNum": "25",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_025.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-26-mxeoh6d0",
+              "episodeNum": "26",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_026.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-27-mxeoh752",
+              "episodeNum": "27",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_027.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-28-mxeoh7xn",
+              "episodeNum": "28",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_028.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-29-mxeoh8tm",
+              "episodeNum": "29",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_029.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-30-mxeoh9si",
+              "episodeNum": "30",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_030.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-31-mxeoht12",
+              "episodeNum": "31",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_031.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-32-mxeohu40",
+              "episodeNum": "32",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_032.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-33-mxeohv0s",
+              "episodeNum": "33",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_033.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-34-mxeohvs4",
+              "episodeNum": "34",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_034.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-35-mxeohwjo",
+              "episodeNum": "35",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_035.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-36-mxeohxj6",
+              "episodeNum": "36",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_036.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-37-mxeohylx",
+              "episodeNum": "37",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_037.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-38-mxeohzco",
+              "episodeNum": "38",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_038.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-39-mxeoi01y",
+              "episodeNum": "39",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_039.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "anime-srv-1-ep-40-mxeoii32",
+              "episodeNum": "40",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_040.mp4",
+              "isDirectMp4": true,
+              "episodeKind": "normal"
+            }
+          ]
+        }
+      ],
+      "showInLatest": true,
+      "showInNewest": true,
+      "showInHero": false,
+      "createdAt": "2026-12-08T12:32:37.052Z",
+      "updatedAt": "2026-12-08T12:32:37.169Z"
+    }
+  ],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -75306,9 +75653,71 @@
   },
   "homeOverrides": {
     "hiddenLatestSlugs": [],
-    "pinnedLatestItems": [],
+    "pinnedLatestItems": [
+      {
+        "title": "Urusei Yatsura",
+        "jtitle": "うる星やつら",
+        "slug": "urusei-yatsura",
+        "episodeId": "anime-srv-1-ep-40-mxeoii32",
+        "episodeLabel": "Ep 40",
+        "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+        "type": "TV",
+        "year": "1981",
+        "genres": [
+          "Commedia",
+          "Drammatico",
+          "Sentimentale",
+          "Fantascienza",
+          "Slice of Life"
+        ],
+        "duration": "25 min",
+        "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
+        "status": "Terminato",
+        "rating": "7.4",
+        "isDub": false,
+        "searchAliases": [
+          "Those Obnoxious Aliens",
+          "Lum the Invader Girl",
+          "The Return of Lum",
+          "Lamu",
+          "Lamù",
+          "Turma do Barulho"
+        ]
+      }
+    ],
     "hiddenNewestSlugs": [],
-    "pinnedNewestItems": [],
+    "pinnedNewestItems": [
+      {
+        "title": "Urusei Yatsura",
+        "jtitle": "うる星やつら",
+        "slug": "urusei-yatsura",
+        "episodeId": "anime-srv-1-ep-40-mxeoii32",
+        "episodeLabel": "Ep 40",
+        "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+        "type": "TV",
+        "year": "1981",
+        "genres": [
+          "Commedia",
+          "Drammatico",
+          "Sentimentale",
+          "Fantascienza",
+          "Slice of Life"
+        ],
+        "duration": "25 min",
+        "synopsis": "It all begins when aliens invade and threaten to conquer the Earth! However, one member of the human race is chosen at random to duel the aliens and save the planet: Ataru Moroboshi, a lecherous slacker from Tomobiki High School who begrudgingly participates. All he has to do? Play a game of tag and catch Lum — the beautiful alien princess in a tiger-stripe bikini — by the horns. Unfortunately for Ataru, it’s not so simple, since Lum can fly and deliver electric shocks! Perseverance pays off, but once he catches her, Ataru experiences another shock: He’s now Lum’s betrothed “darling” and she isn’t going back to her home planet anytime soon!\n\n(Source: Crunchyroll)",
+        "status": "Terminato",
+        "rating": "7.4",
+        "isDub": false,
+        "searchAliases": [
+          "Those Obnoxious Aliens",
+          "Lum the Invader Girl",
+          "The Return of Lum",
+          "Lamu",
+          "Lamù",
+          "Turma do Barulho"
+        ]
+      }
+    ],
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
@@ -75336,6 +75745,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796733157431-mzi5y",
+      "timestamp": "2026-12-08T12:32:37.368Z",
+      "section": "anime",
+      "summary": "Creato nuovo anime \"Urusei Yatsura\" (40 episodi)"
+    },
     {
       "id": "1796729833532-cztkb",
       "timestamp": "2026-12-08T11:37:13.469Z",
@@ -75629,12 +76044,6 @@
       "timestamp": "2026-12-08T03:24:12.693Z",
       "section": "anime",
       "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
-    },
-    {
-      "id": "1796700141049-1j59q",
-      "timestamp": "2026-12-08T03:22:21.021Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Lamù\""
     }
   ]
 }
