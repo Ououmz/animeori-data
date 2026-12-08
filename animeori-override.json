@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 415,
-  "updatedAt": "2026-12-08T10:19:55.476Z",
+  "version": 417,
+  "updatedAt": "2026-12-08T10:20:14.611Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -71728,6 +71728,390 @@
         "Prism Ark Opening"
       ],
       "updatedAt": "2026-12-08T10:19:55.476Z"
+    },
+    "prism magical prism generations": {
+      "key": "prism magical prism generations",
+      "title": "Prism Magical: Prism Generations",
+      "jtitle": "Prism☆Magical: PRISM Generations",
+      "aliases": [
+        "Prism Magical",
+        "Prism Generations",
+        "Prizm Magical",
+        "PrismMagical",
+        "PrismMagical Prism Generations",
+        "Prizm Generations",
+        "Prism Majical",
+        "PrismMagicalGenerations",
+        "Prism Magical Prizm",
+        "Prisum Magical",
+        "Prism Magikal"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "legend of mana the teardrop crystal": {
+      "key": "legend of mana the teardrop crystal",
+      "title": "Legend of Mana -The Teardrop Crystal",
+      "jtitle": "Seiken Densetsu: Legend of Mana - The Teardrop Crystal",
+      "aliases": [
+        "Legend of Mana",
+        "The Teardrop Crystal",
+        "Seiken Densetsu Legend of Mana",
+        "Legend of Mana Anime",
+        "Legend of Mana The Teardrop",
+        "LegendofMana",
+        "Teardrop Crystal",
+        "Legend of Mana Teardrop",
+        "Legend of Mana ITA",
+        "Seiken Densetsu Anime",
+        "Leggend of Mana",
+        "Legend of Mana The Tear Drop"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "haikyuu tokushuu haru kou volley ni kaketa seishun": {
+      "key": "haikyuu tokushuu haru kou volley ni kaketa seishun",
+      "title": "Haikyuu!! Tokushuu! Haru-kou Volley ni Kaketa Seishun",
+      "jtitle": "Haikyuu!! Special Feature! The Spring Tournament of Their Youth",
+      "aliases": [
+        "Haikyuu Special",
+        "Haikyuu Haru kou Volley",
+        "Haikyuu Tokushuu",
+        "Haikyuu Spring Tournament",
+        "Haikyuu Harukou",
+        "Haikyuu Speciale",
+        "Haikyuu Tokushu",
+        "Haikyuu Haru kou",
+        "Haikyuu Volley ni Kaketa Seishun",
+        "Haikyuu Spring Tournament of Youth",
+        "Haikyu Special",
+        "Haikyuu Special Feature"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "why raeliana ended up at the duke s mansion": {
+      "key": "why raeliana ended up at the duke s mansion",
+      "title": "Why Raeliana Ended Up at the Duke's Mansion",
+      "jtitle": "Kanojo ga Koushaku-tei ni Itta Riyuu",
+      "aliases": [
+        "Why Raeliana Ended Up",
+        "Raeliana",
+        "Kanojo ga Koushaku tei",
+        "The Dukes Mansion",
+        "Why Raeliana",
+        "Raeliana Anime",
+        "Kanojo ga Koushaku tei ni Itta Riyuu",
+        "Why Raeliana Ended Up at the Dukes",
+        "Raeliana Ended Up",
+        "Perchè Raeliana",
+        "Why Raeliana Ended Up At the Duks Mansion",
+        "Raeliana Duke Mansion"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "hanabi chan wa okuregachi": {
+      "key": "hanabi chan wa okuregachi",
+      "title": "Hanabi-chan wa Okuregachi",
+      "jtitle": "Hanabichan ~The girl who popped out of the game world",
+      "aliases": [
+        "Hanabi chan",
+        "Hanabi chan wa Okuregachi",
+        "Hanabi chan Okuregachi",
+        "Hanabichan",
+        "Hanabi chan The girl who popped",
+        "Hanabichan wa Okuregachi",
+        "Hanabi-chan",
+        "Hanabi chan wa Okuregacci",
+        "Hanabi chan anime",
+        "Hanabi chan Okuregachi ITA",
+        "Hanabi chan w Okuregachi",
+        "Hanabi chan Okregachi"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "bocchi the rock": {
+      "key": "bocchi the rock",
+      "title": "Bocchi the Rock",
+      "jtitle": "Bocchi the Rock",
+      "aliases": [
+        "Bocchi",
+        "BocchiRock",
+        "Bocchi the Rock anime",
+        "Bocci the Rock",
+        "Bocchi la roccia",
+        "Bocchi the Rock ITA",
+        "Bocci rock",
+        "Bocchi the Rok",
+        "Bocchi the Lock",
+        "Bocchi the Rock manga",
+        "Bocchi Rock"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "the little lies we all tell": {
+      "key": "the little lies we all tell",
+      "title": "The Little Lies We All Tell",
+      "jtitle": "4-nin wa Sorezore Uso wo Tsuku",
+      "aliases": [
+        "The Little Lies",
+        "4 nin wa Sorezore Uso wo Tsuku",
+        "4 nin wa Sorezore",
+        "Little Lies We All Tell",
+        "Little Lies",
+        "Le piccole bugie che diciamo tutti",
+        "4 nin Sorezore Uso",
+        "Little Lies We All Tell anime",
+        "4nin wa Sorezore Uso wo Tsuku",
+        "The Little Lies We All Tell ITA",
+        "The Litle Lies",
+        "4nin"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "gantz": {
+      "key": "gantz",
+      "title": "Gantz",
+      "jtitle": "Gantz",
+      "aliases": [
+        "Gantz anime",
+        "Ganz",
+        "Gantz serie",
+        "Gantz ITA",
+        "Gant",
+        "Gantz subs",
+        "Gantz complet",
+        "Ganzt",
+        "Gantz O",
+        "Gantz serie tv",
+        "Gantz anime ita"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "jinki extend": {
+      "key": "jinki extend",
+      "title": "Jinki:Extend",
+      "jtitle": "Jinki: Extend",
+      "aliases": [
+        "Jinki Extend",
+        "Jinki",
+        "Jinki Extend anime",
+        "Jinki Extend ITA",
+        "Jinki Ectend",
+        "Jinki Extend serie",
+        "Jinki Extends",
+        "Jinki Extend sub",
+        "Jinki Extend completo",
+        "Jinkie Extend",
+        "Jinki anime"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "dai mahou touge": {
+      "key": "dai mahou touge",
+      "title": "Dai Mahou Touge",
+      "jtitle": "Magical Witch Punie-Chan",
+      "aliases": [
+        "Magical Witch Punie Chan",
+        "Dai Mahou Toge",
+        "Dai Mahoutouge",
+        "Punie Chan",
+        "Dai Mahou Touge anime",
+        "Dai Mahou Touge ITA",
+        "Magical Witch Punie",
+        "Dai Mahou Toge anime",
+        "Dai Mahou Touge sub",
+        "Punie Chan anime",
+        "Dai Maho Touge"
+      ],
+      "updatedAt": "2026-12-08T10:20:04.275Z"
+    },
+    "fog hill of five elements": {
+      "key": "fog hill of five elements",
+      "title": "Fog Hill of Five Elements",
+      "jtitle": "Wu Shan Wu Xing",
+      "aliases": [
+        "Fog Hill Five Elements",
+        "Wushan Wuxing",
+        "Fogil of five elements",
+        "Foghil of five elements",
+        "Cinque elementi anime",
+        "Foghill",
+        "Wu Shan Wu Xing anime",
+        "Foghill of 5 elements",
+        "Wushanwuxing"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "buddy daddies": {
+      "key": "buddy daddies",
+      "title": "Buddy Daddies",
+      "jtitle": "Buddy Daddies",
+      "aliases": [
+        "Baddy Daddies",
+        "Badi Dadi",
+        "BuddyDaddies",
+        "Baddy Dadi",
+        "Badi Daddies",
+        "Buddy Dady",
+        "Anime Buddy Daddies",
+        "Badi Dadi anime",
+        "Buddy Daddies sub ita",
+        "Buddi Daddies",
+        "Budy Daddies"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "revenger": {
+      "key": "revenger",
+      "title": "Revenger",
+      "jtitle": "Revenger",
+      "aliases": [
+        "Revenger anime",
+        "Revengr",
+        "Revengger",
+        "Revenjer",
+        "Rivenger",
+        "Rivengiar",
+        "Revengere",
+        "Revengr anime",
+        "Revenger serie",
+        "Rivengr",
+        "Revengiar"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "sugar apple fairy tale": {
+      "key": "sugar apple fairy tale",
+      "title": "Sugar Apple Fairy Tale",
+      "jtitle": "Sugar Apple Fairy Tale",
+      "aliases": [
+        "Sugar Apple",
+        "Suga Apple Fairy Tale",
+        "Sugar Aple Fairy Tale",
+        "Sugar Apple Fairytail",
+        "Sugar Apple Fairy Tael",
+        "Sugar Apl Fairytale",
+        "Sugar Apple fiaba",
+        "Sugar Apple serie",
+        "Sagar Apple Fairy Tale",
+        "Sugar Aple Fairytail",
+        "Sugar apple fair tale"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "campfire cooking in another world with my absurd skills": {
+      "key": "campfire cooking in another world with my absurd skills",
+      "title": "Campfire Cooking in Another World with my Absurd Skills",
+      "jtitle": "Tondemo Skill de Isekai Hourou Meshi",
+      "aliases": [
+        "Tondemo Skill",
+        "Campfire Cooking in Another World",
+        "Tondemo Skill de Isekai",
+        "Isekai Cooking",
+        "Campfire Cooking anime",
+        "Camp fire cooking in another world",
+        "Tondemo Skil",
+        "Tondemo Skill Isekai",
+        "Tondemo Skil de Isekai",
+        "Campfire cooking absurd skills",
+        "Tondemo Isekai",
+        "Campfire cooking Tondemo"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "d4dj double mix": {
+      "key": "d4dj double mix",
+      "title": "D4DJ: Double Mix",
+      "jtitle": "D4DJ: Double Mix",
+      "aliases": [
+        "D4DJ Double Mix",
+        "D4DJ",
+        "D4DJ DoubleMix",
+        "D4DJ Duble Mix",
+        "D4DJ Mix",
+        "D4DJ Dable Mix",
+        "D4DJ Doble Mix",
+        "D4DJ anime",
+        "D4DJ Double Miks",
+        "D4DJ Double Mix anime",
+        "D4 DJ Double Mix",
+        "D4DJ Dobble Mix"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "d4dj all mix": {
+      "key": "d4dj all mix",
+      "title": "D4DJ: All Mix",
+      "jtitle": "D4DJ: All Mix",
+      "aliases": [
+        "D4DJ All Mix",
+        "D4DJ AllMix",
+        "D4DJ All Miks",
+        "D4DJ Al Mix",
+        "D4DJ All Mix anime",
+        "D4DJ",
+        "D4DJ AllMix anime",
+        "D4 DJ All Mix",
+        "D4DJ Ol Mix",
+        "D4DJ AlMix",
+        "D4DJ All mix serie",
+        "D4DJ All mik"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "a galaxy next door": {
+      "key": "a galaxy next door",
+      "title": "A Galaxy Next Door",
+      "jtitle": "Otonari ni Ginga",
+      "aliases": [
+        "Galaxy Next Door",
+        "A Galassia Next Door",
+        "A Galaxi Next Door",
+        "Otonari ni Ginga anime",
+        "Galaxy Next Door anime",
+        "A Galasi Next Door",
+        "A Galaxy Next Dor",
+        "Otonari ni Ginga sub",
+        "A Galaxi",
+        "A Galassi Next Door"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "umi ga kikoeru": {
+      "key": "umi ga kikoeru",
+      "title": "Umi ga Kikoeru",
+      "jtitle": "The Ocean Waves",
+      "aliases": [
+        "Ocean Waves",
+        "Si sente il mare",
+        "Umi ga Kikoer",
+        "Umi ga Kikoru",
+        "Umi ga Kikoeru anime",
+        "Ocean Waves Ghibli",
+        "Oceano Waves",
+        "Umi ga kikoeru movie",
+        "Umi ga kikoero"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "the legend of heroes trails of cold steel northern war": {
+      "key": "the legend of heroes trails of cold steel northern war",
+      "title": "The Legend of Heroes: Trails of Cold Steel - Northern War",
+      "jtitle": "The Legend of Heroes: Sen no Kiseki - Northern War",
+      "aliases": [
+        "Trails of Cold Steel Northern War",
+        "Sen no Kiseki Northern War",
+        "Northern War",
+        "Trails of Cold Steel anime",
+        "Sen no Kiseki",
+        "Trails Northern War",
+        "Legend of Heroes Northern War",
+        "Trails of Cold Steel Cold War",
+        "Trails of Cold Steel war",
+        "Sen no Kiseki Northern",
+        "Trails of Cold Steel anime ita",
+        "Trails of Cold Stil"
+      ],
+      "updatedAt": "2026-12-08T10:20:14.611Z"
     }
   },
   "searchIndex": {},
