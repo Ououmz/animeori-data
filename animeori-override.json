@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 359,
-  "updatedAt": "2026-12-08T03:39:43.939Z",
+  "version": 360,
+  "updatedAt": "2026-12-08T03:40:41.732Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -64224,7 +64224,7 @@
         "Turma do Barulho",
         "Urusei Yatsura"
       ],
-      "updatedAt": "2026-12-08T03:39:43.986Z"
+      "updatedAt": "2026-12-08T03:40:41.781Z"
     }
   },
   "searchIndex": {},
@@ -64271,13 +64271,13 @@
         {
           "id": "srv-1",
           "name": "Server Principale",
-          "type": "embed",
+          "type": "mp4",
           "episodes": [
             {
               "episodeId": "lamu-srv-1-ep-1-mxe55mqc",
               "episodeNum": "1",
               "streamUrl": "https://loritrainingstate.com/e/h3ttvnifg879",
-              "isDirectMp4": false
+              "isDirectMp4": true
             }
           ]
         }
@@ -64286,7 +64286,7 @@
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T03:30:46.621Z",
-      "updatedAt": "2026-12-08T03:39:43.757Z"
+      "updatedAt": "2026-12-08T03:40:41.588Z"
     }
   ],
   "heroOverrides": {
@@ -64327,6 +64327,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796701241781-fogd7",
+      "timestamp": "2026-12-08T03:40:41.732Z",
+      "section": "anime",
+      "summary": "Aggiornata scheda \"Lamù\" (1 episodi)"
+    },
     {
       "id": "1796701183987-ga9ab",
       "timestamp": "2026-12-08T03:39:43.939Z",
@@ -64620,12 +64626,6 @@
       "timestamp": "2026-12-07T10:23:24.222Z",
       "section": "anime",
       "summary": "Indicizzate 1732 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796638978715-4kuwa",
-      "timestamp": "2026-12-07T10:22:58.687Z",
-      "section": "anime",
-      "summary": "Indicizzate 1702 serie uniche con alias ed errori AI"
     }
   ]
 }
