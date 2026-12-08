@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 382,
-  "updatedAt": "2026-12-08T10:13:30.553Z",
+  "version": 385,
+  "updatedAt": "2026-12-08T10:13:56.494Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -65829,6 +65829,541 @@
         "yuyu hakusho"
       ],
       "updatedAt": "2026-12-08T10:13:30.553Z"
+    },
+    "saint seiya saintia shou": {
+      "key": "saint seiya saintia shou",
+      "title": "Saint Seiya: Saintia Shou",
+      "jtitle": "Saint Seiya: Saintia Shou",
+      "aliases": [
+        "Saint Seiya Saintia Sho",
+        "I Cavalieri dello Zodiaco Saintia Shou",
+        "Saintia Sho",
+        "Saint Seiya Saintia Show",
+        "Saintia Scio",
+        "Saintia Shuo",
+        "Seintia Sho",
+        "SaintiaSho",
+        "Saint Seiya Saintia Scio",
+        "Saintia Sciou",
+        "Saintia Shò",
+        "I Cavalieri Saintia Sho"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "jormungand": {
+      "key": "jormungand",
+      "title": "Jormungand",
+      "jtitle": "Jormungand",
+      "aliases": [
+        "Jormungandr",
+        "Jormungad",
+        "Jormugan",
+        "Iormungand",
+        "Yormungand",
+        "Yormungandr",
+        "Jormunganda",
+        "Jormungand anime",
+        "Iormungandr",
+        "Jormungard",
+        "Jormungannd",
+        "Jomungand"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "touken ranbu hanamaru": {
+      "key": "touken ranbu hanamaru",
+      "title": "Touken Ranbu: Hanamaru",
+      "jtitle": "Touken Ranbu - Hanamaru",
+      "aliases": [
+        "Touken Ranbu",
+        "Token Ranbu Hanamaru",
+        "Tuken Ranbu",
+        "Touken Ranbu Hanamaru anime",
+        "Touken Ranbu Hanamaro",
+        "Token Ranbu",
+        "Hanamaru",
+        "ToukenRanbuHanamaru",
+        "Tochen Ranbu",
+        "Touken Ranbu Hana maru",
+        "Touken Ranbu Hanamar",
+        "Token Ranbu Hanamaro"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "loveless": {
+      "key": "loveless",
+      "title": "Loveless",
+      "jtitle": "Loveless",
+      "aliases": [
+        "Lovles",
+        "Lovless",
+        "Love less",
+        "Loveless anime",
+        "Love less anime",
+        "Lovles anime",
+        "Lovelesss",
+        "Lovlees",
+        "Loveless italia",
+        "Lovles sub",
+        "Love-less",
+        "Lovlesss"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "kakumeiki valvrave": {
+      "key": "kakumeiki valvrave",
+      "title": "Kakumeiki Valvrave",
+      "jtitle": "Valvrave the Liberator",
+      "aliases": [
+        "Valvrave",
+        "Valgrave",
+        "Valvrave anime",
+        "Valvrave the Liberator anime",
+        "Kakumeiki Valvrave the Liberator",
+        "Valvraive",
+        "Valvrave the liberater",
+        "Valvrave libberator",
+        "Valvravee",
+        "Valvrave it"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "special a": {
+      "key": "special a",
+      "title": "Special A",
+      "jtitle": "Special A (S.A)",
+      "aliases": [
+        "S A",
+        "Special A anime",
+        "Special A ita",
+        "SpecialA",
+        "Special A serie",
+        "Special Ah",
+        "Special Ei",
+        "Special A sub",
+        "SpecialA anime",
+        "Special A italian",
+        "Special A s a"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "mini toji": {
+      "key": "mini toji",
+      "title": "Mini Toji",
+      "jtitle": "Katana Maidens: Mini Toji",
+      "aliases": [
+        "Katana Maidens Mini Toji",
+        "Minitoji",
+        "Katana Maidens Mini Toji anime",
+        "Mini Togi",
+        "Mini Toji anime",
+        "Mini Toji ita",
+        "Katana Maidens Mini Togi",
+        "Mini Toji sub",
+        "Mini Toji ep",
+        "Mini Toshi",
+        "Mini Toji serie"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "rinshi ekoda chan": {
+      "key": "rinshi ekoda chan",
+      "title": "Rinshi!! Ekoda-chan",
+      "jtitle": "Rinshi!! Ekodachan",
+      "aliases": [
+        "Rinshi Ekodachan",
+        "Rinshi Ekoda chan",
+        "Rinshi Ekodachan anime",
+        "Rinshi Ekoda",
+        "Rinshi Ekoda-chan",
+        "Rinshi Ecoda chan",
+        "Rinshi Ekodacian",
+        "Rinshi Ekoda chan anime",
+        "Rinshi Ekodachan sub",
+        "Rinshi Ekodachan ita",
+        "Ekoda chan",
+        "Rinshi Ekoda chan serie"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "kimi no iru machi": {
+      "key": "kimi no iru machi",
+      "title": "Kimi no Iru Machi",
+      "jtitle": "A Town Where You Live",
+      "aliases": [
+        "Kimi no Iru Machi anime",
+        "Kimi no Irumachi",
+        "Kimi no Iru Machi ita",
+        "Kimi no Iru Machi sub",
+        "A Town Where You Live anime",
+        "Kimi no Iru Machi serie",
+        "Kimi no Iru Machi ep",
+        "Kimi no Iru Matci",
+        "Kimi no Iru Machi subs"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "orenchi no furo jijou": {
+      "key": "orenchi no furo jijou",
+      "title": "Orenchi no Furo Jijou",
+      "jtitle": "Orenchi no Furo Jijou",
+      "aliases": [
+        "Orenchi no Furo Jijou anime",
+        "Orenchi no Furo Jijou ita",
+        "Orenchi no Furo Jijou sub",
+        "Orenchi no Furo Jijo",
+        "Orenchi no Furo Jijyo",
+        "Orenchi no Furo",
+        "Orenchi no Furo Jijou serie",
+        "Orenchi no Furojijou",
+        "Orenchi no Furo Jigio",
+        "Orenchi no Furo Jijou ep",
+        "Orenchi no Furojijo"
+      ],
+      "updatedAt": "2026-12-08T10:13:40.289Z"
+    },
+    "doukyuusei": {
+      "key": "doukyuusei",
+      "title": "Doukyuusei",
+      "jtitle": "Doukyusei -Classmates",
+      "aliases": [
+        "Classmates",
+        "Dokyusei",
+        "Doukyusei",
+        "Docyusei",
+        "Doukiusei",
+        "Dokuusei",
+        "Dokiusei",
+        "Doukyuusei Classmates",
+        "Doukyusei Movie"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "kimikiss pure rouge": {
+      "key": "kimikiss pure rouge",
+      "title": "KimiKiss Pure Rouge",
+      "jtitle": "KimiKiss: Pure Rouge",
+      "aliases": [
+        "KimiKiss",
+        "Kimi Kiss",
+        "Kimikis",
+        "KimiKissPureRouge",
+        "Kimikis Pure Rouge",
+        "Kimi kiss pure rouge",
+        "KimiKiss PureRuge"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "sayonara zetsubou sensei": {
+      "key": "sayonara zetsubou sensei",
+      "title": "Sayonara Zetsubou Sensei",
+      "jtitle": "Sayonara, Zetsubou-Sensei",
+      "aliases": [
+        "Sayonara Zetsubo Sensei",
+        "Zetsubou Sensei",
+        "Sayonara Zetsubousensei",
+        "Sazonara Zetsubou Sensei",
+        "Sayonara Zetsubo",
+        "Sayonara Zetsuboo",
+        "Szs",
+        "Zetsubou sensei anime",
+        "Sayonara zetsubou"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "zoku sayonara zetsubou sensei": {
+      "key": "zoku sayonara zetsubou sensei",
+      "title": "Zoku Sayonara Zetsubou Sensei",
+      "jtitle": "Zoku Sayonara Zetsubou Sensei",
+      "aliases": [
+        "Zoku Sayonara",
+        "Zoku Zetsubou Sensei",
+        "Zoku Sayonara Zetsubo Sensei",
+        "Zoku Sayonara Zetsubousensei",
+        "Zoku Szs",
+        "Zoku Sayonara Zetsubo",
+        "Zokusayonara Zetsubou Sensei",
+        "Zoku Zetsubo",
+        "Zoku Sayonara Zetsuboo"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "virtual san wa miteiru": {
+      "key": "virtual san wa miteiru",
+      "title": "Virtual-san wa Miteiru",
+      "jtitle": "Virtual-san Looking",
+      "aliases": [
+        "Virtual san",
+        "Virtual san wa mite iru",
+        "Virtualsan",
+        "Virtual san miteiru",
+        "Virtual san wa miteir",
+        "Virtuasan wa miteiru",
+        "Virtualsan wa miteiru",
+        "Virtual-san"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "wise man s grandchild": {
+      "key": "wise man s grandchild",
+      "title": "Wise Man's Grandchild",
+      "jtitle": "Kenja no Mago",
+      "aliases": [
+        "Kenja no Mago anime",
+        "Wise mans grandchild",
+        "Wise man grandchild",
+        "Kenja no mago sub ita",
+        "Kenja no Mago ita",
+        "Kenjanomago",
+        "Wises man grandchild",
+        "Kenja no mago serie"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "hitoribocchi no marumaru seikatsu": {
+      "key": "hitoribocchi no marumaru seikatsu",
+      "title": "Hitoribocchi no Marumaru Seikatsu",
+      "jtitle": "Hitoribocchi no ○○ Seikatsu",
+      "aliases": [
+        "Hitoribocchi",
+        "Hitoribocchi no seikatsu",
+        "Hitoribocchi no marumaru",
+        "Hitoribocchi anime",
+        "Hitoribocchi marumaru seikatsu",
+        "Hitoribocchi no marumaru sekatsu",
+        "Hitoribocci",
+        "Hitoribocchi no",
+        "Hitoribocchi seikatsu"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "sarazanmai": {
+      "key": "sarazanmai",
+      "title": "Sarazanmai",
+      "jtitle": "Sarazanmai",
+      "aliases": [
+        "Sara zanmai",
+        "Sarasanmai",
+        "Sarazannmai",
+        "Sara zanmai anime",
+        "Sarazanmai ita",
+        "Sarazanmai sub",
+        "Sarzanmai",
+        "Sarazanmami",
+        "Sarazami"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "steins gate 0": {
+      "key": "steins gate 0",
+      "title": "Steins;Gate 0: Kesshou Takei no Valentine - Bittersweet Intermedio",
+      "jtitle": "Steins;Gate 0",
+      "aliases": [
+        "Steins Gate 0",
+        "Steins Gate Zero",
+        "SteinsGate 0",
+        "SteinsGate Zero",
+        "Steins gate 0 ita",
+        "Stains Gate 0",
+        "Stein Gate 0",
+        "Steins gate0",
+        "Steins gate zero ita"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "mitsuami no kamisama": {
+      "key": "mitsuami no kamisama",
+      "title": "Mitsuami no Kamisama",
+      "jtitle": "Pigtails",
+      "aliases": [
+        "Mitsuami no kamisama anime",
+        "Mitsuami no kamisama movie",
+        "Mitsuamino kamisama",
+        "Mitsuami kamisama",
+        "Mitsuami no camisama",
+        "Mitsuami no kamisama sub",
+        "Mitsuaminokamisama",
+        "Pigtails anime"
+      ],
+      "updatedAt": "2026-12-08T10:13:50.345Z"
+    },
+    "wakako zake": {
+      "key": "wakako zake",
+      "title": "Wakako-zake",
+      "jtitle": "Wakakozake",
+      "aliases": [
+        "Wakako Zake",
+        "Wakako Sake",
+        "Wakako Zache",
+        "Wakako zake anime",
+        "Vakako zake",
+        "Wakako zake italia",
+        "Wakako zake sub ita",
+        "Wakko zake",
+        "Wakako zake serie",
+        "Wakako zake ita"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "hanamaru youchien": {
+      "key": "hanamaru youchien",
+      "title": "Hanamaru Youchien",
+      "jtitle": "Hanamaru Kindergarten",
+      "aliases": [
+        "Hanamaru Iuchien",
+        "Hanamaru yochien",
+        "Hanamaru iucen",
+        "Hanamaru juchien",
+        "Hanamaru scuolina",
+        "Hanamaru youcen",
+        "Hanamaru yochien anime",
+        "Hanamaru kindergarten ita",
+        "Hanamaru yochien sub ita"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "upotte": {
+      "key": "upotte",
+      "title": "Upotte",
+      "jtitle": "Upotte",
+      "aliases": [
+        "Upotte anime",
+        "Upotte sub ita",
+        "Upotte serie",
+        "Upotte ita",
+        "Upote",
+        "Uppoete",
+        "Upotte guns",
+        "Upotte gun girls",
+        "Upotte ep",
+        "Upotte completa"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "le situazioni di lui lei": {
+      "key": "le situazioni di lui lei",
+      "title": "Le situazioni di Lui & Lei",
+      "jtitle": "Kareshi Kanojo no Jijou",
+      "aliases": [
+        "Le situazioni di lui e lei",
+        "Kare Kano",
+        "Karekano",
+        "Le situazioni di lui e lei anime",
+        "Le situazioni di lui e lei ita",
+        "Le situazioni di lui e lei sub ita",
+        "Kareshi kanojo no jijyo",
+        "Kare kano anime",
+        "Situazioni di lui e lei",
+        "Karesci kanoio no gigio"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "tenshi ni narumon": {
+      "key": "tenshi ni narumon",
+      "title": "Tenshi ni Narumon",
+      "jtitle": "I'm Gonna Be an Angel",
+      "aliases": [
+        "Tenshi ni narumono",
+        "Tenshi ni naromon anime",
+        "Tenshi ni narumon sub ita",
+        "Tenshi ni narumon ita",
+        "Tensci ni narumon",
+        "Im gonna be an angel anime",
+        "Tenshi ni narumon serie",
+        "Tensci ni narumono",
+        "Tenshi ni naromon"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "kaifeng strange tales this lord bao is not that great": {
+      "key": "kaifeng strange tales this lord bao is not that great",
+      "title": "Kaifeng Strange Tales: This Lord Bao is Not That Great",
+      "jtitle": "Kai Feng Qitan: Zhege Baogong Bu Taixing",
+      "aliases": [
+        "Kaifeng Strange Tales",
+        "Kai Feng Qitan",
+        "This Lord Bao is Not That Great",
+        "Kaifeng strange tales anime",
+        "Kaifeng strange tales ita",
+        "Kaifeng strange tales sub ita",
+        "Kai feng qitan anime",
+        "Kaifeng strange tales lord bao",
+        "Kaifeng strange tales serie",
+        "Kaifeng strange tales cina",
+        "Kaifeng strange tales cinese"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "food wars the fourth plate": {
+      "key": "food wars the fourth plate",
+      "title": "Food Wars! The Fourth Plate",
+      "jtitle": "Shokugeki no Souma: Shin no Sara",
+      "aliases": [
+        "Food Wars The Fourth Plate",
+        "Shokugeki no Souma Shin no Sara",
+        "Food Wars quarta stagione",
+        "Food Wars 4",
+        "Food Wars stagione 4",
+        "Shokugeki no souma 4",
+        "Food wars quarta serie",
+        "Food wars quarta stagione ita",
+        "Food wars quarta stagione sub ita",
+        "Shokugeki no soma shin no sara",
+        "Food wars shin no sara"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "heaven s memo pad": {
+      "key": "heaven s memo pad",
+      "title": "Heaven's Memo Pad",
+      "jtitle": "Kamisama no Memochou",
+      "aliases": [
+        "Heavens Memo Pad",
+        "Kamisama no memocho",
+        "Heaven memo pad",
+        "Heavens memo pad anime",
+        "Heavens memo pad ita",
+        "Heavens memo pad sub ita",
+        "Kamisama no memociau",
+        "Kamisama no memo pad",
+        "Heavens memo pad serie"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "zoku natsume yuujinchou": {
+      "key": "zoku natsume yuujinchou",
+      "title": "Zoku Natsume Yuujinchou",
+      "jtitle": "Natsume's Book of Friends",
+      "aliases": [
+        "Natsume's Book of Friends 2",
+        "Natsume Yuujinchou Zoku",
+        "Natsume yuujinchou stagione 2",
+        "Zoku natsume yuujinchou anime",
+        "Zoku natsume yuujinchou sub ita",
+        "Natsumes book of friends zoku",
+        "Zoku natsume yujinchou",
+        "Natsume yuujinchou 2",
+        "Zoku natsume yuujinchou ita",
+        "Natsume yuujinchou seconda stagione"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
+    },
+    "rossana": {
+      "key": "rossana",
+      "title": "Rossana",
+      "jtitle": "Kodomo no Omocha",
+      "aliases": [
+        "Kodocha",
+        "Rossana anime",
+        "Rossana serie",
+        "Rossana ita",
+        "Rossana sub ita",
+        "Kodomo no omocha anime",
+        "Kodocha anime",
+        "Rossana cartone",
+        "Kodomo no omocha ita"
+      ],
+      "updatedAt": "2026-12-08T10:13:56.494Z"
     }
   },
   "searchIndex": {},
@@ -65872,6 +66407,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796724836532-2bbns",
+      "timestamp": "2026-12-08T10:13:56.494Z",
+      "section": "anime",
+      "summary": "Indicizzate 3499 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796724810592-54unm",
       "timestamp": "2026-12-08T10:13:30.553Z",
@@ -66165,12 +66706,6 @@
       "timestamp": "2026-12-07T10:39:03.752Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W\""
-    },
-    {
-      "id": "1796639924815-pnu7v",
-      "timestamp": "2026-12-07T10:38:44.754Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"my-girlfriends-friend.JZBR4\""
     }
   ]
 }
