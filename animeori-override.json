@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 365,
-  "updatedAt": "2026-12-08T03:48:20.656Z",
+  "version": 366,
+  "updatedAt": "2026-12-08T03:50:49.544Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -64236,133 +64236,7 @@
     }
   },
   "searchIndex": {},
-  "customAnime": [
-    {
-      "title": "Lamù",
-      "jtitle": "うる星やつら",
-      "slug": "lamu",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1293-XmAkK3xVNmQh.jpg",
-      "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un'astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un'unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover \"toccare\" la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
-      "type": "TV",
-      "year": "1981",
-      "releaseDate": "14 Ottobre 1981",
-      "season": "Autunno",
-      "studio": "Studio Pierrot",
-      "duration": "25 min",
-      "totalEpisodes": "195",
-      "episodeLabel": "Ep 1",
-      "status": "Terminato",
-      "rating": "7.4",
-      "audio": "Giapponese",
-      "malUrl": "https://myanimelist.net/anime/1293",
-      "anilistUrl": "https://anilist.co/anime/1293",
-      "genres": [
-        "Commedia",
-        "Drammatico",
-        "Slice of Life",
-        "Shounen",
-        "Sci-Fi",
-        "Romantico"
-      ],
-      "isDub": false,
-      "searchAliases": [
-        "Those Obnoxious Aliens",
-        "Lum the Invader Girl",
-        "The Return of Lum",
-        "Lamu",
-        "Lamù",
-        "Turma do Barulho",
-        "Urusei Yatsura"
-      ],
-      "servers": [
-        {
-          "id": "srv-1",
-          "name": "Server Principale",
-          "type": "mp4",
-          "episodes": [
-            {
-              "episodeId": "lamu-srv-1-ep-1",
-              "episodeNum": "1",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-2",
-              "episodeNum": "2",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-3",
-              "episodeNum": "3",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-4",
-              "episodeNum": "4",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-5",
-              "episodeNum": "5",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-6",
-              "episodeNum": "6",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-7",
-              "episodeNum": "7",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-8",
-              "episodeNum": "8",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-9",
-              "episodeNum": "9",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-10",
-              "episodeNum": "10",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-11",
-              "episodeNum": "11",
-              "streamUrl": "",
-              "isDirectMp4": false
-            },
-            {
-              "episodeId": "lamu-srv-1-ep-12",
-              "episodeNum": "12",
-              "streamUrl": "",
-              "isDirectMp4": false
-            }
-          ]
-        }
-      ],
-      "showInLatest": true,
-      "showInNewest": true,
-      "showInHero": false,
-      "createdAt": "2026-12-08T03:30:46.621Z",
-      "updatedAt": "2026-12-08T03:48:20.469Z"
-    }
-  ],
+  "customAnime": [],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -64401,6 +64275,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796701849590-g28lk",
+      "timestamp": "2026-12-08T03:50:49.544Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"lamu\""
+    },
     {
       "id": "1796701700693-1tgzf",
       "timestamp": "2026-12-08T03:48:20.656Z",
@@ -64694,12 +64574,6 @@
       "timestamp": "2026-12-07T10:29:12.542Z",
       "section": "anime",
       "summary": "Indicizzate 2698 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796639238115-7tm79",
-      "timestamp": "2026-12-07T10:27:18.083Z",
-      "section": "anime",
-      "summary": "Indicizzate 1882 serie uniche con alias ed errori AI"
     }
   ]
 }
