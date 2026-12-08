@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 431,
-  "updatedAt": "2026-12-08T10:28:09.413Z",
+  "version": 432,
+  "updatedAt": "2026-12-08T10:28:22.004Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -74055,9 +74055,12 @@
         "Bincio",
         "Binchotan anime",
         "Bincho tan ita",
-        "Bincio tan serie"
+        "Bincio tan serie",
+        "Bincho-tan serie",
+        "Bincotan",
+        "Binchotann"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "detonator orgun": {
       "key": "detonator orgun",
@@ -74073,9 +74076,16 @@
         "Detonator Orgun serie",
         "Detonator OAV",
         "Detonator Orgun sub",
-        "Detonator"
+        "Detonator",
+        "Detonato Orgun",
+        "DetonatorOrgan",
+        "Detonator Orgon",
+        "DetonatorOrgun anime",
+        "Ogun",
+        "Detonator Orugun",
+        "Detonatororgun"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "dokkoida": {
       "key": "dokkoida",
@@ -74092,9 +74102,12 @@
         "Sumeba Miyako",
         "Dokkoida anime",
         "Dokkoida ita",
-        "Cosmos-sou Suttoko Taisen"
+        "Cosmos-sou Suttoko Taisen",
+        "Dokkoida serie",
+        "Doccoida",
+        "Dokkoid"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "viper s creed": {
       "key": "viper s creed",
@@ -74110,9 +74123,14 @@
         "Viper Creed sub",
         "Viper s Creid",
         "Vipers Crede",
-        "Viper s Creed serie"
+        "Viper s Creed serie",
+        "VipersCreed",
+        "Viper'sCreed",
+        "Viper sCred",
+        "Viper Crede",
+        "VipersCreed anime"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "saishuu shiken kujira": {
       "key": "saishuu shiken kujira",
@@ -74128,9 +74146,16 @@
         "Saishuu Shiken Kujira sub",
         "Saishu Shiken",
         "Saishuu Siken",
-        "Kujira serie"
+        "Kujira serie",
+        "Saishuu Shiken Kujia",
+        "Saishushikenkujira",
+        "Final Examination Whale",
+        "Saishuu Kujira",
+        "Saishuu Shiken",
+        "SaishuuShikenKujira",
+        "Saishuu Sciken Kujira"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "kurau phantom memory": {
       "key": "kurau phantom memory",
@@ -74146,9 +74171,13 @@
         "Kurau Phantom Memory sub",
         "Kurau Phantom Memori",
         "Kurau Fandom Memory",
-        "Kurau Memory"
+        "Kurau Memory",
+        "KurauPhantomMemory",
+        "Kurao Phantom Memory",
+        "Kurau PhantomMemori",
+        "KurauPhantom"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "chi s new address": {
       "key": "chi s new address",
@@ -74164,9 +74193,13 @@
         "Chi s New Adress",
         "Chis New Addres",
         "Chi New Address",
-        "Chi's Sweet Home ita"
+        "Chi's Sweet Home ita",
+        "Chis NewAddress",
+        "Chi s New Address",
+        "Chis Sweet Home 2",
+        "Chi no Ouchi"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "mezzo dsa": {
       "key": "mezzo dsa",
@@ -74181,9 +74214,13 @@
         "Mezzo D.S.A",
         "Mezzo DSA serie",
         "Mezo D.S.A.",
-        "Mezzo"
+        "Mezzo",
+        "MezzoDSA",
+        "Mezzo D S A",
+        "Mezzo Dza",
+        "MezzoDSA serie"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "one off": {
       "key": "one off",
@@ -74200,9 +74237,13 @@
         "One Off anime ita",
         "One Off sub ita",
         "OneOff anime",
-        "One Off streaming"
+        "One Off streaming",
+        "One Off OVA",
+        "OneOff OVA",
+        "OneOffOAV",
+        "OneOff OAV"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "final fantasy unlimited": {
       "key": "final fantasy unlimited",
@@ -74219,9 +74260,13 @@
         "Final Fantasy Unlimitid",
         "Final Fantasy Unlimeted",
         "Final Fantasy Unlimited serie",
-        "Final Fantasy Unlimited OAV"
+        "Final Fantasy Unlimited OAV",
+        "Final FantasyUnlimited",
+        "FFUnlimited",
+        "FinalFantasy Unlimited",
+        "Final Fantasy UN"
       ],
-      "updatedAt": "2026-12-08T10:27:43.808Z"
+      "updatedAt": "2026-12-08T10:28:22.004Z"
     },
     "argento soma": {
       "key": "argento soma",
