@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 462,
-  "updatedAt": "2026-12-08T13:45:39.232Z",
+  "version": 463,
+  "updatedAt": "2026-12-08T13:46:03.041Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
-    "hero": "2026-12-08T13:34:46.177Z",
-    "home": "2026-12-08T13:45:04.950Z",
+    "hero": "2026-12-08T13:46:03.094Z",
+    "home": "2026-12-08T13:46:03.094Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1319,7 +1319,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-08T13:45:04.950Z"
+      "updatedAt": "2026-12-08T13:46:03.094Z"
     }
   },
   "seriesAliases": {
@@ -76519,13 +76519,13 @@
       ],
       "isDub": false,
       "searchAliases": [
-        "うる星やつら",
         "Those Obnoxious Aliens",
         "Lum the Invader Girl",
         "The Return of Lum",
         "Lamu",
         "Lamù",
-        "Turma do Barulho"
+        "Turma do Barulho",
+        "うる星やつら"
       ],
       "servers": [
         {
@@ -81218,61 +81218,12 @@
           "episodeKind": "normal"
         }
       ],
-      "seasons": [
-        {
-          "title": "Lamù - Urusei Yatsura (2022)",
-          "jtitle": "Urusei Yatsura (2022)",
-          "slug": "lamu-urusei-yatsura-2022.yOjDmE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
-          "type": "TV",
-          "year": "2022",
-          "releaseDate": "2022",
-          "releaseTimestamp": 1640995200000,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Lamù - Urusei Yatsura (2022) (ITA)",
-          "jtitle": "Urusei Yatsura (2022) (ITA)",
-          "slug": "lamu-urusei-yatsura-2022-ita.PjtZoE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
-          "type": "TV",
-          "year": "2022",
-          "releaseDate": "2022",
-          "releaseTimestamp": 1640995200000,
-          "isDub": true,
-          "isCurrent": false
-        },
-        {
-          "title": "Lamù - Urusei Yatsura (2022) 2",
-          "jtitle": "Urusei Yatsura (2022) 2",
-          "slug": "lamu-urusei-yatsura-2022-2.ljpSb",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
-          "type": "TV",
-          "year": "2024",
-          "releaseDate": "2024",
-          "releaseTimestamp": 1704067200000,
-          "isDub": false,
-          "isCurrent": false
-        },
-        {
-          "title": "Lamù - Urusei Yatsura (2022) 2 (ITA)",
-          "jtitle": "Urusei Yatsura (2022) 2 (ITA)",
-          "slug": "lamu-urusei-yatsura-2022-2-ita.8JUu1",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
-          "type": "TV",
-          "year": "2024",
-          "releaseDate": "2024",
-          "releaseTimestamp": 1704067200000,
-          "isDub": true,
-          "isCurrent": false
-        }
-      ],
       "showInLatest": false,
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T13:11:53.286Z",
-      "updatedAt": "2026-12-08T13:45:04.669Z"
+      "updatedAt": "2026-12-08T13:46:03.094Z",
+      "hidden": false
     }
   ],
   "heroOverrides": {
@@ -81308,13 +81259,13 @@
         "rating": "7.4",
         "isDub": false,
         "searchAliases": [
-          "うる星やつら",
           "Those Obnoxious Aliens",
           "Lum the Invader Girl",
           "The Return of Lum",
           "Lamu",
           "Lamù",
-          "Turma do Barulho"
+          "Turma do Barulho",
+          "うる星やつら"
         ]
       }
     ],
@@ -81345,6 +81296,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796737563100-62c2k",
+      "timestamp": "2026-12-08T13:46:03.041Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Urusei Yatsura\""
+    },
     {
       "id": "1796737539275-qmqfg",
       "timestamp": "2026-12-08T13:45:39.232Z",
@@ -81638,12 +81595,6 @@
       "timestamp": "2026-12-08T03:51:01.833Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"lamu\""
-    },
-    {
-      "id": "1796701850990-pb09t",
-      "timestamp": "2026-12-08T03:50:50.961Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"lamu\""
     }
   ]
 }
