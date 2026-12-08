@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 417,
-  "updatedAt": "2026-12-08T10:20:14.611Z",
+  "version": 420,
+  "updatedAt": "2026-12-08T10:21:57.875Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T03:31:18.168Z",
@@ -72112,6 +72112,532 @@
         "Trails of Cold Stil"
       ],
       "updatedAt": "2026-12-08T10:20:14.611Z"
+    },
+    "lookism": {
+      "key": "lookism",
+      "title": "Lookism",
+      "jtitle": "Gaiken Shijou Shugi",
+      "aliases": [
+        "Lookism anime",
+        "Lokism",
+        "Lukism",
+        "Gaicien Shijo Shugi",
+        "Lookism sub ita",
+        "Lookism serie",
+        "Look ism",
+        "Gaike Shijo Shugi"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "stella of the theater world dai star": {
+      "key": "stella of the theater world dai star",
+      "title": "Stella of the Theater: World Dai Star",
+      "jtitle": "World Dai Star",
+      "aliases": [
+        "Stella of the Theater",
+        "World Dai Star anime",
+        "World DaiStar",
+        "Stella of Theater World Dai Star",
+        "Dai Star",
+        "World Dai Stah",
+        "World Dei Star",
+        "Wold Dai Star",
+        "World Dai Star sub"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "yojouhan time machine blues": {
+      "key": "yojouhan time machine blues",
+      "title": "Yojouhan Time Machine Blues",
+      "jtitle": "The Tatami Time Machine Blues",
+      "aliases": [
+        "Tatami Time Machine Blues",
+        "Yojouhan Time Machine",
+        "Yojohan Time Machine Blues",
+        "Tatami Time Machine",
+        "Yojouhan Time Machine Blu",
+        "Tatami Machine Blues",
+        "Yojohan Time Machine",
+        "Tatami Time Machine Blues sub ita",
+        "Yojouhan Time Machine Blues anime"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "opus colors": {
+      "key": "opus colors",
+      "title": "Opus.COLORs",
+      "jtitle": "Opus.COLORs",
+      "aliases": [
+        "Opus Colors",
+        "Opus Color",
+        "OpusColors",
+        "Opus Colos",
+        "Opus Color anime",
+        "Opus Colurs",
+        "Opus Colors sub ita",
+        "Opus Colors serie",
+        "Opu Colors"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "kono subarashii sekai ni bakuen wo": {
+      "key": "kono subarashii sekai ni bakuen wo",
+      "title": "Kono Subarashii Sekai ni Bakuen wo",
+      "jtitle": "KonoSuba: An Explosion on This Wonderful World",
+      "aliases": [
+        "KonoSuba An Explosion on This Wonderful World",
+        "An Explosion on This Wonderful World",
+        "Kono Suba Bakuen",
+        "KonoSuba Bakuen",
+        "Kono Subarashii Sekai Bakuen",
+        "Kono Subarashi Bakuen",
+        "Konosuba Explosion",
+        "Kono Suba Explosion",
+        "Kono Subarashii Bakuen wo"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "toutotsu ni egypt shin": {
+      "key": "toutotsu ni egypt shin",
+      "title": "Toutotsu ni Egypt Shin",
+      "jtitle": "Oh, Suddenly Egyptian God",
+      "aliases": [
+        "Oh Suddenly Egyptian God",
+        "Suddenly Egyptian God",
+        "Toutotsu ni Egipto Shin",
+        "Egypt Shin",
+        "Tototsu ni Egypt Shin",
+        "Suddenly Egyptian Gods",
+        "Toutotsu ni Egizi",
+        "Toutotsu ni Egypt",
+        "Egypt Shin anime"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "lee s detective agency a day in lungmen": {
+      "key": "lee s detective agency a day in lungmen",
+      "title": "Lee's Detective Agency: A Day in Lungmen",
+      "jtitle": "Li Shi Zhentan Shiwusuo: A Day in Lungmen",
+      "aliases": [
+        "Lee's Detective Agency",
+        "A Day in Lungmen",
+        "Li Shi Zhentan Shiwusuo",
+        "Lee Detective Agency",
+        "Lee s Detective Agency",
+        "A Day in Lungmen anime",
+        "Lee Detective Agency A Day in Lungmen",
+        "Lees Detective Agency",
+        "Li Shi Zhentan",
+        "Lee Detective Agency lungmen"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "eternal boys": {
+      "key": "eternal boys",
+      "title": "Eternal Boys",
+      "jtitle": "Eikyuu Shounen: Eternal Boys",
+      "aliases": [
+        "Eikyuu Shounen Eternal Boys",
+        "Eikyuu Shounen",
+        "Eternal Boies",
+        "Eternal Boys anime",
+        "Eikyu Shounen",
+        "Eternal Boys sub",
+        "Eternal Boys serie",
+        "Eikyoo Shounen",
+        "Eternal Boys ita"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "sweet reincarnation": {
+      "key": "sweet reincarnation",
+      "title": "Sweet Reincarnation",
+      "jtitle": "Okashi na Tensei",
+      "aliases": [
+        "Okashi na Tensei Sweet Reincarnation",
+        "Sweet Reincarnation anime",
+        "Okashina Tensei",
+        "Sweet Reincanazione",
+        "Sweet Reincarnazione",
+        "Okashi Tensei",
+        "Sweet Reincarnation sub ita",
+        "Okashi na Tensei ita"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "saint cecilia and pastor lawrence": {
+      "key": "saint cecilia and pastor lawrence",
+      "title": "Saint Cecilia and Pastor Lawrence",
+      "jtitle": "Shiro Seijo to Kuro Bokushi",
+      "aliases": [
+        "Saint Cecilia and Pastor",
+        "Shiro Seijo",
+        "Saint Cecilia Pastor Lawrence",
+        "Saint Cecilia e Pastor Lawrence",
+        "Shiro Seijo Kuro Bokushi",
+        "Saint Cecilia and Pastor Lawrance",
+        "Saint Cecilia anime",
+        "Shiro Seijo and Kuro Bokushi"
+      ],
+      "updatedAt": "2026-12-08T10:21:43.567Z"
+    },
+    "aru asa dummy head mic ni natteita ore kun no jinsei": {
+      "key": "aru asa dummy head mic ni natteita ore kun no jinsei",
+      "title": "Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei",
+      "jtitle": "Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei",
+      "aliases": [
+        "Aru Asa Dummy Head Mic",
+        "Ore kun no jinsei",
+        "Dummy Head Mic anime",
+        "Aru asa dami ed mic",
+        "Aruasa dami ed",
+        "Ore kun no jinsei anime",
+        "Aru asa dummy head",
+        "Aru asa dummy head mic ni natteita",
+        "Dummy head mic ni natteita",
+        "Aru asa damiheddo maiku"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "misaki no mayoiga": {
+      "key": "misaki no mayoiga",
+      "title": "Misaki no Mayoiga",
+      "jtitle": "The House of the Lost on the Cape",
+      "aliases": [
+        "Misaki no Mayoiga anime",
+        "Misaki no Mayoga",
+        "Missaki no Mayoiga",
+        "House of the Lost on the Cape",
+        "La casa tra le onde",
+        "Misakino mayoiga",
+        "Misaki no majoiga",
+        "Misaki no mayo iga",
+        "The house of lost on the cape"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "shika no ou yuna to yakusoku no tabi": {
+      "key": "shika no ou yuna to yakusoku no tabi",
+      "title": "Shika no Ou: Yuna to Yakusoku no Tabi",
+      "jtitle": "The Deer King",
+      "aliases": [
+        "Shika no Ou",
+        "Shika no Ou Yuna to Yakusoku no Tabi",
+        "Il re cervo",
+        "Shikano ou",
+        "Shika no o",
+        "Shika no ou yuna to yakusoku",
+        "Shika no ou the deer king",
+        "Shica no ou",
+        "Shika no ou yuna to yakusoku no tabi anime",
+        "Sika no ou"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "too cute crisis": {
+      "key": "too cute crisis",
+      "title": "Too Cute Crisis",
+      "jtitle": "Kawaisugi Crisis",
+      "aliases": [
+        "To cute crisis",
+        "Kawaisugi kurisis",
+        "Kawa isugi crisis",
+        "Too cute crisis anime",
+        "Crisi troppo carina",
+        "Kawaisugikrisis",
+        "Too cute cisis",
+        "Too cute krisis"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "the great cleric": {
+      "key": "the great cleric",
+      "title": "The Great Cleric",
+      "jtitle": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
+      "aliases": [
+        "Seija Musou",
+        "Seija Musou Salaryman",
+        "Il grande chierico",
+        "The great clerik",
+        "Seija muso",
+        "Seija musou isekai",
+        "The gret cleric",
+        "Seja musou",
+        "Seija musou salaryman isekai",
+        "The great cleric anime"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "genjitsu no yohane sunshine in the mirror": {
+      "key": "genjitsu no yohane sunshine in the mirror",
+      "title": "Genjitsu no Yohane: Sunshine in the Mirror",
+      "jtitle": "Genjitsu no Yohane: Sunshine in the Mirror",
+      "aliases": [
+        "Genjitsu no Yohane",
+        "Sunshine in the Mirror",
+        "Yohane sunshine in the mirror",
+        "Genjitsu no yohane anime",
+        "Genjitsu no yohane sunshine",
+        "Genjitsu no johane",
+        "Genjitsu no yohane sunshine in the mirror anime",
+        "Gengitsu no yohane",
+        "Yohane sunshine",
+        "Sunshine in the mirror anime",
+        "Genjitsu no yohane in the mirror"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "the gene of ai": {
+      "key": "the gene of ai",
+      "title": "The Gene of AI",
+      "jtitle": "AI no Idenshi",
+      "aliases": [
+        "Gene of AI",
+        "Aino idenshi",
+        "The gene of ay",
+        "Ai no idenshi anime",
+        "The gene of ai anime",
+        "Idenshi di ai",
+        "Gene of ai anime",
+        "AI no idenshi gene of ai",
+        "The gene of ei"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "the marginal service": {
+      "key": "the marginal service",
+      "title": "The Marginal Service",
+      "jtitle": "The Marginal Service",
+      "aliases": [
+        "Marginal Service",
+        "The marginal service anime",
+        "Marginal service anime",
+        "The marginal survice",
+        "The margiinal service",
+        "The marginal servise",
+        "Marginal service ita",
+        "Marginal service sub",
+        "The margnal service",
+        "Marginal service ep"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "reign of the seven spellblades": {
+      "key": "reign of the seven spellblades",
+      "title": "Reign of the Seven Spellblades",
+      "jtitle": "Nanatsu no Maken ga Shihai suru",
+      "aliases": [
+        "Nanatsumaken",
+        "Seven spellblades",
+        "Reign of seven spellblades",
+        "Nanatsu no maken",
+        "Reign of the seven spell blades",
+        "Nanatsu no maken ga shihai",
+        "Reign of the 7 spellblades",
+        "Nanatsu no maken anime",
+        "Reign of spellblades"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "x y": {
+      "key": "x y",
+      "title": "X&Y",
+      "jtitle": "Aiyou de Mishi",
+      "aliases": [
+        "X Y anime",
+        "X and Y",
+        "Aiyou de mishi anime",
+        "Aiyou demishi",
+        "X&Y anime",
+        "X y",
+        "Aiyou de mishi sub",
+        "Aiyou de mishi ita",
+        "X e y"
+      ],
+      "updatedAt": "2026-12-08T10:21:49.808Z"
+    },
+    "yumemiru danshi wa genjitsushugisha": {
+      "key": "yumemiru danshi wa genjitsushugisha",
+      "title": "Yumemiru Danshi wa Genjitsushugisha",
+      "jtitle": "The Dreaming Boy is a Realist",
+      "aliases": [
+        "Yumemiru Danshi",
+        "Yumemiru Danshi wa Genjitsu Shugisha",
+        "Jumemiru danshi",
+        "Yumemiro danshi",
+        "Il ragazzo sognatore è un realista",
+        "Yumemiru Danshi Genjitsushugisha",
+        "Yumemiru Danshi wa Genjitsushugisha ita",
+        "Sognatore realista anime",
+        "YumemiruDanshi"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "ayaka": {
+      "key": "ayaka",
+      "title": "Ayaka",
+      "jtitle": "Ayaka",
+      "aliases": [
+        "Ayaka anime",
+        "Ayaka A Story of Bonds and Wounds",
+        "Aiyaka",
+        "Ajaka",
+        "Ayaka serie",
+        "Ayaka sub ita",
+        "Ayaka project",
+        "Ayaka gora",
+        "Ayaka anime ita",
+        "Ayaka series"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "gridman universe": {
+      "key": "gridman universe",
+      "title": "Gridman Universe",
+      "jtitle": "Gridman Universe",
+      "aliases": [
+        "Gridman",
+        "Gridman Movie",
+        "Gridman Universe anime",
+        "Gridman Universe ita",
+        "Gridman Universe sub",
+        "Grid man universe",
+        "Gritman universe",
+        "Gridman universe film",
+        "SSSS Gridman Universe",
+        "GridmanUniverse"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "beheneko the elf girl s cat is secretly an s ranked monster": {
+      "key": "beheneko the elf girl s cat is secretly an s ranked monster",
+      "title": "Beheneko: The Elf-Girl's Cat is Secretly an S-Ranked Monster",
+      "jtitle": "S-Rank Monster no \"Behemoth\" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",
+      "aliases": [
+        "Beheneko",
+        "The Elf-Girl's Cat is Secretly an S-Ranked Monster",
+        "S-Rank Monster no Behemoth",
+        "Behemoth cat elf",
+        "Beheneko anime",
+        "Il gatto dell'elfa è un mostro",
+        "Beheneko S-Rank Monster",
+        "Beheneko ita",
+        "Beheneko sub",
+        "Behemoth neko elf",
+        "Beheneko serie"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "magic maker how to make magic in another world": {
+      "key": "magic maker how to make magic in another world",
+      "title": "Magic Maker: How to Make Magic in Another World",
+      "jtitle": "Magic Maker: Isekai Mahou no Tsukurikata",
+      "aliases": [
+        "Magic Maker",
+        "Magic Maker Isekai Mahou no Tsukurikata",
+        "How to Make Magic in Another World",
+        "Magic Maker anime",
+        "Magic Maker ita",
+        "Magic Maker sub",
+        "Magic maker iseaki",
+        "Magic maker isekai maho",
+        "Magic maker anime ita",
+        "Magic Maker serie",
+        "MagicMaker"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "bogus skill fruitmaster about that time i became able to eat unlimited numbers of skill fruits that kill you": {
+      "key": "bogus skill fruitmaster about that time i became able to eat unlimited numbers of skill fruits that kill you",
+      "title": "Bogus Skill <<Fruitmaster>> ~About that time I became able to eat unlimited numbers of Skill Fruits (that kill you)",
+      "jtitle": "Hazure Skill \"Kinomi Master\": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",
+      "aliases": [
+        "Hazure Skill Kinomi Master",
+        "Fruitmaster anime",
+        "Kinomi Master",
+        "Skill no Mi Tabetara Shinu",
+        "Bogus Skill Fruitmaster",
+        "Fruitmaster ita",
+        "Fruitmaster sub",
+        "Hazure Skill Kinomi",
+        "Kinomi master anime",
+        "Hazure Skill Fruitmaster",
+        "Bogus skill fruitmaster anime"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "usuzumizakura garo": {
+      "key": "usuzumizakura garo",
+      "title": "Usuzumizakura: Garo",
+      "jtitle": "Garo: The Fleeting Cherry Blossom",
+      "aliases": [
+        "Usuzumizakura Garo",
+        "Garo The Fleeting Cherry Blossom",
+        "Usuzumizakura",
+        "Garo Usuzumizakura",
+        "Usuzumizakura film",
+        "Usuzumizakura anime",
+        "Garo anime film",
+        "Usuzumizakura ita",
+        "Usuzumizakura sub",
+        "Garo garo",
+        "Usumizakura garo"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "look back": {
+      "key": "look back",
+      "title": "Look Back",
+      "jtitle": "Look Back",
+      "aliases": [
+        "Look Back anime",
+        "Look Back film",
+        "Look Back Tatsuki Fujimoto",
+        "Look Back ita",
+        "Look Back sub",
+        "Lookback",
+        "Look Back movie",
+        "Look back anime movie",
+        "Look back full",
+        "Look back anime ita"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "head start at birth": {
+      "key": "head start at birth",
+      "title": "Head Start at Birth",
+      "jtitle": "0-saiji Start Dash Monogatari",
+      "aliases": [
+        "Zero-saiji Start Dash Monogatari",
+        "Head Start at Birth anime",
+        "Head Start at Birth ita",
+        "Head Start at Birth sub",
+        "Head start at birth serie",
+        "Start dash monogatari",
+        "Zero saiji start dash",
+        "0-saiji start dash",
+        "Head start birth"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
+    },
+    "welcome to japan ms elf": {
+      "key": "welcome to japan ms elf",
+      "title": "Welcome to Japan, Ms. Elf",
+      "jtitle": "Nihon e Youkoso Elf-san.",
+      "aliases": [
+        "Welcome to Japan Ms Elf",
+        "Nihon e Youkoso Elf-san",
+        "Welcome to Japan Ms Elf anime",
+        "Nihon e Youkoso Elf-san anime",
+        "Welcome to Japan Elf-san",
+        "Welcome to Japan Ms Elf ita",
+        "Welcome to Japan Ms Elf sub",
+        "Nihon e Youkoso Elf",
+        "Benvenuti in Giappone signorina Elfa",
+        "Welcome to Japan Ms Elf serie",
+        "Nihon e Youkoso Elf-san ita"
+      ],
+      "updatedAt": "2026-12-08T10:21:57.875Z"
     }
   },
   "searchIndex": {},
@@ -72155,6 +72681,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796725317912-38wjh",
+      "timestamp": "2026-12-08T10:21:57.875Z",
+      "section": "anime",
+      "summary": "Indicizzate 3849 serie uniche con alias ed errori AI"
+    },
     {
       "id": "1796725195506-59vpo",
       "timestamp": "2026-12-08T10:19:55.476Z",
@@ -72448,12 +72980,6 @@
       "timestamp": "2026-12-07T18:11:45.481Z",
       "section": "anime",
       "summary": "Ricerca AI memorizzata per serie (\"Yamosh\" -> \"Dragon Ball Super: Broly\")"
-    },
-    {
-      "id": "1796652376173-akozh",
-      "timestamp": "2026-12-07T14:06:16.134Z",
-      "section": "anime",
-      "summary": "Indicizzate 3349 serie uniche con alias ed errori AI"
     }
   ]
 }
