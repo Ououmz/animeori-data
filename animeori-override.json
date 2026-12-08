@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 441,
-  "updatedAt": "2026-12-08T12:36:29.888Z",
+  "version": 442,
+  "updatedAt": "2026-12-08T12:36:44.660Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-08T12:35:07.380Z",
@@ -75306,7 +75306,7 @@
         "Lamù",
         "Turma do Barulho"
       ],
-      "updatedAt": "2026-12-08T12:36:29.944Z"
+      "updatedAt": "2026-12-08T12:36:44.660Z"
     }
   },
   "searchIndex": {},
@@ -75473,6 +75473,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796733404696-kyl72",
+      "timestamp": "2026-12-08T12:36:44.660Z",
+      "section": "anime",
+      "summary": "Aggiornati 6 alias per la serie \"Urusei Yatsura\""
+    },
     {
       "id": "1796733389944-y4rtf",
       "timestamp": "2026-12-08T12:36:29.888Z",
@@ -75764,12 +75770,6 @@
     {
       "id": "1796700347196-rmqfa",
       "timestamp": "2026-12-08T03:25:47.174Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"lamu\""
-    },
-    {
-      "id": "1796700346384-2t2gg",
-      "timestamp": "2026-12-08T03:25:46.365Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"lamu\""
     }
