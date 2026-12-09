@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 508,
-  "updatedAt": "2026-12-09T10:37:19.847Z",
+  "version": 509,
+  "updatedAt": "2026-12-09T10:37:47.207Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-09T09:47:11.391Z",
-    "hero": "2026-12-09T10:36:52.611Z",
-    "home": "2026-12-09T10:36:52.611Z",
-    "calendar": "2026-12-09T09:47:11.391Z"
+    "settings": "2026-12-09T10:37:47.207Z",
+    "hero": "2026-12-09T10:37:47.207Z",
+    "home": "2026-12-09T10:37:47.207Z",
+    "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -75419,6 +75419,12 @@
   },
   "changelog": [
     {
+      "id": "1796812667207-mrg2y",
+      "timestamp": "2026-12-09T10:37:47.207Z",
+      "section": "json",
+      "summary": "Modifica diretta del file JSON"
+    },
+    {
       "id": "1796812639877-6vtqq",
       "timestamp": "2026-12-09T10:37:19.847Z",
       "section": "anime",
@@ -75711,12 +75717,6 @@
       "timestamp": "2026-12-08T13:26:30.338Z",
       "section": "anime",
       "summary": "Aggiornati 7 alias per la serie \"Urusei Yatsura\""
-    },
-    {
-      "id": "1796736381056-5hmru",
-      "timestamp": "2026-12-08T13:26:21.027Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Urusei Yatsura\""
     }
   ]
 }
