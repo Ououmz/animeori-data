@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 530,
-  "updatedAt": "2026-12-09T12:00:58.669Z",
+  "version": 531,
+  "updatedAt": "2026-12-09T12:45:25.134Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T12:00:58.729Z",
-    "home": "2026-12-09T12:00:58.729Z",
+    "home": "2026-12-09T12:45:25.169Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1146,6 +1146,612 @@
         }
       },
       "updatedAt": "2026-12-09T12:00:58.729Z"
+    },
+    "urusei-yatsura-ita.h7mZT3": {
+      "slug": "urusei-yatsura-ita.h7mZT3",
+      "episodeOverrides": {
+        "yK2mRV": {
+          "episodeNum": "1",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_001.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "o8HRiP": {
+          "episodeNum": "2",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_002.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "DZ34qL": {
+          "episodeNum": "3",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_003.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "keW2kk": {
+          "episodeNum": "4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_004.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "fCYP9e": {
+          "episodeNum": "5",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_005.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Prz5US": {
+          "episodeNum": "6",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_006.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "MSeC54": {
+          "episodeNum": "7",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_007.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "DD5WIP": {
+          "episodeNum": "8",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_008.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "0NcABB": {
+          "episodeNum": "9",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_009.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Ets2DK": {
+          "episodeNum": "10",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_010.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "PElNF6": {
+          "episodeNum": "11",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_011.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "VtOy5T": {
+          "episodeNum": "12",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_012.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "vHKS5C": {
+          "episodeNum": "13",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_013.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "dabg8p": {
+          "episodeNum": "14",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_014.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "nAcU4l": {
+          "episodeNum": "15",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_015.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "q1xDGK": {
+          "episodeNum": "16",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_016.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "3rpb5c": {
+          "episodeNum": "17",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_017.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "5uohJR": {
+          "episodeNum": "18",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_018.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "zSP8UT": {
+          "episodeNum": "19",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_019.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "hg3mvh": {
+          "episodeNum": "20",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_020.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "9IX8jV": {
+          "episodeNum": "21",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_021.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6zLEjE": {
+          "episodeNum": "22",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_022.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "kj0WTC": {
+          "episodeNum": "23",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_023.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "5GfToQ": {
+          "episodeNum": "24",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_024.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "DBBE4D": {
+          "episodeNum": "25",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_025.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "TlQY3F": {
+          "episodeNum": "26",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_026.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "bF4AGa": {
+          "episodeNum": "27",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_027.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "xzR0NV": {
+          "episodeNum": "28",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_028.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "9lRoIe": {
+          "episodeNum": "29",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_029.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "jOMJl1": {
+          "episodeNum": "30",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_030.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "W5oro4": {
+          "episodeNum": "31",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_031.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "OiccT8": {
+          "episodeNum": "32",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_032.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "qHxDz3": {
+          "episodeNum": "33",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_033.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6bBwJA": {
+          "episodeNum": "34",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_034.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "bjo7dk": {
+          "episodeNum": "35",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_035.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "njUL3p": {
+          "episodeNum": "36",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_036.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "zzbKb5": {
+          "episodeNum": "37",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_037.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "EST7ZZ": {
+          "episodeNum": "38",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_038.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "XzEyP4": {
+          "episodeNum": "39",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_039.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "a98KSH": {
+          "episodeNum": "40",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_040.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "4N0gDw": {
+          "episodeNum": "41",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_041.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Gze0wv": {
+          "episodeNum": "42",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_042.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "yWvA4N": {
+          "episodeNum": "43",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_043.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "iZ4HoB": {
+          "episodeNum": "44",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_044.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Ns7JR3": {
+          "episodeNum": "45",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_045.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "uWN2SY": {
+          "episodeNum": "46",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_046.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "nQ2lQG": {
+          "episodeNum": "47",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_047.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ry5pgS": {
+          "episodeNum": "48",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_048.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "xm1MoL": {
+          "episodeNum": "49",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ksZeM2": {
+          "episodeNum": "50",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "CmNa8N": {
+          "episodeNum": "51",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_051.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Q8PrYZ": {
+          "episodeNum": "52",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_052.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "zreRl7": {
+          "episodeNum": "53",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_053.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "F2b6zJ": {
+          "episodeNum": "54",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_054.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "m6wyJv": {
+          "episodeNum": "55",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_055.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "S3u9Zw": {
+          "episodeNum": "56",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_056.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "4laXOR": {
+          "episodeNum": "57",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_057.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "z5ijYA": {
+          "episodeNum": "58",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_058.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "AB5Jay": {
+          "episodeNum": "59",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_059.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "JdA8ot": {
+          "episodeNum": "60",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_060.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "eNR5OL": {
+          "episodeNum": "61",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_061.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "qfxt1x": {
+          "episodeNum": "62",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_062.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "F1iYVG": {
+          "episodeNum": "63",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_063.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "C4PCyG": {
+          "episodeNum": "64",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_064.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ZiZr2i": {
+          "episodeNum": "65",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_065.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "i9O0p5": {
+          "episodeNum": "66",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_066.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "UkwGA9": {
+          "episodeNum": "67",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_067.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ZiH030": {
+          "episodeNum": "68",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_068.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "OY1Mc0": {
+          "episodeNum": "69",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_069.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "MG30XL": {
+          "episodeNum": "70",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_070.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "1kEIxe": {
+          "episodeNum": "71",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_071.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "o9HOeH": {
+          "episodeNum": "72",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_072.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "OG0uZM": {
+          "episodeNum": "73",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_073.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "WnNA2s": {
+          "episodeNum": "74",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_074.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "83QuZ3": {
+          "episodeNum": "75",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_075.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "YQr9mv": {
+          "episodeNum": "76",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_076.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "C1VQVR": {
+          "episodeNum": "77",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_077.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "xk1SdL": {
+          "episodeNum": "78",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_078.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "HiI6ir": {
+          "episodeNum": "79",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_079.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "X0vYQn": {
+          "episodeNum": "80",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_080.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Z20HN4": {
+          "episodeNum": "81",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_081.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "z9QBl1": {
+          "episodeNum": "82",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_082.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "jQ1d0s": {
+          "episodeNum": "83",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_083.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "qZe4xu": {
+          "episodeNum": "84",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_084.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "yEDS1N": {
+          "episodeNum": "85",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_085.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "2gcUAc": {
+          "episodeNum": "86",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_086.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "wYq9YO": {
+          "episodeNum": "87",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_087.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "GT5vW8": {
+          "episodeNum": "88",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_088.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "HZqn4I": {
+          "episodeNum": "89",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_089.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "UA8zOS": {
+          "episodeNum": "90",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_090.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "7Ipuxc": {
+          "episodeNum": "91",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_091.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "XoO0Vj": {
+          "episodeNum": "92",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_092.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "k3zmiR": {
+          "episodeNum": "93",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_093.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "1RCMHX": {
+          "episodeNum": "94",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_094.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "l9Ykys": {
+          "episodeNum": "95",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_095.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "8uKvTV": {
+          "episodeNum": "96",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_096.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "9HLoob": {
+          "episodeNum": "97",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_097.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "qL8slV": {
+          "episodeNum": "98",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_098.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "cl02bH": {
+          "episodeNum": "99",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_099.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6lk8sk": {
+          "episodeNum": "100",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_100.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        }
+      },
+      "updatedAt": "2026-12-09T12:45:25.169Z"
     }
   },
   "seriesAliases": {
@@ -65255,7 +65861,7 @@
         "Urusey Yatsura 1981",
         "Lamu bella ragazza"
       ],
-      "updatedAt": "2026-12-09T12:00:54.450Z"
+      "updatedAt": "2026-12-09T12:45:25.169Z"
     },
     "durarara x2 ketsu": {
       "key": "durarara x2 ketsu",
@@ -76431,6 +77037,2353 @@
   "uploadedVideos": {},
   "customAnime": [
     {
+      "title": "Lamù (ITA)",
+      "jtitle": "Urusei Yatsura (ITA)",
+      "slug": "urusei-yatsura-ita.h7mZT3",
+      "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
+      "bannerImage": "https://api.animeunion.tv/uploads/banners/cmtbprst40ubcnx012mosguzf.webp?v=1787846715537",
+      "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
+      "type": "TV",
+      "year": "1981",
+      "releaseDate": "1981",
+      "season": "Autunno",
+      "studio": "Studio Pierrot",
+      "duration": "25 min",
+      "totalEpisodes": "195",
+      "episodeId": "6lk8sk",
+      "episodeLabel": "Ep 195",
+      "status": "Finito",
+      "rating": "8.41",
+      "audio": "Italiano",
+      "malUrl": "https://myanimelist.net/anime/1293",
+      "anilistUrl": "https://anilist.co/anime/1293",
+      "genres": [
+        "Commedia",
+        "Dramma",
+        "Sentimentale",
+        "Fantascienza",
+        "Vita Quotidiana"
+      ],
+      "isDub": true,
+      "searchAliases": [
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho",
+        "Urusei Yatsura",
+        "うる星やつら",
+        "Lamù la ragazza dello spazio",
+        "Urusei Yatsura 1981",
+        "Urusei Yatsura 2022",
+        "Lamù serie classica",
+        "Lamù reboot",
+        "Uruseiyatsura",
+        "Urusei Yatsura anime",
+        "Lamù la serie",
+        "Lamù bella ragazza dello spazio",
+        "Urusei Yatsura 80s",
+        "Urusei Yatsura remake",
+        "Urusei Iatsura",
+        "Urusei Yatsara",
+        "Urusey Yatsura",
+        "Ursei Yatsura",
+        "Lamu la ragazza dello spazio",
+        "Urusei Yatsura OAV",
+        "Lamù film",
+        "Lamù episodi",
+        "Urusei Yatsura sub ita",
+        "Urusei Yatsura ita",
+        "Urusei Yatsura nuova serie",
+        "Urusey Yatsara",
+        "Lamu serie",
+        "Urusei Yatssura",
+        "Urusei Yatsura sub",
+        "Urusey Yatsura 1981",
+        "Lamu bella ragazza"
+      ],
+      "servers": [
+        {
+          "id": "au-sub-ita-cdn",
+          "name": "AnimeUnion",
+          "type": "mp4",
+          "episodes": [
+            {
+              "episodeId": "yK2mRV",
+              "episodeNum": "1",
+              "num": "1",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/yK2mRV?ep=1",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_001.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_001.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "o8HRiP",
+              "episodeNum": "2",
+              "num": "2",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/o8HRiP?ep=2",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_002.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_002.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "DZ34qL",
+              "episodeNum": "3",
+              "num": "3",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/DZ34qL?ep=3",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_003.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_003.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "keW2kk",
+              "episodeNum": "4",
+              "num": "4",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/keW2kk?ep=4",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_004.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_004.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "fCYP9e",
+              "episodeNum": "5",
+              "num": "5",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/fCYP9e?ep=5",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_005.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_005.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "Prz5US",
+              "episodeNum": "6",
+              "num": "6",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/Prz5US?ep=6",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_006.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_006.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "MSeC54",
+              "episodeNum": "7",
+              "num": "7",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/MSeC54?ep=7",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_007.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_007.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "DD5WIP",
+              "episodeNum": "8",
+              "num": "8",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/DD5WIP?ep=8",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_008.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_008.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "0NcABB",
+              "episodeNum": "9",
+              "num": "9",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/0NcABB?ep=9",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_009.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_009.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "Ets2DK",
+              "episodeNum": "10",
+              "num": "10",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/Ets2DK?ep=10",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_010.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_010.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "PElNF6",
+              "episodeNum": "11",
+              "num": "11",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/PElNF6?ep=11",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_011.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_011.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "VtOy5T",
+              "episodeNum": "12",
+              "num": "12",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/VtOy5T?ep=12",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_012.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_012.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "vHKS5C",
+              "episodeNum": "13",
+              "num": "13",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/vHKS5C?ep=13",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_013.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_013.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "dabg8p",
+              "episodeNum": "14",
+              "num": "14",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/dabg8p?ep=14",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_014.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_014.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "nAcU4l",
+              "episodeNum": "15",
+              "num": "15",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/nAcU4l?ep=15",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_015.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_015.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "q1xDGK",
+              "episodeNum": "16",
+              "num": "16",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/q1xDGK?ep=16",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_016.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_016.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "3rpb5c",
+              "episodeNum": "17",
+              "num": "17",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/3rpb5c?ep=17",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_017.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_017.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "5uohJR",
+              "episodeNum": "18",
+              "num": "18",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/5uohJR?ep=18",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_018.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_018.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "zSP8UT",
+              "episodeNum": "19",
+              "num": "19",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/zSP8UT?ep=19",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_019.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_019.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "hg3mvh",
+              "episodeNum": "20",
+              "num": "20",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/hg3mvh?ep=20",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_020.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_020.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "9IX8jV",
+              "episodeNum": "21",
+              "num": "21",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/9IX8jV?ep=21",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_021.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_021.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "6zLEjE",
+              "episodeNum": "22",
+              "num": "22",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/6zLEjE?ep=22",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_022.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_022.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "kj0WTC",
+              "episodeNum": "23",
+              "num": "23",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/kj0WTC?ep=23",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_023.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_023.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "5GfToQ",
+              "episodeNum": "24",
+              "num": "24",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/5GfToQ?ep=24",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_024.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_024.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "DBBE4D",
+              "episodeNum": "25",
+              "num": "25",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/DBBE4D?ep=25",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_025.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_025.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "TlQY3F",
+              "episodeNum": "26",
+              "num": "26",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/TlQY3F?ep=26",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_026.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_026.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "bF4AGa",
+              "episodeNum": "27",
+              "num": "27",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/bF4AGa?ep=27",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_027.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_027.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "xzR0NV",
+              "episodeNum": "28",
+              "num": "28",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/xzR0NV?ep=28",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_028.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_028.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "9lRoIe",
+              "episodeNum": "29",
+              "num": "29",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/9lRoIe?ep=29",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_029.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_029.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "jOMJl1",
+              "episodeNum": "30",
+              "num": "30",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/jOMJl1?ep=30",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_030.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_030.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "W5oro4",
+              "episodeNum": "31",
+              "num": "31",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/W5oro4?ep=31",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_031.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_031.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "OiccT8",
+              "episodeNum": "32",
+              "num": "32",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/OiccT8?ep=32",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_032.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_032.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "qHxDz3",
+              "episodeNum": "33",
+              "num": "33",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/qHxDz3?ep=33",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_033.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_033.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "6bBwJA",
+              "episodeNum": "34",
+              "num": "34",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/6bBwJA?ep=34",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_034.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_034.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "bjo7dk",
+              "episodeNum": "35",
+              "num": "35",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/bjo7dk?ep=35",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_035.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_035.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "njUL3p",
+              "episodeNum": "36",
+              "num": "36",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/njUL3p?ep=36",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_036.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_036.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "zzbKb5",
+              "episodeNum": "37",
+              "num": "37",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/zzbKb5?ep=37",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_037.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_037.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "EST7ZZ",
+              "episodeNum": "38",
+              "num": "38",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/EST7ZZ?ep=38",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_038.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_038.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "XzEyP4",
+              "episodeNum": "39",
+              "num": "39",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/XzEyP4?ep=39",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_039.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_039.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "a98KSH",
+              "episodeNum": "40",
+              "num": "40",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/a98KSH?ep=40",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_040.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_040.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "4N0gDw",
+              "episodeNum": "41",
+              "num": "41",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/4N0gDw?ep=41",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_041.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_041.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "Gze0wv",
+              "episodeNum": "42",
+              "num": "42",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/Gze0wv?ep=42",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_042.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_042.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "yWvA4N",
+              "episodeNum": "43",
+              "num": "43",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/yWvA4N?ep=43",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_043.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_043.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "iZ4HoB",
+              "episodeNum": "44",
+              "num": "44",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/iZ4HoB?ep=44",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_044.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_044.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "Ns7JR3",
+              "episodeNum": "45",
+              "num": "45",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/Ns7JR3?ep=45",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_045.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_045.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "uWN2SY",
+              "episodeNum": "46",
+              "num": "46",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/uWN2SY?ep=46",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_046.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_046.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "nQ2lQG",
+              "episodeNum": "47",
+              "num": "47",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/nQ2lQG?ep=47",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_047.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_047.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "ry5pgS",
+              "episodeNum": "48",
+              "num": "48",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/ry5pgS?ep=48",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_048.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_048.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "xm1MoL",
+              "episodeNum": "49",
+              "num": "49",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/xm1MoL?ep=49",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "ksZeM2",
+              "episodeNum": "50",
+              "num": "50",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/ksZeM2?ep=50",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "CmNa8N",
+              "episodeNum": "51",
+              "num": "51",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/CmNa8N?ep=51",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_051.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_051.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "Q8PrYZ",
+              "episodeNum": "52",
+              "num": "52",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/Q8PrYZ?ep=52",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_052.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_052.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "zreRl7",
+              "episodeNum": "53",
+              "num": "53",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/zreRl7?ep=53",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_053.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_053.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "F2b6zJ",
+              "episodeNum": "54",
+              "num": "54",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/F2b6zJ?ep=54",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_054.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_054.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "m6wyJv",
+              "episodeNum": "55",
+              "num": "55",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/m6wyJv?ep=55",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_055.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_055.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "S3u9Zw",
+              "episodeNum": "56",
+              "num": "56",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/S3u9Zw?ep=56",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_056.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_056.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "4laXOR",
+              "episodeNum": "57",
+              "num": "57",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/4laXOR?ep=57",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_057.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_057.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "z5ijYA",
+              "episodeNum": "58",
+              "num": "58",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/z5ijYA?ep=58",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_058.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_058.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "AB5Jay",
+              "episodeNum": "59",
+              "num": "59",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/AB5Jay?ep=59",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_059.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_059.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "JdA8ot",
+              "episodeNum": "60",
+              "num": "60",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/JdA8ot?ep=60",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_060.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_060.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "eNR5OL",
+              "episodeNum": "61",
+              "num": "61",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/eNR5OL?ep=61",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_061.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_061.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "qfxt1x",
+              "episodeNum": "62",
+              "num": "62",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/qfxt1x?ep=62",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_062.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_062.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "F1iYVG",
+              "episodeNum": "63",
+              "num": "63",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/F1iYVG?ep=63",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_063.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_063.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "C4PCyG",
+              "episodeNum": "64",
+              "num": "64",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/C4PCyG?ep=64",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_064.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_064.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "ZiZr2i",
+              "episodeNum": "65",
+              "num": "65",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/ZiZr2i?ep=65",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_065.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_065.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "i9O0p5",
+              "episodeNum": "66",
+              "num": "66",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/i9O0p5?ep=66",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_066.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_066.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "UkwGA9",
+              "episodeNum": "67",
+              "num": "67",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/UkwGA9?ep=67",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_067.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_067.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "ZiH030",
+              "episodeNum": "68",
+              "num": "68",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/ZiH030?ep=68",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_068.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_068.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "OY1Mc0",
+              "episodeNum": "69",
+              "num": "69",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/OY1Mc0?ep=69",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_069.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_069.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "MG30XL",
+              "episodeNum": "70",
+              "num": "70",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/MG30XL?ep=70",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_070.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_070.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "1kEIxe",
+              "episodeNum": "71",
+              "num": "71",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/1kEIxe?ep=71",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_071.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_071.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "o9HOeH",
+              "episodeNum": "72",
+              "num": "72",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/o9HOeH?ep=72",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_072.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_072.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "OG0uZM",
+              "episodeNum": "73",
+              "num": "73",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/OG0uZM?ep=73",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_073.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_073.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "WnNA2s",
+              "episodeNum": "74",
+              "num": "74",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/WnNA2s?ep=74",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_074.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_074.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "83QuZ3",
+              "episodeNum": "75",
+              "num": "75",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/83QuZ3?ep=75",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_075.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_075.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "YQr9mv",
+              "episodeNum": "76",
+              "num": "76",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/YQr9mv?ep=76",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_076.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_076.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "C1VQVR",
+              "episodeNum": "77",
+              "num": "77",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/C1VQVR?ep=77",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_077.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_077.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "xk1SdL",
+              "episodeNum": "78",
+              "num": "78",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/xk1SdL?ep=78",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_078.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_078.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "HiI6ir",
+              "episodeNum": "79",
+              "num": "79",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/HiI6ir?ep=79",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_079.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_079.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "X0vYQn",
+              "episodeNum": "80",
+              "num": "80",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/X0vYQn?ep=80",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_080.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_080.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "Z20HN4",
+              "episodeNum": "81",
+              "num": "81",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/Z20HN4?ep=81",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_081.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_081.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "z9QBl1",
+              "episodeNum": "82",
+              "num": "82",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/z9QBl1?ep=82",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_082.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_082.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "jQ1d0s",
+              "episodeNum": "83",
+              "num": "83",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/jQ1d0s?ep=83",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_083.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_083.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "qZe4xu",
+              "episodeNum": "84",
+              "num": "84",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/qZe4xu?ep=84",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_084.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_084.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "yEDS1N",
+              "episodeNum": "85",
+              "num": "85",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/yEDS1N?ep=85",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_085.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_085.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "2gcUAc",
+              "episodeNum": "86",
+              "num": "86",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/2gcUAc?ep=86",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_086.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_086.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "wYq9YO",
+              "episodeNum": "87",
+              "num": "87",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/wYq9YO?ep=87",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_087.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_087.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "GT5vW8",
+              "episodeNum": "88",
+              "num": "88",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/GT5vW8?ep=88",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_088.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_088.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "HZqn4I",
+              "episodeNum": "89",
+              "num": "89",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/HZqn4I?ep=89",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_089.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_089.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "UA8zOS",
+              "episodeNum": "90",
+              "num": "90",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/UA8zOS?ep=90",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_090.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_090.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "7Ipuxc",
+              "episodeNum": "91",
+              "num": "91",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/7Ipuxc?ep=91",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_091.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_091.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "XoO0Vj",
+              "episodeNum": "92",
+              "num": "92",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/XoO0Vj?ep=92",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_092.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_092.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "k3zmiR",
+              "episodeNum": "93",
+              "num": "93",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/k3zmiR?ep=93",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_093.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_093.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "1RCMHX",
+              "episodeNum": "94",
+              "num": "94",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/1RCMHX?ep=94",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_094.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_094.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "l9Ykys",
+              "episodeNum": "95",
+              "num": "95",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/l9Ykys?ep=95",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_095.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_095.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "8uKvTV",
+              "episodeNum": "96",
+              "num": "96",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/8uKvTV?ep=96",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_096.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_096.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "9HLoob",
+              "episodeNum": "97",
+              "num": "97",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/9HLoob?ep=97",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_097.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_097.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "qL8slV",
+              "episodeNum": "98",
+              "num": "98",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/qL8slV?ep=98",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_098.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_098.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "cl02bH",
+              "episodeNum": "99",
+              "num": "99",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/cl02bH?ep=99",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_099.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_099.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "6lk8sk",
+              "episodeNum": "100",
+              "num": "100",
+              "href": "/watch/urusei-yatsura-ita.h7mZT3/6lk8sk?ep=100",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_100.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_100.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            }
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "episodeId": "yK2mRV",
+          "episodeNum": "1",
+          "num": "1",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/yK2mRV?ep=1",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_001.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_001.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "o8HRiP",
+          "episodeNum": "2",
+          "num": "2",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/o8HRiP?ep=2",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_002.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_002.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "DZ34qL",
+          "episodeNum": "3",
+          "num": "3",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/DZ34qL?ep=3",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_003.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_003.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "keW2kk",
+          "episodeNum": "4",
+          "num": "4",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/keW2kk?ep=4",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_004.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_004.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "fCYP9e",
+          "episodeNum": "5",
+          "num": "5",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/fCYP9e?ep=5",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_005.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_005.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "Prz5US",
+          "episodeNum": "6",
+          "num": "6",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/Prz5US?ep=6",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_006.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_006.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "MSeC54",
+          "episodeNum": "7",
+          "num": "7",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/MSeC54?ep=7",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_007.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_007.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "DD5WIP",
+          "episodeNum": "8",
+          "num": "8",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/DD5WIP?ep=8",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_008.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_008.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "0NcABB",
+          "episodeNum": "9",
+          "num": "9",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/0NcABB?ep=9",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_009.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_009.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "Ets2DK",
+          "episodeNum": "10",
+          "num": "10",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/Ets2DK?ep=10",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_010.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_010.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "PElNF6",
+          "episodeNum": "11",
+          "num": "11",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/PElNF6?ep=11",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_011.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_011.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "VtOy5T",
+          "episodeNum": "12",
+          "num": "12",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/VtOy5T?ep=12",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_012.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_012.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "vHKS5C",
+          "episodeNum": "13",
+          "num": "13",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/vHKS5C?ep=13",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_013.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_013.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "dabg8p",
+          "episodeNum": "14",
+          "num": "14",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/dabg8p?ep=14",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_014.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_014.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "nAcU4l",
+          "episodeNum": "15",
+          "num": "15",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/nAcU4l?ep=15",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_015.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_015.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "q1xDGK",
+          "episodeNum": "16",
+          "num": "16",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/q1xDGK?ep=16",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_016.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_016.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "3rpb5c",
+          "episodeNum": "17",
+          "num": "17",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/3rpb5c?ep=17",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_017.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_017.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "5uohJR",
+          "episodeNum": "18",
+          "num": "18",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/5uohJR?ep=18",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_018.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_018.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "zSP8UT",
+          "episodeNum": "19",
+          "num": "19",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/zSP8UT?ep=19",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_019.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_019.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "hg3mvh",
+          "episodeNum": "20",
+          "num": "20",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/hg3mvh?ep=20",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_020.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_020.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "9IX8jV",
+          "episodeNum": "21",
+          "num": "21",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/9IX8jV?ep=21",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_021.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_021.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "6zLEjE",
+          "episodeNum": "22",
+          "num": "22",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/6zLEjE?ep=22",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_022.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_022.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "kj0WTC",
+          "episodeNum": "23",
+          "num": "23",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/kj0WTC?ep=23",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_023.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_023.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "5GfToQ",
+          "episodeNum": "24",
+          "num": "24",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/5GfToQ?ep=24",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_024.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_024.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "DBBE4D",
+          "episodeNum": "25",
+          "num": "25",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/DBBE4D?ep=25",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_025.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_025.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "TlQY3F",
+          "episodeNum": "26",
+          "num": "26",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/TlQY3F?ep=26",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_026.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_026.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "bF4AGa",
+          "episodeNum": "27",
+          "num": "27",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/bF4AGa?ep=27",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_027.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_027.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "xzR0NV",
+          "episodeNum": "28",
+          "num": "28",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/xzR0NV?ep=28",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_028.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_028.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "9lRoIe",
+          "episodeNum": "29",
+          "num": "29",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/9lRoIe?ep=29",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_029.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_029.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "jOMJl1",
+          "episodeNum": "30",
+          "num": "30",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/jOMJl1?ep=30",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_030.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_030.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "W5oro4",
+          "episodeNum": "31",
+          "num": "31",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/W5oro4?ep=31",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_031.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_031.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "OiccT8",
+          "episodeNum": "32",
+          "num": "32",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/OiccT8?ep=32",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_032.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_032.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "qHxDz3",
+          "episodeNum": "33",
+          "num": "33",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/qHxDz3?ep=33",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_033.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_033.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "6bBwJA",
+          "episodeNum": "34",
+          "num": "34",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/6bBwJA?ep=34",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_034.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_034.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "bjo7dk",
+          "episodeNum": "35",
+          "num": "35",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/bjo7dk?ep=35",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_035.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_035.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "njUL3p",
+          "episodeNum": "36",
+          "num": "36",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/njUL3p?ep=36",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_036.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_036.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "zzbKb5",
+          "episodeNum": "37",
+          "num": "37",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/zzbKb5?ep=37",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_037.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_037.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "EST7ZZ",
+          "episodeNum": "38",
+          "num": "38",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/EST7ZZ?ep=38",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_038.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_038.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "XzEyP4",
+          "episodeNum": "39",
+          "num": "39",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/XzEyP4?ep=39",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_039.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_039.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "a98KSH",
+          "episodeNum": "40",
+          "num": "40",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/a98KSH?ep=40",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_040.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_040.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "4N0gDw",
+          "episodeNum": "41",
+          "num": "41",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/4N0gDw?ep=41",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_041.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_041.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "Gze0wv",
+          "episodeNum": "42",
+          "num": "42",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/Gze0wv?ep=42",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_042.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_042.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "yWvA4N",
+          "episodeNum": "43",
+          "num": "43",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/yWvA4N?ep=43",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_043.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_043.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "iZ4HoB",
+          "episodeNum": "44",
+          "num": "44",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/iZ4HoB?ep=44",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_044.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_044.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "Ns7JR3",
+          "episodeNum": "45",
+          "num": "45",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/Ns7JR3?ep=45",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_045.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_045.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "uWN2SY",
+          "episodeNum": "46",
+          "num": "46",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/uWN2SY?ep=46",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_046.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_046.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "nQ2lQG",
+          "episodeNum": "47",
+          "num": "47",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/nQ2lQG?ep=47",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_047.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_047.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "ry5pgS",
+          "episodeNum": "48",
+          "num": "48",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/ry5pgS?ep=48",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_048.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_048.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "xm1MoL",
+          "episodeNum": "49",
+          "num": "49",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/xm1MoL?ep=49",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "ksZeM2",
+          "episodeNum": "50",
+          "num": "50",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/ksZeM2?ep=50",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_049.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "CmNa8N",
+          "episodeNum": "51",
+          "num": "51",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/CmNa8N?ep=51",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_051.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_051.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "Q8PrYZ",
+          "episodeNum": "52",
+          "num": "52",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/Q8PrYZ?ep=52",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_052.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_052.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "zreRl7",
+          "episodeNum": "53",
+          "num": "53",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/zreRl7?ep=53",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_053.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_053.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "F2b6zJ",
+          "episodeNum": "54",
+          "num": "54",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/F2b6zJ?ep=54",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_054.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_054.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "m6wyJv",
+          "episodeNum": "55",
+          "num": "55",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/m6wyJv?ep=55",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_055.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_055.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "S3u9Zw",
+          "episodeNum": "56",
+          "num": "56",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/S3u9Zw?ep=56",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_056.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_056.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "4laXOR",
+          "episodeNum": "57",
+          "num": "57",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/4laXOR?ep=57",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_057.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_057.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "z5ijYA",
+          "episodeNum": "58",
+          "num": "58",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/z5ijYA?ep=58",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_058.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_058.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "AB5Jay",
+          "episodeNum": "59",
+          "num": "59",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/AB5Jay?ep=59",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_059.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_059.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "JdA8ot",
+          "episodeNum": "60",
+          "num": "60",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/JdA8ot?ep=60",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_060.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_060.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "eNR5OL",
+          "episodeNum": "61",
+          "num": "61",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/eNR5OL?ep=61",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_061.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_061.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "qfxt1x",
+          "episodeNum": "62",
+          "num": "62",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/qfxt1x?ep=62",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_062.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_062.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "F1iYVG",
+          "episodeNum": "63",
+          "num": "63",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/F1iYVG?ep=63",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_063.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_063.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "C4PCyG",
+          "episodeNum": "64",
+          "num": "64",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/C4PCyG?ep=64",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_064.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_064.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "ZiZr2i",
+          "episodeNum": "65",
+          "num": "65",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/ZiZr2i?ep=65",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_065.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_065.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "i9O0p5",
+          "episodeNum": "66",
+          "num": "66",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/i9O0p5?ep=66",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_066.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_066.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "UkwGA9",
+          "episodeNum": "67",
+          "num": "67",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/UkwGA9?ep=67",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_067.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_067.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "ZiH030",
+          "episodeNum": "68",
+          "num": "68",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/ZiH030?ep=68",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_068.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_068.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "OY1Mc0",
+          "episodeNum": "69",
+          "num": "69",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/OY1Mc0?ep=69",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_069.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_069.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "MG30XL",
+          "episodeNum": "70",
+          "num": "70",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/MG30XL?ep=70",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_070.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_070.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "1kEIxe",
+          "episodeNum": "71",
+          "num": "71",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/1kEIxe?ep=71",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_071.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_071.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "o9HOeH",
+          "episodeNum": "72",
+          "num": "72",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/o9HOeH?ep=72",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_072.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_072.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "OG0uZM",
+          "episodeNum": "73",
+          "num": "73",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/OG0uZM?ep=73",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_073.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_073.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "WnNA2s",
+          "episodeNum": "74",
+          "num": "74",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/WnNA2s?ep=74",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_074.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_074.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "83QuZ3",
+          "episodeNum": "75",
+          "num": "75",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/83QuZ3?ep=75",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_075.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_075.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "YQr9mv",
+          "episodeNum": "76",
+          "num": "76",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/YQr9mv?ep=76",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_076.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_076.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "C1VQVR",
+          "episodeNum": "77",
+          "num": "77",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/C1VQVR?ep=77",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_077.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_077.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "xk1SdL",
+          "episodeNum": "78",
+          "num": "78",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/xk1SdL?ep=78",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_078.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_078.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "HiI6ir",
+          "episodeNum": "79",
+          "num": "79",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/HiI6ir?ep=79",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_079.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_079.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "X0vYQn",
+          "episodeNum": "80",
+          "num": "80",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/X0vYQn?ep=80",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_080.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_080.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "Z20HN4",
+          "episodeNum": "81",
+          "num": "81",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/Z20HN4?ep=81",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_081.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_081.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "z9QBl1",
+          "episodeNum": "82",
+          "num": "82",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/z9QBl1?ep=82",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_082.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_082.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "jQ1d0s",
+          "episodeNum": "83",
+          "num": "83",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/jQ1d0s?ep=83",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_083.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_083.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "qZe4xu",
+          "episodeNum": "84",
+          "num": "84",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/qZe4xu?ep=84",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_084.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_084.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "yEDS1N",
+          "episodeNum": "85",
+          "num": "85",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/yEDS1N?ep=85",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_085.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_085.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "2gcUAc",
+          "episodeNum": "86",
+          "num": "86",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/2gcUAc?ep=86",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_086.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_086.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "wYq9YO",
+          "episodeNum": "87",
+          "num": "87",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/wYq9YO?ep=87",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_087.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_087.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "GT5vW8",
+          "episodeNum": "88",
+          "num": "88",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/GT5vW8?ep=88",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_088.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_088.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "HZqn4I",
+          "episodeNum": "89",
+          "num": "89",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/HZqn4I?ep=89",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_089.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_089.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "UA8zOS",
+          "episodeNum": "90",
+          "num": "90",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/UA8zOS?ep=90",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_090.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_090.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "7Ipuxc",
+          "episodeNum": "91",
+          "num": "91",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/7Ipuxc?ep=91",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_091.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_091.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "XoO0Vj",
+          "episodeNum": "92",
+          "num": "92",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/XoO0Vj?ep=92",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_092.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_092.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "k3zmiR",
+          "episodeNum": "93",
+          "num": "93",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/k3zmiR?ep=93",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_093.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_093.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "1RCMHX",
+          "episodeNum": "94",
+          "num": "94",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/1RCMHX?ep=94",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_094.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_094.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "l9Ykys",
+          "episodeNum": "95",
+          "num": "95",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/l9Ykys?ep=95",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_095.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_095.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "8uKvTV",
+          "episodeNum": "96",
+          "num": "96",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/8uKvTV?ep=96",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_096.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_096.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "9HLoob",
+          "episodeNum": "97",
+          "num": "97",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/9HLoob?ep=97",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_097.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_097.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "qL8slV",
+          "episodeNum": "98",
+          "num": "98",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/qL8slV?ep=98",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_098.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_098.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "cl02bH",
+          "episodeNum": "99",
+          "num": "99",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/cl02bH?ep=99",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_099.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_099.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "6lk8sk",
+          "episodeNum": "100",
+          "num": "100",
+          "href": "/watch/urusei-yatsura-ita.h7mZT3/6lk8sk?ep=100",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_100.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-ita/ep_100.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        }
+      ],
+      "seasons": [
+        {
+          "title": "Lamù",
+          "jtitle": "Urusei Yatsura",
+          "slug": "urusei-yatsura.x6kVhF",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min",
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022)",
+          "jtitle": "Urusei Yatsura (2022)",
+          "slug": "lamu-urusei-yatsura-2022.yOjDmE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
+          "type": "TV",
+          "year": "2022",
+          "releaseDate": "2022",
+          "releaseTimestamp": 1640995200000,
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) (ITA)",
+          "jtitle": "Urusei Yatsura (2022) (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-ita.PjtZoE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
+          "type": "TV",
+          "year": "2022",
+          "releaseDate": "2022",
+          "releaseTimestamp": 1640995200000,
+          "isDub": true,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) 2",
+          "jtitle": "Urusei Yatsura (2022) 2",
+          "slug": "lamu-urusei-yatsura-2022-2.ljpSb",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
+          "type": "TV",
+          "year": "2024",
+          "releaseDate": "2024",
+          "releaseTimestamp": 1704067200000,
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) 2 (ITA)",
+          "jtitle": "Urusei Yatsura (2022) 2 (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-2-ita.8JUu1",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
+          "type": "TV",
+          "year": "2024",
+          "releaseDate": "2024",
+          "releaseTimestamp": 1704067200000,
+          "isDub": true,
+          "isCurrent": false
+        }
+      ],
+      "showInLatest": true,
+      "showInNewest": true,
+      "showInHero": false,
+      "createdAt": "2026-12-09T12:45:24.758Z",
+      "updatedAt": "2026-12-09T12:45:24.953Z"
+    },
+    {
       "title": "Lamù",
       "jtitle": "Urusei Yatsura",
       "slug": "urusei-yatsura.x6kVhF",
@@ -80475,9 +83428,130 @@
   },
   "homeOverrides": {
     "hiddenLatestSlugs": [],
-    "pinnedLatestItems": [],
+    "pinnedLatestItems": [
+      {
+        "title": "Lamù (ITA)",
+        "jtitle": "Urusei Yatsura (ITA)",
+        "slug": "urusei-yatsura-ita.h7mZT3",
+        "episodeId": "6lk8sk",
+        "episodeLabel": "Ep 195",
+        "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
+        "type": "TV",
+        "year": "1981",
+        "genres": [
+          "Commedia",
+          "Dramma",
+          "Sentimentale",
+          "Fantascienza",
+          "Vita Quotidiana"
+        ],
+        "duration": "25 min",
+        "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
+        "status": "Finito",
+        "rating": "8.41",
+        "isDub": true,
+        "searchAliases": [
+          "Those Obnoxious Aliens",
+          "Lum the Invader Girl",
+          "The Return of Lum",
+          "Lamu",
+          "Lamù",
+          "Turma do Barulho",
+          "Urusei Yatsura",
+          "うる星やつら",
+          "Lamù la ragazza dello spazio",
+          "Urusei Yatsura 1981",
+          "Urusei Yatsura 2022",
+          "Lamù serie classica",
+          "Lamù reboot",
+          "Uruseiyatsura",
+          "Urusei Yatsura anime",
+          "Lamù la serie",
+          "Lamù bella ragazza dello spazio",
+          "Urusei Yatsura 80s",
+          "Urusei Yatsura remake",
+          "Urusei Iatsura",
+          "Urusei Yatsara",
+          "Urusey Yatsura",
+          "Ursei Yatsura",
+          "Lamu la ragazza dello spazio",
+          "Urusei Yatsura OAV",
+          "Lamù film",
+          "Lamù episodi",
+          "Urusei Yatsura sub ita",
+          "Urusei Yatsura ita",
+          "Urusei Yatsura nuova serie",
+          "Urusey Yatsara",
+          "Lamu serie",
+          "Urusei Yatssura",
+          "Urusei Yatsura sub",
+          "Urusey Yatsura 1981",
+          "Lamu bella ragazza"
+        ]
+      }
+    ],
     "hiddenNewestSlugs": [],
     "pinnedNewestItems": [
+      {
+        "title": "Lamù (ITA)",
+        "jtitle": "Urusei Yatsura (ITA)",
+        "slug": "urusei-yatsura-ita.h7mZT3",
+        "episodeId": "6lk8sk",
+        "episodeLabel": "Ep 195",
+        "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
+        "type": "TV",
+        "year": "1981",
+        "genres": [
+          "Commedia",
+          "Dramma",
+          "Sentimentale",
+          "Fantascienza",
+          "Vita Quotidiana"
+        ],
+        "duration": "25 min",
+        "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
+        "status": "Finito",
+        "rating": "8.41",
+        "isDub": true,
+        "searchAliases": [
+          "Those Obnoxious Aliens",
+          "Lum the Invader Girl",
+          "The Return of Lum",
+          "Lamu",
+          "Lamù",
+          "Turma do Barulho",
+          "Urusei Yatsura",
+          "うる星やつら",
+          "Lamù la ragazza dello spazio",
+          "Urusei Yatsura 1981",
+          "Urusei Yatsura 2022",
+          "Lamù serie classica",
+          "Lamù reboot",
+          "Uruseiyatsura",
+          "Urusei Yatsura anime",
+          "Lamù la serie",
+          "Lamù bella ragazza dello spazio",
+          "Urusei Yatsura 80s",
+          "Urusei Yatsura remake",
+          "Urusei Iatsura",
+          "Urusei Yatsara",
+          "Urusey Yatsura",
+          "Ursei Yatsura",
+          "Lamu la ragazza dello spazio",
+          "Urusei Yatsura OAV",
+          "Lamù film",
+          "Lamù episodi",
+          "Urusei Yatsura sub ita",
+          "Urusei Yatsura ita",
+          "Urusei Yatsura nuova serie",
+          "Urusey Yatsara",
+          "Lamu serie",
+          "Urusei Yatssura",
+          "Urusei Yatsura sub",
+          "Urusey Yatsura 1981",
+          "Lamu bella ragazza"
+        ]
+      },
       {
         "title": "Lamù",
         "jtitle": "Urusei Yatsura",
@@ -80566,6 +83640,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796820325169-h38ps",
+      "timestamp": "2026-12-09T12:45:25.134Z",
+      "section": "anime",
+      "summary": "Creato nuovo anime \"Lamù (ITA)\" (100 episodi)"
+    },
     {
       "id": "1796817658733-vswg2",
       "timestamp": "2026-12-09T12:00:58.669Z",
@@ -80859,12 +83939,6 @@
       "timestamp": "2026-12-09T09:44:31.735Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
-    },
-    {
-      "id": "1796780734147-gebq1",
-      "timestamp": "2026-12-09T01:45:34.097Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"no-doubt-in-us-2.7J21x\""
     }
   ]
 }
