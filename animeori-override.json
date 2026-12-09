@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 504,
-  "updatedAt": "2026-12-09T10:32:04.169Z",
+  "version": 505,
+  "updatedAt": "2026-12-09T10:36:48.895Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T09:47:11.391Z",
-    "hero": "2026-12-09T10:31:28.980Z",
-    "home": "2026-12-09T10:31:28.980Z",
+    "hero": "2026-12-09T10:36:48.924Z",
+    "home": "2026-12-09T10:36:48.924Z",
     "calendar": "2026-12-09T09:47:11.391Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -410,8 +410,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-09T10:31:29.480Z",
-      "hidden": true
+      "updatedAt": "2026-12-09T10:36:48.924Z"
     }
   },
   "seriesAliases": {
@@ -76325,7 +76324,7 @@
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-09T10:00:54.568Z",
-      "updatedAt": "2026-12-09T10:16:01.511Z",
+      "updatedAt": "2026-12-09T10:36:48.924Z",
       "hidden": false
     }
   ],
@@ -76337,9 +76336,135 @@
   },
   "homeOverrides": {
     "hiddenLatestSlugs": [],
-    "pinnedLatestItems": [],
+    "pinnedLatestItems": [
+      {
+        "title": "No Doubt in Us 2",
+        "jtitle": "Liang Bu Yi 2",
+        "slug": "liang-bu-yi-2",
+        "episodeId": "liang-bu-yi-2-sub_ita-ep-24",
+        "episodeLabel": "Ep 24",
+        "poster": "https://api.animeunion.tv/uploads/covers/cmtk7b7xoiqf6ny01xjd05df4.webp?v=1788359904139",
+        "type": "ONA",
+        "year": "2022",
+        "genres": [
+          "Commedia",
+          "Romantico",
+          "Sentimentale",
+          "Storico"
+        ],
+        "duration": "10 min",
+        "episodesInfo": "Finito",
+        "synopsis": "Seconda stagione di No Doubt In Us",
+        "status": "Finito",
+        "rating": "7.5",
+        "isDub": false,
+        "searchAliases": [
+          "Liang Buyi",
+          "No Doubt in Us anime",
+          "Nodoubtinus",
+          "Liang bu yi anime",
+          "Liang bui",
+          "No dubt in us",
+          "No doubt in us donghua",
+          "Lian bu yi",
+          "Liang bu i",
+          "No Doubt in Us Season 2",
+          "两不疑 第二季",
+          "Liang Bu Yi",
+          "Liang Bu Yi S2",
+          "Liang Bu Yi 2nd Season",
+          "No Doubt In Us 2nd Season",
+          "LiangBuyi 2",
+          "Liang Bu Y",
+          "Liang B Y",
+          "Liang Bu Yi 2 Sub",
+          "Liang Bu Yi Two",
+          "Liang Bu Yi 2 Anime",
+          "No Dout In Us",
+          "No Doubt In U",
+          "No Dout In Us 2",
+          "No Doub In Us",
+          "Liang Bu Yi Due",
+          "Liang Bu Yi 2 Ita",
+          "Liang Bu Yi 2 Streaming",
+          "Liang Bu Yi 2 Episodi",
+          "Liang Bu Yi 2 Puntate",
+          "Liang Bui 2",
+          "Liang Buy Yi",
+          "Liang Bu Yi Stagione 2",
+          "Liang Bu Yi Seconda Stagione",
+          "Liang Bu Yi 2nd",
+          "Liang Bu Yi 02",
+          "No Doubt In Us S2",
+          "No Doubt In Us Second Season"
+        ]
+      }
+    ],
     "hiddenNewestSlugs": [],
-    "pinnedNewestItems": [],
+    "pinnedNewestItems": [
+      {
+        "title": "No Doubt in Us 2",
+        "jtitle": "Liang Bu Yi 2",
+        "slug": "liang-bu-yi-2",
+        "episodeId": "liang-bu-yi-2-sub_ita-ep-24",
+        "episodeLabel": "Ep 24",
+        "poster": "https://api.animeunion.tv/uploads/covers/cmtk7b7xoiqf6ny01xjd05df4.webp?v=1788359904139",
+        "type": "ONA",
+        "year": "2022",
+        "genres": [
+          "Commedia",
+          "Romantico",
+          "Sentimentale",
+          "Storico"
+        ],
+        "duration": "10 min",
+        "episodesInfo": "Finito",
+        "synopsis": "Seconda stagione di No Doubt In Us",
+        "status": "Finito",
+        "rating": "7.5",
+        "isDub": false,
+        "searchAliases": [
+          "Liang Buyi",
+          "No Doubt in Us anime",
+          "Nodoubtinus",
+          "Liang bu yi anime",
+          "Liang bui",
+          "No dubt in us",
+          "No doubt in us donghua",
+          "Lian bu yi",
+          "Liang bu i",
+          "No Doubt in Us Season 2",
+          "两不疑 第二季",
+          "Liang Bu Yi",
+          "Liang Bu Yi S2",
+          "Liang Bu Yi 2nd Season",
+          "No Doubt In Us 2nd Season",
+          "LiangBuyi 2",
+          "Liang Bu Y",
+          "Liang B Y",
+          "Liang Bu Yi 2 Sub",
+          "Liang Bu Yi Two",
+          "Liang Bu Yi 2 Anime",
+          "No Dout In Us",
+          "No Doubt In U",
+          "No Dout In Us 2",
+          "No Doub In Us",
+          "Liang Bu Yi Due",
+          "Liang Bu Yi 2 Ita",
+          "Liang Bu Yi 2 Streaming",
+          "Liang Bu Yi 2 Episodi",
+          "Liang Bu Yi 2 Puntate",
+          "Liang Bui 2",
+          "Liang Buy Yi",
+          "Liang Bu Yi Stagione 2",
+          "Liang Bu Yi Seconda Stagione",
+          "Liang Bu Yi 2nd",
+          "Liang Bu Yi 02",
+          "No Doubt In Us S2",
+          "No Doubt In Us Second Season"
+        ]
+      }
+    ],
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
@@ -76367,6 +76492,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796812608927-1rg96",
+      "timestamp": "2026-12-09T10:36:48.895Z",
+      "section": "anime",
+      "summary": "Ripristinata visibilità di \"No Doubt in Us 2\""
+    },
     {
       "id": "1796812324209-a557h",
       "timestamp": "2026-12-09T10:32:04.169Z",
@@ -76660,12 +76791,6 @@
       "timestamp": "2026-12-08T13:25:02.430Z",
       "section": "anime",
       "summary": "Aggiornati 7 alias per la serie \"Urusei Yatsura\""
-    },
-    {
-      "id": "1796736172860-b3mmy",
-      "timestamp": "2026-12-08T13:22:52.818Z",
-      "section": "anime",
-      "summary": "Aggiornata scheda \"Urusei Yatsura\" (195 episodi)"
     }
   ]
 }
