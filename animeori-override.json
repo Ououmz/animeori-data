@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 520,
-  "updatedAt": "2026-12-09T10:52:13.503Z",
+  "version": 521,
+  "updatedAt": "2026-12-09T10:52:18.700Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T10:40:02.021Z",
@@ -294,6 +294,123 @@
         }
       },
       "updatedAt": "2026-12-09T10:51:28.777Z"
+    },
+    "no-doubt-in-us.9R11z": {
+      "slug": "no-doubt-in-us.9R11z",
+      "updatedAt": "2026-12-09T10:52:18.729Z",
+      "isDub": false,
+      "hidden": false,
+      "featured": false,
+      "seasons": [
+        {
+          "title": "No Doubt In Us",
+          "jtitle": "Liang Bu Yi",
+          "slug": "no-doubt-in-us.9R11z",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEs7fFQeRwtCVw.jpg",
+          "type": "ONA",
+          "year": "2021",
+          "releaseDate": "21 Aprile 2021",
+          "releaseTimestamp": 1618963200000,
+          "duration": "10 min",
+          "isDub": false,
+          "isCurrent": true
+        },
+        {
+          "title": "No Doubt In Us 2",
+          "jtitle": "Liang Bu Yi 2",
+          "slug": "no-doubt-in-us-2.XPZ06Y",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmtk7b7xoiqf6ny01xjd05df4.webp?v=1788359904139",
+          "type": "ONA",
+          "year": "2022",
+          "releaseDate": "2022",
+          "releaseTimestamp": 1640995200000,
+          "duration": "10 min",
+          "isDub": false,
+          "isCurrent": false
+        }
+      ],
+      "recommendations": [
+        {
+          "title": "Gokushufudou",
+          "jtitle": "The Way of the Househusband",
+          "slug": "gokushufudou-i.baQob",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIgHyArRwtCVw.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Gokushufudou (ITA)",
+          "jtitle": "The Way of the Househusband (ITA)",
+          "slug": "gokushufudou.PIREO",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIgHyArRwtCVw.jpg",
+          "type": "ONA",
+          "isDub": true
+        },
+        {
+          "title": "Oreimo 2 Specials",
+          "jtitle": "Ore no Imouto ga Konnani Kawaii Wake ga Nai. Specials",
+          "slug": "oreimo-2-specials.SpqWLE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdYfFNTBU9YQFU.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Momokuri",
+          "jtitle": "momokuri",
+          "slug": "momokuri.DlO4WE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVffVBSBU9YQFU.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Spicy Girl",
+          "jtitle": "Ma La Nu Pei",
+          "slug": "spicy-girl.Cngt2",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDEHKhFWRwtCVw.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Shi Yi Chang An: Ming Yue Ji Shi You",
+          "jtitle": "Shi Yi Chang An: Ming Yue Ji Shi You",
+          "slug": "shi-yi-chang-an-ming-yue-ji-shi-you.guIWm",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBUcBDIJRxFcVw.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita.",
+          "jtitle": "Science Fell in Love, So I Tried to Prove It",
+          "slug": "rikei-ga-koi-ni-ochita-no-de-shoumei-shitemita.UC2yx",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENZflBXWg0cWkJR.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Nekopara: Koneko no Hi no Yakusoku",
+          "jtitle": "Nekopara: Koneko no Hi no Yakusoku",
+          "slug": "nekopara-koneko-no-hi-no-yakusoku.XVeAQ",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpQdVddRwtCVw.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Psychic Princess",
+          "jtitle": "Tong Ling Fei",
+          "slug": "psychic-princess.jSxHF",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtedFdXBU9YQFU.jpg",
+          "type": "ONA",
+          "isDub": false
+        },
+        {
+          "title": "Enmusubi no Youko-chan",
+          "jtitle": "Fox Spirit Matchmaker 5th Season",
+          "slug": "enmusubi-no-youko-chan.mfzPo",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVfeVJUBU9YQFU.jpg",
+          "type": "ONA",
+          "isDub": false
+        }
+      ]
     }
   },
   "seriesAliases": {
@@ -76407,6 +76524,12 @@
   },
   "changelog": [
     {
+      "id": "1796813538729-6vhx9",
+      "timestamp": "2026-12-09T10:52:18.700Z",
+      "section": "anime",
+      "summary": "Modificato anime \"No Doubt In Us\""
+    },
+    {
       "id": "1796813533534-0m65g",
       "timestamp": "2026-12-09T10:52:13.503Z",
       "section": "anime",
@@ -76699,12 +76822,6 @@
       "timestamp": "2026-12-08T21:31:57.262Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"No Doubt In Us 2\" (24 episodi)"
-    },
-    {
-      "id": "1796765162630-wlid6",
-      "timestamp": "2026-12-08T21:26:02.567Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
     }
   ]
 }
