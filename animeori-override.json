@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 515,
-  "updatedAt": "2026-12-09T10:40:04.025Z",
+  "version": 516,
+  "updatedAt": "2026-12-09T10:40:08.443Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T10:40:02.021Z",
@@ -297,8 +297,8 @@
     },
     "mar-marchen-awakens-romance-ita.BNESr": {
       "slug": "mar-marchen-awakens-romance-ita.BNESr",
-      "updatedAt": "2026-12-09T10:40:04.053Z",
-      "hidden": true
+      "updatedAt": "2026-12-09T10:40:08.475Z",
+      "hidden": false
     }
   },
   "seriesAliases": {
@@ -75574,6 +75574,12 @@
   },
   "changelog": [
     {
+      "id": "1796812808475-sfrik",
+      "timestamp": "2026-12-09T10:40:08.443Z",
+      "section": "anime",
+      "summary": "Ripristinata visibilità di \"MaR - Märchen Awakens Romance (ITA)\""
+    },
+    {
       "id": "1796812804053-wssp0",
       "timestamp": "2026-12-09T10:40:04.025Z",
       "section": "anime",
@@ -75866,12 +75872,6 @@
       "timestamp": "2026-12-08T13:47:32.739Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
-    },
-    {
-      "id": "1796737584953-97nft",
-      "timestamp": "2026-12-08T13:46:24.909Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Urusei Yatsura\""
     }
   ]
 }
