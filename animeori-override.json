@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 495,
-  "updatedAt": "2026-12-09T10:29:59.358Z",
+  "version": 496,
+  "updatedAt": "2026-12-09T10:30:08.830Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T09:47:11.391Z",
     "hero": "2026-12-09T10:29:33.136Z",
@@ -168,123 +168,6 @@
         }
       },
       "updatedAt": "2026-12-09T10:16:01.511Z"
-    },
-    "no-doubt-in-us.9R11z": {
-      "slug": "no-doubt-in-us.9R11z",
-      "updatedAt": "2026-12-09T10:17:13.223Z",
-      "isDub": false,
-      "hidden": false,
-      "featured": false,
-      "seasons": [
-        {
-          "title": "No Doubt In Us",
-          "jtitle": "Liang Bu Yi",
-          "slug": "no-doubt-in-us.9R11z",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEs7fFQeRwtCVw.jpg",
-          "type": "ONA",
-          "year": "2021",
-          "releaseDate": "21 Aprile 2021",
-          "releaseTimestamp": 1618963200000,
-          "duration": "10 min",
-          "isDub": false,
-          "isCurrent": true
-        },
-        {
-          "title": "No Doubt in Us 2",
-          "jtitle": "Liang Bu Yi 2",
-          "slug": "liang-bu-yi-2",
-          "poster": "https://api.animeunion.tv/uploads/covers/cmtk7b7xoiqf6ny01xjd05df4.webp?v=1788359904139",
-          "type": "ONA",
-          "year": "2022",
-          "releaseDate": "2022",
-          "releaseTimestamp": 1640995200000,
-          "duration": "10 min",
-          "isDub": false,
-          "isCurrent": false
-        }
-      ],
-      "recommendations": [
-        {
-          "title": "Gokushufudou",
-          "jtitle": "The Way of the Househusband",
-          "slug": "gokushufudou-i.baQob",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIgHyArRwtCVw.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Gokushufudou (ITA)",
-          "jtitle": "The Way of the Househusband (ITA)",
-          "slug": "gokushufudou.PIREO",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIgHyArRwtCVw.jpg",
-          "type": "ONA",
-          "isDub": true
-        },
-        {
-          "title": "Oreimo 2 Specials",
-          "jtitle": "Ore no Imouto ga Konnani Kawaii Wake ga Nai. Specials",
-          "slug": "oreimo-2-specials.SpqWLE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdYfFNTBU9YQFU.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Momokuri",
-          "jtitle": "momokuri",
-          "slug": "momokuri.DlO4WE",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVffVBSBU9YQFU.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Spicy Girl",
-          "jtitle": "Ma La Nu Pei",
-          "slug": "spicy-girl.Cngt2",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDEHKhFWRwtCVw.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Shi Yi Chang An: Ming Yue Ji Shi You",
-          "jtitle": "Shi Yi Chang An: Ming Yue Ji Shi You",
-          "slug": "shi-yi-chang-an-ming-yue-ji-shi-you.guIWm",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBUcBDIJRxFcVw.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita.",
-          "jtitle": "Science Fell in Love, So I Tried to Prove It",
-          "slug": "rikei-ga-koi-ni-ochita-no-de-shoumei-shitemita.UC2yx",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYENZflBXWg0cWkJR.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Nekopara: Koneko no Hi no Yakusoku",
-          "jtitle": "Nekopara: Koneko no Hi no Yakusoku",
-          "slug": "nekopara-koneko-no-hi-no-yakusoku.XVeAQ",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpQdVddRwtCVw.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Psychic Princess",
-          "jtitle": "Tong Ling Fei",
-          "slug": "psychic-princess.jSxHF",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtedFdXBU9YQFU.jpg",
-          "type": "ONA",
-          "isDub": false
-        },
-        {
-          "title": "Enmusubi no Youko-chan",
-          "jtitle": "Fox Spirit Matchmaker 5th Season",
-          "slug": "enmusubi-no-youko-chan.mfzPo",
-          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVfeVJUBU9YQFU.jpg",
-          "type": "ONA",
-          "isDub": false
-        }
-      ]
     },
     "one-piece-ita.d5nahE": {
       "slug": "one-piece-ita.d5nahE",
@@ -75603,6 +75486,12 @@
   },
   "changelog": [
     {
+      "id": "1796812208866-bupv6",
+      "timestamp": "2026-12-09T10:30:08.830Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
+    },
+    {
       "id": "1796812199397-kcneg",
       "timestamp": "2026-12-09T10:29:59.358Z",
       "section": "anime",
@@ -75895,12 +75784,6 @@
       "timestamp": "2026-12-08T13:01:02.529Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Urusei Yatsura\" (168 episodi)"
-    },
-    {
-      "id": "1796734812276-15235",
-      "timestamp": "2026-12-08T13:00:12.235Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
     }
   ]
 }
