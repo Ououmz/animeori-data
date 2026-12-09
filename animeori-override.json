@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 529,
-  "updatedAt": "2026-12-09T12:00:54.450Z",
+  "version": 530,
+  "updatedAt": "2026-12-09T12:00:58.669Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-09T11:45:11.235Z",
-    "home": "2026-12-09T11:56:21.019Z",
+    "hero": "2026-12-09T12:00:58.729Z",
+    "home": "2026-12-09T12:00:58.729Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1145,7 +1145,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-09T11:56:21.018Z"
+      "updatedAt": "2026-12-09T12:00:58.729Z"
     }
   },
   "seriesAliases": {
@@ -76446,7 +76446,7 @@
       "totalEpisodes": "195",
       "episodeId": "84C2QN",
       "episodeLabel": "Ep 195",
-      "status": "Terminato",
+      "status": "Finito",
       "rating": "8.41",
       "audio": "Giapponese",
       "malUrl": "https://myanimelist.net/anime/1293",
@@ -76460,6 +76460,13 @@
       ],
       "isDub": false,
       "searchAliases": [
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho",
+        "Urusei Yatsura",
         "うる星やつら",
         "Lamù la ragazza dello spazio",
         "Urusei Yatsura 1981",
@@ -76472,7 +76479,6 @@
         "Lamù bella ragazza dello spazio",
         "Urusei Yatsura 80s",
         "Urusei Yatsura remake",
-        "Lamu",
         "Urusei Iatsura",
         "Urusei Yatsara",
         "Urusey Yatsura",
@@ -80457,7 +80463,8 @@
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-09T11:49:34.480Z",
-      "updatedAt": "2026-12-09T11:56:20.725Z"
+      "updatedAt": "2026-12-09T12:00:58.729Z",
+      "hidden": false
     }
   ],
   "heroOverrides": {
@@ -80489,10 +80496,17 @@
         ],
         "duration": "25 min",
         "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
-        "status": "Terminato",
+        "status": "Finito",
         "rating": "8.41",
         "isDub": false,
         "searchAliases": [
+          "Those Obnoxious Aliens",
+          "Lum the Invader Girl",
+          "The Return of Lum",
+          "Lamu",
+          "Lamù",
+          "Turma do Barulho",
+          "Urusei Yatsura",
           "うる星やつら",
           "Lamù la ragazza dello spazio",
           "Urusei Yatsura 1981",
@@ -80505,7 +80519,6 @@
           "Lamù bella ragazza dello spazio",
           "Urusei Yatsura 80s",
           "Urusei Yatsura remake",
-          "Lamu",
           "Urusei Iatsura",
           "Urusei Yatsara",
           "Urusey Yatsura",
@@ -80553,6 +80566,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796817658733-vswg2",
+      "timestamp": "2026-12-09T12:00:58.669Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Lamù\""
+    },
     {
       "id": "1796817654478-sj3m8",
       "timestamp": "2026-12-09T12:00:54.450Z",
@@ -80846,12 +80865,6 @@
       "timestamp": "2026-12-09T01:45:34.097Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"no-doubt-in-us-2.7J21x\""
-    },
-    {
-      "id": "1796780722093-ao6gz",
-      "timestamp": "2026-12-09T01:45:22.053Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
     }
   ]
 }
