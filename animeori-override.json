@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 516,
-  "updatedAt": "2026-12-09T10:40:08.443Z",
+  "version": 517,
+  "updatedAt": "2026-12-09T10:40:35.190Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T10:40:02.021Z",
@@ -294,11 +294,6 @@
         }
       },
       "updatedAt": "2026-12-09T10:38:55.768Z"
-    },
-    "mar-marchen-awakens-romance-ita.BNESr": {
-      "slug": "mar-marchen-awakens-romance-ita.BNESr",
-      "updatedAt": "2026-12-09T10:40:08.475Z",
-      "hidden": false
     }
   },
   "seriesAliases": {
@@ -75574,6 +75569,12 @@
   },
   "changelog": [
     {
+      "id": "1796812835230-ix06r",
+      "timestamp": "2026-12-09T10:40:35.190Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"mar-marchen-awakens-romance-ita.BNESr\""
+    },
+    {
       "id": "1796812808475-sfrik",
       "timestamp": "2026-12-09T10:40:08.443Z",
       "section": "anime",
@@ -75866,12 +75867,6 @@
       "timestamp": "2026-12-08T13:47:38.230Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura\""
-    },
-    {
-      "id": "1796737652788-w9ft2",
-      "timestamp": "2026-12-08T13:47:32.739Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
     }
   ]
 }
