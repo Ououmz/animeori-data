@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 519,
-  "updatedAt": "2026-12-09T10:51:28.736Z",
+  "version": 520,
+  "updatedAt": "2026-12-09T10:52:13.503Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T10:40:02.021Z",
@@ -70704,7 +70704,6 @@
         "Liang Bu Yi 02",
         "No Doubt In Us S2",
         "No Doubt In Us Second Season",
-        "No Doubt In Us Season 2",
         "Liang Bu Yi Season 2",
         "No Doubt In Us II",
         "No Doubts In Us 2",
@@ -70713,7 +70712,6 @@
         "Nodoubt In Us 2",
         "Liang Buyi 2",
         "Liang Bu Yi II",
-        "Lian Bu Yi",
         "No Daut In Us",
         "No Douht In Us",
         "Liang Bu Yi Sub",
@@ -70724,10 +70722,9 @@
         "No Doubt In Us Seconda Stagione",
         "No Doubt In Us 2 Ita",
         "No Doubt In Us 2 Eng",
-        "No Doubt In Us 2 Watch",
-        "Liang Bu Yi Anime"
+        "No Doubt In Us 2 Watch"
       ],
-      "updatedAt": "2026-12-09T10:51:28.777Z"
+      "updatedAt": "2026-12-09T10:52:13.502Z"
     },
     "deji meets girl": {
       "key": "deji meets girl",
@@ -76410,6 +76407,12 @@
   },
   "changelog": [
     {
+      "id": "1796813533534-0m65g",
+      "timestamp": "2026-12-09T10:52:13.503Z",
+      "section": "anime",
+      "summary": "Aggiornati 57 alias per la serie \"No Doubt In Us\""
+    },
+    {
       "id": "1796813488777-brclt",
       "timestamp": "2026-12-09T10:51:28.736Z",
       "section": "anime",
@@ -76702,12 +76705,6 @@
       "timestamp": "2026-12-08T21:26:02.567Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura\""
-    },
-    {
-      "id": "1796763837438-56ji6",
-      "timestamp": "2026-12-08T21:03:57.391Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
     }
   ]
 }
