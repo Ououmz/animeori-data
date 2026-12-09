@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 498,
-  "updatedAt": "2026-12-09T10:30:45.724Z",
+  "version": 499,
+  "updatedAt": "2026-12-09T10:30:54.181Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T09:47:11.391Z",
-    "hero": "2026-12-09T10:30:21.470Z",
-    "home": "2026-12-09T10:30:21.470Z",
+    "hero": "2026-12-09T10:30:54.227Z",
+    "home": "2026-12-09T10:30:54.227Z",
     "calendar": "2026-12-09T09:47:11.391Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -293,7 +293,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-09T10:30:21.470Z"
+      "updatedAt": "2026-12-09T10:30:54.227Z"
     }
   },
   "seriesAliases": {
@@ -76376,6 +76376,12 @@
   },
   "changelog": [
     {
+      "id": "1796812254228-beybx",
+      "timestamp": "2026-12-09T10:30:54.181Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"liang-bu-yi-2\""
+    },
+    {
       "id": "1796812245764-j64es",
       "timestamp": "2026-12-09T10:30:45.724Z",
       "section": "anime",
@@ -76668,12 +76674,6 @@
       "timestamp": "2026-12-08T13:09:12.509Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Urusei Yatsura\" (195 episodi)"
-    },
-    {
-      "id": "1796735267589-ukysx",
-      "timestamp": "2026-12-08T13:07:47.555Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
     }
   ]
 }
