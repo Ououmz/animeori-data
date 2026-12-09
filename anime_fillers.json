@@ -28145,6 +28145,16 @@
     "fillerEpisodes": []
   },
   {
+    "normalizedTitle": "test hash verify",
+    "mal_id": 0,
+    "fillerEpisodes": [
+      2
+    ],
+    "mixedEpisodes": [
+      3
+    ]
+  },
+  {
     "normalizedTitle": "tetsuwan birdy",
     "mal_id": 566,
     "fillerEpisodes": []
