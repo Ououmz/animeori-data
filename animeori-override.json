@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 509,
-  "updatedAt": "2026-12-09T10:37:47.207Z",
+  "version": 510,
+  "updatedAt": "2026-12-09T10:38:47.991Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T10:37:47.207Z",
@@ -144,6 +144,156 @@
         "Kanojo no Tomdachi",
         "Kanojo no Tomodchi"
       ]
+    },
+    "liang-bu-yi-2": {
+      "slug": "liang-bu-yi-2",
+      "episodeOverrides": {
+        "liang-bu-yi-2-sub_ita-ep-1": {
+          "episodeNum": "1",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_001.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-2": {
+          "episodeNum": "2",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_002.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-3": {
+          "episodeNum": "3",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_003.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-4": {
+          "episodeNum": "4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_004.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-5": {
+          "episodeNum": "5",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_005.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-6": {
+          "episodeNum": "6",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_006.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-7": {
+          "episodeNum": "7",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_007.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-8": {
+          "episodeNum": "8",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_008.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-9": {
+          "episodeNum": "9",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_009.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-10": {
+          "episodeNum": "10",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_010.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-11": {
+          "episodeNum": "11",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_011.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-12": {
+          "episodeNum": "12",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_012.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-13": {
+          "episodeNum": "13",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_013.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-14": {
+          "episodeNum": "14",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_014.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-15": {
+          "episodeNum": "15",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_015.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-16": {
+          "episodeNum": "16",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_016.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-17": {
+          "episodeNum": "17",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_017.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-18": {
+          "episodeNum": "18",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_018.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-19": {
+          "episodeNum": "19",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_019.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-20": {
+          "episodeNum": "20",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_020.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-21": {
+          "episodeNum": "21",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_021.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-22": {
+          "episodeNum": "22",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_022.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-23": {
+          "episodeNum": "23",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_023.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "liang-bu-yi-2-sub_ita-ep-24": {
+          "episodeNum": "24",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_024.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        }
+      },
+      "updatedAt": "2026-12-09T10:36:48.924Z"
     }
   },
   "seriesAliases": {
@@ -75379,7 +75529,688 @@
   },
   "searchIndex": {},
   "uploadedVideos": {},
-  "customAnime": [],
+  "customAnime": [
+    {
+      "title": "No Doubt in Us 2",
+      "jtitle": "Liang Bu Yi 2",
+      "slug": "liang-bu-yi-2",
+      "poster": "https://api.animeunion.tv/uploads/covers/cmtk7b7xoiqf6ny01xjd05df4.webp?v=1788359904139",
+      "synopsis": "Seconda stagione di No Doubt In Us",
+      "type": "ONA",
+      "year": "2022",
+      "releaseDate": "26 Ottobre 2022",
+      "season": "Autunno",
+      "studio": "Paper Plane Animation Studio",
+      "duration": "10 min",
+      "totalEpisodes": "24",
+      "episodeId": "liang-bu-yi-2-sub_ita-ep-24",
+      "episodeLabel": "Ep 24",
+      "episodesInfo": "Finito",
+      "status": "Finito",
+      "rating": "7.5",
+      "audio": "Cinese",
+      "nextEpisode": {
+        "date": "Mercoledì",
+        "time": "05:00"
+      },
+      "malUrl": "https://myanimelist.net/anime/50403",
+      "anilistUrl": "https://anilist.co/anime/141877",
+      "genres": [
+        "Commedia",
+        "Romantico",
+        "Sentimentale",
+        "Storico"
+      ],
+      "isDub": false,
+      "searchAliases": [
+        "Liang Buyi",
+        "No Doubt in Us anime",
+        "Nodoubtinus",
+        "Liang bu yi anime",
+        "Liang bui",
+        "No dubt in us",
+        "No doubt in us donghua",
+        "Lian bu yi",
+        "Liang bu i",
+        "No Doubt in Us Season 2",
+        "两不疑 第二季",
+        "Liang Bu Yi",
+        "Liang Bu Yi S2",
+        "Liang Bu Yi 2nd Season",
+        "No Doubt In Us 2nd Season",
+        "LiangBuyi 2",
+        "Liang Bu Y",
+        "Liang B Y",
+        "Liang Bu Yi 2 Sub",
+        "Liang Bu Yi Two",
+        "Liang Bu Yi 2 Anime",
+        "No Dout In Us",
+        "No Doubt In U",
+        "No Dout In Us 2",
+        "No Doub In Us",
+        "Liang Bu Yi Due",
+        "Liang Bu Yi 2 Ita",
+        "Liang Bu Yi 2 Streaming",
+        "Liang Bu Yi 2 Episodi",
+        "Liang Bu Yi 2 Puntate",
+        "Liang Bui 2",
+        "Liang Buy Yi",
+        "Liang Bu Yi Stagione 2",
+        "Liang Bu Yi Seconda Stagione",
+        "Liang Bu Yi 2nd",
+        "Liang Bu Yi 02",
+        "No Doubt In Us S2",
+        "No Doubt In Us Second Season"
+      ],
+      "servers": [
+        {
+          "id": "au-sub-ita-cdn",
+          "name": "AnimeUnion CDN (SUB ITA)",
+          "type": "mp4",
+          "episodes": [
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-1",
+              "episodeNum": "1",
+              "num": "1",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-1",
+              "title": "Episodio 1",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_001.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_001.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-2",
+              "episodeNum": "2",
+              "num": "2",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-2",
+              "title": "Episodio 2",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_002.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_002.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-3",
+              "episodeNum": "3",
+              "num": "3",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-3",
+              "title": "Episodio 3",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_003.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_003.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-4",
+              "episodeNum": "4",
+              "num": "4",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-4",
+              "title": "Episodio 4",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_004.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_004.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-5",
+              "episodeNum": "5",
+              "num": "5",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-5",
+              "title": "Episodio 5",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_005.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_005.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-6",
+              "episodeNum": "6",
+              "num": "6",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-6",
+              "title": "Episodio 6",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_006.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_006.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-7",
+              "episodeNum": "7",
+              "num": "7",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-7",
+              "title": "Episodio 7",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_007.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_007.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-8",
+              "episodeNum": "8",
+              "num": "8",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-8",
+              "title": "Episodio 8",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_008.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_008.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-9",
+              "episodeNum": "9",
+              "num": "9",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-9",
+              "title": "Episodio 9",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_009.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_009.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-10",
+              "episodeNum": "10",
+              "num": "10",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-10",
+              "title": "Episodio 10",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_010.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_010.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-11",
+              "episodeNum": "11",
+              "num": "11",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-11",
+              "title": "Episodio 11",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_011.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_011.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-12",
+              "episodeNum": "12",
+              "num": "12",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-12",
+              "title": "Episodio 12",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_012.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_012.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-13",
+              "episodeNum": "13",
+              "num": "13",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-13",
+              "title": "Episodio 13",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_013.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_013.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-14",
+              "episodeNum": "14",
+              "num": "14",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-14",
+              "title": "Episodio 14",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_014.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_014.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-15",
+              "episodeNum": "15",
+              "num": "15",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-15",
+              "title": "Episodio 15",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_015.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_015.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-16",
+              "episodeNum": "16",
+              "num": "16",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-16",
+              "title": "Episodio 16",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_016.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_016.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-17",
+              "episodeNum": "17",
+              "num": "17",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-17",
+              "title": "Episodio 17",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_017.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_017.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-18",
+              "episodeNum": "18",
+              "num": "18",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-18",
+              "title": "Episodio 18",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_018.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_018.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-19",
+              "episodeNum": "19",
+              "num": "19",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-19",
+              "title": "Episodio 19",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_019.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_019.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-20",
+              "episodeNum": "20",
+              "num": "20",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-20",
+              "title": "Episodio 20",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_020.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_020.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-21",
+              "episodeNum": "21",
+              "num": "21",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-21",
+              "title": "Episodio 21",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_021.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_021.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-22",
+              "episodeNum": "22",
+              "num": "22",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-22",
+              "title": "Episodio 22",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_022.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_022.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-23",
+              "episodeNum": "23",
+              "num": "23",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-23",
+              "title": "Episodio 23",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_023.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_023.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "liang-bu-yi-2-sub_ita-ep-24",
+              "episodeNum": "24",
+              "num": "24",
+              "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-24",
+              "title": "Episodio 24",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_024.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_024.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            }
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-1",
+          "episodeNum": "1",
+          "num": "1",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-1",
+          "title": "Episodio 1",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_001.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_001.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-2",
+          "episodeNum": "2",
+          "num": "2",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-2",
+          "title": "Episodio 2",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_002.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_002.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-3",
+          "episodeNum": "3",
+          "num": "3",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-3",
+          "title": "Episodio 3",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_003.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_003.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-4",
+          "episodeNum": "4",
+          "num": "4",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-4",
+          "title": "Episodio 4",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_004.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_004.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-5",
+          "episodeNum": "5",
+          "num": "5",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-5",
+          "title": "Episodio 5",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_005.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_005.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-6",
+          "episodeNum": "6",
+          "num": "6",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-6",
+          "title": "Episodio 6",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_006.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_006.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-7",
+          "episodeNum": "7",
+          "num": "7",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-7",
+          "title": "Episodio 7",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_007.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_007.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-8",
+          "episodeNum": "8",
+          "num": "8",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-8",
+          "title": "Episodio 8",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_008.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_008.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-9",
+          "episodeNum": "9",
+          "num": "9",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-9",
+          "title": "Episodio 9",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_009.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_009.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-10",
+          "episodeNum": "10",
+          "num": "10",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-10",
+          "title": "Episodio 10",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_010.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_010.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-11",
+          "episodeNum": "11",
+          "num": "11",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-11",
+          "title": "Episodio 11",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_011.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_011.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-12",
+          "episodeNum": "12",
+          "num": "12",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-12",
+          "title": "Episodio 12",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_012.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_012.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-13",
+          "episodeNum": "13",
+          "num": "13",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-13",
+          "title": "Episodio 13",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_013.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_013.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-14",
+          "episodeNum": "14",
+          "num": "14",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-14",
+          "title": "Episodio 14",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_014.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_014.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-15",
+          "episodeNum": "15",
+          "num": "15",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-15",
+          "title": "Episodio 15",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_015.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_015.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-16",
+          "episodeNum": "16",
+          "num": "16",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-16",
+          "title": "Episodio 16",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_016.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_016.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-17",
+          "episodeNum": "17",
+          "num": "17",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-17",
+          "title": "Episodio 17",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_017.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_017.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-18",
+          "episodeNum": "18",
+          "num": "18",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-18",
+          "title": "Episodio 18",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_018.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_018.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-19",
+          "episodeNum": "19",
+          "num": "19",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-19",
+          "title": "Episodio 19",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_019.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_019.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-20",
+          "episodeNum": "20",
+          "num": "20",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-20",
+          "title": "Episodio 20",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_020.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_020.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-21",
+          "episodeNum": "21",
+          "num": "21",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-21",
+          "title": "Episodio 21",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_021.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_021.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-22",
+          "episodeNum": "22",
+          "num": "22",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-22",
+          "title": "Episodio 22",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_022.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_022.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-23",
+          "episodeNum": "23",
+          "num": "23",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-23",
+          "title": "Episodio 23",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_023.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_023.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "liang-bu-yi-2-sub_ita-ep-24",
+          "episodeNum": "24",
+          "num": "24",
+          "href": "/play/liang-bu-yi-2/liang-bu-yi-2-sub_ita-ep-24",
+          "title": "Episodio 24",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_024.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-no-doubt-in-us-2/ep_024.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        }
+      ],
+      "seasons": [
+        {
+          "title": "No Doubt In Us",
+          "jtitle": "Liang Bu Yi",
+          "slug": "no-doubt-in-us.9R11z",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEs7fFQeRwtCVw.jpg",
+          "type": "ONA",
+          "year": "2021",
+          "releaseDate": "2021",
+          "releaseTimestamp": 1609459200000,
+          "isDub": false,
+          "isCurrent": false
+        }
+      ],
+      "showInLatest": true,
+      "showInNewest": true,
+      "showInHero": false,
+      "createdAt": "2026-12-09T10:00:54.568Z",
+      "updatedAt": "2026-12-09T10:16:01.511Z",
+      "hidden": false
+    }
+  ],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -75418,6 +76249,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796812728035-4xpxv",
+      "timestamp": "2026-12-09T10:38:47.991Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
+    },
     {
       "id": "1796812667207-mrg2y",
       "timestamp": "2026-12-09T10:37:47.207Z",
@@ -75711,12 +76548,6 @@
       "timestamp": "2026-12-08T13:26:35.041Z",
       "section": "anime",
       "summary": "Modificato anime \"Urusei Yatsura\""
-    },
-    {
-      "id": "1796736390389-fl7s2",
-      "timestamp": "2026-12-08T13:26:30.338Z",
-      "section": "anime",
-      "summary": "Aggiornati 7 alias per la serie \"Urusei Yatsura\""
     }
   ]
 }
