@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 540,
-  "updatedAt": "2026-12-09T19:47:27.481Z",
+  "version": 541,
+  "updatedAt": "2026-12-09T19:49:24.198Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-09T19:47:27.517Z",
-    "home": "2026-12-09T19:47:27.517Z",
+    "hero": "2026-12-09T19:49:24.264Z",
+    "home": "2026-12-09T19:49:24.264Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -171,9 +171,6 @@
     },
     "urusei-yatsura": {
       "slug": "urusei-yatsura",
-      "episodesCount": 160,
-      "episodeStart": "1",
-      "episodeEnd": "160",
       "episodeOverrides": {
         "Dyi6bt": {
           "episodeNum": "1",
@@ -1136,7 +1133,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-09T19:47:27.517Z"
+      "updatedAt": "2026-12-09T19:49:24.264Z"
     }
   },
   "seriesAliases": {
@@ -80551,7 +80548,8 @@
       "episodeStart": "1",
       "episodeEnd": "160",
       "createdAt": "2026-12-09T19:46:59.447Z",
-      "updatedAt": "2026-12-09T19:47:27.277Z"
+      "updatedAt": "2026-12-09T19:47:27.277Z",
+      "hidden": false
     }
   ],
   "heroOverrides": {
@@ -85585,6 +85583,12 @@
   },
   "changelog": [
     {
+      "id": "1796845764266-ei3eu",
+      "timestamp": "2026-12-09T19:49:24.198Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
+    },
+    {
       "id": "1796845647519-kdfff",
       "timestamp": "2026-12-09T19:47:27.481Z",
       "section": "anime",
@@ -85877,12 +85881,6 @@
       "timestamp": "2026-12-09T10:17:13.184Z",
       "section": "anime",
       "summary": "Modificato anime \"No Doubt In Us\""
-    },
-    {
-      "id": "1796811428511-7xrir",
-      "timestamp": "2026-12-09T10:17:08.450Z",
-      "section": "anime",
-      "summary": "Aggiornati 38 alias per la serie \"No Doubt In Us\""
     }
   ]
 }
