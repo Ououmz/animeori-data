@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 514,
-  "updatedAt": "2026-12-09T10:40:02.000Z",
+  "version": 515,
+  "updatedAt": "2026-12-09T10:40:04.025Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T10:40:02.021Z",
@@ -294,6 +294,11 @@
         }
       },
       "updatedAt": "2026-12-09T10:38:55.768Z"
+    },
+    "mar-marchen-awakens-romance-ita.BNESr": {
+      "slug": "mar-marchen-awakens-romance-ita.BNESr",
+      "updatedAt": "2026-12-09T10:40:04.053Z",
+      "hidden": true
     }
   },
   "seriesAliases": {
@@ -75569,6 +75574,12 @@
   },
   "changelog": [
     {
+      "id": "1796812804053-wssp0",
+      "timestamp": "2026-12-09T10:40:04.025Z",
+      "section": "anime",
+      "summary": "Nascosto \"MaR - Märchen Awakens Romance (ITA)\" da AnimeOri"
+    },
+    {
       "id": "1796812802021-pmv8m",
       "timestamp": "2026-12-09T10:40:02.000Z",
       "section": "anime",
@@ -75861,12 +75872,6 @@
       "timestamp": "2026-12-08T13:46:24.909Z",
       "section": "anime",
       "summary": "Modificato anime \"Urusei Yatsura\""
-    },
-    {
-      "id": "1796737576543-fxren",
-      "timestamp": "2026-12-08T13:46:16.494Z",
-      "section": "anime",
-      "summary": "Aggiornati 7 alias per la serie \"Urusei Yatsura\""
     }
   ]
 }
