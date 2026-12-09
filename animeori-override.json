@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 531,
-  "updatedAt": "2026-12-09T12:45:25.134Z",
+  "version": 532,
+  "updatedAt": "2026-12-09T12:47:42.214Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T12:00:58.729Z",
@@ -65861,7 +65861,7 @@
         "Urusey Yatsura 1981",
         "Lamu bella ragazza"
       ],
-      "updatedAt": "2026-12-09T12:45:25.169Z"
+      "updatedAt": "2026-12-09T12:47:42.214Z"
     },
     "durarara x2 ketsu": {
       "key": "durarara x2 ketsu",
@@ -83641,6 +83641,12 @@
   },
   "changelog": [
     {
+      "id": "1796820462256-csvq4",
+      "timestamp": "2026-12-09T12:47:42.214Z",
+      "section": "anime",
+      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
+    },
+    {
       "id": "1796820325169-h38ps",
       "timestamp": "2026-12-09T12:45:25.134Z",
       "section": "anime",
@@ -83933,12 +83939,6 @@
       "timestamp": "2026-12-09T09:44:41.033Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura\""
-    },
-    {
-      "id": "1796809471784-z5ryi",
-      "timestamp": "2026-12-09T09:44:31.735Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
     }
   ]
 }
