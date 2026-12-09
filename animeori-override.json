@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 534,
-  "updatedAt": "2026-12-09T12:48:17.042Z",
+  "version": 535,
+  "updatedAt": "2026-12-09T12:48:22.170Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-09T12:47:46.768Z",
-    "home": "2026-12-09T12:47:46.768Z",
+    "hero": "2026-12-09T12:48:22.227Z",
+    "home": "2026-12-09T12:48:22.227Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1145,7 +1145,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-09T12:00:58.729Z"
+      "updatedAt": "2026-12-09T12:48:22.227Z"
     },
     "urusei-yatsura-ita.h7mZT3": {
       "slug": "urusei-yatsura-ita.h7mZT3",
@@ -83424,13 +83424,26 @@
           "releaseTimestamp": 1704067200000,
           "isDub": true,
           "isCurrent": false
+        },
+        {
+          "title": "Lamù (ITA)",
+          "jtitle": "Urusei Yatsura (ITA)",
+          "slug": "urusei-yatsura-ita.h7mZT3",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min",
+          "isDub": true,
+          "isCurrent": false
         }
       ],
       "showInLatest": false,
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-09T11:49:34.480Z",
-      "updatedAt": "2026-12-09T12:00:58.729Z",
+      "updatedAt": "2026-12-09T12:48:22.227Z",
       "hidden": false
     }
   ],
@@ -83654,6 +83667,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796820502230-0ozxq",
+      "timestamp": "2026-12-09T12:48:22.170Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Lamù\""
+    },
     {
       "id": "1796820497069-wguyt",
       "timestamp": "2026-12-09T12:48:17.042Z",
@@ -83947,12 +83966,6 @@
       "timestamp": "2026-12-09T09:46:47.590Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W\""
-    },
-    {
-      "id": "1796809591638-6j0kc",
-      "timestamp": "2026-12-09T09:46:31.603Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"my-girlfriends-friend.JZBR4\""
     }
   ]
 }
