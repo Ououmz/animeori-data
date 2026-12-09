@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 525,
-  "updatedAt": "2026-12-09T11:14:54.763Z",
+  "version": 526,
+  "updatedAt": "2026-12-09T11:45:05.902Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-09T11:14:48.273Z",
-    "home": "2026-12-09T11:14:48.273Z",
+    "home": "2026-12-09T11:45:05.952Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -144,6 +144,30 @@
         "Kanojo no Tomdachi",
         "Kanojo no Tomodchi"
       ]
+    },
+    "test-hash-verify.a1B2c3": {
+      "slug": "test-hash-verify.a1B2c3",
+      "episodeOverrides": {
+        "XyxyY0": {
+          "episodeNum": "1",
+          "customStreamUrl": "https://example.com/ep1.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6QeBN2": {
+          "episodeNum": "2",
+          "customStreamUrl": "https://example.com/ep2.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "filler"
+        },
+        "Sco2EM": {
+          "episodeNum": "3",
+          "customStreamUrl": "https://example.com/ep3.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "mixed"
+        }
+      },
+      "updatedAt": "2026-12-09T11:45:05.951Z"
     }
   },
   "seriesAliases": {
@@ -75398,7 +75422,100 @@
   },
   "searchIndex": {},
   "uploadedVideos": {},
-  "customAnime": [],
+  "customAnime": [
+    {
+      "title": "Test Hash Verify",
+      "slug": "test-hash-verify.a1B2c3",
+      "poster": "https://example.com/poster.jpg",
+      "type": "TV",
+      "totalEpisodes": "3",
+      "episodeId": "Sco2EM",
+      "episodeLabel": "Ep 3",
+      "isDub": false,
+      "servers": [
+        {
+          "id": "srv-1",
+          "name": "Server Principale",
+          "type": "mp4",
+          "episodes": [
+            {
+              "episodeId": "XyxyY0",
+              "episodeNum": "1",
+              "num": "1",
+              "href": "/watch/test-hash-verify.a1B2c3/XyxyY0?ep=1",
+              "streamUrl": "https://example.com/ep1.mp4",
+              "customStreamUrl": "https://example.com/ep1.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "6QeBN2",
+              "episodeNum": "2",
+              "num": "2",
+              "href": "/watch/test-hash-verify.a1B2c3/6QeBN2?ep=2",
+              "streamUrl": "https://example.com/ep2.mp4",
+              "customStreamUrl": "https://example.com/ep2.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "filler"
+            },
+            {
+              "episodeId": "Sco2EM",
+              "episodeNum": "3",
+              "num": "3",
+              "href": "/watch/test-hash-verify.a1B2c3/Sco2EM?ep=3",
+              "streamUrl": "https://example.com/ep3.mp4",
+              "customStreamUrl": "https://example.com/ep3.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "mixed"
+            }
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "episodeId": "XyxyY0",
+          "episodeNum": "1",
+          "num": "1",
+          "href": "/watch/test-hash-verify.a1B2c3/XyxyY0?ep=1",
+          "streamUrl": "https://example.com/ep1.mp4",
+          "customStreamUrl": "https://example.com/ep1.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "6QeBN2",
+          "episodeNum": "2",
+          "num": "2",
+          "href": "/watch/test-hash-verify.a1B2c3/6QeBN2?ep=2",
+          "streamUrl": "https://example.com/ep2.mp4",
+          "customStreamUrl": "https://example.com/ep2.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "filler"
+        },
+        {
+          "episodeId": "Sco2EM",
+          "episodeNum": "3",
+          "num": "3",
+          "href": "/watch/test-hash-verify.a1B2c3/Sco2EM?ep=3",
+          "streamUrl": "https://example.com/ep3.mp4",
+          "customStreamUrl": "https://example.com/ep3.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "mixed"
+        }
+      ],
+      "showInLatest": false,
+      "showInNewest": false,
+      "showInHero": false,
+      "createdAt": "2026-12-09T11:45:05.681Z",
+      "updatedAt": "2026-12-09T11:45:05.681Z"
+    }
+  ],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -75437,6 +75554,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796816705952-kckyd",
+      "timestamp": "2026-12-09T11:45:05.902Z",
+      "section": "anime",
+      "summary": "Creato nuovo anime \"Test Hash Verify\" (3 episodi)"
+    },
     {
       "id": "1796814894789-e07oh",
       "timestamp": "2026-12-09T11:14:54.763Z",
@@ -75730,12 +75853,6 @@
       "timestamp": "2026-12-09T01:44:57.933Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"no-doubt-in-us-2.7J21x\""
-    },
-    {
-      "id": "1796780651185-egtsu",
-      "timestamp": "2026-12-09T01:44:11.141Z",
-      "section": "anime",
-      "summary": "Modificato anime \"No Doubt In Us 2\""
     }
   ]
 }
