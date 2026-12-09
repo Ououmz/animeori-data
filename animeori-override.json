@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 483,
-  "updatedAt": "2026-12-09T09:46:21.108Z",
+  "version": 484,
+  "updatedAt": "2026-12-09T09:46:31.603Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
     "hero": "2026-12-09T09:44:31.783Z",
@@ -59,47 +59,6 @@
         "Magic Repo Man Ita",
         "Kashita Maryoku Ita",
         "Revo Barai Ita"
-      ]
-    },
-    "my-girlfriends-friend.JZBR4": {
-      "slug": "my-girlfriends-friend.JZBR4",
-      "updatedAt": "2026-12-06T01:58:03.678Z",
-      "title": "My Girlfriend's Friend",
-      "jtitle": "Kanojo no Tomodachi",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgzDzdQRwtCVw.jpg",
-      "type": "ONA",
-      "isDub": false,
-      "searchAliases": [
-        "test",
-        "My Girlfriends Friend",
-        "My Girlfriend Friend",
-        "My Girlfrend's Friend",
-        "My Girlfrends Friend",
-        "My Girlfriends Frend",
-        "My Girlfrend Frend",
-        "My Girlfreind's Friend",
-        "My Girlfriend's Freind",
-        "My Girlfrind's Friend",
-        "My Girlfriend's Frind",
-        "MyGirlfriendsFriend",
-        "Girlfriend's Friend",
-        "Girlfriends Friend",
-        "L'amica della mia ragazza",
-        "L amica della mia ragazza",
-        "Amica della mia ragazza",
-        "L'amica della mia ragaza",
-        "Kanojono Tomodachi",
-        "Kanojo Tomodachi",
-        "Kanojo no Tomodaci",
-        "Canogio no Tomodachi",
-        "Kanojo no Tomodaki",
-        "Kanojo no Tomodashi",
-        "Kanojo no Tomodach",
-        "Kanojo no Tomodacchi",
-        "Kanojyo no Tomodachi",
-        "Kanjo no Tomodachi",
-        "Kanojo no Tomdachi",
-        "Kanojo no Tomodchi"
       ]
     }
   },
@@ -75311,6 +75270,12 @@
   },
   "changelog": [
     {
+      "id": "1796809591638-6j0kc",
+      "timestamp": "2026-12-09T09:46:31.603Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"my-girlfriends-friend.JZBR4\""
+    },
+    {
       "id": "1796809581170-xkv1s",
       "timestamp": "2026-12-09T09:46:21.108Z",
       "section": "anime",
@@ -75603,12 +75568,6 @@
       "timestamp": "2026-12-08T10:24:57.022Z",
       "section": "anime",
       "summary": "Indicizzate 3879 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796725317912-38wjh",
-      "timestamp": "2026-12-08T10:21:57.875Z",
-      "section": "anime",
-      "summary": "Indicizzate 3849 serie uniche con alias ed errori AI"
     }
   ]
 }
