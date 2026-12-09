@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 541,
-  "updatedAt": "2026-12-09T19:49:24.198Z",
+  "version": 542,
+  "updatedAt": "2026-12-09T19:49:42.032Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-09T19:49:24.264Z",
-    "home": "2026-12-09T19:49:24.264Z",
+    "hero": "2026-12-09T19:49:42.091Z",
+    "home": "2026-12-09T19:49:42.091Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1133,7 +1133,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-09T19:49:24.264Z"
+      "updatedAt": "2026-12-09T19:49:42.091Z"
     }
   },
   "seriesAliases": {
@@ -85583,6 +85583,12 @@
   },
   "changelog": [
     {
+      "id": "1796845782091-rec6l",
+      "timestamp": "2026-12-09T19:49:42.032Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
+    },
+    {
       "id": "1796845764266-ei3eu",
       "timestamp": "2026-12-09T19:49:24.198Z",
       "section": "anime",
@@ -85875,12 +85881,6 @@
       "timestamp": "2026-12-09T10:29:33.091Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"liang-bu-yi-2\""
-    },
-    {
-      "id": "1796811433223-z7w43",
-      "timestamp": "2026-12-09T10:17:13.184Z",
-      "section": "anime",
-      "summary": "Modificato anime \"No Doubt In Us\""
     }
   ]
 }
