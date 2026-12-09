@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 532,
-  "updatedAt": "2026-12-09T12:47:42.214Z",
+  "version": 533,
+  "updatedAt": "2026-12-09T12:47:46.744Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-09T12:00:58.729Z",
-    "home": "2026-12-09T12:45:25.169Z",
+    "hero": "2026-12-09T12:47:46.768Z",
+    "home": "2026-12-09T12:47:46.768Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1751,7 +1751,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-09T12:45:25.169Z"
+      "updatedAt": "2026-12-09T12:47:46.768Z"
     }
   },
   "seriesAliases": {
@@ -79375,13 +79375,27 @@
           "releaseTimestamp": 1704067200000,
           "isDub": true,
           "isCurrent": false
+        },
+        {
+          "title": "Lamù (ITA)",
+          "jtitle": "Urusei Yatsura (ITA)",
+          "slug": "urusei-yatsura-ita.h7mZT3",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmtbprst40ubcnx012mosguzf.webp?v=1787846715344",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min",
+          "isDub": true,
+          "isCurrent": true
         }
       ],
       "showInLatest": true,
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-09T12:45:24.758Z",
-      "updatedAt": "2026-12-09T12:45:24.953Z"
+      "updatedAt": "2026-12-09T12:47:46.768Z",
+      "hidden": false
     },
     {
       "title": "Lamù",
@@ -83641,6 +83655,12 @@
   },
   "changelog": [
     {
+      "id": "1796820466770-x3pvx",
+      "timestamp": "2026-12-09T12:47:46.744Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Lamù (ITA)\""
+    },
+    {
       "id": "1796820462256-csvq4",
       "timestamp": "2026-12-09T12:47:42.214Z",
       "section": "anime",
@@ -83933,12 +83953,6 @@
       "timestamp": "2026-12-09T09:46:21.108Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"one-piece-ita.d5nahE\""
-    },
-    {
-      "id": "1796809481084-ulnbl",
-      "timestamp": "2026-12-09T09:44:41.033Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
     }
   ]
 }
