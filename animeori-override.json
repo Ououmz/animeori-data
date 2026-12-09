@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 474,
-  "updatedAt": "2026-12-09T01:44:05.449Z",
+  "version": 475,
+  "updatedAt": "2026-12-09T01:44:11.141Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-08T03:31:18.168Z",
-    "hero": "2026-12-08T21:03:57.438Z",
-    "home": "2026-12-08T21:31:57.312Z",
+    "hero": "2026-12-09T01:44:11.181Z",
+    "home": "2026-12-09T01:44:11.181Z",
     "calendar": "2026-12-08T03:31:18.168Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -293,7 +293,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-08T21:31:57.311Z"
+      "updatedAt": "2026-12-09T01:44:11.181Z"
     },
     "no-doubt-in-us.9R11z": {
       "slug": "no-doubt-in-us.9R11z",
@@ -76785,6 +76785,15 @@
       ],
       "isDub": false,
       "searchAliases": [
+        "Liang Buyi",
+        "No Doubt in Us anime",
+        "Nodoubtinus",
+        "Liang bu yi anime",
+        "Liang bui",
+        "No dubt in us",
+        "No doubt in us donghua",
+        "Lian bu yi",
+        "Liang bu i",
         "No Doubt in Us Season 2",
         "两不疑 第二季"
       ],
@@ -77484,13 +77493,33 @@
           "type": "OVA",
           "rating": "8",
           "isDub": false
+        },
+        {
+          "title": "No Doubt In Us",
+          "jtitle": "Liang Bu Yi",
+          "slug": "no-doubt-in-us.9R11z",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEs7fFQeRwtCVw.jpg",
+          "type": "ONA",
+          "isDub": false,
+          "synopsis": "Un bell'imperatore si avvicina troppo a una regina imbarazzata, con il risultato che cadono insieme in una piscina. Poi si scambiano i corpi. Il modo per scambiarsi di nuovo è sconosciuto. La cosa più importante è che l'imperatore è piuttosto arrabbi...",
+          "genres": [
+            "Commedia",
+            "Romantico",
+            "Sentimentale",
+            "Storico"
+          ],
+          "year": "2021",
+          "status": "Finito",
+          "episodesInfo": "Finito",
+          "rating": "6.94"
         }
       ],
       "showInLatest": true,
       "showInNewest": true,
       "showInHero": false,
       "createdAt": "2026-12-08T21:26:45.829Z",
-      "updatedAt": "2026-12-08T21:31:57.097Z"
+      "updatedAt": "2026-12-09T01:44:11.181Z",
+      "hidden": false
     },
     {
       "title": "Urusei Yatsura",
@@ -82303,6 +82332,15 @@
         "rating": "7.5",
         "isDub": false,
         "searchAliases": [
+          "Liang Buyi",
+          "No Doubt in Us anime",
+          "Nodoubtinus",
+          "Liang bu yi anime",
+          "Liang bui",
+          "No dubt in us",
+          "No doubt in us donghua",
+          "Lian bu yi",
+          "Liang bu i",
           "No Doubt in Us Season 2",
           "两不疑 第二季"
         ]
@@ -82356,6 +82394,15 @@
         "rating": "7.5",
         "isDub": false,
         "searchAliases": [
+          "Liang Buyi",
+          "No Doubt in Us anime",
+          "Nodoubtinus",
+          "Liang bu yi anime",
+          "Liang bui",
+          "No dubt in us",
+          "No doubt in us donghua",
+          "Lian bu yi",
+          "Liang bu i",
           "No Doubt in Us Season 2",
           "两不疑 第二季"
         ]
@@ -82388,6 +82435,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796780651185-egtsu",
+      "timestamp": "2026-12-09T01:44:11.141Z",
+      "section": "anime",
+      "summary": "Modificato anime \"No Doubt In Us 2\""
+    },
     {
       "id": "1796780645504-p0ugv",
       "timestamp": "2026-12-09T01:44:05.449Z",
@@ -82681,12 +82734,6 @@
       "timestamp": "2026-12-08T10:15:19.677Z",
       "section": "anime",
       "summary": "Indicizzate 3589 serie uniche con alias ed errori AI"
-    },
-    {
-      "id": "1796724885314-6cawn",
-      "timestamp": "2026-12-08T10:14:45.284Z",
-      "section": "anime",
-      "summary": "Indicizzate 3559 serie uniche con alias ed errori AI"
     }
   ]
 }
