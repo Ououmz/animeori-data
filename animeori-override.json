@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 488,
-  "updatedAt": "2026-12-09T10:08:38.081Z",
+  "version": 489,
+  "updatedAt": "2026-12-09T10:15:51.031Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T09:47:11.391Z",
     "hero": "2026-12-09T09:47:11.391Z",
@@ -70556,8 +70556,6 @@
         "Liang Bu Yi 2nd Season",
         "No Doubt In Us 2nd Season",
         "LiangBuyi 2",
-        "Lian Bu Yi",
-        "Liang Bu I",
         "Liang Bu Y",
         "Liang B Y",
         "Liang Bu Yi 2 Sub",
@@ -70581,7 +70579,7 @@
         "No Doubt In Us S2",
         "No Doubt In Us Second Season"
       ],
-      "updatedAt": "2026-12-09T10:08:38.185Z"
+      "updatedAt": "2026-12-09T10:15:51.031Z"
     },
     "deji meets girl": {
       "key": "deji meets girl",
@@ -76230,6 +76228,12 @@
   },
   "changelog": [
     {
+      "id": "1796811351069-atvt7",
+      "timestamp": "2026-12-09T10:15:51.031Z",
+      "section": "anime",
+      "summary": "Aggiornati 38 alias per la serie \"No Doubt in Us\""
+    },
+    {
       "id": "1796810918185-djtvr",
       "timestamp": "2026-12-09T10:08:38.081Z",
       "section": "anime",
@@ -76522,12 +76526,6 @@
       "timestamp": "2026-12-08T11:35:21.564Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Lamù\" (2 episodi)"
-    },
-    {
-      "id": "1796725788038-qj7t8",
-      "timestamp": "2026-12-08T10:29:48.006Z",
-      "section": "anime",
-      "summary": "Indicizzate 3986 serie uniche con alias ed errori AI"
     }
   ]
 }
