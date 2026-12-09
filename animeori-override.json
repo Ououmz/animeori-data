@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 490,
-  "updatedAt": "2026-12-09T10:16:01.474Z",
+  "version": 491,
+  "updatedAt": "2026-12-09T10:17:08.450Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T09:47:11.391Z",
     "hero": "2026-12-09T10:16:01.511Z",
@@ -70579,7 +70579,7 @@
         "No Doubt In Us S2",
         "No Doubt In Us Second Season"
       ],
-      "updatedAt": "2026-12-09T10:15:51.031Z"
+      "updatedAt": "2026-12-09T10:17:08.450Z"
     },
     "deji meets girl": {
       "key": "deji meets girl",
@@ -76250,6 +76250,12 @@
   },
   "changelog": [
     {
+      "id": "1796811428511-7xrir",
+      "timestamp": "2026-12-09T10:17:08.450Z",
+      "section": "anime",
+      "summary": "Aggiornati 38 alias per la serie \"No Doubt In Us\""
+    },
+    {
       "id": "1796811361514-79fi5",
       "timestamp": "2026-12-09T10:16:01.474Z",
       "section": "anime",
@@ -76542,12 +76548,6 @@
       "timestamp": "2026-12-08T12:32:37.368Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Urusei Yatsura\" (40 episodi)"
-    },
-    {
-      "id": "1796729833532-cztkb",
-      "timestamp": "2026-12-08T11:37:13.469Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"lamu\""
     }
   ]
 }
