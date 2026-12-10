@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 576,
-  "updatedAt": "2026-12-10T12:32:32.185Z",
+  "version": 577,
+  "updatedAt": "2026-12-10T12:34:27.249Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:30:12.341Z",
@@ -36770,7 +36770,7 @@
         "Turma do Barulho",
         "うる星やつら"
       ],
-      "updatedAt": "2026-12-10T12:32:27.278Z"
+      "updatedAt": "2026-12-10T12:34:27.249Z"
     },
     "shigurui death frenzy": {
       "key": "shigurui death frenzy",
@@ -88742,6 +88742,12 @@
   },
   "changelog": [
     {
+      "id": "1796906067285-bb2uu",
+      "timestamp": "2026-12-10T12:34:27.249Z",
+      "section": "anime",
+      "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
+    },
+    {
       "id": "1796905952256-1jc5t",
       "timestamp": "2026-12-10T12:32:32.185Z",
       "section": "anime",
@@ -89034,12 +89040,6 @@
       "timestamp": "2026-12-09T11:56:20.942Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Lamù\" (162 episodi)"
-    },
-    {
-      "id": "1796816711236-hkjrz",
-      "timestamp": "2026-12-09T11:45:11.200Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"test-hash-verify.a1B2c3\""
     }
   ]
 }
