@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 571,
-  "updatedAt": "2026-12-10T12:27:40.503Z",
+  "version": 572,
+  "updatedAt": "2026-12-10T12:28:33.187Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:27:40.652Z",
@@ -66856,7 +66856,7 @@
         "Urusey Yatsura 1981",
         "Lamu bella ragazza"
       ],
-      "updatedAt": "2026-12-10T12:27:34.143Z"
+      "updatedAt": "2026-12-10T12:28:33.187Z"
     },
     "durarara x2 ketsu": {
       "key": "durarara x2 ketsu",
@@ -88554,6 +88554,12 @@
   },
   "changelog": [
     {
+      "id": "1796905713243-s0jru",
+      "timestamp": "2026-12-10T12:28:33.187Z",
+      "section": "anime",
+      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
+    },
+    {
       "id": "1796905660656-65tzr",
       "timestamp": "2026-12-10T12:27:40.503Z",
       "section": "anime",
@@ -88846,12 +88852,6 @@
       "timestamp": "2026-12-09T11:14:37.362Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"no-doubt-in-us-2.XPZ06Y\""
-    },
-    {
-      "id": "1796814869731-wk92a",
-      "timestamp": "2026-12-09T11:14:29.704Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
     }
   ]
 }
