@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 549,
-  "updatedAt": "2026-12-10T01:51:51.309Z",
+  "version": 550,
+  "updatedAt": "2026-12-10T01:52:12.214Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T01:51:51.345Z",
@@ -168,90 +168,6 @@
         }
       },
       "updatedAt": "2026-12-09T11:45:05.951Z"
-    },
-    "cinderella-boy": {
-      "slug": "cinderella-boy",
-      "episodeOverrides": {
-        "tLOd6Y": {
-          "episodeNum": "1",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_001.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "un0w3n": {
-          "episodeNum": "2",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_002.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "fgjb4w": {
-          "episodeNum": "3",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_003.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "ZI4yVQ": {
-          "episodeNum": "4",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_004.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "lHE5Of": {
-          "episodeNum": "5",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_005.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "9y3oKS": {
-          "episodeNum": "6",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_006.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "gA27mj": {
-          "episodeNum": "7",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_007.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "gwqNk2": {
-          "episodeNum": "8",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_008.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "4eFl4U": {
-          "episodeNum": "9",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_009.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "T8ITwD": {
-          "episodeNum": "10",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_010.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "73ky7F": {
-          "episodeNum": "11",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_011.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "eI8K4m": {
-          "episodeNum": "12",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_012.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "M2ipGi": {
-          "episodeNum": "13",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_013.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        }
-      },
-      "updatedAt": "2026-12-10T01:50:19.551Z"
     }
   },
   "seriesAliases": {
@@ -75615,6 +75531,12 @@
   },
   "changelog": [
     {
+      "id": "1796867532247-q353i",
+      "timestamp": "2026-12-10T01:52:12.214Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"cinderella-boy\""
+    },
+    {
       "id": "1796867511345-m0duh",
       "timestamp": "2026-12-10T01:51:51.309Z",
       "section": "anime",
@@ -75907,12 +75829,6 @@
       "timestamp": "2026-12-09T10:31:28.938Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"liang-bu-yi-2\""
-    },
-    {
-      "id": "1796812266133-i4f4q",
-      "timestamp": "2026-12-09T10:31:06.106Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"liang-bu-yi-2\""
     }
   ]
 }
