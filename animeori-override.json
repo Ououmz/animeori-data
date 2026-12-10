@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 553,
-  "updatedAt": "2026-12-10T01:54:54.243Z",
+  "version": 554,
+  "updatedAt": "2026-12-10T01:55:05.468Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T01:54:54.263Z",
@@ -168,90 +168,6 @@
         }
       },
       "updatedAt": "2026-12-09T11:45:05.951Z"
-    },
-    "cinderella-boy.oIeYSQ": {
-      "slug": "cinderella-boy.oIeYSQ",
-      "episodeOverrides": {
-        "4GdZto": {
-          "episodeNum": "1",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_001.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "slxbq8": {
-          "episodeNum": "2",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_002.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "7NjMc6": {
-          "episodeNum": "3",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_003.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "Nlrc1N": {
-          "episodeNum": "4",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_004.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "Sq4O4z": {
-          "episodeNum": "5",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_005.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "NTc7VZ": {
-          "episodeNum": "6",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_006.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "I2QYvU": {
-          "episodeNum": "7",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_007.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "WhCE4F": {
-          "episodeNum": "8",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_008.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "wJSK2M": {
-          "episodeNum": "9",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_009.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "uqfG90": {
-          "episodeNum": "10",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_010.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "tm9ax1": {
-          "episodeNum": "11",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_011.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "b2FEuD": {
-          "episodeNum": "12",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_012.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "fuawg7": {
-          "episodeNum": "13",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_013.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        }
-      },
-      "updatedAt": "2026-12-10T01:54:45.811Z"
     }
   },
   "seriesAliases": {
@@ -75615,6 +75531,12 @@
   },
   "changelog": [
     {
+      "id": "1796867705493-o4oo7",
+      "timestamp": "2026-12-10T01:55:05.468Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"cinderella-boy.oIeYSQ\""
+    },
+    {
       "id": "1796867694264-1w5xf",
       "timestamp": "2026-12-10T01:54:54.243Z",
       "section": "anime",
@@ -75907,12 +75829,6 @@
       "timestamp": "2026-12-09T10:36:48.895Z",
       "section": "anime",
       "summary": "Ripristinata visibilità di \"No Doubt in Us 2\""
-    },
-    {
-      "id": "1796812324209-a557h",
-      "timestamp": "2026-12-09T10:32:04.169Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
     }
   ]
 }
