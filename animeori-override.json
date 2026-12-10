@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 546,
-  "updatedAt": "2026-12-10T01:46:46.612Z",
+  "version": 547,
+  "updatedAt": "2026-12-10T01:49:35.376Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T01:46:39.563Z",
@@ -5440,9 +5440,40 @@
         "Cinderella Girls corto",
         "Idolm@ster Theater",
         "Cinderela Gekijo",
-        "Cinderella Girls anime"
+        "Cinderella Girls anime",
+        "Cinderella boy",
+        "Cinderella",
+        "Cinderellaboy",
+        "Cinderella-boy",
+        "Cinderella boi",
+        "Cinderella boy anime",
+        "Cindarella boy",
+        "Cinderela boy",
+        "Cinderalla boy",
+        "Cindarella",
+        "Sinderella boy",
+        "Cinder boy",
+        "Cindirella boy",
+        "Cinderra boy",
+        "Cinderello boy",
+        "Cinderella boy series",
+        "Cinderella boy anime 2003",
+        "Cinderella boy 2003",
+        "Cinderella boy manga",
+        "Cinderella boy characters",
+        "Cinderella boy episodes",
+        "Cinderella boy op",
+        "Cinderella boy ending",
+        "Cinderella boy story",
+        "Cinderella boy plot",
+        "Cinderella boy eng sub",
+        "Cinderella boy dub",
+        "Cinderella boy watch",
+        "Cinderella boy full",
+        "Cinderella boy anime list",
+        "Cinderella boy review"
       ],
-      "updatedAt": "2026-12-06T12:08:25.982Z"
+      "updatedAt": "2026-12-10T01:49:35.376Z"
     },
     "claymore": {
       "key": "claymore",
@@ -75491,6 +75522,12 @@
   },
   "changelog": [
     {
+      "id": "1796867375433-kijwu",
+      "timestamp": "2026-12-10T01:49:35.376Z",
+      "section": "anime",
+      "summary": "Ricerca AI memorizzata per serie (\"Cinderella boy\" -> \"Cinderella Boy\")"
+    },
+    {
       "id": "1796867206634-ru016",
       "timestamp": "2026-12-10T01:46:46.612Z",
       "section": "anime",
@@ -75783,12 +75820,6 @@
       "timestamp": "2026-12-09T10:30:45.724Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
-    },
-    {
-      "id": "1796812221471-senx9",
-      "timestamp": "2026-12-09T10:30:21.441Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"liang-bu-yi-2\""
     }
   ]
 }
