@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 572,
-  "updatedAt": "2026-12-10T12:28:33.187Z",
+  "version": 573,
+  "updatedAt": "2026-12-10T12:28:37.968Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-10T12:27:40.652Z",
-    "home": "2026-12-10T12:27:40.652Z",
+    "hero": "2026-12-10T12:28:37.992Z",
+    "home": "2026-12-10T12:28:37.992Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -2715,7 +2715,7 @@
           "language": "DUB_ITA"
         }
       },
-      "updatedAt": "2026-12-10T12:27:40.652Z"
+      "updatedAt": "2026-12-10T12:28:37.992Z"
     }
   },
   "seriesAliases": {
@@ -78053,9 +78053,9 @@
       "season": "Autunno",
       "studio": "Studio Pierrot",
       "duration": "25 min/ep",
-      "totalEpisodes": "195",
+      "totalEpisodes": "194",
       "episodeId": "sX9fDg",
-      "episodeLabel": "Ep 195",
+      "episodeLabel": "Ep 194",
       "status": "Finito",
       "rating": "8.41",
       "votesCount": "671",
@@ -83330,7 +83330,7 @@
       "episodeStart": "1",
       "episodeEnd": "194",
       "createdAt": "2026-12-10T12:23:55.076Z",
-      "updatedAt": "2026-12-10T12:27:40.652Z",
+      "updatedAt": "2026-12-10T12:28:37.992Z",
       "hidden": false
     },
     {
@@ -88457,7 +88457,7 @@
         "episodeStart": "1",
         "episodeEnd": "194",
         "latestEpisodesMode": "first_last",
-        "publishedAt": "2026-12-10T12:27:40.652Z"
+        "publishedAt": "2026-12-10T12:28:37.992Z"
       },
       {
         "title": "Lamù",
@@ -88553,6 +88553,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796905717994-ui6bh",
+      "timestamp": "2026-12-10T12:28:37.968Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Lamù (ITA)\""
+    },
     {
       "id": "1796905713243-s0jru",
       "timestamp": "2026-12-10T12:28:33.187Z",
@@ -88846,12 +88852,6 @@
       "timestamp": "2026-12-09T11:14:48.247Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"no-doubt-in-us-2.XPZ06Y\""
-    },
-    {
-      "id": "1796814877388-bxfje",
-      "timestamp": "2026-12-09T11:14:37.362Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"no-doubt-in-us-2.XPZ06Y\""
     }
   ]
 }
