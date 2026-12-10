@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 556,
-  "updatedAt": "2026-12-10T10:14:13.410Z",
+  "version": 557,
+  "updatedAt": "2026-12-10T10:14:15.455Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-10T10:14:13.450Z",
-    "home": "2026-12-10T10:14:13.450Z",
+    "hero": "2026-12-10T10:14:15.487Z",
+    "home": "2026-12-10T10:14:15.487Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -76501,6 +76501,12 @@
   },
   "changelog": [
     {
+      "id": "1796897655488-lgfnh",
+      "timestamp": "2026-12-10T10:14:15.455Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
+    },
+    {
       "id": "1796897653450-zduf5",
       "timestamp": "2026-12-10T10:14:13.410Z",
       "section": "anime",
@@ -76793,12 +76799,6 @@
       "timestamp": "2026-12-09T10:37:19.847Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
-    },
-    {
-      "id": "1796812630984-5bolu",
-      "timestamp": "2026-12-09T10:37:10.947Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"liang-bu-yi-2\""
     }
   ]
 }
