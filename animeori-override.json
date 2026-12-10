@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 544,
-  "updatedAt": "2026-12-09T19:50:16.085Z",
+  "version": 545,
+  "updatedAt": "2026-12-10T01:46:39.546Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-09T19:50:04.057Z",
-    "home": "2026-12-09T19:50:04.057Z",
+    "hero": "2026-12-10T01:46:39.563Z",
+    "home": "2026-12-10T01:46:39.563Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -168,6 +168,972 @@
         }
       },
       "updatedAt": "2026-12-09T11:45:05.951Z"
+    },
+    "urusei-yatsura": {
+      "slug": "urusei-yatsura",
+      "episodeOverrides": {
+        "Dyi6bt": {
+          "episodeNum": "1",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_001.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "S7drqH": {
+          "episodeNum": "2",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_002.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "psdPp5": {
+          "episodeNum": "3",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_003.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "blR6JZ": {
+          "episodeNum": "4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_004.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "a8vBfT": {
+          "episodeNum": "5",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_005.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "kzNY1H": {
+          "episodeNum": "6",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_006.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "8AGCR8": {
+          "episodeNum": "7",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_007.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "EPVm4J": {
+          "episodeNum": "8",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_008.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "A9qfVt": {
+          "episodeNum": "9",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_009.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "1QtKrK": {
+          "episodeNum": "10",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_010.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Oe6EGQ": {
+          "episodeNum": "11",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_011.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "YS5DS2": {
+          "episodeNum": "12",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_012.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "nzlZB0": {
+          "episodeNum": "13",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_013.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6EeNSn": {
+          "episodeNum": "14",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_014.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "lsK35H": {
+          "episodeNum": "15",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_015.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "8RvI7o": {
+          "episodeNum": "16",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_016.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "b7FiqM": {
+          "episodeNum": "17",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_017.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "z3kTjQ": {
+          "episodeNum": "18",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_018.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "5bMLJi": {
+          "episodeNum": "19",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_019.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "lbv9Ar": {
+          "episodeNum": "20",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_020.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "0zMCSo": {
+          "episodeNum": "21",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_021.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "yqS7iF": {
+          "episodeNum": "22",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_022.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "vf4dSw": {
+          "episodeNum": "23",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_023.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "64GgHE": {
+          "episodeNum": "24",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_024.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "uH0tOR": {
+          "episodeNum": "25",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_025.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "sNr9LG": {
+          "episodeNum": "26",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_026.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "y4QBGE": {
+          "episodeNum": "27",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_027.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Zc0nch": {
+          "episodeNum": "28",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_028.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "c1uj7I": {
+          "episodeNum": "29",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_029.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "I0At3M": {
+          "episodeNum": "30",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_030.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "vw6tiG": {
+          "episodeNum": "31",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_031.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "eI5Iw7": {
+          "episodeNum": "32",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_032.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "s1Qmrp": {
+          "episodeNum": "33",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_033.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "cTFft3": {
+          "episodeNum": "34",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_034.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Y4PmHF": {
+          "episodeNum": "35",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_035.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "LJmob1": {
+          "episodeNum": "36",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_036.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "lpzUA4": {
+          "episodeNum": "37",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_037.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "zg2Qjr": {
+          "episodeNum": "38",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_038.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "wtK0JK": {
+          "episodeNum": "39",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_039.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "kheB1R": {
+          "episodeNum": "40",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_040.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "pDq2u8": {
+          "episodeNum": "41",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_041.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "PP7c2g": {
+          "episodeNum": "42",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_042.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "3BxpCe": {
+          "episodeNum": "43",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_043.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "j6JNYR": {
+          "episodeNum": "44",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_044.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "85yU40": {
+          "episodeNum": "45",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_045.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "n7NyvE": {
+          "episodeNum": "46",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_046.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "yxlZ9K": {
+          "episodeNum": "47",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_047.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "nnrco6": {
+          "episodeNum": "48",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_048.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Cb8tjs": {
+          "episodeNum": "49",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_049.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "NzrP7I": {
+          "episodeNum": "50",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_050.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6NNKSo": {
+          "episodeNum": "51",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_051.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "a7wbfA": {
+          "episodeNum": "52",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_052.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "cZ2MZl": {
+          "episodeNum": "53",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_053.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "s2o1R1": {
+          "episodeNum": "54",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_054.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ThDJO2": {
+          "episodeNum": "55",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_055.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "yr30FN": {
+          "episodeNum": "56",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_056.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "m5bYCK": {
+          "episodeNum": "57",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_057.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "m85Vbg": {
+          "episodeNum": "58",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_058.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ELHF2L": {
+          "episodeNum": "59",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_059.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "obH3hK": {
+          "episodeNum": "60",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_060.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "iIa01n": {
+          "episodeNum": "61",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_061.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "3sm9YQ": {
+          "episodeNum": "62",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_062.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "w4DHUy": {
+          "episodeNum": "63",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_063.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "EvwQ0c": {
+          "episodeNum": "64",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_064.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "i5EMAl": {
+          "episodeNum": "65",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_065.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "i6EorK": {
+          "episodeNum": "66",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_066.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "7qc4vx": {
+          "episodeNum": "67",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_067.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "n1NkFL": {
+          "episodeNum": "68",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_068.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "DpV8Qp": {
+          "episodeNum": "69",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_069.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "JA3ivG": {
+          "episodeNum": "70",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_070.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "d0YeQq": {
+          "episodeNum": "71",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_071.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "z318tT": {
+          "episodeNum": "72",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_072.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "9SSvE3": {
+          "episodeNum": "73",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_073.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "X5erWh": {
+          "episodeNum": "74",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_074.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Xw1hp5": {
+          "episodeNum": "75",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_075.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "e1GWYw": {
+          "episodeNum": "76",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_076.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Ev9uBt": {
+          "episodeNum": "77",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_077.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Ls0MZo": {
+          "episodeNum": "78",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_078.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "B384Dl": {
+          "episodeNum": "79",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_079.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "h8F6o6": {
+          "episodeNum": "80",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_080.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "5P6JUc": {
+          "episodeNum": "81",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_081.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "k9KDJm": {
+          "episodeNum": "82",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_082.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "UNA7A2": {
+          "episodeNum": "83",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_083.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "fn2EXA": {
+          "episodeNum": "84",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_084.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "tQFXM8": {
+          "episodeNum": "85",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_085.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "c5ACE5": {
+          "episodeNum": "86",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_086.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "H9oPg5": {
+          "episodeNum": "87",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_087.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ipr5Md": {
+          "episodeNum": "88",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_088.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "GC4tZn": {
+          "episodeNum": "89",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_089.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "MX6O04": {
+          "episodeNum": "90",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_090.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "B79C0j": {
+          "episodeNum": "91",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_091.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "EyB8Jc": {
+          "episodeNum": "92",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_092.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "68H97U": {
+          "episodeNum": "93",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_093.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "13jXQ6": {
+          "episodeNum": "94",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_094.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "CHKY9H": {
+          "episodeNum": "95",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_095.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Qug1Nz": {
+          "episodeNum": "96",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_096.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "EytJ9q": {
+          "episodeNum": "97",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_097.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Tl1peA": {
+          "episodeNum": "98",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_098.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "zXKH2f": {
+          "episodeNum": "99",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_099.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "5aXE5s": {
+          "episodeNum": "100",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_100.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "B9NAav": {
+          "episodeNum": "101",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_101.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "HU1pBP": {
+          "episodeNum": "102",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_102.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "3ibXPX": {
+          "episodeNum": "103",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_103.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "5LZINz": {
+          "episodeNum": "104",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_104.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6RBQcG": {
+          "episodeNum": "105",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_105.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "t22xgK": {
+          "episodeNum": "106",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_106.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "gDrGA4": {
+          "episodeNum": "107",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_107.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "UugHY5": {
+          "episodeNum": "108",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_108.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "rTe9Zh": {
+          "episodeNum": "109",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_109.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "O5VThp": {
+          "episodeNum": "110",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_110.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "1UihKz": {
+          "episodeNum": "111",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_111.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Q2xush": {
+          "episodeNum": "112",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_112.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "TD2epq": {
+          "episodeNum": "113",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_113.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Oup358": {
+          "episodeNum": "114",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_114.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "HwUaV7": {
+          "episodeNum": "115",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_115.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "c0AbwC": {
+          "episodeNum": "116",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_116.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "mrA8mp": {
+          "episodeNum": "117",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_117.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "JNN3s8": {
+          "episodeNum": "118",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_118.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "sp4hLg": {
+          "episodeNum": "119",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_119.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "j9CnxG": {
+          "episodeNum": "120",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_120.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "nGZm2h": {
+          "episodeNum": "121",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_121.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ih5jsm": {
+          "episodeNum": "122",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_122.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "a2JNY7": {
+          "episodeNum": "123",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_123.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "IoJ0Rc": {
+          "episodeNum": "124",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_124.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Ndd3v8": {
+          "episodeNum": "125",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_125.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "U8H3S3": {
+          "episodeNum": "126",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_126.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "s9lhbA": {
+          "episodeNum": "127",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_127.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "AwE5tj": {
+          "episodeNum": "128",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_128.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Lb7bYn": {
+          "episodeNum": "129",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_129.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "c1wGJG": {
+          "episodeNum": "130",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_130.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "YWPV60": {
+          "episodeNum": "131",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_131.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "3ANWFo": {
+          "episodeNum": "132",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_132.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Lq9SRR": {
+          "episodeNum": "133",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_133.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "3lwXfl": {
+          "episodeNum": "134",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_134.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "839V7z": {
+          "episodeNum": "135",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_135.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "fE1wbl": {
+          "episodeNum": "136",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_136.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "w5HQtl": {
+          "episodeNum": "137",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_137.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "W0NKxG": {
+          "episodeNum": "138",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_138.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Ewy2OJ": {
+          "episodeNum": "139",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_139.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "qPV0bG": {
+          "episodeNum": "140",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_140.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "361IdI": {
+          "episodeNum": "141",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_141.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "LE8Tfv": {
+          "episodeNum": "142",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_142.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "sePB1A": {
+          "episodeNum": "143",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_143.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "H5qAkn": {
+          "episodeNum": "144",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_144.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "QTmGw7": {
+          "episodeNum": "145",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_145.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "U1fLOu": {
+          "episodeNum": "146",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_146.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "0EHDGk": {
+          "episodeNum": "147",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_147.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "gaO6bb": {
+          "episodeNum": "148",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_148.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "7cS4mX": {
+          "episodeNum": "149",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_149.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "8V3Wcr": {
+          "episodeNum": "150",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_150.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "EjM6xm": {
+          "episodeNum": "151",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_151.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "HUcj5g": {
+          "episodeNum": "152",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_152.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "3oVbxr": {
+          "episodeNum": "153",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_153.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "6AYCdS": {
+          "episodeNum": "154",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_154.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "fsDOe5": {
+          "episodeNum": "155",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_155.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "gA9cnt": {
+          "episodeNum": "156",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_156.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "yTr9pD": {
+          "episodeNum": "157",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_157.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "zT3TDA": {
+          "episodeNum": "158",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_158.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "Msn0OG": {
+          "episodeNum": "159",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_159.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "dIv19p": {
+          "episodeNum": "160",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu/ep_160.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        }
+      },
+      "updatedAt": "2026-12-09T19:49:42.091Z"
     }
   },
   "seriesAliases": {
@@ -75491,6 +76457,12 @@
   },
   "changelog": [
     {
+      "id": "1796867199563-6pjf8",
+      "timestamp": "2026-12-10T01:46:39.546Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
+    },
+    {
       "id": "1796845816121-b1mrk",
       "timestamp": "2026-12-09T19:50:16.085Z",
       "section": "anime",
@@ -75783,12 +76755,6 @@
       "timestamp": "2026-12-09T10:30:08.830Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
-    },
-    {
-      "id": "1796812199397-kcneg",
-      "timestamp": "2026-12-09T10:29:59.358Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W\""
     }
   ]
 }
