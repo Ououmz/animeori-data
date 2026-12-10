@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 565,
-  "updatedAt": "2026-12-10T11:44:33.849Z",
+  "version": 566,
+  "updatedAt": "2026-12-10T11:46:29.453Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T11:44:33.876Z",
@@ -65488,7 +65488,7 @@
         "Urusey Yatsura 1981",
         "Lamu bella ragazza"
       ],
-      "updatedAt": "2026-12-10T10:47:47.377Z"
+      "updatedAt": "2026-12-10T11:46:29.453Z"
     },
     "durarara x2 ketsu": {
       "key": "durarara x2 ketsu",
@@ -81675,6 +81675,12 @@
   },
   "changelog": [
     {
+      "id": "1796903189482-bpo75",
+      "timestamp": "2026-12-10T11:46:29.453Z",
+      "section": "anime",
+      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
+    },
+    {
       "id": "1796903073877-333uu",
       "timestamp": "2026-12-10T11:44:33.849Z",
       "section": "anime",
@@ -81967,12 +81973,6 @@
       "timestamp": "2026-12-09T10:40:35.190Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"mar-marchen-awakens-romance-ita.BNESr\""
-    },
-    {
-      "id": "1796812808475-sfrik",
-      "timestamp": "2026-12-09T10:40:08.443Z",
-      "section": "anime",
-      "summary": "Ripristinata visibilità di \"MaR - Märchen Awakens Romance (ITA)\""
     }
   ]
 }
