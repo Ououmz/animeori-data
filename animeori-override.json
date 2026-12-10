@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 573,
-  "updatedAt": "2026-12-10T12:28:37.968Z",
+  "version": 574,
+  "updatedAt": "2026-12-10T12:30:12.287Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-10T12:28:37.992Z",
-    "home": "2026-12-10T12:28:37.992Z",
+    "hero": "2026-12-10T12:30:12.341Z",
+    "home": "2026-12-10T12:30:12.341Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1347,7 +1347,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-10T11:50:10.914Z"
+      "updatedAt": "2026-12-10T12:30:12.341Z"
     },
     "urusei-yatsura-ita.TGl2KE": {
       "slug": "urusei-yatsura-ita.TGl2KE",
@@ -66856,7 +66856,7 @@
         "Urusey Yatsura 1981",
         "Lamu bella ragazza"
       ],
-      "updatedAt": "2026-12-10T12:28:33.187Z"
+      "updatedAt": "2026-12-10T12:30:12.342Z"
     },
     "durarara x2 ketsu": {
       "key": "durarara x2 ketsu",
@@ -88104,6 +88104,19 @@
           "isCurrent": true
         },
         {
+          "title": "Lamù (ITA)",
+          "jtitle": "Urusei Yatsura (ITA)",
+          "slug": "urusei-yatsura-ita.TGl2KE",
+          "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min/ep",
+          "isDub": true,
+          "isCurrent": false
+        },
+        {
           "title": "Lamù - Urusei Yatsura (2022)",
           "jtitle": "Urusei Yatsura (2022)",
           "slug": "lamu-urusei-yatsura-2022.yOjDmE",
@@ -88246,7 +88259,7 @@
       "episodeStart": "1",
       "episodeEnd": "195",
       "createdAt": "2026-12-10T11:44:33.428Z",
-      "updatedAt": "2026-12-10T11:50:10.683Z"
+      "updatedAt": "2026-12-10T12:30:12.092Z"
     }
   ],
   "heroOverrides": {
@@ -88523,7 +88536,7 @@
         "episodeStart": "1",
         "episodeEnd": "195",
         "latestEpisodesMode": "first_last",
-        "publishedAt": "2026-12-10T11:50:10.683Z"
+        "publishedAt": "2026-12-10T12:30:12.092Z"
       }
     ],
     "hiddenOngoingSlugs": []
@@ -88553,6 +88566,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796905812342-7eid7",
+      "timestamp": "2026-12-10T12:30:12.287Z",
+      "section": "anime",
+      "summary": "Aggiornata scheda \"Lamù\" (195 episodi)"
+    },
     {
       "id": "1796905717994-ui6bh",
       "timestamp": "2026-12-10T12:28:37.968Z",
@@ -88846,12 +88865,6 @@
       "timestamp": "2026-12-09T11:14:54.763Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"no-doubt-in-us-2.XPZ06Y\""
-    },
-    {
-      "id": "1796814888273-dmify",
-      "timestamp": "2026-12-09T11:14:48.247Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"no-doubt-in-us-2.XPZ06Y\""
     }
   ]
 }
