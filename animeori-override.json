@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 566,
-  "updatedAt": "2026-12-10T11:46:29.453Z",
+  "version": 567,
+  "updatedAt": "2026-12-10T11:46:35.437Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-10T11:44:33.876Z",
-    "home": "2026-12-10T11:44:33.876Z",
+    "hero": "2026-12-10T11:46:35.483Z",
+    "home": "2026-12-10T11:46:35.483Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -1347,7 +1347,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-10T11:44:33.876Z"
+      "updatedAt": "2026-12-10T11:46:35.483Z"
     }
   },
   "seriesAliases": {
@@ -76679,7 +76679,7 @@
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
       "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1293-XmAkK3xVNmQh.jpg",
       "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
-      "type": "Anime",
+      "type": "TV",
       "year": "1981",
       "releaseDate": "14 ottobre 1981",
       "season": "Autunno",
@@ -76688,7 +76688,7 @@
       "totalEpisodes": "195",
       "episodeId": "3ee6MM",
       "episodeLabel": "Ep 195",
-      "status": "Terminato",
+      "status": "Finito",
       "rating": "8.41",
       "votesCount": "671",
       "views": "556.340",
@@ -81547,7 +81547,46 @@
       "episodeStart": "1",
       "episodeEnd": "195",
       "createdAt": "2026-12-10T11:44:33.428Z",
-      "updatedAt": "2026-12-10T11:44:33.669Z"
+      "updatedAt": "2026-12-10T11:46:35.483Z",
+      "hidden": false,
+      "searchAliases": [
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamu",
+        "Lamù",
+        "Turma do Barulho",
+        "Urusei Yatsura",
+        "うる星やつら",
+        "Lamù la ragazza dello spazio",
+        "Urusei Yatsura 1981",
+        "Urusei Yatsura 2022",
+        "Lamù serie classica",
+        "Lamù reboot",
+        "Uruseiyatsura",
+        "Urusei Yatsura anime",
+        "Lamù la serie",
+        "Lamù bella ragazza dello spazio",
+        "Urusei Yatsura 80s",
+        "Urusei Yatsura remake",
+        "Urusei Iatsura",
+        "Urusei Yatsara",
+        "Urusey Yatsura",
+        "Ursei Yatsura",
+        "Lamu la ragazza dello spazio",
+        "Urusei Yatsura OAV",
+        "Lamù film",
+        "Lamù episodi",
+        "Urusei Yatsura sub ita",
+        "Urusei Yatsura ita",
+        "Urusei Yatsura nuova serie",
+        "Urusey Yatsara",
+        "Lamu serie",
+        "Urusei Yatssura",
+        "Urusei Yatsura sub",
+        "Urusey Yatsura 1981",
+        "Lamu bella ragazza"
+      ]
     }
   ],
   "heroOverrides": {
@@ -81566,7 +81605,7 @@
         "episodeId": "3ee6MM",
         "episodeLabel": "Ep 195",
         "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-        "type": "Anime",
+        "type": "TV",
         "year": "1981",
         "genres": [
           "Commedia",
@@ -81594,7 +81633,7 @@
         "episodeId": "IJNOe0",
         "episodeLabel": "Ep 1",
         "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-        "type": "Anime",
+        "type": "TV",
         "year": "1981",
         "genres": [
           "Commedia",
@@ -81625,7 +81664,7 @@
         "episodeId": "3ee6MM",
         "episodeLabel": "Ep 195",
         "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
-        "type": "Anime",
+        "type": "TV",
         "year": "1981",
         "genres": [
           "Commedia",
@@ -81637,14 +81676,52 @@
         "duration": "25 min/ep",
         "episodesInfo": "195 episodi",
         "synopsis": "La storia narra le disavventure di un gruppo di liceali che vivono nella città di Tomobiki dove frequentano l'omonimo Liceo. Un bel giorno un’astronave carica di Oni arriva dallo spazio per conquistare la Terra offrendo agli umani un’unica possibilità di salvezza: se un essere umano, scelto a caso da un computer, riuscirà a toccare le corna di Lamù (la bellissima figlia del re degli Oni, che indossa soltanto un bikini tigrato) entro dieci giorni il pianeta sarà salvo. La scelta cade su Ataru Moroboshi, un liceale sguaiato e donnaiolo che risulta molto interessato all'offerta di dover “toccare” la bella Lamù. Durante il duello però Lamù lascia tutti a bocca spiccando letteralmente il volo, il che manda a monte qualsiasi tentativo di Ataru di toccarle le corna.",
-        "status": "Terminato",
+        "status": "Finito",
         "rating": "8.41",
         "isDub": false,
+        "searchAliases": [
+          "Those Obnoxious Aliens",
+          "Lum the Invader Girl",
+          "The Return of Lum",
+          "Lamu",
+          "Lamù",
+          "Turma do Barulho",
+          "Urusei Yatsura",
+          "うる星やつら",
+          "Lamù la ragazza dello spazio",
+          "Urusei Yatsura 1981",
+          "Urusei Yatsura 2022",
+          "Lamù serie classica",
+          "Lamù reboot",
+          "Uruseiyatsura",
+          "Urusei Yatsura anime",
+          "Lamù la serie",
+          "Lamù bella ragazza dello spazio",
+          "Urusei Yatsura 80s",
+          "Urusei Yatsura remake",
+          "Urusei Iatsura",
+          "Urusei Yatsara",
+          "Urusey Yatsura",
+          "Ursei Yatsura",
+          "Lamu la ragazza dello spazio",
+          "Urusei Yatsura OAV",
+          "Lamù film",
+          "Lamù episodi",
+          "Urusei Yatsura sub ita",
+          "Urusei Yatsura ita",
+          "Urusei Yatsura nuova serie",
+          "Urusey Yatsara",
+          "Lamu serie",
+          "Urusei Yatssura",
+          "Urusei Yatsura sub",
+          "Urusey Yatsura 1981",
+          "Lamu bella ragazza"
+        ],
         "episodesCount": 195,
         "episodeStart": "1",
         "episodeEnd": "195",
         "latestEpisodesMode": "first_last",
-        "publishedAt": "2026-12-10T11:44:33.669Z"
+        "publishedAt": "2026-12-10T11:46:35.483Z"
       }
     ],
     "hiddenOngoingSlugs": []
@@ -81674,6 +81751,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796903195488-8cc0a",
+      "timestamp": "2026-12-10T11:46:35.437Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Lamù\""
+    },
     {
       "id": "1796903189482-bpo75",
       "timestamp": "2026-12-10T11:46:29.453Z",
@@ -81967,12 +82050,6 @@
       "timestamp": "2026-12-09T10:40:50.034Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"liang-bu-yi-2\""
-    },
-    {
-      "id": "1796812835230-ix06r",
-      "timestamp": "2026-12-09T10:40:35.190Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"mar-marchen-awakens-romance-ita.BNESr\""
     }
   ]
 }
