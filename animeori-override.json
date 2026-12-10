@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 575,
-  "updatedAt": "2026-12-10T12:32:27.278Z",
+  "version": 576,
+  "updatedAt": "2026-12-10T12:32:32.185Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:30:12.341Z",
@@ -2716,6 +2716,175 @@
         }
       },
       "updatedAt": "2026-12-10T12:28:37.992Z"
+    },
+    "lamu-urusei-yatsura-2022.yOjDmE": {
+      "slug": "lamu-urusei-yatsura-2022.yOjDmE",
+      "updatedAt": "2026-12-10T12:32:32.256Z",
+      "isDub": false,
+      "hidden": false,
+      "featured": false,
+      "seasons": [
+        {
+          "title": "Lamù",
+          "jtitle": "Urusei Yatsura",
+          "slug": "urusei-yatsura.XC6QJ4",
+          "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min/ep",
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù (ITA)",
+          "jtitle": "Urusei Yatsura (ITA)",
+          "slug": "urusei-yatsura-ita.TGl2KE",
+          "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min/ep",
+          "isDub": true,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022)",
+          "jtitle": "Urusei Yatsura (2022)",
+          "slug": "lamu-urusei-yatsura-2022.yOjDmE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
+          "type": "Anime",
+          "year": "2022",
+          "releaseDate": "14 Ottobre 2022",
+          "releaseTimestamp": 1665705600000,
+          "duration": "23 min/ep",
+          "isDub": false,
+          "isCurrent": true
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) (ITA)",
+          "jtitle": "Urusei Yatsura (2022) (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-ita.PjtZoE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
+          "type": "Anime",
+          "year": "2022",
+          "releaseDate": "14 Ottobre 2022",
+          "releaseTimestamp": 1665705600000,
+          "duration": "23 min/ep",
+          "isDub": true,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) 2",
+          "jtitle": "Urusei Yatsura (2022) 2",
+          "slug": "lamu-urusei-yatsura-2022-2.ljpSb",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
+          "type": "Anime",
+          "year": "2024",
+          "releaseDate": "12 Gennaio 2024",
+          "releaseTimestamp": 1705017600000,
+          "duration": "23 min/ep",
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) 2 (ITA)",
+          "jtitle": "Urusei Yatsura (2022) 2 (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-2-ita.8JUu1",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
+          "type": "Anime",
+          "year": "2024",
+          "releaseDate": "12 Gennaio 2024",
+          "releaseTimestamp": 1705017600000,
+          "duration": "22 min/ep",
+          "isDub": true,
+          "isCurrent": false
+        }
+      ],
+      "recommendations": [
+        {
+          "title": "Magic Kaito 1412",
+          "jtitle": "Magic Kaito 1412",
+          "slug": "magic-kaito-1412.Bu9ci",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERedVVTBU9YQFU.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Tsurezure Children",
+          "jtitle": "Tsuredure Children",
+          "slug": "tsurezure-children.s5yup",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpfe1JSBU9YQFU.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Kyoukai no Rinne",
+          "jtitle": "Rin-ne",
+          "slug": "kyoukai-no-rinne.E4P7y",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVaeVZSBU9YQFU.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Inu x Boku SS",
+          "jtitle": "Inu X Boku Secret Service",
+          "slug": "inu-x-boku-ss.4WNkVA",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFcdVxXBU9YQFU.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Denpa Kyoushi (TV)",
+          "jtitle": "Ultimate Otaku Teacher",
+          "slug": "denpa-kyoushi.siQax",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVaeVJRBU9YQFU.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Isshiki-san Wants to Know About Love.",
+          "jtitle": "Isshiki-san wa Koi wo Shiritai.",
+          "slug": "isshiki-san-wants-to-know-about-love.oRPyg",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB07HRwDRxFcVw.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Astro Note",
+          "jtitle": "Astro Note",
+          "slug": "astro-note.fvg78",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBQfKlJcRwtCVw.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Love after World Domination",
+          "jtitle": "Koi wa Sekai Seifuku no Ato de",
+          "slug": "love-after-world-domination.HIutU",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDogOBExRwtCVw.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Tonikaku Kawaii 2",
+          "jtitle": "TONIKAWA: Over the Moon For You 2",
+          "slug": "tonikaku-kawaii-2.9eZef",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsMFwACRwtCVw1XNg.jpg",
+          "type": "TV",
+          "isDub": false
+        },
+        {
+          "title": "Tonikaku Kawaii",
+          "jtitle": "TONIKAWA: Over The Moon For You",
+          "slug": "fly-me-to-the-moon.cGPnE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBEuHQshRwtCVw.jpg",
+          "type": "TV",
+          "isDub": false
+        }
+      ]
     }
   },
   "seriesAliases": {
@@ -88573,6 +88742,12 @@
   },
   "changelog": [
     {
+      "id": "1796905952256-1jc5t",
+      "timestamp": "2026-12-10T12:32:32.185Z",
+      "section": "anime",
+      "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022)\""
+    },
+    {
       "id": "1796905947363-n2be5",
       "timestamp": "2026-12-10T12:32:27.278Z",
       "section": "anime",
@@ -88865,12 +89040,6 @@
       "timestamp": "2026-12-09T11:45:11.200Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"test-hash-verify.a1B2c3\""
-    },
-    {
-      "id": "1796816705952-kckyd",
-      "timestamp": "2026-12-09T11:45:05.902Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Test Hash Verify\" (3 episodi)"
     }
   ]
 }
