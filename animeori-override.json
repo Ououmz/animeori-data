@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 574,
-  "updatedAt": "2026-12-10T12:30:12.287Z",
+  "version": 575,
+  "updatedAt": "2026-12-10T12:32:27.278Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:30:12.341Z",
@@ -36593,9 +36593,15 @@
         "Urusei Yatsura 2022",
         "Lamu anime",
         "Lamu Urusei Yatsura remake",
-        "Urusei Iatsura anime"
+        "Urusei Iatsura anime",
+        "Those Obnoxious Aliens",
+        "Lum the Invader Girl",
+        "The Return of Lum",
+        "Lamù",
+        "Turma do Barulho",
+        "うる星やつら"
       ],
-      "updatedAt": "2026-12-07T10:13:42.558Z"
+      "updatedAt": "2026-12-10T12:32:27.278Z"
     },
     "shigurui death frenzy": {
       "key": "shigurui death frenzy",
@@ -88567,6 +88573,12 @@
   },
   "changelog": [
     {
+      "id": "1796905947363-n2be5",
+      "timestamp": "2026-12-10T12:32:27.278Z",
+      "section": "anime",
+      "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
+    },
+    {
       "id": "1796905812342-7eid7",
       "timestamp": "2026-12-10T12:30:12.287Z",
       "section": "anime",
@@ -88859,12 +88871,6 @@
       "timestamp": "2026-12-09T11:45:05.902Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Test Hash Verify\" (3 episodi)"
-    },
-    {
-      "id": "1796814894789-e07oh",
-      "timestamp": "2026-12-09T11:14:54.763Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"no-doubt-in-us-2.XPZ06Y\""
     }
   ]
 }
