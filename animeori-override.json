@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 578,
-  "updatedAt": "2026-12-10T12:34:32.238Z",
+  "version": 579,
+  "updatedAt": "2026-12-10T12:35:27.821Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:30:12.341Z",
@@ -36939,7 +36939,7 @@
         "Turma do Barulho",
         "うる星やつら"
       ],
-      "updatedAt": "2026-12-10T12:34:27.249Z"
+      "updatedAt": "2026-12-10T12:35:27.821Z"
     },
     "shigurui death frenzy": {
       "key": "shigurui death frenzy",
@@ -88911,6 +88911,12 @@
   },
   "changelog": [
     {
+      "id": "1796906127862-vru8w",
+      "timestamp": "2026-12-10T12:35:27.821Z",
+      "section": "anime",
+      "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
+    },
+    {
       "id": "1796906072266-77gbc",
       "timestamp": "2026-12-10T12:34:32.238Z",
       "section": "anime",
@@ -89203,12 +89209,6 @@
       "timestamp": "2026-12-09T12:00:58.669Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù\""
-    },
-    {
-      "id": "1796817654478-sj3m8",
-      "timestamp": "2026-12-09T12:00:54.450Z",
-      "section": "anime",
-      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
     }
   ]
 }
