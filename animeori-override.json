@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 547,
-  "updatedAt": "2026-12-10T01:49:35.376Z",
+  "version": 548,
+  "updatedAt": "2026-12-10T01:50:19.515Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T01:46:39.563Z",
-    "home": "2026-12-10T01:46:39.563Z",
+    "home": "2026-12-10T01:50:19.552Z",
     "calendar": "2026-12-09T10:37:47.207Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -168,6 +168,90 @@
         }
       },
       "updatedAt": "2026-12-09T11:45:05.951Z"
+    },
+    "cinderella-boy": {
+      "slug": "cinderella-boy",
+      "episodeOverrides": {
+        "tLOd6Y": {
+          "episodeNum": "1",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_001.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "un0w3n": {
+          "episodeNum": "2",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_002.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "fgjb4w": {
+          "episodeNum": "3",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_003.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "ZI4yVQ": {
+          "episodeNum": "4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_004.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "lHE5Of": {
+          "episodeNum": "5",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_005.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "9y3oKS": {
+          "episodeNum": "6",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_006.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "gA27mj": {
+          "episodeNum": "7",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_007.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "gwqNk2": {
+          "episodeNum": "8",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_008.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "4eFl4U": {
+          "episodeNum": "9",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_009.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "T8ITwD": {
+          "episodeNum": "10",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_010.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "73ky7F": {
+          "episodeNum": "11",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_011.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "eI8K4m": {
+          "episodeNum": "12",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_012.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        },
+        "M2ipGi": {
+          "episodeNum": "13",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_013.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        }
+      },
+      "updatedAt": "2026-12-10T01:50:19.551Z"
     }
   },
   "seriesAliases": {
@@ -75478,11 +75562,477 @@
         "Kanojo no tomodachi sub ita"
       ],
       "updatedAt": "2026-12-09T09:48:05.603Z"
+    },
+    "cinderella boy": {
+      "key": "cinderella boy",
+      "title": "Cinderella Boy",
+      "jtitle": "シンデレラボーイ",
+      "aliases": [
+        "シンデレラボーイ"
+      ],
+      "updatedAt": "2026-12-10T01:50:19.552Z"
     }
   },
   "searchIndex": {},
   "uploadedVideos": {},
-  "customAnime": [],
+  "customAnime": [
+    {
+      "title": "Cinderella Boy",
+      "jtitle": "シンデレラボーイ",
+      "slug": "cinderella-boy",
+      "poster": "https://api.animeunion.tv/uploads/covers/cmtkcw10rj7p9ny012f5b9zho.webp?v=1788369272256",
+      "synopsis": "In un ipotetico futuro, nella città di Kirin Town (o Killing Town), Ranma Hinamatsuri e Rella Cindy Shirayuki sono i proprietari di una società di investigazioni private, l'agenzia R&R, che prende il nome dalle loro iniziali.\r\n\r\nDurante una loro indagine, mentre scappano, hanno un incidente automobilistico e quando Ranma si riprende crede che la sua collega Rella sia morta. Ma presto si scopre che ogni 24 ore, allo scoccare della mezzanotte, i due si scambiano di corpo: in pratica Ranma diventa Rella e poi Rella ridiventa Ranma. I due, dopo un po' di smarrimento per la loro amnesia, scopriranno questa loro \"caratteristica speciale\" grazie all'aiuto della governante di Rella, la sorprendente Dorothy Ozu.",
+      "type": "TV",
+      "year": "2003",
+      "season": "Estate",
+      "studio": "Magic Bus",
+      "duration": "25 min",
+      "totalEpisodes": "13",
+      "episodeId": "M2ipGi",
+      "episodeLabel": "Ep 13",
+      "status": "Completato",
+      "rating": "5.8",
+      "audio": "DUB ITA / SUB ITA",
+      "malUrl": "https://myanimelist.net/anime/301",
+      "anilistUrl": "https://anilist.co/anime/301",
+      "genres": [
+        "Azione",
+        "Avventura",
+        "Commedia",
+        "Mistero"
+      ],
+      "isDub": false,
+      "searchAliases": [
+        "シンデレラボーイ"
+      ],
+      "servers": [
+        {
+          "id": "au-sub-ita-cdn",
+          "name": "AnimeUnion CDN (SUB ITA)",
+          "type": "mp4",
+          "episodes": [
+            {
+              "episodeId": "tLOd6Y",
+              "episodeNum": "1",
+              "num": "1",
+              "href": "/watch/cinderella-boy/tLOd6Y?ep=1",
+              "title": "Episodio 1",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_001.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_001.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "un0w3n",
+              "episodeNum": "2",
+              "num": "2",
+              "href": "/watch/cinderella-boy/un0w3n?ep=2",
+              "title": "Episodio 2",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_002.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_002.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "fgjb4w",
+              "episodeNum": "3",
+              "num": "3",
+              "href": "/watch/cinderella-boy/fgjb4w?ep=3",
+              "title": "Episodio 3",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_003.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_003.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "ZI4yVQ",
+              "episodeNum": "4",
+              "num": "4",
+              "href": "/watch/cinderella-boy/ZI4yVQ?ep=4",
+              "title": "Episodio 4",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_004.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_004.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "lHE5Of",
+              "episodeNum": "5",
+              "num": "5",
+              "href": "/watch/cinderella-boy/lHE5Of?ep=5",
+              "title": "Episodio 5",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_005.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_005.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "9y3oKS",
+              "episodeNum": "6",
+              "num": "6",
+              "href": "/watch/cinderella-boy/9y3oKS?ep=6",
+              "title": "Episodio 6",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_006.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_006.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "gA27mj",
+              "episodeNum": "7",
+              "num": "7",
+              "href": "/watch/cinderella-boy/gA27mj?ep=7",
+              "title": "Episodio 7",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_007.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_007.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "gwqNk2",
+              "episodeNum": "8",
+              "num": "8",
+              "href": "/watch/cinderella-boy/gwqNk2?ep=8",
+              "title": "Episodio 8",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_008.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_008.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "4eFl4U",
+              "episodeNum": "9",
+              "num": "9",
+              "href": "/watch/cinderella-boy/4eFl4U?ep=9",
+              "title": "Episodio 9",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_009.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_009.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "T8ITwD",
+              "episodeNum": "10",
+              "num": "10",
+              "href": "/watch/cinderella-boy/T8ITwD?ep=10",
+              "title": "Episodio 10",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_010.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_010.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "73ky7F",
+              "episodeNum": "11",
+              "num": "11",
+              "href": "/watch/cinderella-boy/73ky7F?ep=11",
+              "title": "Episodio 11",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_011.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_011.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "eI8K4m",
+              "episodeNum": "12",
+              "num": "12",
+              "href": "/watch/cinderella-boy/eI8K4m?ep=12",
+              "title": "Episodio 12",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_012.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_012.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            },
+            {
+              "episodeId": "M2ipGi",
+              "episodeNum": "13",
+              "num": "13",
+              "href": "/watch/cinderella-boy/M2ipGi?ep=13",
+              "title": "Episodio 13",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_013.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_013.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal"
+            }
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "episodeId": "tLOd6Y",
+          "episodeNum": "1",
+          "num": "1",
+          "href": "/watch/cinderella-boy/tLOd6Y?ep=1",
+          "title": "Episodio 1",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_001.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_001.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "un0w3n",
+          "episodeNum": "2",
+          "num": "2",
+          "href": "/watch/cinderella-boy/un0w3n?ep=2",
+          "title": "Episodio 2",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_002.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_002.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "fgjb4w",
+          "episodeNum": "3",
+          "num": "3",
+          "href": "/watch/cinderella-boy/fgjb4w?ep=3",
+          "title": "Episodio 3",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_003.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_003.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "ZI4yVQ",
+          "episodeNum": "4",
+          "num": "4",
+          "href": "/watch/cinderella-boy/ZI4yVQ?ep=4",
+          "title": "Episodio 4",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_004.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_004.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "lHE5Of",
+          "episodeNum": "5",
+          "num": "5",
+          "href": "/watch/cinderella-boy/lHE5Of?ep=5",
+          "title": "Episodio 5",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_005.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_005.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "9y3oKS",
+          "episodeNum": "6",
+          "num": "6",
+          "href": "/watch/cinderella-boy/9y3oKS?ep=6",
+          "title": "Episodio 6",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_006.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_006.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "gA27mj",
+          "episodeNum": "7",
+          "num": "7",
+          "href": "/watch/cinderella-boy/gA27mj?ep=7",
+          "title": "Episodio 7",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_007.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_007.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "gwqNk2",
+          "episodeNum": "8",
+          "num": "8",
+          "href": "/watch/cinderella-boy/gwqNk2?ep=8",
+          "title": "Episodio 8",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_008.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_008.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "4eFl4U",
+          "episodeNum": "9",
+          "num": "9",
+          "href": "/watch/cinderella-boy/4eFl4U?ep=9",
+          "title": "Episodio 9",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_009.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_009.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "T8ITwD",
+          "episodeNum": "10",
+          "num": "10",
+          "href": "/watch/cinderella-boy/T8ITwD?ep=10",
+          "title": "Episodio 10",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_010.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_010.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "73ky7F",
+          "episodeNum": "11",
+          "num": "11",
+          "href": "/watch/cinderella-boy/73ky7F?ep=11",
+          "title": "Episodio 11",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_011.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_011.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "eI8K4m",
+          "episodeNum": "12",
+          "num": "12",
+          "href": "/watch/cinderella-boy/eI8K4m?ep=12",
+          "title": "Episodio 12",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_012.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_012.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        },
+        {
+          "episodeId": "M2ipGi",
+          "episodeNum": "13",
+          "num": "13",
+          "href": "/watch/cinderella-boy/M2ipGi?ep=13",
+          "title": "Episodio 13",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_013.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-cinderella-boy/ep_013.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal"
+        }
+      ],
+      "recommendations": [
+        {
+          "title": "Lupin III: L'avventura italiana",
+          "slug": "lupin-iii-part-iv",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo935g01124epc01yni7xloy.webp",
+          "type": "TV",
+          "rating": "8.1",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: Ritorno alle origini",
+          "slug": "lupin-iii-part-v.nEX0l",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBwsFVUIRwtCVw.jpg",
+          "type": "TV",
+          "rating": "8.1",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III vs. Occhi di gatto",
+          "slug": "lupin-iii-vs-cats-eye.ROOrx",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCAmAhccRwtCVw.jpg",
+          "type": "ONA",
+          "rating": "8",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: Zenigata e i due Lupin",
+          "slug": "lupin-iii-zenigata-to-futari-no-lupin.1PZ76",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEM5F1JSRwtCVw.jpg",
+          "type": "ONA",
+          "rating": "8.2",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III",
+          "slug": "lupin-iii",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo8ymvx911ywpc01wvmq49g4.webp",
+          "type": "TV",
+          "rating": "7.9",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: Addio, amico mio",
+          "slug": "lupin-iii-goodbye-partner.k-npK",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEtRfFBWBU9YQFU.jpg",
+          "type": "SPECIAL",
+          "rating": "7.2",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: All'inseguimento del tesoro di Harimao",
+          "slug": "lupin-iii-harimao-no-zaiho-wo-oe",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo8zy10m1226pc01phivvh0f.webp",
+          "type": "SPECIAL",
+          "rating": "7",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: Episodio: 0 - C'era una volta... Lupin",
+          "slug": "lupin-iii-episode-0-first-contact",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo90jwnj122ipc01ha4kdyj0.webp",
+          "type": "SPECIAL",
+          "rating": "7.2",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: Il dizionario di Napoleone",
+          "slug": "lupin-iii-napoleon-no-jisho-wo-ubae",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo919b8n1230pc01qrtmx8cp.webp",
+          "type": "SPECIAL",
+          "rating": "7.7",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: La pietra della saggezza",
+          "slug": "lupin-iii-lupin-vs-clone",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo96rmt112bkpc0104wncklr.webp",
+          "type": "MOVIE",
+          "rating": "7.6",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: Le profezie di Nostradamus",
+          "slug": "lupin-iii-kutabare-nostradamus",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo97dc1v12bwpc01nu6sww0j.webp",
+          "type": "MOVIE",
+          "rating": "7.9",
+          "isDub": false
+        },
+        {
+          "title": "Lupin III: Prigioniero del passato",
+          "slug": "lupin-iii-prison-of-the-past",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmo9aspq2133ppc01drioytmy.webp",
+          "type": "SPECIAL",
+          "rating": "7.6",
+          "isDub": false
+        }
+      ],
+      "showInLatest": true,
+      "showInNewest": true,
+      "showInHero": false,
+      "createdAt": "2026-12-10T01:50:19.206Z",
+      "updatedAt": "2026-12-10T01:50:19.332Z"
+    }
+  ],
   "heroOverrides": {
     "replaceAll": false,
     "hiddenSlugs": [],
@@ -75491,9 +76041,59 @@
   },
   "homeOverrides": {
     "hiddenLatestSlugs": [],
-    "pinnedLatestItems": [],
+    "pinnedLatestItems": [
+      {
+        "title": "Cinderella Boy",
+        "jtitle": "シンデレラボーイ",
+        "slug": "cinderella-boy",
+        "episodeId": "M2ipGi",
+        "episodeLabel": "Ep 13",
+        "poster": "https://api.animeunion.tv/uploads/covers/cmtkcw10rj7p9ny012f5b9zho.webp?v=1788369272256",
+        "type": "TV",
+        "year": "2003",
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Commedia",
+          "Mistero"
+        ],
+        "duration": "25 min",
+        "synopsis": "In un ipotetico futuro, nella città di Kirin Town (o Killing Town), Ranma Hinamatsuri e Rella Cindy Shirayuki sono i proprietari di una società di investigazioni private, l'agenzia R&R, che prende il nome dalle loro iniziali.\r\n\r\nDurante una loro indagine, mentre scappano, hanno un incidente automobilistico e quando Ranma si riprende crede che la sua collega Rella sia morta. Ma presto si scopre che ogni 24 ore, allo scoccare della mezzanotte, i due si scambiano di corpo: in pratica Ranma diventa Rella e poi Rella ridiventa Ranma. I due, dopo un po' di smarrimento per la loro amnesia, scopriranno questa loro \"caratteristica speciale\" grazie all'aiuto della governante di Rella, la sorprendente Dorothy Ozu.",
+        "status": "Completato",
+        "rating": "5.8",
+        "isDub": false,
+        "searchAliases": [
+          "シンデレラボーイ"
+        ]
+      }
+    ],
     "hiddenNewestSlugs": [],
-    "pinnedNewestItems": [],
+    "pinnedNewestItems": [
+      {
+        "title": "Cinderella Boy",
+        "jtitle": "シンデレラボーイ",
+        "slug": "cinderella-boy",
+        "episodeId": "M2ipGi",
+        "episodeLabel": "Ep 13",
+        "poster": "https://api.animeunion.tv/uploads/covers/cmtkcw10rj7p9ny012f5b9zho.webp?v=1788369272256",
+        "type": "TV",
+        "year": "2003",
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Commedia",
+          "Mistero"
+        ],
+        "duration": "25 min",
+        "synopsis": "In un ipotetico futuro, nella città di Kirin Town (o Killing Town), Ranma Hinamatsuri e Rella Cindy Shirayuki sono i proprietari di una società di investigazioni private, l'agenzia R&R, che prende il nome dalle loro iniziali.\r\n\r\nDurante una loro indagine, mentre scappano, hanno un incidente automobilistico e quando Ranma si riprende crede che la sua collega Rella sia morta. Ma presto si scopre che ogni 24 ore, allo scoccare della mezzanotte, i due si scambiano di corpo: in pratica Ranma diventa Rella e poi Rella ridiventa Ranma. I due, dopo un po' di smarrimento per la loro amnesia, scopriranno questa loro \"caratteristica speciale\" grazie all'aiuto della governante di Rella, la sorprendente Dorothy Ozu.",
+        "status": "Completato",
+        "rating": "5.8",
+        "isDub": false,
+        "searchAliases": [
+          "シンデレラボーイ"
+        ]
+      }
+    ],
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
@@ -75521,6 +76121,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796867419552-ij5wl",
+      "timestamp": "2026-12-10T01:50:19.515Z",
+      "section": "anime",
+      "summary": "Creato nuovo anime \"Cinderella Boy\" (13 episodi)"
+    },
     {
       "id": "1796867375433-kijwu",
       "timestamp": "2026-12-10T01:49:35.376Z",
@@ -75814,12 +76420,6 @@
       "timestamp": "2026-12-09T10:30:54.181Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"liang-bu-yi-2\""
-    },
-    {
-      "id": "1796812245764-j64es",
-      "timestamp": "2026-12-09T10:30:45.724Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"no-doubt-in-us.9R11z\""
     }
   ]
 }
