@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 569,
-  "updatedAt": "2026-12-10T12:23:56.052Z",
+  "version": 570,
+  "updatedAt": "2026-12-10T12:27:34.144Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:23:56.089Z",
@@ -66662,7 +66662,7 @@
         "Urusey Yatsura 1981",
         "Lamu bella ragazza"
       ],
-      "updatedAt": "2026-12-10T12:23:56.090Z"
+      "updatedAt": "2026-12-10T12:27:34.143Z"
     },
     "durarara x2 ketsu": {
       "key": "durarara x2 ketsu",
@@ -88359,6 +88359,12 @@
   },
   "changelog": [
     {
+      "id": "1796905654172-r6pyi",
+      "timestamp": "2026-12-10T12:27:34.144Z",
+      "section": "anime",
+      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
+    },
+    {
       "id": "1796905436091-hyje6",
       "timestamp": "2026-12-10T12:23:56.052Z",
       "section": "anime",
@@ -88651,12 +88657,6 @@
       "timestamp": "2026-12-09T10:52:18.700Z",
       "section": "anime",
       "summary": "Modificato anime \"No Doubt In Us\""
-    },
-    {
-      "id": "1796813533534-0m65g",
-      "timestamp": "2026-12-09T10:52:13.503Z",
-      "section": "anime",
-      "summary": "Aggiornati 57 alias per la serie \"No Doubt In Us\""
     }
   ]
 }
