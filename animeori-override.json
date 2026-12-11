@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 585,
-  "updatedAt": "2026-12-11T12:59:32.536Z",
+  "version": 586,
+  "updatedAt": "2026-12-11T23:54:47.163Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T12:59:32.536Z"
+    "calendar": "2026-12-11T23:54:47.163Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89092,7 +89092,9 @@
   "calendarOverrides": {
     "days": {
       "sat": {
-        "hiddenSlugs": [],
+        "hiddenSlugs": [
+          "im-looking-for-zombie.PuzK7"
+        ],
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89145,6 +89147,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797033287206-i199r",
+      "timestamp": "2026-12-11T23:54:47.163Z",
+      "section": "calendar",
+      "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
+    },
     {
       "id": "1796993972584-ybhr8",
       "timestamp": "2026-12-11T12:59:32.536Z",
@@ -89438,12 +89446,6 @@
       "timestamp": "2026-12-09T12:56:20.319Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura.x6kVhF\""
-    },
-    {
-      "id": "1796820976743-91mx4",
-      "timestamp": "2026-12-09T12:56:16.717Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura-ita.h7mZT3\""
     }
   ]
 }
