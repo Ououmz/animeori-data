@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 587,
-  "updatedAt": "2026-12-11T23:54:55.750Z",
+  "version": 588,
+  "updatedAt": "2026-12-11T23:54:56.476Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T23:54:55.750Z"
+    "calendar": "2026-12-11T23:54:56.476Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89146,6 +89146,12 @@
   },
   "changelog": [
     {
+      "id": "1797033296504-f7aav",
+      "timestamp": "2026-12-11T23:54:56.476Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
+    },
+    {
       "id": "1797033295788-lrdn9",
       "timestamp": "2026-12-11T23:54:55.750Z",
       "section": "calendar",
@@ -89438,12 +89444,6 @@
       "timestamp": "2026-12-09T12:56:54.048Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura.x6kVhF\""
-    },
-    {
-      "id": "1796820996715-nhcyk",
-      "timestamp": "2026-12-09T12:56:36.682Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura-ita.h7mZT3\""
     }
   ]
 }
