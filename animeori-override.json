@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 590,
-  "updatedAt": "2026-12-11T23:59:00.998Z",
+  "version": 591,
+  "updatedAt": "2026-12-11T23:59:05.425Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T23:59:00.998Z"
+    "calendar": "2026-12-11T23:59:05.425Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89140,11 +89140,19 @@
         }
       }
     },
-    "hiddenUnscheduledSlugs": [],
+    "hiddenUnscheduledSlugs": [
+      "one-piece-ita.d5nahE"
+    ],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797033545453-h6ng9",
+      "timestamp": "2026-12-11T23:59:05.425Z",
+      "section": "calendar",
+      "summary": "Rimosso \"One Piece (ITA)\" da Senza data fissa"
+    },
     {
       "id": "1797033541050-005re",
       "timestamp": "2026-12-11T23:59:00.998Z",
@@ -89436,12 +89444,6 @@
     {
       "id": "1796845782091-rec6l",
       "timestamp": "2026-12-09T19:49:42.032Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
-    },
-    {
-      "id": "1796845764266-ei3eu",
-      "timestamp": "2026-12-09T19:49:24.198Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura\""
     }
