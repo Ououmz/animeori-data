@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 589,
-  "updatedAt": "2026-12-11T23:55:30.781Z",
+  "version": 590,
+  "updatedAt": "2026-12-11T23:59:00.998Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T23:55:30.781Z"
+    "calendar": "2026-12-11T23:59:00.998Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89115,12 +89115,12 @@
           "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
             "title": "Tokyo Revengers: War of the Three Titan Arc",
             "episode": "Episodio 11",
-            "time": "19:30",
-            "timestamp": 1797013800000,
-            "scheduledTimestamp": 1797013800000,
-            "releaseState": "upcoming",
-            "isReleased": false,
-            "status": "Alle 19:30",
+            "time": "18:23",
+            "timestamp": 1797009803000,
+            "scheduledTimestamp": 1797009803000,
+            "releaseState": "released",
+            "isReleased": true,
+            "status": "Uscito",
             "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg"
           },
           "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
@@ -89145,6 +89145,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797033541050-005re",
+      "timestamp": "2026-12-11T23:59:00.998Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" in calendario"
+    },
     {
       "id": "1797033330834-ppc68",
       "timestamp": "2026-12-11T23:55:30.781Z",
@@ -89438,12 +89444,6 @@
       "timestamp": "2026-12-09T19:49:24.198Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura\""
-    },
-    {
-      "id": "1796845647519-kdfff",
-      "timestamp": "2026-12-09T19:47:27.481Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Urusei Yatsura\" (160 episodi)"
     }
   ]
 }
