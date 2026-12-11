@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 584,
-  "updatedAt": "2026-12-11T12:58:56.137Z",
+  "version": 585,
+  "updatedAt": "2026-12-11T12:59:32.536Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T12:58:56.137Z"
+    "calendar": "2026-12-11T12:59:32.536Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89122,6 +89122,20 @@
             "isReleased": false,
             "status": "Alle 19:30",
             "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg"
+          },
+          "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
+            "title": "Tokyo Revengers: War of the Three Titan Arc (ITA)",
+            "episode": "Episodio 11",
+            "time": "19:35",
+            "timestamp": 1797014100000,
+            "scheduledTimestamp": 1797014100000,
+            "releaseState": "upcoming",
+            "isReleased": false,
+            "status": "Alle 19:35",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg",
+            "tags": [
+              "ITA"
+            ]
           }
         }
       }
@@ -89131,6 +89145,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796993972584-ybhr8",
+      "timestamp": "2026-12-11T12:59:32.536Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" in calendario"
+    },
     {
       "id": "1796993936182-vgmzp",
       "timestamp": "2026-12-11T12:58:56.137Z",
@@ -89424,12 +89444,6 @@
       "timestamp": "2026-12-09T12:56:16.717Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura-ita.h7mZT3\""
-    },
-    {
-      "id": "1796820502230-0ozxq",
-      "timestamp": "2026-12-09T12:48:22.170Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Lamù\""
     }
   ]
 }
