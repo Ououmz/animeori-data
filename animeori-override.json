@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 588,
-  "updatedAt": "2026-12-11T23:54:56.476Z",
+  "version": 589,
+  "updatedAt": "2026-12-11T23:55:30.781Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T23:54:56.476Z"
+    "calendar": "2026-12-11T23:55:30.781Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89097,13 +89097,13 @@
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
             "title": "#I'm Looking For a Zombie",
-            "episode": "Episodio 9",
-            "time": "16:09",
-            "timestamp": 1796483340000,
-            "scheduledTimestamp": 1796483340000,
-            "releaseState": "released",
-            "isReleased": true,
-            "status": "Uscito",
+            "episode": "Episodio 10",
+            "time": "17:30",
+            "timestamp": 1797093000000,
+            "scheduledTimestamp": 1797093000000,
+            "releaseState": "upcoming",
+            "isReleased": false,
+            "status": "Alle 17:30",
             "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg"
           }
         }
@@ -89145,6 +89145,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797033330834-ppc68",
+      "timestamp": "2026-12-11T23:55:30.781Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" in calendario"
+    },
     {
       "id": "1797033296504-f7aav",
       "timestamp": "2026-12-11T23:54:56.476Z",
@@ -89438,12 +89444,6 @@
       "timestamp": "2026-12-09T19:47:27.481Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Urusei Yatsura\" (160 episodi)"
-    },
-    {
-      "id": "1796821014078-9uh9m",
-      "timestamp": "2026-12-09T12:56:54.048Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura.x6kVhF\""
     }
   ]
 }
