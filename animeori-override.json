@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 583,
-  "updatedAt": "2026-12-10T12:40:07.524Z",
+  "version": 584,
+  "updatedAt": "2026-12-11T12:58:56.137Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-09T10:37:47.207Z"
+    "calendar": "2026-12-11T12:58:56.137Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89107,6 +89107,23 @@
             "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg"
           }
         }
+      },
+      "fri": {
+        "hiddenSlugs": [],
+        "addedItems": [],
+        "editedItems": {
+          "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
+            "title": "Tokyo Revengers: War of the Three Titan Arc",
+            "episode": "Episodio 11",
+            "time": "19:30",
+            "timestamp": 1797013800000,
+            "scheduledTimestamp": 1797013800000,
+            "releaseState": "upcoming",
+            "isReleased": false,
+            "status": "Alle 19:30",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg"
+          }
+        }
       }
     },
     "hiddenUnscheduledSlugs": [],
@@ -89114,6 +89131,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1796993936182-vgmzp",
+      "timestamp": "2026-12-11T12:58:56.137Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" in calendario"
+    },
     {
       "id": "1796906407574-5kcuj",
       "timestamp": "2026-12-10T12:40:07.524Z",
@@ -89407,12 +89430,6 @@
       "timestamp": "2026-12-09T12:48:22.170Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù\""
-    },
-    {
-      "id": "1796820497069-wguyt",
-      "timestamp": "2026-12-09T12:48:17.042Z",
-      "section": "anime",
-      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
     }
   ]
 }
