@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 586,
-  "updatedAt": "2026-12-11T23:54:47.163Z",
+  "version": 587,
+  "updatedAt": "2026-12-11T23:54:55.750Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T23:54:47.163Z"
+    "calendar": "2026-12-11T23:54:55.750Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89092,9 +89092,7 @@
   "calendarOverrides": {
     "days": {
       "sat": {
-        "hiddenSlugs": [
-          "im-looking-for-zombie.PuzK7"
-        ],
+        "hiddenSlugs": [],
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89147,6 +89145,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797033295788-lrdn9",
+      "timestamp": "2026-12-11T23:54:55.750Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
+    },
     {
       "id": "1797033287206-i199r",
       "timestamp": "2026-12-11T23:54:47.163Z",
@@ -89440,12 +89444,6 @@
       "timestamp": "2026-12-09T12:56:36.682Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura-ita.h7mZT3\""
-    },
-    {
-      "id": "1796820980339-jbt6n",
-      "timestamp": "2026-12-09T12:56:20.319Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura.x6kVhF\""
     }
   ]
 }
