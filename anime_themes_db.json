@@ -1881,7 +1881,7 @@
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:32.900Z"
+    "updatedAt": "2026-12-12T03:36:59.445Z"
   },
   {
     "id": "ed-2-8cdc1a1efe14",
@@ -1895,12 +1895,12 @@
     "songTitle": "Rakuen made (楽園まで)",
     "artist": "Yusa Nishimori (Maaya Uchida)",
     "episodesRange": "3-4",
-    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/2/0/b52a18c5f94b414f43852e7fa0960e14.mp3?hdnea=exp=1797045753~acl=/api/1/1/b/5/2/0/b52a18c5f94b414f43852e7fa0960e14.mp3*~data=user_id=0,application_id=42~hmac=473abc2c44109942a3bb0c89e9063f9ac2abcf4f6d5fdaea60ed2ff08bdcbda6",
+    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/2/0/b52a18c5f94b414f43852e7fa0960e14.mp3?hdnea=exp=1797047519~acl=/api/1/1/b/5/2/0/b52a18c5f94b414f43852e7fa0960e14.mp3*~data=user_id=0,application_id=42~hmac=c83d4f9f454d45eba1baf7014c4bdf472dacf13bdc99614c92a677f6567b8629",
     "previewSource": "deezer",
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:32.900Z"
+    "updatedAt": "2026-12-12T03:36:59.445Z"
   },
   {
     "id": "ed-3-0289e6d3562a",
@@ -1917,7 +1917,7 @@
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:32.900Z"
+    "updatedAt": "2026-12-12T03:36:59.445Z"
   },
   {
     "id": "ed-4-50d76a791101",
@@ -1931,12 +1931,12 @@
     "songTitle": "Kimi no Moji (君の文字)",
     "artist": "Anri Kumaki",
     "episodesRange": "13",
-    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/6/0/6b674a2fac68a3949a5c2af57600c5cf.mp3?hdnea=exp=1797045754~acl=/api/1/1/6/b/6/0/6b674a2fac68a3949a5c2af57600c5cf.mp3*~data=user_id=0,application_id=42~hmac=bdbcd78b8c89d75bc7aa5f631d0b12ddd72a65cdaa81341fa8fb48128ef14b7a",
-    "previewSource": "deezer",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/47/2f/78472f65-b8d9-27ed-af66-883e350bf818/mzaf_7694533007139340144.plus.aac.p.m4a",
+    "previewSource": "itunes",
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:32.900Z"
+    "updatedAt": "2026-12-12T03:36:59.445Z"
   },
   {
     "id": "op-1-055aa8abeffd",
@@ -1950,12 +1950,12 @@
     "songTitle": "Bravely You",
     "artist": "Lia",
     "episodesRange": "2-9, 12-13",
-    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/b/0/c8b869c00594a11f41df275aef5a2099.mp3?hdnea=exp=1797045753~acl=/api/1/1/c/8/b/0/c8b869c00594a11f41df275aef5a2099.mp3*~data=user_id=0,application_id=42~hmac=a18d0cd76a48f6c4b964f6c4977747891aaa46a4b1a0a2a58335fc45605f5a44",
-    "previewSource": "deezer",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/80/08/fa8008d7-cbeb-94c5-6cdc-769ee56580c5/mzaf_9295217837961612563.plus.aac.p.m4a",
+    "previewSource": "itunes",
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:32.900Z"
+    "updatedAt": "2026-12-12T03:36:59.445Z"
   },
   {
     "id": "ed-1-71dfabf586b9",
@@ -1968,12 +1968,12 @@
     "sequence": 1,
     "songTitle": "Welcome Future (ウェルカム・フューチャー)",
     "artist": "Aina Kusuda",
-    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/4/0/9e40a94096ba326fd081c08a5f3eae5c.mp3?hdnea=exp=1797045756~acl=/api/1/1/9/e/4/0/9e40a94096ba326fd081c08a5f3eae5c.mp3*~data=user_id=0,application_id=42~hmac=1fbb7ec08d23899d60bb7bfbcc8b0c222973b2e17d5a432751316ebe5599f216",
+    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/4/0/9e40a94096ba326fd081c08a5f3eae5c.mp3?hdnea=exp=1797047521~acl=/api/1/1/9/e/4/0/9e40a94096ba326fd081c08a5f3eae5c.mp3*~data=user_id=0,application_id=42~hmac=d1f7c8002a0d6a50d815f9b67e278b215dc257833f318178a27906a29e1c62a5",
     "previewSource": "deezer",
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:35.864Z"
+    "updatedAt": "2026-12-12T03:37:01.327Z"
   },
   {
     "id": "op-1-83673047c51e",
@@ -1989,7 +1989,7 @@
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:35.864Z"
+    "updatedAt": "2026-12-12T03:37:01.327Z"
   },
   {
     "id": "ed-1-2c05a9ea2641",
@@ -2005,7 +2005,7 @@
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:37.714Z"
+    "updatedAt": "2026-12-12T03:37:02.498Z"
   },
   {
     "id": "op-1-04fa57c5f980",
@@ -2018,12 +2018,12 @@
     "sequence": 1,
     "songTitle": "Sparkling Daydream",
     "artist": "ZAQ",
-    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/6/0/57638626db1b251ab2016437987433b5.mp3?hdnea=exp=1797045757~acl=/api/1/1/5/7/6/0/57638626db1b251ab2016437987433b5.mp3*~data=user_id=0,application_id=42~hmac=c22ecd31ec61057ab825f36596ff7a0de0b28ed87bb8fc720b13edfc7ee524e4",
-    "previewSource": "deezer",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/8e/3d/b98e3da2-90f6-896b-1bf2-a647a037cd3a/mzaf_4022680478262957963.plus.aac.p.m4a",
+    "previewSource": "itunes",
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:37.714Z"
+    "updatedAt": "2026-12-12T03:37:02.498Z"
   },
   {
     "id": "ed-1-5366e01490cd",
@@ -2052,12 +2052,12 @@
     "sequence": 1,
     "songTitle": "VOICE",
     "artist": "ZAQ",
-    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/3/0/29327fb070a425c3dee3c22e8fca3e00.mp3?hdnea=exp=1797045759~acl=/api/1/1/2/9/3/0/29327fb070a425c3dee3c22e8fca3e00.mp3*~data=user_id=0,application_id=42~hmac=ebe395839b832ea4938c5fc9496d23d0a17d7c7bcc067bfe7e60885b42c68862",
-    "previewSource": "deezer",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/4f/00/5c4f007e-716e-38be-daa7-39c24d50a231/mzaf_4222923508763514370.plus.aac.p.m4a",
+    "previewSource": "itunes",
     "durationSec": 0,
     "landmarkCount": 0,
     "hasFingerprint": false,
-    "updatedAt": "2026-12-12T03:07:39.490Z"
+    "updatedAt": "2026-12-12T03:37:03.687Z"
   },
   {
     "id": "ed-1-df823d7593f7",
