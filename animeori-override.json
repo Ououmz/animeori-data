@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 593,
-  "updatedAt": "2026-12-12T01:55:48.702Z",
+  "version": 594,
+  "updatedAt": "2026-12-12T02:00:41.928Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T01:55:48.702Z"
+    "calendar": "2026-12-12T02:00:41.928Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89121,6 +89121,23 @@
             ]
           }
         }
+      },
+      "sat": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [],
+        "editedItems": {
+          "im-looking-for-zombie.PuzK7": {
+            "episode": "Episodio 10",
+            "scope": "episode",
+            "targetEpisodeNum": "11",
+            "targetEpisode": "Episodio 11",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093000000,
+            "expiresAt": 1797202800000
+          }
+        }
       }
     },
     "hiddenUnscheduledSlugs": [
@@ -89130,6 +89147,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797040841956-2pewm",
+      "timestamp": "2026-12-12T02:00:41.928Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
+    },
     {
       "id": "1797033559892-utuwm",
       "timestamp": "2026-12-11T23:59:19.858Z",
@@ -89423,12 +89446,6 @@
       "timestamp": "2026-12-09T19:50:16.085Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura\""
-    },
-    {
-      "id": "1796845804057-51hiz",
-      "timestamp": "2026-12-09T19:50:04.018Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
     }
   ]
 }
