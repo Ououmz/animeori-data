@@ -214,6 +214,23 @@
         },
         "source": "manual",
         "updatedAt": "2026-12-12T03:52:19.389Z"
+      },
+      {
+        "id": "rule-1-170",
+        "episodeFrom": 1,
+        "episodeTo": 170,
+        "op": {
+          "start": 173.9,
+          "end": 263.9,
+          "source": "manual"
+        },
+        "ed": {
+          "start": 1277,
+          "end": 1431,
+          "source": "manual"
+        },
+        "source": "manual",
+        "updatedAt": "2026-12-12T03:53:03.110Z"
       }
     ],
     "updatedAt": "2026-12-12T03:52:50.133Z"
