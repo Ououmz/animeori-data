@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 603,
-  "updatedAt": "2026-12-12T18:10:38.266Z",
+  "version": 604,
+  "updatedAt": "2026-12-12T18:10:46.770Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:10:38.266Z"
+    "calendar": "2026-12-12T18:10:46.770Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,8 +89147,21 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
+        "hiddenSlugs": [
+          "magicalexplorer.5jpUp"
+        ],
+        "hiddenEntries": {
+          "magicalexplorer.5jpUp": {
+            "scope": "episode",
+            "targetEpisodeId": "g5tO6kEFip",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093384000,
+            "expiresAt": 1797202800000
+          }
+        },
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89177,6 +89190,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797099046816-nxsnn",
+      "timestamp": "2026-12-12T18:10:46.770Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
     {
       "id": "1797099038328-iavd4",
       "timestamp": "2026-12-12T18:10:38.266Z",
@@ -89470,12 +89489,6 @@
       "timestamp": "2026-12-10T01:55:05.468Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"cinderella-boy.oIeYSQ\""
-    },
-    {
-      "id": "1796867694264-1w5xf",
-      "timestamp": "2026-12-10T01:54:54.243Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"cinderella-boy.oIeYSQ\""
     }
   ]
 }
