@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 616,
-  "updatedAt": "2026-12-12T18:24:12.751Z",
+  "version": 617,
+  "updatedAt": "2026-12-12T18:25:17.505Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:24:12.751Z"
+    "calendar": "2026-12-12T18:25:17.505Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89166,6 +89166,24 @@
             "targetWeekLabel": "Settimana 7 dic – 13 dic",
             "targetTimestamp": 1797093000000,
             "expiresAt": 1797202800000
+          },
+          "magicalexplorer.5jpUp": {
+            "title": "Miao",
+            "episode": "Episodio 13",
+            "time": "19:00",
+            "timestamp": 1797098424000,
+            "scheduledTimestamp": 1797098424000,
+            "releaseState": "delayed",
+            "isReleased": false,
+            "status": "In ritardo",
+            "scope": "episode",
+            "targetEpisodeId": "g5tO6kEFip",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093384000,
+            "expiresAt": 1797202800000
           }
         }
       }
@@ -89177,6 +89195,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797099917566-fday2",
+      "timestamp": "2026-12-12T18:25:17.505Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Miao\" (solo questa settimana)"
+    },
     {
       "id": "1797099852817-dzu04",
       "timestamp": "2026-12-12T18:24:12.751Z",
@@ -89470,12 +89494,6 @@
       "timestamp": "2026-12-10T11:46:35.437Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù\""
-    },
-    {
-      "id": "1796903189482-bpo75",
-      "timestamp": "2026-12-10T11:46:29.453Z",
-      "section": "anime",
-      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
     }
   ]
 }
