@@ -1,0 +1,27 @@
+{
+  "kimetsu no yaiba": {
+    "key": "kimetsu no yaiba",
+    "normalizedTitle": "kimetsu no yaiba",
+    "slug": "kimetsu-no-yaiba",
+    "malId": 38000,
+    "animeTitle": "Kimetsu no Yaiba",
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 5.6,
+          "end": 95.6,
+          "source": "aniskip"
+        },
+        "ed": {
+          "start": 1295.1,
+          "end": 1385.1,
+          "source": "aniskip"
+        },
+        "episodeLength": 1420,
+        "updatedAt": "2026-12-12T02:50:00.709Z"
+      }
+    },
+    "rules": [],
+    "updatedAt": "2026-12-12T02:50:00.709Z"
+  }
+}
