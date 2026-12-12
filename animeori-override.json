@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 614,
-  "updatedAt": "2026-12-12T18:22:59.650Z",
+  "version": 615,
+  "updatedAt": "2026-12-12T18:23:45.359Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:22:59.650Z"
+    "calendar": "2026-12-12T18:23:45.359Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,22 +89147,31 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [
-          "magicalexplorer.5jpUp"
-        ],
-        "hiddenEntries": {
-          "magicalexplorer.5jpUp": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [
+          {
+            "time": "17:36",
+            "timestamp": 1797093415000,
+            "scheduledTimestamp": 1797093415000,
+            "title": "Magical Explorer",
+            "slug": "magicalexplorer.5jpUp",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEcDPTAURxFcVw.jpg",
+            "episode": "Episodio 12",
+            "tags": [
+              "SUB"
+            ],
+            "status": "Uscito",
+            "isReleased": true,
+            "releaseState": "released",
             "scope": "episode",
-            "targetEpisodeId": "g5tO6kEFip",
-            "targetEpisodeNum": "12",
             "targetEpisode": "Episodio 12",
             "targetDateLabel": "12 dic",
             "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093384000,
+            "targetTimestamp": 1797093415000,
             "expiresAt": 1797202800000
           }
-        },
-        "addedItems": [],
+        ],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
             "episode": "Episodio 10",
@@ -89190,6 +89199,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797099825419-k5ncd",
+      "timestamp": "2026-12-12T18:23:45.359Z",
+      "section": "calendar",
+      "summary": "Aggiunto \"Magical Explorer\" (Episodio 12) al giorno SAT"
+    },
     {
       "id": "1797099779696-n2etz",
       "timestamp": "2026-12-12T18:22:59.650Z",
@@ -89483,12 +89498,6 @@
       "timestamp": "2026-12-10T11:44:33.849Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Lamù\" (195 episodi)"
-    },
-    {
-      "id": "1796899985006-qfi7j",
-      "timestamp": "2026-12-10T10:53:04.978Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura.Whh7Te\""
     }
   ]
 }
