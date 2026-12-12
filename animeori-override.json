@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 606,
-  "updatedAt": "2026-12-12T18:21:06.848Z",
+  "version": 607,
+  "updatedAt": "2026-12-12T18:21:34.225Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:21:06.848Z"
+    "calendar": "2026-12-12T18:21:34.225Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,8 +89147,21 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
+        "hiddenSlugs": [
+          "magicalexplorer.5jpUp"
+        ],
+        "hiddenEntries": {
+          "magicalexplorer.5jpUp": {
+            "scope": "episode",
+            "targetEpisodeId": "g5tO6kEFip",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093384000,
+            "expiresAt": 1797202800000
+          }
+        },
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89177,6 +89190,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797099694279-3najf",
+      "timestamp": "2026-12-12T18:21:34.225Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
     {
       "id": "1797099666894-fn894",
       "timestamp": "2026-12-12T18:21:06.848Z",
@@ -89468,12 +89487,6 @@
     {
       "id": "1796897655488-lgfnh",
       "timestamp": "2026-12-10T10:14:15.455Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
-    },
-    {
-      "id": "1796897653450-zduf5",
-      "timestamp": "2026-12-10T10:14:13.410Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
     }
