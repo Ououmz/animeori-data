@@ -38890,5 +38890,43 @@
     "isModified": false,
     "canRestoreOriginal": false,
     "updatedAt": "2026-12-12T14:00:33.496Z"
+  },
+  {
+    "id": "ed-1-3448ef617f0e",
+    "malId": 14807,
+    "slug": "kara-no-kyoukai-mirai-fukuin.ITSPd",
+    "animeTitle": "Kara no Kyoukai: Mirai Fukuin",
+    "normalizedTitle": "kara no kyoukai mirai fukuin",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEdfe1dVBU9YQFU.jpg",
+    "themeType": "ED",
+    "sequence": 1,
+    "songTitle": "アレルヤ (Hallelujah)",
+    "artist": "Kalafina",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "origin": "mal_auto",
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T14:00:33.496Z"
+  },
+  {
+    "id": "op-1-78e6db2f0603",
+    "malId": 22763,
+    "slug": "kara-no-kyoukai-mirai-fukuin-extra-chorus.WVFuH",
+    "animeTitle": "Kara no Kyoukai: Mirai Fukuin - Extra Chorus",
+    "normalizedTitle": "kara no kyoukai mirai fukuin extra chorus",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVadFZUBU9YQFU.jpg",
+    "themeType": "OP",
+    "sequence": 1,
+    "songTitle": "No opening themes have been added to this title. Help improve our database",
+    "artist": "adding an opening theme here.",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "origin": "mal_auto",
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T14:00:38.616Z"
   }
 ]
