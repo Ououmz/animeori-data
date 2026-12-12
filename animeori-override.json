@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 592,
-  "updatedAt": "2026-12-11T23:59:19.858Z",
+  "version": 593,
+  "updatedAt": "2026-12-12T01:55:48.702Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-11T23:59:19.858Z"
+    "calendar": "2026-12-12T01:55:48.702Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89091,23 +89091,6 @@
   },
   "calendarOverrides": {
     "days": {
-      "sat": {
-        "hiddenSlugs": [],
-        "addedItems": [],
-        "editedItems": {
-          "im-looking-for-zombie.PuzK7": {
-            "title": "#I'm Looking For a Zombie",
-            "episode": "Episodio 10",
-            "time": "17:30",
-            "timestamp": 1797093000000,
-            "scheduledTimestamp": 1797093000000,
-            "releaseState": "upcoming",
-            "isReleased": false,
-            "status": "Alle 17:30",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg"
-          }
-        }
-      },
       "fri": {
         "hiddenSlugs": [],
         "addedItems": [],
