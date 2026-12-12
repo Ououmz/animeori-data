@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 627,
-  "updatedAt": "2026-12-12T18:29:35.401Z",
+  "version": 628,
+  "updatedAt": "2026-12-12T18:29:43.193Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:29:35.401Z"
+    "calendar": "2026-12-12T18:29:43.193Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,21 +89147,8 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [
-          "magicalexplorer.5jpUp"
-        ],
-        "hiddenEntries": {
-          "magicalexplorer.5jpUp": {
-            "scope": "episode",
-            "targetEpisodeId": "g5tO6kEFip",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "12 dic",
-            "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093384000,
-            "expiresAt": 1797202800000
-          }
-        },
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89190,6 +89177,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797100183231-ho39n",
+      "timestamp": "2026-12-12T18:29:43.193Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
+    },
     {
       "id": "1797100175465-n62h2",
       "timestamp": "2026-12-12T18:29:35.401Z",
@@ -89483,12 +89476,6 @@
       "timestamp": "2026-12-10T12:34:32.238Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022) (ITA)\""
-    },
-    {
-      "id": "1796906067285-bb2uu",
-      "timestamp": "2026-12-10T12:34:27.249Z",
-      "section": "anime",
-      "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
     }
   ]
 }
