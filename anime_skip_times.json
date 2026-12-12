@@ -26,5 +26,32 @@
     "isModified": false,
     "canRestoreOriginal": false,
     "updatedAt": "2026-12-12T12:22:56.780Z"
+  },
+  "boruto naruto next generations": {
+    "key": "boruto naruto next generations",
+    "normalizedTitle": "boruto naruto next generations",
+    "slug": "boruto-naruto-next-generations.lYBFQ",
+    "malId": 34566,
+    "animeTitle": "Boruto: Naruto Next Generations",
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 8,
+          "end": 98,
+          "source": "aniskip"
+        },
+        "ed": {
+          "start": 1309.6,
+          "end": 1399.6,
+          "source": "aniskip"
+        },
+        "episodeLength": 1433.8,
+        "updatedAt": "2026-12-12T12:23:12.355Z"
+      }
+    },
+    "rules": [],
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T12:23:12.355Z"
   }
 }
