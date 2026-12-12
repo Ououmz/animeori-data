@@ -41,5 +41,31 @@
       }
     ],
     "updatedAt": "2026-12-12T02:50:00.709Z"
+  },
+  "demon slayer kimetsu no yaiba": {
+    "key": "demon slayer kimetsu no yaiba",
+    "normalizedTitle": "demon slayer kimetsu no yaiba",
+    "slug": "demon-slayer-kimetsu-no-yaiba.LrOb0",
+    "malId": 38000,
+    "animeTitle": "Demon Slayer: Kimetsu no Yaiba",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD4bAgdURwtCVw.jpg",
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 5.6,
+          "end": 95.6,
+          "source": "aniskip"
+        },
+        "ed": {
+          "start": 1295.1,
+          "end": 1385.1,
+          "source": "aniskip"
+        },
+        "episodeLength": 1420,
+        "updatedAt": "2026-12-12T03:08:04.814Z"
+      }
+    },
+    "rules": [],
+    "updatedAt": "2026-12-12T03:08:04.814Z"
   }
 }
