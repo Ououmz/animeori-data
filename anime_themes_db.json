@@ -53845,5 +53845,43 @@
     "isModified": false,
     "canRestoreOriginal": false,
     "updatedAt": "2026-12-12T14:24:51.976Z"
+  },
+  {
+    "id": "op-1-8caaca393a8c",
+    "malId": 31376,
+    "slug": "flying-witch.qQNid",
+    "animeTitle": "Flying Witch",
+    "normalizedTitle": "flying witch",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZeFNWBU9YQFU.jpg",
+    "themeType": "OP",
+    "sequence": 1,
+    "songTitle": "Sharanran feat. 96 Neko (シャランラン feat. 96猫)",
+    "artist": "miwa",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "origin": "mal_auto",
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T14:24:57.873Z"
+  },
+  {
+    "id": "ed-1-0dd695eaa36e",
+    "malId": 31376,
+    "slug": "flying-witch.qQNid",
+    "animeTitle": "Flying Witch",
+    "normalizedTitle": "flying witch",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpZeFNWBU9YQFU.jpg",
+    "themeType": "ED",
+    "sequence": 1,
+    "songTitle": "Nichijou no Mahou (日常の魔法)",
+    "artist": "Makoto Kowata (Minami Shinoda) & Chinatsu Kuramoto (Eri Suzuki)",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "origin": "mal_auto",
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T14:24:57.873Z"
   }
 ]
