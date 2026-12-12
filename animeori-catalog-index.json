@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T03:09:56.587Z",
+  "fetchedAt": "2026-12-12T03:40:03.082Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -10315,7 +10315,7 @@
       "type": "TV",
       "year": "2013",
       "status": "Finito",
-      "rating": "7.39",
+      "rating": "7.38",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -10449,7 +10449,7 @@
       "type": "TV",
       "year": "2014",
       "status": "Finito",
-      "rating": "7.40",
+      "rating": "7.41",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -19064,7 +19064,7 @@
       "type": "TV",
       "year": "2018",
       "status": "Finito",
-      "rating": "7.41",
+      "rating": "7.38",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -46783,7 +46783,7 @@
       "type": "TV",
       "year": "2013",
       "status": "Finito",
-      "rating": "6.00",
+      "rating": "5.97",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -58465,7 +58465,7 @@
       "type": "Movie",
       "year": "2009",
       "status": "Finito",
-      "rating": "8.81",
+      "rating": "8.82",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -69161,7 +69161,7 @@
       "type": "TV",
       "year": "2017",
       "status": "Finito",
-      "rating": "8.29",
+      "rating": "8.28",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -94154,7 +94154,7 @@
       "type": "TV",
       "year": "2024",
       "status": "Finito",
-      "rating": "7.50",
+      "rating": "7.51",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -98501,7 +98501,7 @@
       "type": "Movie",
       "year": "2024",
       "status": "Finito",
-      "rating": "6.96",
+      "rating": "6.98",
       "episodesInfo": "Finito",
       "genres": [
         "Drammatico",
@@ -100652,7 +100652,7 @@
       "type": "ONA",
       "year": "2023",
       "status": "Finito",
-      "rating": "6.02",
+      "rating": "6.00",
       "episodesInfo": "Finito",
       "genres": [
         "Drammatico",
@@ -102093,7 +102093,7 @@
       "type": "TV",
       "year": "2025",
       "status": "Finito",
-      "rating": "6.60",
+      "rating": "6.59",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -102134,7 +102134,7 @@
       "type": "TV",
       "year": "2025",
       "status": "Finito",
-      "rating": "7.58",
+      "rating": "7.59",
       "episodesInfo": "Finito",
       "genres": [
         "Avventura",
@@ -102190,7 +102190,7 @@
       "type": "Movie",
       "year": "2008",
       "status": "Finito",
-      "rating": "8.19",
+      "rating": "8.16",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -103517,7 +103517,7 @@
       "type": "TV",
       "year": "2025",
       "status": "Finito",
-      "rating": "8.29",
+      "rating": "8.30",
       "episodesInfo": "Finito",
       "genres": [
         "Romantico",
@@ -103536,7 +103536,7 @@
       "type": "TV",
       "year": "2025",
       "status": "Finito",
-      "rating": "7.85",
+      "rating": "7.83",
       "episodesInfo": "Finito",
       "genres": [
         "Avventura",
@@ -104312,7 +104312,7 @@
       "type": "TV",
       "year": "2010",
       "status": "Finito",
-      "rating": "8.00",
+      "rating": "8.19",
       "episodesInfo": "Finito",
       "genres": [
         "Avventura",
@@ -117834,7 +117834,7 @@
       "type": "TV",
       "year": "2025",
       "status": "Finito",
-      "rating": "7.94",
+      "rating": "7.95",
       "episodesInfo": "Finito",
       "genres": [
         "Romantico",
@@ -117889,7 +117889,7 @@
       "type": "TV",
       "year": "2026",
       "status": "Finito",
-      "rating": "6.90",
+      "rating": "6.89",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -118092,7 +118092,7 @@
       "type": "TV",
       "year": "2026",
       "status": "Finito",
-      "rating": "6.56",
+      "rating": "6.54",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -123173,7 +123173,7 @@
       "type": "TV",
       "year": "2026",
       "status": "In corso",
-      "rating": "5.47",
+      "rating": "5.49",
       "episodesInfo": "In corso",
       "genres": [
         "Fantasy",
@@ -124804,10 +124804,6 @@
       "slug": "tank-chair-ita.hnz4o",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERYCDIBRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.77",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Superpoteri"
