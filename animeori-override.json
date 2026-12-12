@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 613,
-  "updatedAt": "2026-12-12T18:22:53.968Z",
+  "version": 614,
+  "updatedAt": "2026-12-12T18:22:59.650Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:22:53.968Z"
+    "calendar": "2026-12-12T18:22:59.650Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89191,6 +89191,12 @@
   },
   "changelog": [
     {
+      "id": "1797099779696-n2etz",
+      "timestamp": "2026-12-12T18:22:59.650Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
+    {
       "id": "1797099774010-gapa1",
       "timestamp": "2026-12-12T18:22:53.968Z",
       "section": "calendar",
@@ -89483,12 +89489,6 @@
       "timestamp": "2026-12-10T10:53:04.978Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura.Whh7Te\""
-    },
-    {
-      "id": "1796899969072-tvu69",
-      "timestamp": "2026-12-10T10:52:49.026Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura.Whh7Te\""
     }
   ]
 }
