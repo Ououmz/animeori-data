@@ -8,8 +8,10 @@
     "showSkipEnding": true,
     "autoSkipOpening": true,
     "autoSkipEnding": true,
-    "disabledAnimeKeys": [],
-    "updatedAt": "2026-12-12T13:04:23.549Z"
+    "disabledAnimeKeys": [
+      "boruto naruto next generations"
+    ],
+    "updatedAt": "2026-12-12T13:04:30.570Z"
   },
   "removedThemes": [],
   "removedSkipRecords": [],
