@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 597,
-  "updatedAt": "2026-12-12T18:06:01.218Z",
+  "version": 598,
+  "updatedAt": "2026-12-12T18:06:13.459Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:06:01.218Z"
+    "calendar": "2026-12-12T18:06:13.459Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,21 +89147,8 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [
-          "magicalexplorer.5jpUp"
-        ],
-        "hiddenEntries": {
-          "magicalexplorer.5jpUp": {
-            "scope": "episode",
-            "targetEpisodeId": "g5tO6kEFip",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "12 dic",
-            "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093384000,
-            "expiresAt": 1797202800000
-          }
-        },
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89190,6 +89177,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797098773502-4gvun",
+      "timestamp": "2026-12-12T18:06:13.459Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
+    },
     {
       "id": "1797098761281-uinzv",
       "timestamp": "2026-12-12T18:06:01.218Z",
@@ -89483,12 +89476,6 @@
       "timestamp": "2026-12-10T01:50:19.515Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Cinderella Boy\" (13 episodi)"
-    },
-    {
-      "id": "1796867375433-kijwu",
-      "timestamp": "2026-12-10T01:49:35.376Z",
-      "section": "anime",
-      "summary": "Ricerca AI memorizzata per serie (\"Cinderella boy\" -> \"Cinderella Boy\")"
     }
   ]
 }
