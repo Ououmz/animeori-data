@@ -5,6 +5,7 @@
     "slug": "urusei-yatsura-ita.TGl2KE",
     "malId": 50710,
     "animeTitle": "Lamù (ITA)",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
     "episodes": {
       "1": {
         "op": {
@@ -18,7 +19,7 @@
           "source": "aniskip"
         },
         "episodeLength": 1417.5,
-        "updatedAt": "2026-12-12T12:10:12.770Z"
+        "updatedAt": "2026-12-12T12:10:14.521Z"
       }
     },
     "rules": [],
