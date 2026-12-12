@@ -4910,5 +4910,53 @@
     "landmarkCount": 0,
     "hasFingerprint": false,
     "updatedAt": "2026-12-12T03:08:16.995Z"
+  },
+  {
+    "id": "op-1-c235caf51b31",
+    "malId": 34009,
+    "slug": "to-be-hero.kbShp",
+    "animeTitle": "To Be Hero",
+    "normalizedTitle": "to be hero",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbflFTBU9YQFU.jpg",
+    "themeType": "OP",
+    "sequence": 1,
+    "songTitle": "Wuwei Yingxiong (无畏英雄)",
+    "artist": "Liu Chang (刘畅) & LOKI",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "updatedAt": "2026-12-12T03:08:19.368Z"
+  },
+  {
+    "id": "op-2-44a592a287c8",
+    "malId": 34009,
+    "slug": "to-be-hero.kbShp",
+    "animeTitle": "To Be Hero",
+    "normalizedTitle": "to be hero",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbflFTBU9YQFU.jpg",
+    "themeType": "OP",
+    "sequence": 2,
+    "songTitle": "J1: \"Ainikoiyo (アイニコイヨ)",
+    "artist": "BRATS",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "updatedAt": "2026-12-12T03:08:19.368Z"
+  },
+  {
+    "id": "ed-1-444a57200fce",
+    "malId": 34009,
+    "slug": "to-be-hero.kbShp",
+    "animeTitle": "To Be Hero",
+    "normalizedTitle": "to be hero",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEpbflFTBU9YQFU.jpg",
+    "themeType": "ED",
+    "sequence": 1,
+    "songTitle": "Watashi no Papa ga Chikyuu o Mamoru (私のパパが地球を守る ~我爹守护地球~)",
+    "artist": "Kazuyo Lin (林和夜)",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "updatedAt": "2026-12-12T03:08:19.368Z"
   }
 ]
