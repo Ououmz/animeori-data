@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 615,
-  "updatedAt": "2026-12-12T18:23:45.359Z",
+  "version": 616,
+  "updatedAt": "2026-12-12T18:24:12.751Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:23:45.359Z"
+    "calendar": "2026-12-12T18:24:12.751Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89149,29 +89149,7 @@
       "sat": {
         "hiddenSlugs": [],
         "hiddenEntries": {},
-        "addedItems": [
-          {
-            "time": "17:36",
-            "timestamp": 1797093415000,
-            "scheduledTimestamp": 1797093415000,
-            "title": "Magical Explorer",
-            "slug": "magicalexplorer.5jpUp",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEcDPTAURxFcVw.jpg",
-            "episode": "Episodio 12",
-            "tags": [
-              "SUB"
-            ],
-            "status": "Uscito",
-            "isReleased": true,
-            "releaseState": "released",
-            "scope": "episode",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "12 dic",
-            "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093415000,
-            "expiresAt": 1797202800000
-          }
-        ],
+        "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
             "episode": "Episodio 10",
@@ -89199,6 +89177,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797099852817-dzu04",
+      "timestamp": "2026-12-12T18:24:12.751Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
     {
       "id": "1797099825419-k5ncd",
       "timestamp": "2026-12-12T18:23:45.359Z",
@@ -89492,12 +89476,6 @@
       "timestamp": "2026-12-10T11:46:29.453Z",
       "section": "anime",
       "summary": "Aggiornati 36 alias per la serie \"Lamù\""
-    },
-    {
-      "id": "1796903073877-333uu",
-      "timestamp": "2026-12-10T11:44:33.849Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Lamù\" (195 episodi)"
     }
   ]
 }
