@@ -97,19 +97,18 @@
       "1": {
         "op": {
           "start": 24.7,
-          "end": 113.7,
-          "source": "aniskip"
+          "end": 114.7,
+          "source": "manual"
         },
         "ed": {
           "start": 733.8,
           "end": 823.8,
-          "source": "aniskip"
+          "source": "manual"
         },
-        "episodeLength": 1372,
-        "updatedAt": "2026-12-12T03:37:36.299Z"
+        "updatedAt": "2026-12-12T03:38:51.564Z"
       }
     },
     "rules": [],
-    "updatedAt": "2026-12-12T03:37:36.299Z"
+    "updatedAt": "2026-12-12T03:38:51.564Z"
   }
 }
