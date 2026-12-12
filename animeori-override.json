@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 626,
-  "updatedAt": "2026-12-12T18:29:28.288Z",
+  "version": 627,
+  "updatedAt": "2026-12-12T18:29:35.401Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:29:28.288Z"
+    "calendar": "2026-12-12T18:29:35.401Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89179,24 +89179,6 @@
             "targetWeekLabel": "Settimana 7 dic – 13 dic",
             "targetTimestamp": 1797093000000,
             "expiresAt": 1797202800000
-          },
-          "magicalexplorer.5jpUp": {
-            "title": "Magical Explorerttt",
-            "episode": "Episodio 13",
-            "time": "19:00",
-            "timestamp": 1797098424000,
-            "scheduledTimestamp": 1797098424000,
-            "releaseState": "delayed",
-            "isReleased": false,
-            "status": "In ritardo",
-            "scope": "episode",
-            "targetEpisodeId": "g5tO6kEFip",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "12 dic",
-            "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093384000,
-            "expiresAt": 1797202800000
           }
         }
       }
@@ -89208,6 +89190,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797100175465-n62h2",
+      "timestamp": "2026-12-12T18:29:35.401Z",
+      "section": "calendar",
+      "summary": "Ripristinato orario originale per \"Magical Explorer\""
+    },
     {
       "id": "1797100168334-lxrix",
       "timestamp": "2026-12-12T18:29:28.288Z",
@@ -89501,12 +89489,6 @@
       "timestamp": "2026-12-10T12:34:27.249Z",
       "section": "anime",
       "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
-    },
-    {
-      "id": "1796905952256-1jc5t",
-      "timestamp": "2026-12-10T12:32:32.185Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022)\""
     }
   ]
 }
