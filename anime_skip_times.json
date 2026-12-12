@@ -197,7 +197,25 @@
         "updatedAt": "2026-12-12T03:52:07.835Z"
       }
     },
-    "rules": [],
+    "rules": [
+      {
+        "id": "rule-1-12",
+        "episodeFrom": 1,
+        "episodeTo": 12,
+        "op": {
+          "start": 173.9,
+          "end": 263.9,
+          "source": "manual"
+        },
+        "ed": {
+          "start": 1277,
+          "end": 1431,
+          "source": "manual"
+        },
+        "source": "manual",
+        "updatedAt": "2026-12-12T03:52:19.389Z"
+      }
+    ],
     "updatedAt": "2026-12-12T03:52:07.835Z"
   }
 }
