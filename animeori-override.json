@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 598,
-  "updatedAt": "2026-12-12T18:06:13.459Z",
+  "version": 599,
+  "updatedAt": "2026-12-12T18:06:24.191Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:06:13.459Z"
+    "calendar": "2026-12-12T18:06:24.191Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,8 +89147,21 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
+        "hiddenSlugs": [
+          "magicalexplorer.5jpUp"
+        ],
+        "hiddenEntries": {
+          "magicalexplorer.5jpUp": {
+            "scope": "episode",
+            "targetEpisodeId": "g5tO6kEFip",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093384000,
+            "expiresAt": 1797202800000
+          }
+        },
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89177,6 +89190,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797098784248-0x81p",
+      "timestamp": "2026-12-12T18:06:24.191Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
     {
       "id": "1797098773502-4gvun",
       "timestamp": "2026-12-12T18:06:13.459Z",
@@ -89470,12 +89489,6 @@
       "timestamp": "2026-12-10T01:51:51.309Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"cinderella-boy\""
-    },
-    {
-      "id": "1796867419552-ij5wl",
-      "timestamp": "2026-12-10T01:50:19.515Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Cinderella Boy\" (13 episodi)"
     }
   ]
 }
