@@ -6,10 +6,10 @@
     "windowDurationSec": 8,
     "showSkipOpening": true,
     "showSkipEnding": true,
-    "autoSkipOpening": false,
+    "autoSkipOpening": true,
     "autoSkipEnding": true,
     "disabledAnimeKeys": [],
-    "updatedAt": "2026-12-12T13:04:20.780Z"
+    "updatedAt": "2026-12-12T13:04:23.549Z"
   },
   "removedThemes": [],
   "removedSkipRecords": [],
