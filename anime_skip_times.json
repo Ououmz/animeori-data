@@ -32,6 +32,7 @@
     "slug": "the-apothecary-diaries-3-ita.aWtCX",
     "malId": 61987,
     "animeTitle": "The Apothecary Diaries 3 (ITA)",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCgDeBcQRwtCVw.jpg",
     "episodes": {
       "1": {
         "op": {
@@ -40,12 +41,12 @@
           "source": "aniskip"
         },
         "episodeLength": 1440.1,
-        "updatedAt": "2026-12-12T13:10:01.457Z"
+        "updatedAt": "2026-12-12T13:12:08.569Z"
       }
     },
     "rules": [],
     "isModified": false,
     "canRestoreOriginal": false,
-    "updatedAt": "2026-12-12T13:10:01.457Z"
+    "updatedAt": "2026-12-12T13:12:08.569Z"
   }
 }
