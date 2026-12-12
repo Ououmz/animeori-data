@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 619,
-  "updatedAt": "2026-12-12T18:26:23.333Z",
+  "version": 620,
+  "updatedAt": "2026-12-12T18:27:09.780Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:26:23.333Z"
+    "calendar": "2026-12-12T18:27:09.780Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89191,6 +89191,12 @@
   },
   "changelog": [
     {
+      "id": "1797100029822-vndx9",
+      "timestamp": "2026-12-12T18:27:09.780Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
+    {
       "id": "1797099983383-o33qy",
       "timestamp": "2026-12-12T18:26:23.333Z",
       "section": "calendar",
@@ -89483,12 +89489,6 @@
       "timestamp": "2026-12-10T12:27:34.144Z",
       "section": "anime",
       "summary": "Aggiornati 36 alias per la serie \"Lamù\""
-    },
-    {
-      "id": "1796905436091-hyje6",
-      "timestamp": "2026-12-10T12:23:56.052Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Lamù (ITA)\" (194 episodi)"
     }
   ]
 }
