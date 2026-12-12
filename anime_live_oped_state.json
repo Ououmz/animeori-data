@@ -8,10 +8,8 @@
     "showSkipEnding": true,
     "autoSkipOpening": false,
     "autoSkipEnding": false,
-    "disabledAnimeKeys": [
-      "kiseiju l ospite indesiderato"
-    ],
-    "updatedAt": "2026-12-12T12:05:16.939Z"
+    "disabledAnimeKeys": [],
+    "updatedAt": "2026-12-12T12:05:25.922Z"
   },
   "removedThemes": [],
   "removedSkipRecords": [],
