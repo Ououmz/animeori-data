@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 604,
-  "updatedAt": "2026-12-12T18:10:46.770Z",
+  "version": 605,
+  "updatedAt": "2026-12-12T18:11:36.930Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:10:46.770Z"
+    "calendar": "2026-12-12T18:11:36.930Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89191,6 +89191,12 @@
   },
   "changelog": [
     {
+      "id": "1797099097036-zf6v5",
+      "timestamp": "2026-12-12T18:11:36.930Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Magical Explorer\" (solo questa settimana)"
+    },
+    {
       "id": "1797099046816-nxsnn",
       "timestamp": "2026-12-12T18:10:46.770Z",
       "section": "calendar",
@@ -89483,12 +89489,6 @@
       "timestamp": "2026-12-10T10:13:26.042Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Urusei Yatsura\" (160 episodi)"
-    },
-    {
-      "id": "1796867705493-o4oo7",
-      "timestamp": "2026-12-10T01:55:05.468Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"cinderella-boy.oIeYSQ\""
     }
   ]
 }
