@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 611,
-  "updatedAt": "2026-12-12T18:22:37.333Z",
+  "version": 612,
+  "updatedAt": "2026-12-12T18:22:47.635Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:22:37.333Z"
+    "calendar": "2026-12-12T18:22:47.635Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,21 +89147,8 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [
-          "magicalexplorer.5jpUp"
-        ],
-        "hiddenEntries": {
-          "magicalexplorer.5jpUp": {
-            "scope": "episode",
-            "targetEpisodeId": "g5tO6kEFip",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "12 dic",
-            "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093384000,
-            "expiresAt": 1797202800000
-          }
-        },
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89190,6 +89177,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797099767678-fiecu",
+      "timestamp": "2026-12-12T18:22:47.635Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
+    },
     {
       "id": "1797099757392-63jam",
       "timestamp": "2026-12-12T18:22:37.333Z",
@@ -89483,12 +89476,6 @@
       "timestamp": "2026-12-10T10:47:47.341Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Lamù\" (164 episodi)"
-    },
-    {
-      "id": "1796899524954-9gupa",
-      "timestamp": "2026-12-10T10:45:24.930Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura.B2MDqQ\""
     }
   ]
 }
