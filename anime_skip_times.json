@@ -1,1 +1,29 @@
-{}
+{
+  "lamu": {
+    "key": "lamu",
+    "normalizedTitle": "lamu",
+    "slug": "urusei-yatsura-ita.TGl2KE",
+    "malId": 50710,
+    "animeTitle": "Lamù (ITA)",
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 308.8,
+          "end": 398.8,
+          "source": "aniskip"
+        },
+        "ed": {
+          "start": 1274.7,
+          "end": 1364.7,
+          "source": "aniskip"
+        },
+        "episodeLength": 1417.5,
+        "updatedAt": "2026-12-12T12:03:02.337Z"
+      }
+    },
+    "rules": [],
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T12:03:02.337Z"
+  }
+}
