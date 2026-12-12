@@ -129,5 +129,31 @@
       }
     ],
     "updatedAt": "2026-12-12T03:49:05.801Z"
+  },
+  "black clover 2": {
+    "key": "black clover 2",
+    "normalizedTitle": "black clover 2",
+    "slug": "black-clover-2.tYyeV",
+    "malId": 61967,
+    "animeTitle": "Black Clover 2",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAYwNAAyRwtCVw.jpg",
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 0,
+          "end": 64,
+          "source": "aniskip"
+        },
+        "ed": {
+          "start": 1340,
+          "end": 1430.1,
+          "source": "aniskip"
+        },
+        "episodeLength": 1430.1,
+        "updatedAt": "2026-12-12T03:50:26.165Z"
+      }
+    },
+    "rules": [],
+    "updatedAt": "2026-12-12T03:50:26.165Z"
   }
 }
