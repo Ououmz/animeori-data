@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 625,
-  "updatedAt": "2026-12-12T18:29:11.950Z",
+  "version": 626,
+  "updatedAt": "2026-12-12T18:29:28.288Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:29:11.950Z"
+    "calendar": "2026-12-12T18:29:28.288Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89209,6 +89209,12 @@
   },
   "changelog": [
     {
+      "id": "1797100168334-lxrix",
+      "timestamp": "2026-12-12T18:29:28.288Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
+    {
       "id": "1797100152002-d9u28",
       "timestamp": "2026-12-12T18:29:11.950Z",
       "section": "calendar",
@@ -89501,12 +89507,6 @@
       "timestamp": "2026-12-10T12:32:32.185Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022)\""
-    },
-    {
-      "id": "1796905947363-n2be5",
-      "timestamp": "2026-12-10T12:32:27.278Z",
-      "section": "anime",
-      "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
     }
   ]
 }
