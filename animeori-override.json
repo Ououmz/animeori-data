@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 621,
-  "updatedAt": "2026-12-12T18:27:52.892Z",
+  "version": 622,
+  "updatedAt": "2026-12-12T18:28:12.248Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:27:52.892Z"
+    "calendar": "2026-12-12T18:28:12.248Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89209,6 +89209,12 @@
   },
   "changelog": [
     {
+      "id": "1797100092284-y73o1",
+      "timestamp": "2026-12-12T18:28:12.248Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
+    {
       "id": "1797100072952-iouwa",
       "timestamp": "2026-12-12T18:27:52.892Z",
       "section": "calendar",
@@ -89501,12 +89507,6 @@
       "timestamp": "2026-12-10T12:28:33.187Z",
       "section": "anime",
       "summary": "Aggiornati 36 alias per la serie \"Lamù\""
-    },
-    {
-      "id": "1796905660656-65tzr",
-      "timestamp": "2026-12-10T12:27:40.503Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Lamù (ITA)\""
     }
   ]
 }
