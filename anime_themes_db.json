@@ -33986,5 +33986,24 @@
     "isModified": false,
     "canRestoreOriginal": false,
     "updatedAt": "2026-12-12T13:52:53.839Z"
+  },
+  {
+    "id": "ed-1-c6f178194e63",
+    "malId": 11005,
+    "slug": "holy-knight.pg9li",
+    "animeTitle": "Holy Knight",
+    "normalizedTitle": "holy knight",
+    "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEZYdVFVBU9YQFU.jpg",
+    "themeType": "ED",
+    "sequence": 1,
+    "songTitle": "Nobodyknows",
+    "artist": "16th Labo",
+    "durationSec": 0,
+    "landmarkCount": 0,
+    "hasFingerprint": false,
+    "origin": "mal_auto",
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T13:52:53.839Z"
   }
 ]
