@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 624,
-  "updatedAt": "2026-12-12T18:28:30.687Z",
+  "version": 625,
+  "updatedAt": "2026-12-12T18:29:11.950Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:28:30.687Z"
+    "calendar": "2026-12-12T18:29:11.950Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,8 +89147,21 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
+        "hiddenSlugs": [
+          "magicalexplorer.5jpUp"
+        ],
+        "hiddenEntries": {
+          "magicalexplorer.5jpUp": {
+            "scope": "episode",
+            "targetEpisodeId": "g5tO6kEFip",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093384000,
+            "expiresAt": 1797202800000
+          }
+        },
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89195,6 +89208,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797100152002-d9u28",
+      "timestamp": "2026-12-12T18:29:11.950Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorerttt\" dal calendario (SAT)"
+    },
     {
       "id": "1797100110733-boa5s",
       "timestamp": "2026-12-12T18:28:30.687Z",
@@ -89488,12 +89507,6 @@
       "timestamp": "2026-12-10T12:32:27.278Z",
       "section": "anime",
       "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
-    },
-    {
-      "id": "1796905812342-7eid7",
-      "timestamp": "2026-12-10T12:30:12.287Z",
-      "section": "anime",
-      "summary": "Aggiornata scheda \"Lamù\" (195 episodi)"
     }
   ]
 }
