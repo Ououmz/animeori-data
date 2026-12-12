@@ -34,6 +34,28 @@
       "canRestoreOriginal": false,
       "updatedAt": "2026-12-12T12:11:39.099Z",
       "removedAt": "2026-12-12T12:12:05.608Z"
+    },
+    {
+      "id": "ed-1-c7ca291fa38f",
+      "malId": 22535,
+      "slug": "kiseijuu.DPgDG",
+      "animeTitle": "Kiseiju - L'ospite indesiderato",
+      "normalizedTitle": "kiseiju l ospite indesiderato",
+      "poster": "/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVafFJcBU9YQFU.jpg",
+      "themeType": "ED",
+      "sequence": 1,
+      "songTitle": "IT'S THE RIGHT TIME",
+      "artist": "Daichi Miura (三浦 大知)",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/de/fe/46defe52-7ca8-b00c-b633-b6f43d830543/mzaf_4145357811829867473.plus.aac.p.m4a",
+      "previewSource": "itunes",
+      "durationSec": 0,
+      "landmarkCount": 0,
+      "hasFingerprint": false,
+      "origin": "mal_auto",
+      "isModified": false,
+      "canRestoreOriginal": false,
+      "updatedAt": "2026-12-12T12:11:39.099Z",
+      "removedAt": "2026-12-12T12:12:08.383Z"
     }
   ],
   "removedSkipRecords": [],
