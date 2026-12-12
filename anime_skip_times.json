@@ -1,1 +1,30 @@
-{}
+{
+  "kiseiju l ospite indesiderato": {
+    "key": "kiseiju l ospite indesiderato",
+    "normalizedTitle": "kiseiju l ospite indesiderato",
+    "slug": "kiseijuu.DPgDG",
+    "malId": 22535,
+    "animeTitle": "Kiseiju - L'ospite indesiderato",
+    "poster": "/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEVafFJcBU9YQFU.jpg",
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 24.7,
+          "end": 113.7,
+          "source": "aniskip"
+        },
+        "ed": {
+          "start": 733.8,
+          "end": 823.8,
+          "source": "aniskip"
+        },
+        "episodeLength": 1372,
+        "updatedAt": "2026-12-12T12:11:35.952Z"
+      }
+    },
+    "rules": [],
+    "isModified": false,
+    "canRestoreOriginal": false,
+    "updatedAt": "2026-12-12T12:11:35.952Z"
+  }
+}
