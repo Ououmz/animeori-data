@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 605,
-  "updatedAt": "2026-12-12T18:11:36.930Z",
+  "version": 606,
+  "updatedAt": "2026-12-12T18:21:06.848Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:11:36.930Z"
+    "calendar": "2026-12-12T18:21:06.848Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,21 +89147,8 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [
-          "magicalexplorer.5jpUp"
-        ],
-        "hiddenEntries": {
-          "magicalexplorer.5jpUp": {
-            "scope": "episode",
-            "targetEpisodeId": "g5tO6kEFip",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "12 dic",
-            "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093384000,
-            "expiresAt": 1797202800000
-          }
-        },
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89190,6 +89177,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797099666894-fn894",
+      "timestamp": "2026-12-12T18:21:06.848Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
+    },
     {
       "id": "1797099097036-zf6v5",
       "timestamp": "2026-12-12T18:11:36.930Z",
@@ -89483,12 +89476,6 @@
       "timestamp": "2026-12-10T10:14:13.410Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura\""
-    },
-    {
-      "id": "1796897606076-kc9wf",
-      "timestamp": "2026-12-10T10:13:26.042Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Urusei Yatsura\" (160 episodi)"
     }
   ]
 }
