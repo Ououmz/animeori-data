@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T02:50:56.152Z",
+  "fetchedAt": "2026-12-12T03:09:56.587Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -36602,7 +36602,7 @@
       "type": "TV",
       "year": "1984",
       "status": "Finito",
-      "rating": "7.61",
+      "rating": "7.63",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -38185,7 +38185,7 @@
       "type": "TV",
       "year": "2020",
       "status": "Finito",
-      "rating": "7.04",
+      "rating": "7.12",
       "episodesInfo": "Finito",
       "genres": [
         "Avventura",
@@ -72887,7 +72887,7 @@
       "type": "Movie",
       "year": "2013",
       "status": "Finito",
-      "rating": "7.36",
+      "rating": "7.37",
       "episodesInfo": "Finito",
       "genres": [
         "Drammatico",
@@ -77950,7 +77950,7 @@
       "type": "TV",
       "year": "2023",
       "status": "Finito",
-      "rating": "8.01",
+      "rating": "8.00",
       "episodesInfo": "Finito",
       "genres": [
         "Romantico",
@@ -77985,7 +77985,7 @@
       "type": "TV",
       "year": "2020",
       "status": "Finito",
-      "rating": "7.77",
+      "rating": "7.79",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -78584,7 +78584,7 @@
       "type": "TV",
       "year": "2023",
       "status": "Finito",
-      "rating": "6.67",
+      "rating": "6.68",
       "episodesInfo": "Finito",
       "genres": [
         "Arti Marziali",
@@ -81588,7 +81588,7 @@
       "type": "TV",
       "year": "2023",
       "status": "Finito",
-      "rating": "8.09",
+      "rating": "8.08",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -95714,7 +95714,7 @@
       "type": "Movie",
       "year": "2024",
       "status": "Finito",
-      "rating": "7.85",
+      "rating": "7.86",
       "episodesInfo": "Finito",
       "genres": [
         "Shounen",
@@ -99798,7 +99798,7 @@
       "type": "TV",
       "year": "2025",
       "status": "Finito",
-      "rating": "4.80",
+      "rating": "4.81",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -117889,7 +117889,7 @@
       "type": "TV",
       "year": "2026",
       "status": "Finito",
-      "rating": "6.89",
+      "rating": "6.90",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -124785,6 +124785,10 @@
       "slug": "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.89",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Drammatico",
