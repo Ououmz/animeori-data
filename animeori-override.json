@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 620,
-  "updatedAt": "2026-12-12T18:27:09.780Z",
+  "version": 621,
+  "updatedAt": "2026-12-12T18:27:52.892Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:27:09.780Z"
+    "calendar": "2026-12-12T18:27:52.892Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89179,6 +89179,24 @@
             "targetWeekLabel": "Settimana 7 dic – 13 dic",
             "targetTimestamp": 1797093000000,
             "expiresAt": 1797202800000
+          },
+          "magicalexplorer.5jpUp": {
+            "title": "Magical Explorerttt",
+            "episode": "Episodio 13",
+            "time": "19:00",
+            "timestamp": 1797098424000,
+            "scheduledTimestamp": 1797098424000,
+            "releaseState": "delayed",
+            "isReleased": false,
+            "status": "In ritardo",
+            "scope": "episode",
+            "targetEpisodeId": "g5tO6kEFip",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093384000,
+            "expiresAt": 1797202800000
           }
         }
       }
@@ -89190,6 +89208,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797100072952-iouwa",
+      "timestamp": "2026-12-12T18:27:52.892Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Magical Explorerttt\" (solo questa settimana)"
+    },
     {
       "id": "1797100029822-vndx9",
       "timestamp": "2026-12-12T18:27:09.780Z",
@@ -89483,12 +89507,6 @@
       "timestamp": "2026-12-10T12:27:40.503Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù (ITA)\""
-    },
-    {
-      "id": "1796905654172-r6pyi",
-      "timestamp": "2026-12-10T12:27:34.144Z",
-      "section": "anime",
-      "summary": "Aggiornati 36 alias per la serie \"Lamù\""
     }
   ]
 }
