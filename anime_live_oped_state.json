@@ -7,9 +7,9 @@
     "showSkipOpening": true,
     "showSkipEnding": true,
     "autoSkipOpening": false,
-    "autoSkipEnding": false,
+    "autoSkipEnding": true,
     "disabledAnimeKeys": [],
-    "updatedAt": "2026-12-12T13:04:19.793Z"
+    "updatedAt": "2026-12-12T13:04:20.780Z"
   },
   "removedThemes": [],
   "removedSkipRecords": [],
