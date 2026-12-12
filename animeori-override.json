@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 596,
-  "updatedAt": "2026-12-12T17:13:01.903Z",
+  "version": 597,
+  "updatedAt": "2026-12-12T18:06:01.218Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T17:13:01.903Z"
+    "calendar": "2026-12-12T18:06:01.218Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89147,8 +89147,21 @@
         }
       },
       "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
+        "hiddenSlugs": [
+          "magicalexplorer.5jpUp"
+        ],
+        "hiddenEntries": {
+          "magicalexplorer.5jpUp": {
+            "scope": "episode",
+            "targetEpisodeId": "g5tO6kEFip",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "12 dic",
+            "targetWeekLabel": "Settimana 7 dic – 13 dic",
+            "targetTimestamp": 1797093384000,
+            "expiresAt": 1797202800000
+          }
+        },
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89177,6 +89190,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797098761281-uinzv",
+      "timestamp": "2026-12-12T18:06:01.218Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
+    },
     {
       "id": "1797095581955-nvzod",
       "timestamp": "2026-12-12T17:13:01.903Z",
@@ -89470,12 +89489,6 @@
       "timestamp": "2026-12-10T01:49:35.376Z",
       "section": "anime",
       "summary": "Ricerca AI memorizzata per serie (\"Cinderella boy\" -> \"Cinderella Boy\")"
-    },
-    {
-      "id": "1796867206634-ru016",
-      "timestamp": "2026-12-10T01:46:46.612Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura\""
     }
   ]
 }
