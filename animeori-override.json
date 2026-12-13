@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 628,
-  "updatedAt": "2026-12-12T18:29:43.193Z",
+  "version": 629,
+  "updatedAt": "2026-12-13T23:00:06.539Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-12T18:29:43.193Z"
+    "calendar": "2026-12-13T23:00:06.539Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89143,29 +89143,6 @@
             "tags": [
               "ITA"
             ]
-          }
-        }
-      },
-      "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "im-looking-for-zombie.PuzK7": {
-            "episode": "Episodio 10",
-            "time": "16:08",
-            "timestamp": 1797088080000,
-            "scheduledTimestamp": 1797088080000,
-            "releaseState": "released",
-            "isReleased": true,
-            "status": "Uscito",
-            "scope": "episode",
-            "targetEpisodeNum": "11",
-            "targetEpisode": "Episodio 11",
-            "targetDateLabel": "12 dic",
-            "targetWeekLabel": "Settimana 7 dic – 13 dic",
-            "targetTimestamp": 1797093000000,
-            "expiresAt": 1797202800000
           }
         }
       }
