@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 629,
-  "updatedAt": "2026-12-13T23:00:06.539Z",
+  "version": 630,
+  "updatedAt": "2026-12-14T12:08:05.631Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
@@ -78741,6 +78741,25 @@
         "シンデレラボーイ"
       ],
       "updatedAt": "2026-12-10T01:53:22.214Z"
+    },
+    "demvamps": {
+      "key": "demvamps",
+      "title": "DemVAMPS",
+      "jtitle": "DemVAMPS",
+      "aliases": [
+        "Dem Vamps",
+        "DemVamps Anime",
+        "DemVamp",
+        "Dem Vanps",
+        "DenVamps",
+        "DemVamps serie",
+        "DemVamps streaming",
+        "Dem Vamps anime ita",
+        "DemVamps sub ita",
+        "DemVamp anime",
+        "DemVamps italia"
+      ],
+      "updatedAt": "2026-12-14T12:08:05.630Z"
     }
   },
   "searchIndex": {},
