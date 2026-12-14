@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 630,
-  "updatedAt": "2026-12-14T12:08:05.631Z",
+  "version": 631,
+  "updatedAt": "2026-12-14T18:35:15.580Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-13T23:00:06.539Z"
+    "calendar": "2026-12-14T18:35:15.580Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89133,39 +89133,7 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "fri": {
-        "hiddenSlugs": [],
-        "addedItems": [],
-        "editedItems": {
-          "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
-            "title": "Tokyo Revengers: War of the Three Titan Arc",
-            "episode": "Episodio 11",
-            "time": "18:23",
-            "timestamp": 1797009803000,
-            "scheduledTimestamp": 1797009803000,
-            "releaseState": "released",
-            "isReleased": true,
-            "status": "Uscito",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg"
-          },
-          "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
-            "title": "Tokyo Revengers: War of the Three Titan Arc (ITA)",
-            "episode": "Episodio 11",
-            "time": "18:23",
-            "timestamp": 1797009811000,
-            "scheduledTimestamp": 1797009811000,
-            "releaseState": "released",
-            "isReleased": true,
-            "status": "Uscito",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg",
-            "tags": [
-              "ITA"
-            ]
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [
       "one-piece-ita.d5nahE"
     ],
