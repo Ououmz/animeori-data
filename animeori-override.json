@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 632,
-  "updatedAt": "2026-12-15T00:45:09.371Z",
+  "version": 633,
+  "updatedAt": "2026-12-15T12:37:19.677Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-14T18:35:15.580Z"
+    "calendar": "2026-12-15T12:37:19.677Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89161,7 +89161,28 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "fri": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [],
+        "editedItems": {
+          "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
+            "time": "19:35",
+            "timestamp": 1797618900000,
+            "scheduledTimestamp": 1797618900000,
+            "status": "Alle 19:35",
+            "scope": "episode",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "18 dic",
+            "targetWeekLabel": "Settimana 14 dic – 20 dic",
+            "targetTimestamp": 1797582900000,
+            "expiresAt": 1797807600000
+          }
+        }
+      }
+    },
     "hiddenUnscheduledSlugs": [
       "one-piece-ita.d5nahE"
     ],
@@ -89169,6 +89190,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797338239698-fd8ed",
+      "timestamp": "2026-12-15T12:37:19.677Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" (solo questa settimana)"
+    },
     {
       "id": "1797295509405-i6weq",
       "timestamp": "2026-12-15T00:45:09.371Z",
@@ -89462,12 +89489,6 @@
       "timestamp": "2026-12-10T12:35:32.966Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022) 2\""
-    },
-    {
-      "id": "1796906127862-vru8w",
-      "timestamp": "2026-12-10T12:35:27.821Z",
-      "section": "anime",
-      "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
     }
   ]
 }
