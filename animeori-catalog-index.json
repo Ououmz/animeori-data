@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T20:50:45.399Z",
+  "fetchedAt": "2026-12-15T21:00:47.604Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126094,6 +126094,61 @@
         "Storico"
       ],
       "isDub": true
+    },
+    {
+      "title": "Star Gate",
+      "jtitle": "Xing Men",
+      "slug": "star-gate.Is64-",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDsae1FJRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2026",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Mistero"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Lord of Mysteries 2",
+      "jtitle": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "slug": "lord-of-mysteries-2.9KYp-",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsiFBVJRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Fantasy",
+        "Isekai",
+        "Mistero"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Huo Wang",
+      "jtitle": "Huowang",
+      "slug": "huo-wang.NA5TC",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDwoeDEnRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "0.00",
+      "episodesInfo": "In corso",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Horror",
+        "Storico"
+      ],
+      "isDub": false
     }
   ]
 }
