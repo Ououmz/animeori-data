@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 634,
-  "updatedAt": "2026-12-15T12:37:32.164Z",
+  "version": 635,
+  "updatedAt": "2026-12-15T12:37:48.603Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-15T12:37:32.164Z"
+    "calendar": "2026-12-15T12:37:48.603Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89179,6 +89179,19 @@
             "targetWeekLabel": "Settimana 14 dic – 20 dic",
             "targetTimestamp": 1797582900000,
             "expiresAt": 1797807600000
+          },
+          "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
+            "time": "19:30",
+            "timestamp": 1797618600000,
+            "scheduledTimestamp": 1797618600000,
+            "status": "Alle 19:30",
+            "scope": "episode",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "18 dic",
+            "targetWeekLabel": "Settimana 14 dic – 20 dic",
+            "targetTimestamp": 1797582600000,
+            "expiresAt": 1797807600000
           }
         }
       }
@@ -89188,6 +89201,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797338268636-hbmbj",
+      "timestamp": "2026-12-15T12:37:48.603Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" (solo questa settimana)"
+    },
     {
       "id": "1797338252206-vse17",
       "timestamp": "2026-12-15T12:37:32.164Z",
@@ -89481,12 +89500,6 @@
       "timestamp": "2026-12-10T12:36:11.975Z",
       "section": "anime",
       "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022) 2 (ITA)\""
-    },
-    {
-      "id": "1796906165672-nxcvc",
-      "timestamp": "2026-12-10T12:36:05.633Z",
-      "section": "anime",
-      "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
     }
   ]
 }
