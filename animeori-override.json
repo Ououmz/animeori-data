@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 633,
-  "updatedAt": "2026-12-15T12:37:19.677Z",
+  "version": 634,
+  "updatedAt": "2026-12-15T12:37:32.164Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-15T12:37:19.677Z"
+    "calendar": "2026-12-15T12:37:32.164Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89183,13 +89183,17 @@
         }
       }
     },
-    "hiddenUnscheduledSlugs": [
-      "one-piece-ita.d5nahE"
-    ],
+    "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797338252206-vse17",
+      "timestamp": "2026-12-15T12:37:32.164Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"one-piece-ita.d5nahE\" in Senza data fissa"
+    },
     {
       "id": "1797338239698-fd8ed",
       "timestamp": "2026-12-15T12:37:19.677Z",
@@ -89483,12 +89487,6 @@
       "timestamp": "2026-12-10T12:36:05.633Z",
       "section": "anime",
       "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
-    },
-    {
-      "id": "1796906132999-8aaa6",
-      "timestamp": "2026-12-10T12:35:32.966Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022) 2\""
     }
   ]
 }
