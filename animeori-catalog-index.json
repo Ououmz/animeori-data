@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T21:00:47.713Z",
+  "fetchedAt": "2026-12-15T21:10:46.122Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126149,6 +126149,46 @@
         "Storico"
       ],
       "isDub": false
+    },
+    {
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2 (ITA)",
+      "jtitle": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2 (ITA)",
+      "slug": "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2-ita.dUExG",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDAAFRdXRxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Isekai",
+        "Scolastico"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "One Punch Man 3 Part 2 (ITA)",
+      "jtitle": "One-Punch Man 3 Part 2 (ITA)",
+      "slug": "one-punch-man-3-part-2-ita.pfbxm",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAorPFE2RxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Parodia",
+        "Sci-Fi",
+        "Seinen",
+        "Soprannaturale",
+        "Superpoteri"
+      ],
+      "isDub": true
     }
   ]
 }
