@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 631,
-  "updatedAt": "2026-12-14T18:35:15.580Z",
+  "version": 632,
+  "updatedAt": "2026-12-15T00:45:09.371Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
@@ -7237,9 +7237,37 @@
         "cuzu no honkai",
         "kuzu no onkai",
         "scum's whish",
-        "kuzu"
+        "kuzu",
+        "skumus",
+        "Kuzu no Honkai",
+        "Scum's Wish",
+        "kuzu no honkai ita",
+        "kuzunohonkai sub ita",
+        "kuzunohonkai sub eng",
+        "scum's wish anime",
+        "kuzu no honkai 1",
+        "kuzu no honkai ep",
+        "kuzu no honkai streaming",
+        "kuzu no honkai serie",
+        "scum wish anime",
+        "scums wish sub ita",
+        "kuzu no honkai eng sub",
+        "scum's wish sub ita",
+        "kuzu no honkai full",
+        "kuzu no honkai stagione 1",
+        "scum's wish ita",
+        "kuzu no honkai sub ita hd",
+        "kuzu no honkai crunchyroll",
+        "kuzu no honkai anime ita",
+        "kuzunohonkai watch",
+        "scum's wish eng",
+        "scums wish anime ita",
+        "kuzu no honkai hd",
+        "scum's wish full",
+        "kuzunohonkai streaming ita",
+        "kuzu no honkai episodes"
       ],
-      "updatedAt": "2026-12-06T10:03:28.249Z"
+      "updatedAt": "2026-12-15T00:45:09.371Z"
     },
     "fuuka": {
       "key": "fuuka",
@@ -89142,6 +89170,12 @@
   },
   "changelog": [
     {
+      "id": "1797295509405-i6weq",
+      "timestamp": "2026-12-15T00:45:09.371Z",
+      "section": "anime",
+      "summary": "Ricerca AI memorizzata per serie (\"skumus\" -> \"Kuzu no Honkai\")"
+    },
+    {
       "id": "1797100183231-ho39n",
       "timestamp": "2026-12-12T18:29:43.193Z",
       "section": "calendar",
@@ -89434,12 +89468,6 @@
       "timestamp": "2026-12-10T12:35:27.821Z",
       "section": "anime",
       "summary": "Aggiornati 17 alias per la serie \"Lamù - Urusei Yatsura\""
-    },
-    {
-      "id": "1796906072266-77gbc",
-      "timestamp": "2026-12-10T12:34:32.238Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022) (ITA)\""
     }
   ]
 }
