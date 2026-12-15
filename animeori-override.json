@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 637,
-  "updatedAt": "2026-12-15T12:44:49.649Z",
+  "version": 638,
+  "updatedAt": "2026-12-15T12:44:54.317Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
@@ -3392,6 +3392,13 @@
           "isDub": false
         }
       ]
+    },
+    "road-of-naruto.0n9G-": {
+      "slug": "road-of-naruto.0n9G-",
+      "updatedAt": "2026-12-15T12:44:54.416Z",
+      "isDub": false,
+      "hidden": true,
+      "featured": false
     }
   },
   "seriesAliases": {
@@ -89217,6 +89224,12 @@
   },
   "changelog": [
     {
+      "id": "1797338694416-wtbjw",
+      "timestamp": "2026-12-15T12:44:54.317Z",
+      "section": "anime",
+      "summary": "Nascosto anime \"Road of Naruto\""
+    },
+    {
       "id": "1797338689678-1u01a",
       "timestamp": "2026-12-15T12:44:49.649Z",
       "section": "anime",
@@ -89509,12 +89522,6 @@
       "timestamp": "2026-12-11T12:59:32.536Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" in calendario"
-    },
-    {
-      "id": "1796993936182-vgmzp",
-      "timestamp": "2026-12-11T12:58:56.137Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" in calendario"
     }
   ]
 }
