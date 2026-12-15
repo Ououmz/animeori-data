@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 639,
-  "updatedAt": "2026-12-15T12:45:44.240Z",
+  "version": 640,
+  "updatedAt": "2026-12-15T21:00:55.066Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
@@ -78826,6 +78826,40 @@
         "DemVamps italia"
       ],
       "updatedAt": "2026-12-14T12:08:05.630Z"
+    },
+    "star gate": {
+      "key": "star gate",
+      "title": "Star Gate",
+      "jtitle": "Xing Men",
+      "aliases": [
+        "Stargate",
+        "Star Gate Anime",
+        "Xingmen",
+        "StarGate Anime",
+        "Stargat",
+        "Star Gatte",
+        "Xing Meng",
+        "Star Gaet",
+        "Starghete"
+      ],
+      "updatedAt": "2026-12-15T21:00:55.066Z"
+    },
+    "huo wang": {
+      "key": "huo wang",
+      "title": "Huo Wang",
+      "jtitle": "Huowang",
+      "aliases": [
+        "The King of Fire",
+        "HuoWuang",
+        "Huo Vang",
+        "Ho Wang",
+        "Huowang Anime",
+        "Huouang",
+        "Huo Wang Anime",
+        "HoWang",
+        "HuoVan"
+      ],
+      "updatedAt": "2026-12-15T21:00:55.066Z"
     }
   },
   "searchIndex": {},
