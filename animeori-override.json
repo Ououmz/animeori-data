@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 635,
-  "updatedAt": "2026-12-15T12:37:48.603Z",
+  "version": 636,
+  "updatedAt": "2026-12-15T12:39:14.417Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
     "home": "2026-12-10T12:40:07.573Z",
-    "calendar": "2026-12-15T12:37:48.603Z"
+    "calendar": "2026-12-15T12:39:14.417Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89164,7 +89164,6 @@
     "days": {
       "fri": {
         "hiddenSlugs": [],
-        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
@@ -89194,6 +89193,22 @@
             "expiresAt": 1797807600000
           }
         }
+      },
+      "sat": {
+        "hiddenSlugs": [],
+        "addedItems": [],
+        "editedItems": {
+          "im-looking-for-zombie.PuzK7": {
+            "episode": "Episodio 11",
+            "scope": "episode",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "19 dic",
+            "targetWeekLabel": "Settimana 14 dic – 20 dic",
+            "targetTimestamp": 1797697800000,
+            "expiresAt": 1797807600000
+          }
+        }
       }
     },
     "hiddenUnscheduledSlugs": [],
@@ -89201,6 +89216,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797338354458-hcb3j",
+      "timestamp": "2026-12-15T12:39:14.417Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
+    },
     {
       "id": "1797338268636-hbmbj",
       "timestamp": "2026-12-15T12:37:48.603Z",
@@ -89494,12 +89515,6 @@
       "timestamp": "2026-12-10T12:40:07.524Z",
       "section": "anime",
       "summary": "Aggiornata scheda \"Lamù (ITA)\" (194 episodi)"
-    },
-    {
-      "id": "1796906172005-xl382",
-      "timestamp": "2026-12-10T12:36:11.975Z",
-      "section": "anime",
-      "summary": "Modificato anime \"Lamù - Urusei Yatsura (2022) 2 (ITA)\""
     }
   ]
 }
