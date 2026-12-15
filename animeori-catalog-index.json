@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T05:30:41.208Z",
+  "fetchedAt": "2026-12-15T20:45:46.794Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126017,6 +126017,45 @@
         "Vampiri"
       ],
       "isDub": false
+    },
+    {
+      "title": "Shangri-La Frontier 3 (ITA)",
+      "jtitle": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3 (ITA)",
+      "slug": "shangri-la-frontier-3-ita.KYx-D",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEMMBlMoRwtCVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Gioco",
+        "Shounen"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "The Guy She Was Interested in Wasn't a Guy at All (ITA)",
+      "jtitle": "Kininatteru Hito ga Otoko ja Nakatta (ITA)",
+      "slug": "the-guy-she-was-interested-in-wasnt-a-guy-at-all-ita.sgJfU",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD44Py0SRxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Musicale",
+        "Romantico",
+        "Scolastico",
+        "Sentimentale",
+        "Shoujo Ai",
+        "Slice of Life"
+      ],
+      "isDub": true
     }
   ]
 }
