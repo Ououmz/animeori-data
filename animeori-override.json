@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 638,
-  "updatedAt": "2026-12-15T12:44:54.317Z",
+  "version": 639,
+  "updatedAt": "2026-12-15T12:45:44.240Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
@@ -26659,7 +26659,7 @@
     "naruto shippuden": {
       "key": "naruto shippuden",
       "title": "Naruto Shippuden Movie 04: La torre perduta",
-      "jtitle": "Naruto: Shippuuden Movie 4 - The Lost Tower",
+      "jtitle": "Naruto: Shippuuden Movie 6 - Road to Ninja",
       "aliases": [
         "Naruto Shippuden La torre perduta",
         "La torre perduta",
@@ -26671,9 +26671,40 @@
         "Naruto Shippuden Movie 04",
         "Naruto Shippuden La torre per duta",
         "Naruto Shippuden La torre perduta ITA",
-        "Naruto Lost Tower"
+        "Naruto Lost Tower",
+        "Road of naruto",
+        "Naruto Shippuden: Road to Ninja",
+        "Naruto",
+        "Naruto Road to Ninja",
+        "Road to Ninja",
+        "Naruto Movie Road to Ninja",
+        "Naruto Road to Ninja il film",
+        "Naruto Road to Ninja ita",
+        "Naruto film 6",
+        "Naruto sixth movie",
+        "Road to ninja naruto the movie",
+        "RoadtoNinja",
+        "Naruto the movie road to ninja",
+        "Road of ninja",
+        "Naruto Road to Ninja sub ita",
+        "Naruto Road to Ninja streaming",
+        "Naruto movie 2012",
+        "Naruto Road to Ninja full movie",
+        "Naruto Shippuden Road to Ninja",
+        "Road of naruto typo",
+        "Naruto Road to Ninja film",
+        "Roadto of naruto",
+        "Roadto ninja naruto",
+        "Naruto film 6 ita",
+        "Naruto road to naruto",
+        "Road to ninja movie",
+        "Naruto 2012 movie",
+        "Road of ninja naruto",
+        "Naruto road to ninja watch",
+        "Naruto movie 6",
+        "Naruto road 2 ninja"
       ],
-      "updatedAt": "2026-12-07T10:06:29.709Z"
+      "updatedAt": "2026-12-15T12:45:44.240Z"
     },
     "sunday without god": {
       "key": "sunday without god",
@@ -89224,6 +89255,12 @@
   },
   "changelog": [
     {
+      "id": "1797338744267-wf4lt",
+      "timestamp": "2026-12-15T12:45:44.240Z",
+      "section": "anime",
+      "summary": "Ricerca AI memorizzata per serie (\"Road of naruto\" -> \"Naruto Shippuden: Road to Ninja\")"
+    },
+    {
       "id": "1797338694416-wtbjw",
       "timestamp": "2026-12-15T12:44:54.317Z",
       "section": "anime",
@@ -89516,12 +89553,6 @@
       "timestamp": "2026-12-11T23:54:47.163Z",
       "section": "calendar",
       "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
-    },
-    {
-      "id": "1796993972584-ybhr8",
-      "timestamp": "2026-12-11T12:59:32.536Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" in calendario"
     }
   ]
 }
