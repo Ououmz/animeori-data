@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 636,
-  "updatedAt": "2026-12-15T12:39:14.417Z",
+  "version": 637,
+  "updatedAt": "2026-12-15T12:44:49.649Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
@@ -36314,7 +36314,7 @@
         "Road of naruto speciale",
         "Road of naruto anniversary"
       ],
-      "updatedAt": "2026-12-07T10:13:20.656Z"
+      "updatedAt": "2026-12-15T12:44:49.649Z"
     },
     "guin saga": {
       "key": "guin saga",
@@ -89217,6 +89217,12 @@
   },
   "changelog": [
     {
+      "id": "1797338689678-1u01a",
+      "timestamp": "2026-12-15T12:44:49.649Z",
+      "section": "anime",
+      "summary": "Aggiornati 9 alias per la serie \"Road of Naruto\""
+    },
+    {
       "id": "1797338354458-hcb3j",
       "timestamp": "2026-12-15T12:39:14.417Z",
       "section": "calendar",
@@ -89509,12 +89515,6 @@
       "timestamp": "2026-12-11T12:58:56.137Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" in calendario"
-    },
-    {
-      "id": "1796906407574-5kcuj",
-      "timestamp": "2026-12-10T12:40:07.524Z",
-      "section": "anime",
-      "summary": "Aggiornata scheda \"Lamù (ITA)\" (194 episodi)"
     }
   ]
 }
