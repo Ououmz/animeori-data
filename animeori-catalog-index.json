@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T20:45:46.794Z",
+  "fetchedAt": "2026-12-15T20:50:45.399Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126054,6 +126054,44 @@
         "Sentimentale",
         "Shoujo Ai",
         "Slice of Life"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "Mashle: Magic and Muscles 3 (ITA)",
+      "jtitle": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen (ITA)",
+      "slug": "mashle-magic-and-muscles-3-ita.k6DHU",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCo8PDYwRxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Fantasy",
+        "Parodia",
+        "Scolastico",
+        "Shounen",
+        "Soprannaturale"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "Sekiro: No Defeat (ITA)",
+      "jtitle": "Sekiro: No Defeat (ITA)",
+      "slug": "sekiro-no-defeat-ita.ONmPN",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDEeOTI8RxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Samurai",
+        "Storico"
       ],
       "isDub": true
     }
