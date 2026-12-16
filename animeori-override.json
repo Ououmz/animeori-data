@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 641,
-  "updatedAt": "2026-12-16T02:41:10.946Z",
+  "version": 642,
+  "updatedAt": "2026-12-16T02:50:18.949Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-10T12:40:07.573Z",
-    "home": "2026-12-10T12:40:07.573Z",
+    "hero": "2026-12-16T02:50:18.990Z",
+    "home": "2026-12-16T02:50:18.990Z",
     "calendar": "2026-12-15T12:39:14.417Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -3399,6 +3399,22 @@
       "isDub": false,
       "hidden": true,
       "featured": false
+    },
+    "urusei-yatsura-haru-da-tobidase.IqlRoC": {
+      "slug": "urusei-yatsura-haru-da-tobidase.IqlRoC",
+      "latestEpisodesMode": "all",
+      "episodesCount": 1,
+      "episodeStart": "1",
+      "episodeEnd": "1",
+      "episodeOverrides": {
+        "rbWkl9": {
+          "episodeNum": "1",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special/ep_001.mp4",
+          "isDirectMp4": true,
+          "episodeKind": "normal"
+        }
+      },
+      "updatedAt": "2026-12-16T02:50:18.990Z"
     }
   },
   "seriesAliases": {
@@ -78885,11 +78901,248 @@
         "HuoVan"
       ],
       "updatedAt": "2026-12-15T21:00:55.066Z"
+    },
+    "urusei yatsura haru da tobidase": {
+      "key": "urusei yatsura haru da tobidase",
+      "title": "Urusei Yatsura: Haru da, Tobidase",
+      "jtitle": "うる星やつら 春だ、とびだせ！",
+      "aliases": [
+        "うる星やつら 春だ、とびだせ！",
+        "Urusei Yatsura Haru da Tobidase",
+        "Urusei Yatsura Spring is Here",
+        "Urusei Yatsura Special 1",
+        "Urusei Yatsura Haruda Tobidase",
+        "Urusei Yatsura Spring Special",
+        "Urusei Yatsura Spring is Here Jump Out",
+        "Urusei Yatsura OAV 1988",
+        "Urusei Yatsura Episodio Speciale Primavera",
+        "Urusei Yatsura Spring Time Jump",
+        "Urusei Yatsura Haru da Tobidase ITA",
+        "Urusei Yatsura Haru da Tobidase Sub",
+        "Urusei Yatsura Haruda Tobidashi",
+        "Urusei Yatsura Haru da Tobidase OAV",
+        "Urusei Yatsura Haru da Tobidase film",
+        "Urusei Yatsura Spring is Here OVA",
+        "Urusey Yatsura Haru da Tobidase",
+        "Urusei Yatsura Haruda Tobidasei",
+        "Urusei Yatsura Haru da Tobidaset",
+        "Urusei Yatsura Haru da Tobidasee",
+        "Urusei Yatsura Spring jump out",
+        "Urusei Yatsura Haru da Tobidase special",
+        "Urusei Yatsura Spring is Here 1988",
+        "Urusei Yatsura Haru da Tobidace",
+        "Urusei Yatsura Haruda Tobidasi",
+        "Urusei Yatsura Haru da Tobidase 1988",
+        "Urusei Yatsura Haru da Tobidase sub ita",
+        "Urusei Yatsura Spring is Here Special",
+        "Urusei Yatsura Haru da Tobidase full episode",
+        "Urusei Yatsura Haruda Tobidase original",
+        "Urusei Yatsura spring jump",
+        "Lamù"
+      ],
+      "updatedAt": "2026-12-16T02:50:18.991Z"
     }
   },
   "searchIndex": {},
   "uploadedVideos": {},
   "customAnime": [
+    {
+      "title": "Urusei Yatsura: Haru da, Tobidase!",
+      "jtitle": "うる星やつら 春だ、とびだせ！",
+      "slug": "urusei-yatsura-haru-da-tobidase.IqlRoC",
+      "poster": "https://api.animeunion.tv/uploads/covers/cmu254yys1nqrpn01f5wg7q7x.webp?v=1789444642951",
+      "synopsis": "Due TV Special, finora inediti in Italia, dedicati alla mitica aliena dal costume tigrato creata da Rumiko Takahashi!",
+      "type": "SPECIAL",
+      "year": "1982",
+      "releaseDate": "1982",
+      "season": "Primavera",
+      "studio": "Studio Pierrot",
+      "duration": "42 min",
+      "totalEpisodes": "1",
+      "episodeId": "rbWkl9",
+      "episodeLabel": "Ep 2",
+      "status": "Terminato",
+      "rating": "6.3",
+      "audio": "Giapponese",
+      "malUrl": "https://myanimelist.net/anime/1481",
+      "anilistUrl": "https://anilist.co/anime/1481",
+      "genres": [
+        "Azione",
+        "Avventura",
+        "Commedia",
+        "Dramma",
+        "Sentimentale",
+        "Fantascienza"
+      ],
+      "isDub": false,
+      "searchAliases": [
+        "うる星やつら 春だ、とびだせ！",
+        "Urusei Yatsura Haru da Tobidase",
+        "Urusei Yatsura Spring is Here",
+        "Urusei Yatsura Special 1",
+        "Urusei Yatsura Haruda Tobidase",
+        "Urusei Yatsura Spring Special",
+        "Urusei Yatsura Spring is Here Jump Out",
+        "Urusei Yatsura OAV 1988",
+        "Urusei Yatsura Episodio Speciale Primavera",
+        "Urusei Yatsura Spring Time Jump",
+        "Urusei Yatsura Haru da Tobidase ITA",
+        "Urusei Yatsura Haru da Tobidase Sub",
+        "Urusei Yatsura Haruda Tobidashi",
+        "Urusei Yatsura Haru da Tobidase OAV",
+        "Urusei Yatsura Haru da Tobidase film",
+        "Urusei Yatsura Spring is Here OVA",
+        "Urusey Yatsura Haru da Tobidase",
+        "Urusei Yatsura Haruda Tobidasei",
+        "Urusei Yatsura Haru da Tobidaset",
+        "Urusei Yatsura Haru da Tobidasee",
+        "Urusei Yatsura Spring jump out",
+        "Urusei Yatsura Haru da Tobidase special",
+        "Urusei Yatsura Spring is Here 1988",
+        "Urusei Yatsura Haru da Tobidace",
+        "Urusei Yatsura Haruda Tobidasi",
+        "Urusei Yatsura Haru da Tobidase 1988",
+        "Urusei Yatsura Haru da Tobidase sub ita",
+        "Urusei Yatsura Spring is Here Special",
+        "Urusei Yatsura Haru da Tobidase full episode",
+        "Urusei Yatsura Haruda Tobidase original",
+        "Urusei Yatsura spring jump",
+        "Lamù"
+      ],
+      "servers": [
+        {
+          "id": "au-sub-ita-cdn",
+          "name": "AnimeUnion CDN (SUB ITA)",
+          "type": "mp4",
+          "episodes": [
+            {
+              "episodeId": "rbWkl9",
+              "episodeNum": "1",
+              "num": "1",
+              "href": "/watch/urusei-yatsura-haru-da-tobidase.IqlRoC/rbWkl9?ep=1",
+              "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special/ep_001.mp4",
+              "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special/ep_001.mp4",
+              "isDirectMp4": true,
+              "rangeLabel": "",
+              "episodeKind": "normal",
+              "language": "SUB_ITA"
+            }
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "episodeId": "rbWkl9",
+          "episodeNum": "1",
+          "num": "1",
+          "href": "/watch/urusei-yatsura-haru-da-tobidase.IqlRoC/rbWkl9?ep=1",
+          "streamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special/ep_001.mp4",
+          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special/ep_001.mp4",
+          "isDirectMp4": true,
+          "rangeLabel": "",
+          "episodeKind": "normal",
+          "language": "SUB_ITA"
+        }
+      ],
+      "seasons": [
+        {
+          "title": "Lamù",
+          "jtitle": "Urusei Yatsura",
+          "slug": "urusei-yatsura.XC6QJ4",
+          "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min/ep",
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù (ITA)",
+          "jtitle": "Urusei Yatsura (ITA)",
+          "slug": "urusei-yatsura-ita.TGl2KE",
+          "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1293-xohJFutZXimo.jpg",
+          "type": "TV",
+          "year": "1981",
+          "releaseDate": "1981",
+          "releaseTimestamp": 347155200000,
+          "duration": "25 min/ep",
+          "isDub": true,
+          "isCurrent": false
+        },
+        {
+          "title": "Urusei Yatsura: Haru da, Tobidase!",
+          "jtitle": "うる星やつら 春だ、とびだせ！",
+          "slug": "urusei-yatsura-haru-da-tobidase.IqlRoC",
+          "poster": "https://api.animeunion.tv/uploads/covers/cmu254yys1nqrpn01f5wg7q7x.webp?v=1789444642951",
+          "type": "SPECIAL",
+          "year": "1982",
+          "releaseDate": "1982",
+          "releaseTimestamp": 378691200000,
+          "duration": "42 min",
+          "isDub": false,
+          "isCurrent": true
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022)",
+          "jtitle": "Urusei Yatsura (2022)",
+          "slug": "lamu-urusei-yatsura-2022.yOjDmE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
+          "type": "TV",
+          "year": "2022",
+          "releaseDate": "2022",
+          "releaseTimestamp": 1640995200000,
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) (ITA)",
+          "jtitle": "Urusei Yatsura (2022) (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-ita.PjtZoE",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAsmJyEJRwtCVw0G.jpg",
+          "type": "TV",
+          "year": "2022",
+          "releaseDate": "2022",
+          "releaseTimestamp": 1640995200000,
+          "isDub": true,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) 2",
+          "jtitle": "Urusei Yatsura (2022) 2",
+          "slug": "lamu-urusei-yatsura-2022-2.ljpSb",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
+          "type": "TV",
+          "year": "2024",
+          "releaseDate": "2024",
+          "releaseTimestamp": 1704067200000,
+          "isDub": false,
+          "isCurrent": false
+        },
+        {
+          "title": "Lamù - Urusei Yatsura (2022) 2 (ITA)",
+          "jtitle": "Urusei Yatsura (2022) 2 (ITA)",
+          "slug": "lamu-urusei-yatsura-2022-2-ita.8JUu1",
+          "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYB4DPTYGRwtCVw.jpg",
+          "type": "TV",
+          "year": "2024",
+          "releaseDate": "2024",
+          "releaseTimestamp": 1704067200000,
+          "isDub": true,
+          "isCurrent": false
+        }
+      ],
+      "showInLatest": false,
+      "showInNewest": true,
+      "showInHero": false,
+      "latestEpisodesMode": "all",
+      "episodesCount": 1,
+      "episodeStart": "1",
+      "episodeEnd": "1",
+      "createdAt": "2026-12-16T02:43:16.956Z",
+      "updatedAt": "2026-12-16T02:50:18.735Z"
+    },
     {
       "title": "Lamù (ITA)",
       "jtitle": "Urusei Yatsura (ITA)",
@@ -89123,6 +89376,68 @@
     "hiddenNewestSlugs": [],
     "pinnedNewestItems": [
       {
+        "title": "Urusei Yatsura: Haru da, Tobidase!",
+        "jtitle": "うる星やつら 春だ、とびだせ！",
+        "slug": "urusei-yatsura-haru-da-tobidase.IqlRoC",
+        "episodeId": "rbWkl9",
+        "episodeLabel": "Ep 1",
+        "poster": "https://api.animeunion.tv/uploads/covers/cmu254yys1nqrpn01f5wg7q7x.webp?v=1789444642951",
+        "type": "SPECIAL",
+        "year": "1982",
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Commedia",
+          "Dramma",
+          "Sentimentale",
+          "Fantascienza"
+        ],
+        "duration": "42 min",
+        "synopsis": "Due TV Special, finora inediti in Italia, dedicati alla mitica aliena dal costume tigrato creata da Rumiko Takahashi!",
+        "status": "Terminato",
+        "rating": "6.3",
+        "isDub": false,
+        "searchAliases": [
+          "うる星やつら 春だ、とびだせ！",
+          "Urusei Yatsura Haru da Tobidase",
+          "Urusei Yatsura Spring is Here",
+          "Urusei Yatsura Special 1",
+          "Urusei Yatsura Haruda Tobidase",
+          "Urusei Yatsura Spring Special",
+          "Urusei Yatsura Spring is Here Jump Out",
+          "Urusei Yatsura OAV 1988",
+          "Urusei Yatsura Episodio Speciale Primavera",
+          "Urusei Yatsura Spring Time Jump",
+          "Urusei Yatsura Haru da Tobidase ITA",
+          "Urusei Yatsura Haru da Tobidase Sub",
+          "Urusei Yatsura Haruda Tobidashi",
+          "Urusei Yatsura Haru da Tobidase OAV",
+          "Urusei Yatsura Haru da Tobidase film",
+          "Urusei Yatsura Spring is Here OVA",
+          "Urusey Yatsura Haru da Tobidase",
+          "Urusei Yatsura Haruda Tobidasei",
+          "Urusei Yatsura Haru da Tobidaset",
+          "Urusei Yatsura Haru da Tobidasee",
+          "Urusei Yatsura Spring jump out",
+          "Urusei Yatsura Haru da Tobidase special",
+          "Urusei Yatsura Spring is Here 1988",
+          "Urusei Yatsura Haru da Tobidace",
+          "Urusei Yatsura Haruda Tobidasi",
+          "Urusei Yatsura Haru da Tobidase 1988",
+          "Urusei Yatsura Haru da Tobidase sub ita",
+          "Urusei Yatsura Spring is Here Special",
+          "Urusei Yatsura Haru da Tobidase full episode",
+          "Urusei Yatsura Haruda Tobidase original",
+          "Urusei Yatsura spring jump",
+          "Lamù"
+        ],
+        "episodesCount": 1,
+        "episodeStart": "1",
+        "episodeEnd": "1",
+        "latestEpisodesMode": "all",
+        "publishedAt": "2026-12-16T02:50:18.735Z"
+      },
+      {
         "title": "Lamù (ITA)",
         "jtitle": "Urusei Yatsura (ITA)",
         "slug": "urusei-yatsura-ita.TGl2KE",
@@ -89313,6 +89628,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797389418991-k6rr0",
+      "timestamp": "2026-12-16T02:50:18.949Z",
+      "section": "anime",
+      "summary": "Creato nuovo anime \"Urusei Yatsura: Haru da, Tobidase!\" (1 episodi)"
+    },
     {
       "id": "1797388870999-3ue6p",
       "timestamp": "2026-12-16T02:41:10.946Z",
@@ -89604,12 +89925,6 @@
     {
       "id": "1797033296504-f7aav",
       "timestamp": "2026-12-11T23:54:56.476Z",
-      "section": "calendar",
-      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
-    },
-    {
-      "id": "1797033295788-lrdn9",
-      "timestamp": "2026-12-11T23:54:55.750Z",
       "section": "calendar",
       "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
     }
