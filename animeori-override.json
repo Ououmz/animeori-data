@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 644,
-  "updatedAt": "2026-12-16T11:36:21.116Z",
+  "version": 645,
+  "updatedAt": "2026-12-16T11:36:37.246Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-16T11:36:21.141Z",
@@ -3399,22 +3399,6 @@
       "isDub": false,
       "hidden": true,
       "featured": false
-    },
-    "urusei-yatsura-haru-da-tobidase.IqlRoC": {
-      "slug": "urusei-yatsura-haru-da-tobidase.IqlRoC",
-      "latestEpisodesMode": "all",
-      "episodesCount": 1,
-      "episodeStart": "1",
-      "episodeEnd": "1",
-      "episodeOverrides": {
-        "rbWkl9": {
-          "episodeNum": "1",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special/ep_001.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        }
-      },
-      "updatedAt": "2026-12-16T02:50:18.990Z"
     }
   },
   "seriesAliases": {
@@ -89370,6 +89354,12 @@
   },
   "changelog": [
     {
+      "id": "1797420997283-6a2em",
+      "timestamp": "2026-12-16T11:36:37.246Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
+    },
+    {
       "id": "1797420981141-aa90v",
       "timestamp": "2026-12-16T11:36:21.116Z",
       "section": "anime",
@@ -89662,12 +89652,6 @@
       "timestamp": "2026-12-11T23:59:05.425Z",
       "section": "calendar",
       "summary": "Rimosso \"One Piece (ITA)\" da Senza data fissa"
-    },
-    {
-      "id": "1797033541050-005re",
-      "timestamp": "2026-12-11T23:59:00.998Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" in calendario"
     }
   ]
 }
