@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 643,
-  "updatedAt": "2026-12-16T11:36:18.566Z",
+  "version": 644,
+  "updatedAt": "2026-12-16T11:36:21.116Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
-    "hero": "2026-12-16T11:36:18.599Z",
-    "home": "2026-12-16T11:36:18.599Z",
+    "hero": "2026-12-16T11:36:21.141Z",
+    "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-15T12:39:14.417Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -89370,6 +89370,12 @@
   },
   "changelog": [
     {
+      "id": "1797420981141-aa90v",
+      "timestamp": "2026-12-16T11:36:21.116Z",
+      "section": "anime",
+      "summary": "Rimosso anime personalizzato \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
+    },
+    {
       "id": "1797420978599-jwihr",
       "timestamp": "2026-12-16T11:36:18.566Z",
       "section": "anime",
@@ -89662,12 +89668,6 @@
       "timestamp": "2026-12-11T23:59:00.998Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" in calendario"
-    },
-    {
-      "id": "1797033330834-ppc68",
-      "timestamp": "2026-12-11T23:55:30.781Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" in calendario"
     }
   ]
 }
