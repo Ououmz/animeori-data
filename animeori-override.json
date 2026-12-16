@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 640,
-  "updatedAt": "2026-12-15T21:00:55.066Z",
+  "version": 641,
+  "updatedAt": "2026-12-16T02:41:10.946Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-10T12:40:07.573Z",
@@ -67626,9 +67626,34 @@
         "Urusei Yatssura",
         "Urusei Yatsura sub",
         "Urusey Yatsura 1981",
-        "Lamu bella ragazza"
+        "Lamu bella ragazza",
+        "Urusei ti",
+        "Lamù Urusei Yatsura",
+        "Urusei Yatsura manga",
+        "Lum",
+        "Lamù anime",
+        "Urusei Yatsura reboot",
+        "Urusei Yatsura streaming",
+        "Urusei Yatsura episodes",
+        "Lamù episodes",
+        "Lamù sub ita",
+        "Urusei Yatsura hd",
+        "Urusei Yatsura serie",
+        "Lamù serie",
+        "Urusei Yatsura italian",
+        "Urusei Yatsura watch",
+        "Urusei yatsura 81",
+        "Urusei yatsura 22",
+        "Lamù vecchi episodi",
+        "Urusei Yatsura episodio 1",
+        "Lamù episodi completi",
+        "Urusei Yatsura english",
+        "Urusei Yatsura Rumiko Takahashi",
+        "Urusei Yatsura tv",
+        "Urusei Yatsura full",
+        "Lamù download"
       ],
-      "updatedAt": "2026-12-10T12:40:07.574Z"
+      "updatedAt": "2026-12-16T02:41:10.946Z"
     },
     "durarara x2 ketsu": {
       "key": "durarara x2 ketsu",
@@ -89289,6 +89314,12 @@
   },
   "changelog": [
     {
+      "id": "1797388870999-3ue6p",
+      "timestamp": "2026-12-16T02:41:10.946Z",
+      "section": "anime",
+      "summary": "Ricerca AI memorizzata per serie (\"Urusei ti\" -> \"Urusei Yatsura\")"
+    },
+    {
       "id": "1797338744267-wf4lt",
       "timestamp": "2026-12-15T12:45:44.240Z",
       "section": "anime",
@@ -89581,12 +89612,6 @@
       "timestamp": "2026-12-11T23:54:55.750Z",
       "section": "calendar",
       "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
-    },
-    {
-      "id": "1797033287206-i199r",
-      "timestamp": "2026-12-11T23:54:47.163Z",
-      "section": "calendar",
-      "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
     }
   ]
 }
