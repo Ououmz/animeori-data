@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T21:10:46.122Z",
+  "fetchedAt": "2026-12-17T19:10:48.352Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126189,6 +126189,24 @@
         "Superpoteri"
       ],
       "isDub": true
+    },
+    {
+      "title": "False Memory (2026)",
+      "jtitle": "Jiyi Guanli Ju (2026)",
+      "slug": "false-memory-2026.NdVef",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDwNGwACRxFcVw.jpg",
+      "type": "ONA",
+      "year": "2026",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Mistero",
+        "Psicologico",
+        "Superpoteri"
+      ],
+      "isDub": false
     }
   ]
 }
