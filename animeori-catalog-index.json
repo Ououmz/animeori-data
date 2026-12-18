@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T19:10:48.352Z",
+  "fetchedAt": "2026-12-18T02:33:01.291Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -124767,7 +124767,7 @@
       "type": "TV",
       "year": "2026",
       "status": "In corso",
-      "rating": "7.85",
+      "rating": "7.83",
       "episodesInfo": "In corso",
       "genres": [
         "Azione",
@@ -124786,7 +124786,7 @@
       "type": "TV",
       "year": "2026",
       "status": "In corso",
-      "rating": "6.77",
+      "rating": "6.72",
       "episodesInfo": "In corso",
       "genres": [
         "Azione",
@@ -124889,10 +124889,6 @@
       "slug": "the-all-devouring-whale-homecoming-ita.ZPe5V",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkrGjAARwtCVw.jpg",
       "type": "ONA",
-      "year": "2025",
-      "status": "In corso",
-      "rating": "6.71",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Fantasy"
@@ -126003,150 +125999,20 @@
       "isDub": false
     },
     {
-      "title": "DemVAMPS",
-      "jtitle": "DemVAMPS",
-      "slug": "demvamps.r-BCL",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYABEDyYoRwtCVw.jpg",
-      "type": "ONA",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "5.78",
-      "episodesInfo": "In corso",
-      "genres": [
-        "Soprannaturale",
-        "Vampiri"
-      ],
-      "isDub": false
-    },
-    {
-      "title": "Shangri-La Frontier 3 (ITA)",
-      "jtitle": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3 (ITA)",
-      "slug": "shangri-la-frontier-3-ita.KYx-D",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEMMBlMoRwtCVw.jpg",
-      "type": "TV",
-      "year": "2027",
-      "status": "Non rilasciato",
-      "rating": "N/A",
-      "episodesInfo": "Non rilasciato",
-      "genres": [
-        "Avventura",
-        "Azione",
-        "Fantasy",
-        "Gioco",
-        "Shounen"
-      ],
-      "isDub": true
-    },
-    {
-      "title": "The Guy She Was Interested in Wasn't a Guy at All (ITA)",
-      "jtitle": "Kininatteru Hito ga Otoko ja Nakatta (ITA)",
-      "slug": "the-guy-she-was-interested-in-wasnt-a-guy-at-all-ita.sgJfU",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD44Py0SRxFcVw.jpg",
-      "type": "TV",
-      "year": "2027",
-      "status": "Non rilasciato",
-      "rating": "N/A",
-      "episodesInfo": "Non rilasciato",
-      "genres": [
-        "Musicale",
-        "Romantico",
-        "Scolastico",
-        "Sentimentale",
-        "Shoujo Ai",
-        "Slice of Life"
-      ],
-      "isDub": true
-    },
-    {
-      "title": "Mashle: Magic and Muscles 3 (ITA)",
-      "jtitle": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen (ITA)",
-      "slug": "mashle-magic-and-muscles-3-ita.k6DHU",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCo8PDYwRxFcVw.jpg",
-      "type": "TV",
-      "year": "2027",
-      "status": "Non rilasciato",
-      "rating": "N/A",
-      "episodesInfo": "Non rilasciato",
-      "genres": [
-        "Azione",
-        "Commedia",
-        "Fantasy",
-        "Parodia",
-        "Scolastico",
-        "Shounen",
-        "Soprannaturale"
-      ],
-      "isDub": true
-    },
-    {
-      "title": "Sekiro: No Defeat (ITA)",
-      "jtitle": "Sekiro: No Defeat (ITA)",
-      "slug": "sekiro-no-defeat-ita.ONmPN",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDEeOTI8RxFcVw.jpg",
-      "type": "TV",
-      "year": "2027",
-      "status": "Non rilasciato",
-      "rating": "N/A",
-      "episodesInfo": "Non rilasciato",
-      "genres": [
-        "Azione",
-        "Samurai",
-        "Storico"
-      ],
-      "isDub": true
-    },
-    {
-      "title": "Star Gate",
-      "jtitle": "Xing Men",
-      "slug": "star-gate.Is64-",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDsae1FJRwtCVw.jpg",
+      "title": "False Memory (2026)",
+      "jtitle": "Jiyi Guanli Ju (2026)",
+      "slug": "false-memory-2026.NdVef",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDwNGwACRxFcVw.jpg",
       "type": "ONA",
       "year": "2026",
       "status": "Non rilasciato",
       "rating": "N/A",
       "episodesInfo": "Non rilasciato",
       "genres": [
-        "Avventura",
         "Azione",
-        "Fantasy",
-        "Mistero"
-      ],
-      "isDub": false
-    },
-    {
-      "title": "Lord of Mysteries 2",
-      "jtitle": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-      "slug": "lord-of-mysteries-2.9KYp-",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsiFBVJRwtCVw.jpg",
-      "type": "ONA",
-      "year": "2027",
-      "status": "Non rilasciato",
-      "rating": "N/A",
-      "episodesInfo": "Non rilasciato",
-      "genres": [
-        "Azione",
-        "Fantasy",
-        "Isekai",
-        "Mistero"
-      ],
-      "isDub": false
-    },
-    {
-      "title": "Huo Wang",
-      "jtitle": "Huowang",
-      "slug": "huo-wang.NA5TC",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDwoeDEnRwtCVw.jpg",
-      "type": "ONA",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "0.00",
-      "episodesInfo": "In corso",
-      "genres": [
-        "Avventura",
-        "Azione",
-        "Fantasy",
-        "Horror",
-        "Storico"
+        "Mistero",
+        "Psicologico",
+        "Superpoteri"
       ],
       "isDub": false
     },
@@ -126191,20 +126057,150 @@
       "isDub": true
     },
     {
-      "title": "False Memory (2026)",
-      "jtitle": "Jiyi Guanli Ju (2026)",
-      "slug": "false-memory-2026.NdVef",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDwNGwACRxFcVw.jpg",
+      "title": "Star Gate",
+      "jtitle": "Xing Men",
+      "slug": "star-gate.Is64-",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDsae1FJRwtCVw.jpg",
       "type": "ONA",
       "year": "2026",
       "status": "Non rilasciato",
       "rating": "N/A",
       "episodesInfo": "Non rilasciato",
       "genres": [
+        "Avventura",
         "Azione",
-        "Mistero",
-        "Psicologico",
-        "Superpoteri"
+        "Fantasy",
+        "Mistero"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Lord of Mysteries 2",
+      "jtitle": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "slug": "lord-of-mysteries-2.9KYp-",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsiFBVJRxFcVw.jpg",
+      "type": "ONA",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Fantasy",
+        "Isekai",
+        "Mistero"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Huo Wang",
+      "jtitle": "Huowang",
+      "slug": "huo-wang.NA5TC",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDwoeDEnRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2026",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Horror",
+        "Storico"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Mashle: Magic and Muscles 3 (ITA)",
+      "jtitle": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen (ITA)",
+      "slug": "mashle-magic-and-muscles-3-ita.k6DHU",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCo8PDYwRxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Fantasy",
+        "Parodia",
+        "Scolastico",
+        "Shounen",
+        "Soprannaturale"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "Sekiro: No Defeat (ITA)",
+      "jtitle": "Sekiro: No Defeat (ITA)",
+      "slug": "sekiro-no-defeat-ita.ONmPN",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDEeOTI8RxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Samurai",
+        "Storico"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "Shangri-La Frontier 3 (ITA)",
+      "jtitle": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3 (ITA)",
+      "slug": "shangri-la-frontier-3-ita.KYx-D",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEMMBlMoRwtCVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantasy",
+        "Gioco",
+        "Shounen"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "The Guy She Was Interested in Wasn't a Guy at All (ITA)",
+      "jtitle": "Kininatteru Hito ga Otoko ja Nakatta (ITA)",
+      "slug": "the-guy-she-was-interested-in-wasnt-a-guy-at-all-ita.sgJfU",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD44Py0SRxFcVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Musicale",
+        "Romantico",
+        "Scolastico",
+        "Sentimentale",
+        "Shoujo Ai",
+        "Slice of Life"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "DemVAMPS",
+      "jtitle": "DemVAMPS",
+      "slug": "demvamps.r-BCL",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYABEDyYoRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "5.91",
+      "episodesInfo": "In corso",
+      "genres": [
+        "Soprannaturale",
+        "Vampiri"
       ],
       "isDub": false
     }
