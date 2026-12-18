@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T02:33:01.291Z",
+  "fetchedAt": "2026-12-18T21:33:05.865Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126203,6 +126203,25 @@
         "Vampiri"
       ],
       "isDub": false
+    },
+    {
+      "title": "Rent-a-Girlfriend 5 (ITA)",
+      "jtitle": "Kanojo, Okarishimasu 5 (ITA)",
+      "slug": "rent-a-girlfriend-5-ita.h6fHH",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAoGKQkMRwtCVw.jpg",
+      "type": "TV",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "0.00",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Romantico",
+        "Scolastico",
+        "Sentimentale",
+        "Shounen"
+      ],
+      "isDub": true
     }
   ]
 }
