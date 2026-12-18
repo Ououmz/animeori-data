@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 645,
-  "updatedAt": "2026-12-16T11:36:37.246Z",
+  "version": 647,
+  "updatedAt": "2026-12-18T02:33:06.160Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-09T10:37:47.207Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-15T12:39:14.417Z"
+    "calendar": "2026-12-18T02:31:54.524Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -78925,6 +78925,24 @@
         "Lamù"
       ],
       "updatedAt": "2026-12-16T02:50:18.991Z"
+    },
+    "false memory": {
+      "key": "false memory",
+      "title": "False Memory",
+      "jtitle": "Jiyi Guanli Ju",
+      "aliases": [
+        "Jiyi Guanli",
+        "Memory Bureau",
+        "FalseMemory",
+        "Giyi Guanli Ju",
+        "Jii Guanli Ju",
+        "False Memori",
+        "Falso Memory",
+        "Memoria Falsa",
+        "Giyi Guanli",
+        "Jiyi GuanliJu"
+      ],
+      "updatedAt": "2026-12-18T02:33:06.160Z"
     }
   },
   "searchIndex": {},
@@ -89298,56 +89316,7 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "fri": {
-        "hiddenSlugs": [],
-        "addedItems": [],
-        "editedItems": {
-          "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
-            "time": "19:35",
-            "timestamp": 1797618900000,
-            "scheduledTimestamp": 1797618900000,
-            "status": "Alle 19:35",
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "18 dic",
-            "targetWeekLabel": "Settimana 14 dic – 20 dic",
-            "targetTimestamp": 1797582900000,
-            "expiresAt": 1797807600000
-          },
-          "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
-            "time": "19:30",
-            "timestamp": 1797618600000,
-            "scheduledTimestamp": 1797618600000,
-            "status": "Alle 19:30",
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "18 dic",
-            "targetWeekLabel": "Settimana 14 dic – 20 dic",
-            "targetTimestamp": 1797582600000,
-            "expiresAt": 1797807600000
-          }
-        }
-      },
-      "sat": {
-        "hiddenSlugs": [],
-        "addedItems": [],
-        "editedItems": {
-          "im-looking-for-zombie.PuzK7": {
-            "episode": "Episodio 11",
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "19 dic",
-            "targetWeekLabel": "Settimana 14 dic – 20 dic",
-            "targetTimestamp": 1797697800000,
-            "expiresAt": 1797807600000
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
