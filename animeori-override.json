@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 707,
-  "updatedAt": "2026-12-19T16:02:34.587Z",
+  "version": 708,
+  "updatedAt": "2026-12-19T16:02:44.099Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T16:02:34.587Z"
+    "calendar": "2026-12-19T16:02:44.099Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,43 +89494,10 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "a-tale-of-the-secret-saint.QTLvI": {
-            "time": "20:00",
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "expiresAt": 1797782554367
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
-    "editedUnscheduledItems": {},
-    "nextRelease": {
-      "title": "Romelia War Chronicle",
-      "jtitle": "Romelia Senki",
-      "slug": "romelia-war-chronicle.L1Qk-",
-      "episodeNum": "11",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYD5YHA5JRwtCVw.jpg",
-      "episode": "Episodio 11",
-      "timeLabel": "Oggi · 15:30",
-      "timestamp": 1797085800000,
-      "dayKey": "sat",
-      "status": "Alle 15:30",
-      "isReleased": false,
-      "releaseState": "upcoming",
-      "autoComputed": true,
-      "scope": "episode",
-      "targetWeekLabel": "Settimana 7 dic – 13 dic",
-      "targetEpisodeNum": "12",
-      "expiresAt": 1797202800000
-    }
+    "editedUnscheduledItems": {}
   },
   "changelog": [
     {
