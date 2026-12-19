@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 685,
-  "updatedAt": "2026-12-19T03:50:55.718Z",
+  "version": 686,
+  "updatedAt": "2026-12-19T14:59:16.696Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T03:50:55.718Z",
+    "settings": "2026-12-19T14:59:16.696Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -17,7 +17,7 @@
     "announcementLink": "",
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797692356752-aclps",
+      "timestamp": "2026-12-19T14:59:16.696Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1797652255757-wif8b",
       "timestamp": "2026-12-19T03:50:55.718Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-15T12:37:32.164Z",
       "section": "calendar",
       "summary": "Ripristinato \"one-piece-ita.d5nahE\" in Senza data fissa"
-    },
-    {
-      "id": "1797338239698-fd8ed",
-      "timestamp": "2026-12-15T12:37:19.677Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" (solo questa settimana)"
     }
   ]
 }
