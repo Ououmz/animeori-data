@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 711,
-  "updatedAt": "2026-12-19T16:03:03.089Z",
+  "version": 712,
+  "updatedAt": "2026-12-19T16:03:08.623Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T16:03:03.089Z"
+    "calendar": "2026-12-19T16:03:08.623Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89501,7 +89501,7 @@
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
-            "time": "23:30",
+            "time": "17:00",
             "scope": "episode",
             "targetEpisodeNum": "12",
             "expiresAt": 1797782582879
@@ -89513,16 +89513,16 @@
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {},
     "nextRelease": {
-      "title": "Vertex Force",
-      "jtitle": "Vertex Force",
-      "slug": "vertex-force.9NQVh",
+      "title": "#I'm Looking For a Zombie",
+      "jtitle": "#Zombie Sagashitemasu",
+      "slug": "im-looking-for-zombie.PuzK7",
       "episodeNum": "12",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsnHDMMRwtCVw0G.jpg",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg",
       "episode": "Episodio 12",
-      "timeLabel": "Oggi · 18:30",
-      "timestamp": 1797701400000,
+      "timeLabel": "Oggi · 17:00",
+      "timestamp": 1797696000000,
       "dayKey": "sat",
-      "status": "Alle 18:30",
+      "status": "Alle 17:30",
       "isReleased": false,
       "releaseState": "upcoming",
       "autoComputed": true,
@@ -89533,6 +89533,12 @@
     }
   },
   "changelog": [
+    {
+      "id": "1797696188661-73c1a",
+      "timestamp": "2026-12-19T16:03:08.623Z",
+      "section": "calendar",
+      "summary": "Test sync earlier"
+    },
     {
       "id": "1797696183139-efono",
       "timestamp": "2026-12-19T16:03:03.089Z",
@@ -89826,12 +89832,6 @@
       "timestamp": "2026-12-19T02:24:52.791Z",
       "section": "settings",
       "summary": "Selezionata palette natalizia: Oro Alpino"
-    },
-    {
-      "id": "1797647086454-3mck1",
-      "timestamp": "2026-12-19T02:24:46.425Z",
-      "section": "settings",
-      "summary": "Selezionata palette natalizia: Abete Nordico"
     }
   ]
 }
