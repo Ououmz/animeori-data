@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 699,
-  "updatedAt": "2026-12-19T15:29:15.582Z",
+  "version": 700,
+  "updatedAt": "2026-12-19T15:39:40.707Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:29:15.582Z"
+    "calendar": "2026-12-19T15:39:40.707Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89497,9 +89497,23 @@
     "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
-    "editedUnscheduledItems": {}
+    "editedUnscheduledItems": {},
+    "nextRelease": {
+      "episode": "Episodio 11",
+      "timeLabel": "Oggi · 16:09",
+      "scope": "episode",
+      "targetWeekLabel": "Settimana 14 dic – 20 dic",
+      "targetEpisodeNum": "12",
+      "expiresAt": 1797807600000
+    }
   },
   "changelog": [
+    {
+      "id": "1797694780756-pil1s",
+      "timestamp": "2026-12-19T15:39:40.707Z",
+      "section": "calendar",
+      "summary": "Aggiornate impostazioni intestazione Calendario"
+    },
     {
       "id": "1797694155615-inxxt",
       "timestamp": "2026-12-19T15:29:15.582Z",
@@ -89793,12 +89807,6 @@
       "timestamp": "2026-12-19T02:00:05.797Z",
       "section": "settings",
       "summary": "Selezionata palette natalizia: Abete Nordico"
-    },
-    {
-      "id": "1797645392826-zmwfi",
-      "timestamp": "2026-12-19T01:56:32.786Z",
-      "section": "settings",
-      "summary": "Restore Christmas OFF"
     }
   ]
 }
