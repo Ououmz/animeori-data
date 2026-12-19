@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 712,
-  "updatedAt": "2026-12-19T16:03:08.623Z",
+  "version": 713,
+  "updatedAt": "2026-12-19T16:03:13.288Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T16:03:08.623Z"
+    "calendar": "2026-12-19T16:03:13.288Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,45 +89494,18 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "im-looking-for-zombie.PuzK7": {
-            "time": "17:00",
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "expiresAt": 1797782582879
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
-    "editedUnscheduledItems": {},
-    "nextRelease": {
-      "title": "#I'm Looking For a Zombie",
-      "jtitle": "#Zombie Sagashitemasu",
-      "slug": "im-looking-for-zombie.PuzK7",
-      "episodeNum": "12",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg",
-      "episode": "Episodio 12",
-      "timeLabel": "Oggi · 17:00",
-      "timestamp": 1797696000000,
-      "dayKey": "sat",
-      "status": "Alle 17:30",
-      "isReleased": false,
-      "releaseState": "upcoming",
-      "autoComputed": true,
-      "scope": "episode",
-      "targetWeekLabel": "Settimana 14 dic – 20 dic",
-      "targetEpisodeNum": "12",
-      "expiresAt": 1797807600000
-    }
+    "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797696193319-jrsx1",
+      "timestamp": "2026-12-19T16:03:13.288Z",
+      "section": "calendar",
+      "summary": "Ripristinato calendario originale"
+    },
     {
       "id": "1797696188661-73c1a",
       "timestamp": "2026-12-19T16:03:08.623Z",
@@ -89826,12 +89799,6 @@
       "timestamp": "2026-12-19T02:25:45.890Z",
       "section": "settings",
       "summary": "Selezionata palette natalizia: Rosso Velluto"
-    },
-    {
-      "id": "1797647092831-dgnqp",
-      "timestamp": "2026-12-19T02:24:52.791Z",
-      "section": "settings",
-      "summary": "Selezionata palette natalizia: Oro Alpino"
     }
   ]
 }
