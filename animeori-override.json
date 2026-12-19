@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 655,
-  "updatedAt": "2026-12-19T02:01:25.145Z",
+  "version": 656,
+  "updatedAt": "2026-12-19T02:01:25.892Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T02:01:25.145Z",
+    "settings": "2026-12-19T02:01:25.892Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -19,7 +19,7 @@
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
-    "christmasSnowfall": true,
+    "christmasSnowfall": false,
     "christmasLights": true,
     "christmasGreeting": "Buone Feste da AnimeOri"
   },
@@ -89328,6 +89328,12 @@
   },
   "changelog": [
     {
+      "id": "1797645685916-wtaip",
+      "timestamp": "2026-12-19T02:01:25.892Z",
+      "section": "settings",
+      "summary": "Disattivato effetto neve"
+    },
+    {
       "id": "1797645685180-woo3d",
       "timestamp": "2026-12-19T02:01:25.145Z",
       "section": "settings",
@@ -89620,12 +89626,6 @@
       "timestamp": "2026-12-12T18:08:49.107Z",
       "section": "calendar",
       "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
-    },
-    {
-      "id": "1797098870695-2kcgl",
-      "timestamp": "2026-12-12T18:07:50.639Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Magical Explorer\" (solo questa settimana)"
     }
   ]
 }
