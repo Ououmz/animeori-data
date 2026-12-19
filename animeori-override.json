@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 692,
-  "updatedAt": "2026-12-19T15:23:36.294Z",
+  "version": 693,
+  "updatedAt": "2026-12-19T15:26:34.918Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:23:36.294Z"
+    "calendar": "2026-12-19T15:26:34.918Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89323,7 +89323,6 @@
     "days": {
       "sat": {
         "hiddenSlugs": [],
-        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89350,6 +89349,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797693994970-d14q2",
+      "timestamp": "2026-12-19T15:26:34.918Z",
+      "section": "calendar",
+      "summary": "Aggiornate impostazioni intestazione Calendario"
+    },
     {
       "id": "1797693816343-g2dv1",
       "timestamp": "2026-12-19T15:23:36.294Z",
@@ -89643,12 +89648,6 @@
       "timestamp": "2026-12-16T02:50:18.949Z",
       "section": "anime",
       "summary": "Creato nuovo anime \"Urusei Yatsura: Haru da, Tobidase!\" (1 episodi)"
-    },
-    {
-      "id": "1797388870999-3ue6p",
-      "timestamp": "2026-12-16T02:41:10.946Z",
-      "section": "anime",
-      "summary": "Ricerca AI memorizzata per serie (\"Urusei ti\" -> \"Urusei Yatsura\")"
     }
   ]
 }
