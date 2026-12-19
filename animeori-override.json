@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 680,
-  "updatedAt": "2026-12-19T03:47:54.256Z",
+  "version": 681,
+  "updatedAt": "2026-12-19T03:48:52.224Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T03:47:54.256Z",
+    "settings": "2026-12-19T03:48:52.224Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "christmasVersion": false,
-    "christmasPalette": "velvet_crimson",
+    "christmasPalette": "nordic_emerald",
     "christmasSnowfall": true,
     "christmasLights": true
   },
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797652132262-t0scz",
+      "timestamp": "2026-12-19T03:48:52.224Z",
+      "section": "settings",
+      "summary": "Selezionata palette natalizia: Abete Nordico"
+    },
+    {
       "id": "1797652074300-5hkkr",
       "timestamp": "2026-12-19T03:47:54.256Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-12T18:29:28.288Z",
       "section": "calendar",
       "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
-    },
-    {
-      "id": "1797100152002-d9u28",
-      "timestamp": "2026-12-12T18:29:11.950Z",
-      "section": "calendar",
-      "summary": "Rimosso \"Magical Explorerttt\" dal calendario (SAT)"
     }
   ]
 }
