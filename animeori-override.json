@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 657,
-  "updatedAt": "2026-12-19T02:01:26.376Z",
+  "version": 658,
+  "updatedAt": "2026-12-19T02:24:46.425Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T02:01:26.376Z",
+    "settings": "2026-12-19T02:24:46.425Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -18,10 +18,9 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "christmasVersion": true,
-    "christmasPalette": "velvet_crimson",
+    "christmasPalette": "nordic_emerald",
     "christmasSnowfall": true,
-    "christmasLights": true,
-    "christmasGreeting": "Buone Feste da AnimeOri"
+    "christmasLights": true
   },
   "animeOverrides": {
     "one-piece-ita.d5nahE": {
@@ -89328,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797647086454-3mck1",
+      "timestamp": "2026-12-19T02:24:46.425Z",
+      "section": "settings",
+      "summary": "Selezionata palette natalizia: Abete Nordico"
+    },
+    {
       "id": "1797645686404-wfyft",
       "timestamp": "2026-12-19T02:01:26.376Z",
       "section": "settings",
@@ -89620,12 +89625,6 @@
       "timestamp": "2026-12-12T18:10:38.266Z",
       "section": "calendar",
       "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
-    },
-    {
-      "id": "1797098983824-m4kd4",
-      "timestamp": "2026-12-12T18:09:43.767Z",
-      "section": "calendar",
-      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
     }
   ]
 }
