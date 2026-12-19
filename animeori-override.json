@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 671,
-  "updatedAt": "2026-12-19T03:05:45.822Z",
+  "version": 672,
+  "updatedAt": "2026-12-19T03:05:54.333Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T03:05:45.822Z",
+    "settings": "2026-12-19T03:05:54.333Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -17,7 +17,7 @@
     "announcementLink": "",
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
-    "christmasVersion": true,
+    "christmasVersion": false,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797649554364-xd2zt",
+      "timestamp": "2026-12-19T03:05:54.333Z",
+      "section": "settings",
+      "summary": "Disattivata Christmas Version globale"
+    },
+    {
       "id": "1797649545852-atu69",
       "timestamp": "2026-12-19T03:05:45.822Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-12T18:25:17.505Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Miao\" (solo questa settimana)"
-    },
-    {
-      "id": "1797099852817-dzu04",
-      "timestamp": "2026-12-12T18:24:12.751Z",
-      "section": "calendar",
-      "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
     }
   ]
 }
