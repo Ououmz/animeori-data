@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 708,
-  "updatedAt": "2026-12-19T16:02:44.099Z",
+  "version": 709,
+  "updatedAt": "2026-12-19T16:02:44.967Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T16:02:44.099Z"
+    "calendar": "2026-12-19T16:02:44.967Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89501,6 +89501,12 @@
   },
   "changelog": [
     {
+      "id": "1797696165006-9poj8",
+      "timestamp": "2026-12-19T16:02:44.967Z",
+      "section": "calendar",
+      "summary": "Test sync earlier"
+    },
+    {
       "id": "1797696154636-7w1i3",
       "timestamp": "2026-12-19T16:02:34.587Z",
       "section": "calendar",
@@ -89793,12 +89799,6 @@
       "timestamp": "2026-12-19T02:01:25.892Z",
       "section": "settings",
       "summary": "Disattivato effetto neve"
-    },
-    {
-      "id": "1797645685180-woo3d",
-      "timestamp": "2026-12-19T02:01:25.145Z",
-      "section": "settings",
-      "summary": "Attivate luci natalizie header"
     }
   ]
 }
