@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 696,
-  "updatedAt": "2026-12-19T15:27:34.584Z",
+  "version": 697,
+  "updatedAt": "2026-12-19T15:27:56.573Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:27:34.584Z"
+    "calendar": "2026-12-19T15:27:56.573Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,12 +89494,37 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "sat": {
+        "hiddenSlugs": [
+          "im-looking-for-zombie.PuzK7"
+        ],
+        "hiddenEntries": {
+          "im-looking-for-zombie.PuzK7": {
+            "scope": "episode",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "19 dic",
+            "targetWeekLabel": "Settimana 14 dic – 20 dic",
+            "targetTimestamp": 1797697800000,
+            "expiresAt": 1797807600000
+          }
+        },
+        "addedItems": [],
+        "editedItems": {}
+      }
+    },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797694076620-rbhf4",
+      "timestamp": "2026-12-19T15:27:56.573Z",
+      "section": "calendar",
+      "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
+    },
     {
       "id": "1797694054614-aitsd",
       "timestamp": "2026-12-19T15:27:34.584Z",
@@ -89793,12 +89818,6 @@
       "timestamp": "2026-12-16T11:36:37.246Z",
       "section": "anime",
       "summary": "Ripristinati valori originali per \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
-    },
-    {
-      "id": "1797420981141-aa90v",
-      "timestamp": "2026-12-16T11:36:21.116Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
     }
   ]
 }
