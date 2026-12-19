@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 702,
-  "updatedAt": "2026-12-19T15:41:07.498Z",
+  "version": 703,
+  "updatedAt": "2026-12-19T15:49:53.479Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:41:07.498Z"
+    "calendar": "2026-12-19T15:49:53.479Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,43 +89494,10 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "im-looking-for-zombie.PuzK7": {
-            "episode": "Episodio 11",
-            "time": "16:09",
-            "timestamp": 1797692940000,
-            "scheduledTimestamp": 1797692940000,
-            "releaseState": "released",
-            "isReleased": true,
-            "status": "Uscito",
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "19 dic",
-            "targetWeekLabel": "Settimana 14 dic – 20 dic",
-            "targetTimestamp": 1797697800000,
-            "expiresAt": 1797807600000
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
-    "editedUnscheduledItems": {},
-    "nextRelease": {
-      "episode": "Episodio 11",
-      "timeLabel": "Oggi · 16:09",
-      "dayKey": "sat",
-      "scope": "episode",
-      "targetWeekLabel": "Settimana 14 dic – 20 dic",
-      "targetEpisodeNum": "12",
-      "expiresAt": 1797807600000
-    }
+    "editedUnscheduledItems": {}
   },
   "changelog": [
     {
