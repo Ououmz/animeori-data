@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 689,
-  "updatedAt": "2026-12-19T15:01:10.532Z",
+  "version": 690,
+  "updatedAt": "2026-12-19T15:01:21.032Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T15:01:10.532Z",
+    "settings": "2026-12-19T15:01:21.032Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -17,7 +17,7 @@
     "announcementLink": "",
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797692481075-302hd",
+      "timestamp": "2026-12-19T15:01:21.032Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1797692470578-tnb53",
       "timestamp": "2026-12-19T15:01:10.532Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-15T12:44:54.317Z",
       "section": "anime",
       "summary": "Nascosto anime \"Road of Naruto\""
-    },
-    {
-      "id": "1797338689678-1u01a",
-      "timestamp": "2026-12-15T12:44:49.649Z",
-      "section": "anime",
-      "summary": "Aggiornati 9 alias per la serie \"Road of Naruto\""
     }
   ]
 }
