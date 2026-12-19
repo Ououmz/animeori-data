@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 661,
-  "updatedAt": "2026-12-19T02:39:09.551Z",
+  "version": 662,
+  "updatedAt": "2026-12-19T02:39:53.760Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T02:39:09.551Z",
+    "settings": "2026-12-19T02:39:53.760Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797647993799-qqopy",
+      "timestamp": "2026-12-19T02:39:53.760Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni banner e stato sito"
+    },
+    {
       "id": "1797647949582-9e2gm",
       "timestamp": "2026-12-19T02:39:09.551Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-12T18:21:34.225Z",
       "section": "calendar",
       "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
-    },
-    {
-      "id": "1797099666894-fn894",
-      "timestamp": "2026-12-12T18:21:06.848Z",
-      "section": "calendar",
-      "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
     }
   ]
 }
