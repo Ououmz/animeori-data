@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 684,
-  "updatedAt": "2026-12-19T03:49:51.821Z",
+  "version": 685,
+  "updatedAt": "2026-12-19T03:50:55.718Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T03:49:51.821Z",
+    "settings": "2026-12-19T03:50:55.718Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -17,7 +17,7 @@
     "announcementLink": "",
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
-    "christmasVersion": true,
+    "christmasVersion": false,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797652255757-wif8b",
+      "timestamp": "2026-12-19T03:50:55.718Z",
+      "section": "settings",
+      "summary": "Disattivata Christmas Version globale"
+    },
+    {
       "id": "1797652191856-3rm9f",
       "timestamp": "2026-12-19T03:49:51.821Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-15T12:37:19.677Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" (solo questa settimana)"
-    },
-    {
-      "id": "1797295509405-i6weq",
-      "timestamp": "2026-12-15T00:45:09.371Z",
-      "section": "anime",
-      "summary": "Ricerca AI memorizzata per serie (\"skumus\" -> \"Kuzu no Honkai\")"
     }
   ]
 }
