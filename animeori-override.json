@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 703,
-  "updatedAt": "2026-12-19T15:49:53.479Z",
+  "version": 704,
+  "updatedAt": "2026-12-19T15:52:54.025Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:49:53.479Z"
+    "calendar": "2026-12-19T15:52:54.025Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89501,6 +89501,12 @@
   },
   "changelog": [
     {
+      "id": "1797695574066-7hyv6",
+      "timestamp": "2026-12-19T15:52:54.025Z",
+      "section": "calendar",
+      "summary": "Ripristinata Prossima uscita originale"
+    },
+    {
       "id": "1797694867546-3rnt5",
       "timestamp": "2026-12-19T15:41:07.498Z",
       "section": "calendar",
@@ -89793,12 +89799,6 @@
       "timestamp": "2026-12-19T02:00:38.417Z",
       "section": "settings",
       "summary": "Attivata Christmas Version globale"
-    },
-    {
-      "id": "1797645631589-mr6bv",
-      "timestamp": "2026-12-19T02:00:31.550Z",
-      "section": "settings",
-      "summary": "Aggiornato messaggio ed effetti Christmas Version"
     }
   ]
 }
