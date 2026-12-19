@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 695,
-  "updatedAt": "2026-12-19T15:27:25.875Z",
+  "version": 696,
+  "updatedAt": "2026-12-19T15:27:34.584Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:27:25.875Z"
+    "calendar": "2026-12-19T15:27:34.584Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89501,6 +89501,12 @@
   },
   "changelog": [
     {
+      "id": "1797694054614-aitsd",
+      "timestamp": "2026-12-19T15:27:34.584Z",
+      "section": "calendar",
+      "summary": "Ripristinata Prossima uscita originale"
+    },
+    {
       "id": "1797694045919-8kxts",
       "timestamp": "2026-12-19T15:27:25.875Z",
       "section": "calendar",
@@ -89791,12 +89797,6 @@
     {
       "id": "1797420981141-aa90v",
       "timestamp": "2026-12-16T11:36:21.116Z",
-      "section": "anime",
-      "summary": "Rimosso anime personalizzato \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
-    },
-    {
-      "id": "1797420978599-jwihr",
-      "timestamp": "2026-12-16T11:36:18.566Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
     }
