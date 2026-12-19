@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 653,
-  "updatedAt": "2026-12-19T02:00:38.417Z",
+  "version": 654,
+  "updatedAt": "2026-12-19T02:01:24.451Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T02:00:38.417Z",
+    "settings": "2026-12-19T02:01:24.451Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -20,7 +20,7 @@
     "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
-    "christmasLights": true,
+    "christmasLights": false,
     "christmasGreeting": "Buone Feste da AnimeOri"
   },
   "animeOverrides": {
@@ -89328,6 +89328,12 @@
   },
   "changelog": [
     {
+      "id": "1797645684486-udxub",
+      "timestamp": "2026-12-19T02:01:24.451Z",
+      "section": "settings",
+      "summary": "Disattivate luci natalizie header"
+    },
+    {
       "id": "1797645638442-5f5zr",
       "timestamp": "2026-12-19T02:00:38.417Z",
       "section": "settings",
@@ -89620,12 +89626,6 @@
       "timestamp": "2026-12-12T18:06:24.191Z",
       "section": "calendar",
       "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
-    },
-    {
-      "id": "1797098773502-4gvun",
-      "timestamp": "2026-12-12T18:06:13.459Z",
-      "section": "calendar",
-      "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
     }
   ]
 }
