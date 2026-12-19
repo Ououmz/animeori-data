@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 682,
-  "updatedAt": "2026-12-19T03:49:00.901Z",
+  "version": 683,
+  "updatedAt": "2026-12-19T03:49:38.809Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T03:49:00.901Z",
+    "settings": "2026-12-19T03:49:38.809Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "christmasVersion": true,
-    "christmasPalette": "nordic_emerald",
+    "christmasPalette": "alpine_gold",
     "christmasSnowfall": true,
     "christmasLights": true
   },
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797652178855-lo9us",
+      "timestamp": "2026-12-19T03:49:38.809Z",
+      "section": "settings",
+      "summary": "Selezionata palette natalizia: Oro Alpino"
+    },
+    {
       "id": "1797652140947-h9wk6",
       "timestamp": "2026-12-19T03:49:00.901Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-12T18:29:43.193Z",
       "section": "calendar",
       "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
-    },
-    {
-      "id": "1797100175465-n62h2",
-      "timestamp": "2026-12-12T18:29:35.401Z",
-      "section": "calendar",
-      "summary": "Ripristinato orario originale per \"Magical Explorer\""
     }
   ]
 }
