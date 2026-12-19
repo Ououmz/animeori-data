@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 651,
-  "updatedAt": "2026-12-19T02:00:17.229Z",
+  "version": 652,
+  "updatedAt": "2026-12-19T02:00:31.550Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T02:00:17.229Z",
+    "settings": "2026-12-19T02:00:31.550Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -89328,6 +89328,12 @@
   },
   "changelog": [
     {
+      "id": "1797645631589-mr6bv",
+      "timestamp": "2026-12-19T02:00:31.550Z",
+      "section": "settings",
+      "summary": "Aggiornato messaggio ed effetti Christmas Version"
+    },
+    {
       "id": "1797645617263-xv1fx",
       "timestamp": "2026-12-19T02:00:17.229Z",
       "section": "settings",
@@ -89620,12 +89626,6 @@
       "timestamp": "2026-12-12T18:06:01.218Z",
       "section": "calendar",
       "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
-    },
-    {
-      "id": "1797095581955-nvzod",
-      "timestamp": "2026-12-12T17:13:01.903Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
     }
   ]
 }
