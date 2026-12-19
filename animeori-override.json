@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 683,
-  "updatedAt": "2026-12-19T03:49:38.809Z",
+  "version": 684,
+  "updatedAt": "2026-12-19T03:49:51.821Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T03:49:38.809Z",
+    "settings": "2026-12-19T03:49:51.821Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "christmasVersion": true,
-    "christmasPalette": "alpine_gold",
+    "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
   },
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797652191856-3rm9f",
+      "timestamp": "2026-12-19T03:49:51.821Z",
+      "section": "settings",
+      "summary": "Selezionata palette natalizia: Rosso Velluto"
+    },
+    {
       "id": "1797652178855-lo9us",
       "timestamp": "2026-12-19T03:49:38.809Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-15T00:45:09.371Z",
       "section": "anime",
       "summary": "Ricerca AI memorizzata per serie (\"skumus\" -> \"Kuzu no Honkai\")"
-    },
-    {
-      "id": "1797100183231-ho39n",
-      "timestamp": "2026-12-12T18:29:43.193Z",
-      "section": "calendar",
-      "summary": "Ripristinato \"magicalexplorer.5jpUp\" nel calendario"
     }
   ]
 }
