@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 647,
-  "updatedAt": "2026-12-18T02:33:06.160Z",
+  "version": 648,
+  "updatedAt": "2026-12-19T01:56:26.611Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-09T10:37:47.207Z",
+    "settings": "2026-12-19T01:56:26.611Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -16,7 +16,12 @@
     "announcementVariant": "info",
     "announcementLink": "",
     "maintenanceMode": false,
-    "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve."
+    "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
+    "christmasVersion": true,
+    "christmasPalette": "nordic_emerald",
+    "christmasSnowfall": true,
+    "christmasLights": true,
+    "christmasGreeting": "Buon Natale Test"
   },
   "animeOverrides": {
     "one-piece-ita.d5nahE": {
@@ -89323,6 +89328,12 @@
   },
   "changelog": [
     {
+      "id": "1797645386650-mzghx",
+      "timestamp": "2026-12-19T01:56:26.611Z",
+      "section": "settings",
+      "summary": "Test Christmas ON"
+    },
+    {
       "id": "1797420997283-6a2em",
       "timestamp": "2026-12-16T11:36:37.246Z",
       "section": "anime",
@@ -89615,12 +89626,6 @@
       "timestamp": "2026-12-11T23:59:19.858Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" in calendario"
-    },
-    {
-      "id": "1797033545453-h6ng9",
-      "timestamp": "2026-12-11T23:59:05.425Z",
-      "section": "calendar",
-      "summary": "Rimosso \"One Piece (ITA)\" da Senza data fissa"
     }
   ]
 }
