@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 694,
-  "updatedAt": "2026-12-19T15:27:00.195Z",
+  "version": 695,
+  "updatedAt": "2026-12-19T15:27:25.875Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:26:34.918Z"
+    "calendar": "2026-12-19T15:27:25.875Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,35 +89494,18 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "sat": {
-        "hiddenSlugs": [],
-        "addedItems": [],
-        "editedItems": {
-          "im-looking-for-zombie.PuzK7": {
-            "episode": "Episodio 11",
-            "time": "16:09",
-            "timestamp": 1797692940000,
-            "scheduledTimestamp": 1797692940000,
-            "releaseState": "released",
-            "isReleased": true,
-            "status": "Uscito",
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "19 dic",
-            "targetWeekLabel": "Settimana 14 dic – 20 dic",
-            "targetTimestamp": 1797697800000,
-            "expiresAt": 1797807600000
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797694045919-8kxts",
+      "timestamp": "2026-12-19T15:27:25.875Z",
+      "section": "calendar",
+      "summary": "Ripristinato orario originale per \"#I'm Looking For a Zombie\""
+    },
     {
       "id": "1797693994970-d14q2",
       "timestamp": "2026-12-19T15:26:34.918Z",
@@ -89816,12 +89799,6 @@
       "timestamp": "2026-12-16T11:36:18.566Z",
       "section": "anime",
       "summary": "Rimosso anime personalizzato \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
-    },
-    {
-      "id": "1797389418991-k6rr0",
-      "timestamp": "2026-12-16T02:50:18.949Z",
-      "section": "anime",
-      "summary": "Creato nuovo anime \"Urusei Yatsura: Haru da, Tobidase!\" (1 episodi)"
     }
   ]
 }
