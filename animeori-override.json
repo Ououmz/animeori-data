@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 714,
-  "updatedAt": "2026-12-19T16:06:23.960Z",
+  "version": 715,
+  "updatedAt": "2026-12-19T16:32:52.438Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T16:06:23.960Z"
+    "calendar": "2026-12-19T16:32:52.438Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89497,7 +89497,6 @@
     "days": {
       "sat": {
         "hiddenSlugs": [],
-        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "im-looking-for-zombie.PuzK7": {
@@ -89521,26 +89520,7 @@
     },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
-    "editedUnscheduledItems": {},
-    "nextRelease": {
-      "title": "Vertex Force",
-      "jtitle": "Vertex Force",
-      "slug": "vertex-force.9NQVh",
-      "episodeNum": "12",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsnHDMMRwtCVw0G.jpg",
-      "episode": "Episodio 12",
-      "timeLabel": "Oggi · 18:30",
-      "timestamp": 1797701400000,
-      "dayKey": "sat",
-      "status": "Alle 18:30",
-      "isReleased": false,
-      "releaseState": "upcoming",
-      "autoComputed": true,
-      "scope": "episode",
-      "targetWeekLabel": "Settimana 14 dic – 20 dic",
-      "targetEpisodeNum": "12",
-      "expiresAt": 1797807600000
-    }
+    "editedUnscheduledItems": {}
   },
   "changelog": [
     {
