@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 713,
-  "updatedAt": "2026-12-19T16:03:13.288Z",
+  "version": 714,
+  "updatedAt": "2026-12-19T16:06:23.960Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T16:03:13.288Z"
+    "calendar": "2026-12-19T16:06:23.960Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,12 +89494,61 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "sat": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [],
+        "editedItems": {
+          "im-looking-for-zombie.PuzK7": {
+            "episode": "Episodio 11",
+            "time": "16:09",
+            "timestamp": 1797692940000,
+            "scheduledTimestamp": 1797692940000,
+            "releaseState": "released",
+            "isReleased": true,
+            "status": "Uscito",
+            "scope": "episode",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "19 dic",
+            "targetWeekLabel": "Settimana 14 dic – 20 dic",
+            "targetTimestamp": 1797697800000,
+            "expiresAt": 1797807600000
+          }
+        }
+      }
+    },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
-    "editedUnscheduledItems": {}
+    "editedUnscheduledItems": {},
+    "nextRelease": {
+      "title": "Vertex Force",
+      "jtitle": "Vertex Force",
+      "slug": "vertex-force.9NQVh",
+      "episodeNum": "12",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsnHDMMRwtCVw0G.jpg",
+      "episode": "Episodio 12",
+      "timeLabel": "Oggi · 18:30",
+      "timestamp": 1797701400000,
+      "dayKey": "sat",
+      "status": "Alle 18:30",
+      "isReleased": false,
+      "releaseState": "upcoming",
+      "autoComputed": true,
+      "scope": "episode",
+      "targetWeekLabel": "Settimana 14 dic – 20 dic",
+      "targetEpisodeNum": "12",
+      "expiresAt": 1797807600000
+    }
   },
   "changelog": [
+    {
+      "id": "1797696384020-rgtij",
+      "timestamp": "2026-12-19T16:06:23.960Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
+    },
     {
       "id": "1797696193319-jrsx1",
       "timestamp": "2026-12-19T16:03:13.288Z",
@@ -89793,12 +89842,6 @@
       "timestamp": "2026-12-19T02:39:09.551Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1797647145925-hkyv9",
-      "timestamp": "2026-12-19T02:25:45.890Z",
-      "section": "settings",
-      "summary": "Selezionata palette natalizia: Rosso Velluto"
     }
   ]
 }
