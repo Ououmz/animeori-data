@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 698,
-  "updatedAt": "2026-12-19T15:29:01.377Z",
+  "version": 699,
+  "updatedAt": "2026-12-19T15:29:15.582Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:29:01.377Z"
+    "calendar": "2026-12-19T15:29:15.582Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89501,6 +89501,12 @@
   },
   "changelog": [
     {
+      "id": "1797694155615-inxxt",
+      "timestamp": "2026-12-19T15:29:15.582Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
+    },
+    {
       "id": "1797694141412-dwtpu",
       "timestamp": "2026-12-19T15:29:01.377Z",
       "section": "calendar",
@@ -89793,12 +89799,6 @@
       "timestamp": "2026-12-19T01:56:32.786Z",
       "section": "settings",
       "summary": "Restore Christmas OFF"
-    },
-    {
-      "id": "1797645386650-mzghx",
-      "timestamp": "2026-12-19T01:56:26.611Z",
-      "section": "settings",
-      "summary": "Test Christmas ON"
     }
   ]
 }
