@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 676,
-  "updatedAt": "2026-12-19T03:12:51.033Z",
+  "version": 677,
+  "updatedAt": "2026-12-19T03:38:13.402Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T03:12:51.033Z",
+    "settings": "2026-12-19T03:38:13.402Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -17,7 +17,7 @@
     "announcementLink": "",
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797651493439-1jsl8",
+      "timestamp": "2026-12-19T03:38:13.402Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1797649971074-68xqy",
       "timestamp": "2026-12-19T03:12:51.033Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-12T18:28:12.248Z",
       "section": "calendar",
       "summary": "Rimosso \"Magical Explorer\" dal calendario (SAT)"
-    },
-    {
-      "id": "1797100072952-iouwa",
-      "timestamp": "2026-12-12T18:27:52.892Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Magical Explorerttt\" (solo questa settimana)"
     }
   ]
 }
