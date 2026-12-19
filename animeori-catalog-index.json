@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:48:06.168Z",
+  "fetchedAt": "2026-12-19T01:48:29.387Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -124765,10 +124765,6 @@
       "slug": "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkzDwEWRwtCVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "7.83",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Drammatico",
@@ -124784,10 +124780,6 @@
       "slug": "tank-chair-ita.hnz4o",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYERYCDIBRxFcVw.jpg",
       "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "6.72",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Superpoteri"
@@ -124876,6 +124868,10 @@
       "slug": "super-cube-ita.keAcA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFQHlU9RwtCVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "In corso",
+      "rating": "6.96",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -124889,6 +124885,10 @@
       "slug": "the-all-devouring-whale-homecoming-ita.ZPe5V",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkrGjAARwtCVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "In corso",
+      "rating": "6.63",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Fantasy"
@@ -125999,6 +125999,43 @@
       "isDub": false
     },
     {
+      "title": "Yoroi-Shinden Samurai Troopers (ITA)",
+      "jtitle": "Yoroi Shin Den Samurai Troopers (ITA)",
+      "slug": "yoroi-shinden-samurai-troopers-ita.GsEcb",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAVfDyY0RxFcVw.jpg",
+      "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "4.25",
+      "episodesInfo": "In corso",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Samurai",
+        "Sci-Fi"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "Rent-a-Girlfriend 5 (ITA)",
+      "jtitle": "Kanojo, Okarishimasu 5 (ITA)",
+      "slug": "rent-a-girlfriend-5-ita.h6fHH",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAoGKQkMRwtCVw.jpg",
+      "type": "TV",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "4.90",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Commedia",
+        "Romantico",
+        "Scolastico",
+        "Sentimentale",
+        "Shounen"
+      ],
+      "isDub": true
+    },
+    {
       "title": "False Memory (2026)",
       "jtitle": "Jiyi Guanli Ju (2026)",
       "slug": "false-memory-2026.NdVef",
@@ -126196,50 +126233,13 @@
       "type": "ONA",
       "year": "2026",
       "status": "In corso",
-      "rating": "5.91",
+      "rating": "5.87",
       "episodesInfo": "In corso",
       "genres": [
         "Soprannaturale",
         "Vampiri"
       ],
       "isDub": false
-    },
-    {
-      "title": "Rent-a-Girlfriend 5 (ITA)",
-      "jtitle": "Kanojo, Okarishimasu 5 (ITA)",
-      "slug": "rent-a-girlfriend-5-ita.h6fHH",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAoGKQkMRwtCVw.jpg",
-      "type": "TV",
-      "year": "2026",
-      "status": "Finito",
-      "rating": "0.00",
-      "episodesInfo": "Finito",
-      "genres": [
-        "Commedia",
-        "Romantico",
-        "Scolastico",
-        "Sentimentale",
-        "Shounen"
-      ],
-      "isDub": true
-    },
-    {
-      "title": "Yoroi-Shinden Samurai Troopers (ITA)",
-      "jtitle": "Yoroi Shin Den Samurai Troopers (ITA)",
-      "slug": "yoroi-shinden-samurai-troopers-ita.GsEcb",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAVfDyY0RxFcVw.jpg",
-      "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "0.00",
-      "episodesInfo": "In corso",
-      "genres": [
-        "Avventura",
-        "Azione",
-        "Samurai",
-        "Sci-Fi"
-      ],
-      "isDub": true
     }
   ]
 }
