@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 697,
-  "updatedAt": "2026-12-19T15:27:56.573Z",
+  "version": 698,
+  "updatedAt": "2026-12-19T15:29:01.377Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:27:56.573Z"
+    "calendar": "2026-12-19T15:29:01.377Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,31 +89494,18 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "sat": {
-        "hiddenSlugs": [
-          "im-looking-for-zombie.PuzK7"
-        ],
-        "hiddenEntries": {
-          "im-looking-for-zombie.PuzK7": {
-            "scope": "episode",
-            "targetEpisodeNum": "12",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "19 dic",
-            "targetWeekLabel": "Settimana 14 dic – 20 dic",
-            "targetTimestamp": 1797697800000,
-            "expiresAt": 1797807600000
-          }
-        },
-        "addedItems": [],
-        "editedItems": {}
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797694141412-dwtpu",
+      "timestamp": "2026-12-19T15:29:01.377Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
+    },
     {
       "id": "1797694076620-rbhf4",
       "timestamp": "2026-12-19T15:27:56.573Z",
@@ -89812,12 +89799,6 @@
       "timestamp": "2026-12-19T01:56:26.611Z",
       "section": "settings",
       "summary": "Test Christmas ON"
-    },
-    {
-      "id": "1797420997283-6a2em",
-      "timestamp": "2026-12-16T11:36:37.246Z",
-      "section": "anime",
-      "summary": "Ripristinati valori originali per \"urusei-yatsura-haru-da-tobidase.IqlRoC\""
     }
   ]
 }
