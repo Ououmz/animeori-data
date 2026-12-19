@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 710,
-  "updatedAt": "2026-12-19T16:02:51.513Z",
+  "version": 711,
+  "updatedAt": "2026-12-19T16:03:03.089Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T16:02:51.513Z"
+    "calendar": "2026-12-19T16:03:03.089Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,12 +89494,51 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "sat": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [],
+        "editedItems": {
+          "im-looking-for-zombie.PuzK7": {
+            "time": "23:30",
+            "scope": "episode",
+            "targetEpisodeNum": "12",
+            "expiresAt": 1797782582879
+          }
+        }
+      }
+    },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
-    "editedUnscheduledItems": {}
+    "editedUnscheduledItems": {},
+    "nextRelease": {
+      "title": "Vertex Force",
+      "jtitle": "Vertex Force",
+      "slug": "vertex-force.9NQVh",
+      "episodeNum": "12",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEsnHDMMRwtCVw0G.jpg",
+      "episode": "Episodio 12",
+      "timeLabel": "Oggi · 18:30",
+      "timestamp": 1797701400000,
+      "dayKey": "sat",
+      "status": "Alle 18:30",
+      "isReleased": false,
+      "releaseState": "upcoming",
+      "autoComputed": true,
+      "scope": "episode",
+      "targetWeekLabel": "Settimana 14 dic – 20 dic",
+      "targetEpisodeNum": "12",
+      "expiresAt": 1797807600000
+    }
   },
   "changelog": [
+    {
+      "id": "1797696183139-efono",
+      "timestamp": "2026-12-19T16:03:03.089Z",
+      "section": "calendar",
+      "summary": "Test sync nextRelease"
+    },
     {
       "id": "1797696171562-4hzq2",
       "timestamp": "2026-12-19T16:02:51.513Z",
@@ -89793,12 +89832,6 @@
       "timestamp": "2026-12-19T02:24:46.425Z",
       "section": "settings",
       "summary": "Selezionata palette natalizia: Abete Nordico"
-    },
-    {
-      "id": "1797645686404-wfyft",
-      "timestamp": "2026-12-19T02:01:26.376Z",
-      "section": "settings",
-      "summary": "Attivato effetto neve"
     }
   ]
 }
