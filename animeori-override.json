@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 701,
-  "updatedAt": "2026-12-19T15:40:48.179Z",
+  "version": 702,
+  "updatedAt": "2026-12-19T15:41:07.498Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T15:22:10.575Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-19T15:40:48.179Z"
+    "calendar": "2026-12-19T15:41:07.498Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,7 +89494,31 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "sat": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [],
+        "editedItems": {
+          "im-looking-for-zombie.PuzK7": {
+            "episode": "Episodio 11",
+            "time": "16:09",
+            "timestamp": 1797692940000,
+            "scheduledTimestamp": 1797692940000,
+            "releaseState": "released",
+            "isReleased": true,
+            "status": "Uscito",
+            "scope": "episode",
+            "targetEpisodeNum": "12",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "19 dic",
+            "targetWeekLabel": "Settimana 14 dic – 20 dic",
+            "targetTimestamp": 1797697800000,
+            "expiresAt": 1797807600000
+          }
+        }
+      }
+    },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {},
@@ -89509,6 +89533,12 @@
     }
   },
   "changelog": [
+    {
+      "id": "1797694867546-3rnt5",
+      "timestamp": "2026-12-19T15:41:07.498Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
+    },
     {
       "id": "1797694848227-xqz1c",
       "timestamp": "2026-12-19T15:40:48.179Z",
@@ -89802,12 +89832,6 @@
       "timestamp": "2026-12-19T02:00:31.550Z",
       "section": "settings",
       "summary": "Aggiornato messaggio ed effetti Christmas Version"
-    },
-    {
-      "id": "1797645617263-xv1fx",
-      "timestamp": "2026-12-19T02:00:17.229Z",
-      "section": "settings",
-      "summary": "Selezionata palette natalizia: Rosso Velluto"
     }
   ]
 }
