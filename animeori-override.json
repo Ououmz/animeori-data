@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 687,
-  "updatedAt": "2026-12-19T15:00:06.235Z",
+  "version": 688,
+  "updatedAt": "2026-12-19T15:00:19.374Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-19T15:00:06.235Z",
+    "settings": "2026-12-19T15:00:19.374Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-18T02:31:54.524Z"
@@ -17,7 +17,7 @@
     "announcementLink": "",
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89327,6 +89327,12 @@
   },
   "changelog": [
     {
+      "id": "1797692419416-818bv",
+      "timestamp": "2026-12-19T15:00:19.374Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1797692406265-24ipk",
       "timestamp": "2026-12-19T15:00:06.235Z",
       "section": "settings",
@@ -89619,12 +89625,6 @@
       "timestamp": "2026-12-15T12:39:14.417Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
-    },
-    {
-      "id": "1797338268636-hbmbj",
-      "timestamp": "2026-12-15T12:37:48.603Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" (solo questa settimana)"
     }
   ]
 }
