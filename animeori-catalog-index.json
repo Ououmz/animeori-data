@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T16:17:16.526Z",
+  "fetchedAt": "2026-12-20T16:28:45.719Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -124868,6 +124868,10 @@
       "slug": "super-cube-ita.keAcA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFQHlU9RwtCVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "In corso",
+      "rating": "6.96",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -124881,6 +124885,10 @@
       "slug": "the-all-devouring-whale-homecoming-ita.ZPe5V",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkrGjAARwtCVw.jpg",
       "type": "ONA",
+      "year": "2025",
+      "status": "In corso",
+      "rating": "6.66",
+      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Fantasy"
@@ -125996,6 +126004,10 @@
       "slug": "yoroi-shinden-samurai-troopers-ita.GsEcb",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYAVfDyY0RxFcVw.jpg",
       "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "6.10",
+      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -126228,6 +126240,25 @@
         "Vampiri"
       ],
       "isDub": false
+    },
+    {
+      "title": "The One Piece (ITA)",
+      "jtitle": "The One Piece (ITA)",
+      "slug": "the-one-piece-ita.20M9t",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBAnASQCRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Commedia",
+        "Fantasy",
+        "Shounen"
+      ],
+      "isDub": true
     }
   ]
 }
