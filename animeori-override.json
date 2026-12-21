@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 722,
-  "updatedAt": "2026-12-20T23:00:10.471Z",
+  "version": 723,
+  "updatedAt": "2026-12-21T18:45:17.758Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T17:41:50.223Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-20T23:00:10.471Z"
+    "calendar": "2026-12-21T18:45:17.758Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89494,12 +89494,39 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "fri": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [],
+        "editedItems": {
+          "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
+            "time": "17:30",
+            "timestamp": 1798216200000,
+            "scheduledTimestamp": 1798216200000,
+            "status": "Alle 17:30",
+            "scope": "episode",
+            "targetEpisodeNum": "13",
+            "targetEpisode": "Episodio 13",
+            "targetDateLabel": "25 dic",
+            "targetWeekLabel": "Settimana 21 dic – 27 dic",
+            "targetTimestamp": 1798187400000,
+            "expiresAt": 1798412400000
+          }
+        }
+      }
+    },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797878717802-eapxs",
+      "timestamp": "2026-12-21T18:45:17.758Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" (solo questa settimana)"
+    },
     {
       "id": "1797702110261-vxfjp",
       "timestamp": "2026-12-19T17:41:50.223Z",
@@ -89793,12 +89820,6 @@
       "timestamp": "2026-12-19T03:03:08.955Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1797649382682-kjpie",
-      "timestamp": "2026-12-19T03:03:02.646Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
