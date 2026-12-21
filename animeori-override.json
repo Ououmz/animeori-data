@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 724,
-  "updatedAt": "2026-12-21T18:45:40.094Z",
+  "version": 725,
+  "updatedAt": "2026-12-21T18:47:59.950Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T17:41:50.223Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-21T18:45:40.094Z"
+    "calendar": "2026-12-21T18:47:59.950Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89497,7 +89497,6 @@
     "days": {
       "fri": {
         "hiddenSlugs": [],
-        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
@@ -89527,6 +89526,33 @@
             "expiresAt": 1798412400000
           }
         }
+      },
+      "sat": {
+        "hiddenSlugs": [],
+        "addedItems": [
+          {
+            "time": "17:30",
+            "timestamp": 1798302600000,
+            "scheduledTimestamp": 1798302600000,
+            "title": "#I'm Looking For a Zombie",
+            "slug": "im-looking-for-zombie.PuzK7",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg",
+            "episode": "Episodio 12",
+            "tags": [
+              "SUB"
+            ],
+            "status": "Programmato",
+            "isReleased": false,
+            "releaseState": "upcoming",
+            "scope": "episode",
+            "targetEpisode": "Episodio 12",
+            "targetDateLabel": "26 dic",
+            "targetWeekLabel": "Settimana 21 dic – 27 dic",
+            "targetTimestamp": 1798302600000,
+            "expiresAt": 1798412400000
+          }
+        ],
+        "editedItems": {}
       }
     },
     "hiddenUnscheduledSlugs": [],
@@ -89534,6 +89560,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1797878879991-bqxap",
+      "timestamp": "2026-12-21T18:47:59.950Z",
+      "section": "calendar",
+      "summary": "Aggiunto \"#I'm Looking For a Zombie\" (Episodio 12) al giorno SAT"
+    },
     {
       "id": "1797878740143-ait7o",
       "timestamp": "2026-12-21T18:45:40.094Z",
@@ -89827,12 +89859,6 @@
       "timestamp": "2026-12-19T03:05:31.671Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1797649479711-1i5qd",
-      "timestamp": "2026-12-19T03:04:39.680Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
