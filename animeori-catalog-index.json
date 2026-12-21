@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T16:28:45.719Z",
+  "fetchedAt": "2026-12-21T15:28:51.493Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126254,6 +126254,24 @@
       "genres": [
         "Avventura",
         "Azione",
+        "Commedia",
+        "Fantasy",
+        "Shounen"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni (ITA)",
+      "jtitle": "One Piece 3D2Y: Ace no shi wo Koete! Luffy Nakama Tono Chikai (ITA)",
+      "slug": "one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAFBwgVRwtCVw.jpg",
+      "type": "Special",
+      "year": "2014",
+      "status": "Finito",
+      "rating": "3.00",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Avventura",
         "Commedia",
         "Fantasy",
         "Shounen"
