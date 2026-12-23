@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T15:28:51.493Z",
+  "fetchedAt": "2026-12-23T12:58:50.800Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126275,6 +126275,30 @@
         "Commedia",
         "Fantasy",
         "Shounen"
+      ],
+      "isDub": true
+    },
+    {
+      "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
+      "jtitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
+      "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRYdSYMRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "0.00",
+      "episodesInfo": "In corso",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Commedia",
+        "Fantasy",
+        "Isekai",
+        "Magia",
+        "Mistero",
+        "Scolastico",
+        "Shounen",
+        "Soprannaturale"
       ],
       "isDub": true
     }
