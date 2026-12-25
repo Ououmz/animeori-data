@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 734,
-  "updatedAt": "2026-12-25T11:56:49.418Z",
+  "version": 735,
+  "updatedAt": "2026-12-25T17:49:44.062Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T17:41:50.223Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-25T11:56:49.418Z"
+    "calendar": "2026-12-25T17:49:44.062Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89550,46 +89550,8 @@
   },
   "calendarOverrides": {
     "days": {
-      "fri": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "tokyo-revengers-war-of-the-three-titan-arc.kZBdr": {
-            "time": "17:30",
-            "timestamp": 1798216200000,
-            "scheduledTimestamp": 1798216200000,
-            "releaseState": "upcoming",
-            "isReleased": false,
-            "status": "Alle 17:30",
-            "scope": "episode",
-            "targetEpisodeNum": "13",
-            "targetEpisode": "Episodio 13",
-            "targetDateLabel": "25 dic",
-            "targetWeekLabel": "Settimana 21 dic – 27 dic",
-            "targetTimestamp": 1798187400000,
-            "expiresAt": 1798412400000
-          },
-          "tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb": {
-            "time": "17:35",
-            "timestamp": 1798216500000,
-            "scheduledTimestamp": 1798216500000,
-            "releaseState": "upcoming",
-            "isReleased": false,
-            "status": "Alle 17:35",
-            "scope": "episode",
-            "targetEpisodeNum": "13",
-            "targetEpisode": "Episodio 13",
-            "targetDateLabel": "25 dic",
-            "targetWeekLabel": "Settimana 21 dic – 27 dic",
-            "targetTimestamp": 1798187700000,
-            "expiresAt": 1798412400000
-          }
-        }
-      },
       "sat": {
         "hiddenSlugs": [],
-        "hiddenEntries": {},
         "addedItems": [
           {
             "time": "17:30",
