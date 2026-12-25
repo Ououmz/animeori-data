@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T18:33:46.274Z",
+  "fetchedAt": "2026-12-25T00:18:50.226Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126319,6 +126319,23 @@
         "Slice of Life"
       ],
       "isDub": true
+    },
+    {
+      "title": "Touhai: Ura Rate Mahjong Touhairoku",
+      "jtitle": "Touhai: Ura Rate Mahjong Touhairoku",
+      "slug": "touhai-ura-rate-mahjong-touhairoku.2Ib1T",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAgL1QwRwtCVw.jpg",
+      "type": "TV",
+      "year": "2024",
+      "status": "In corso",
+      "rating": "0.00",
+      "episodesInfo": "In corso",
+      "genres": [
+        "Drammatico",
+        "Psicologico",
+        "Seinen"
+      ],
+      "isDub": false
     }
   ]
 }
