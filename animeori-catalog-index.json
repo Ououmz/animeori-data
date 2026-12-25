@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:28:51.786Z",
+  "fetchedAt": "2026-12-25T00:33:50.360Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126356,6 +126356,26 @@
         "Soprannaturale"
       ],
       "isDub": false
+    },
+    {
+      "title": "Grotesqqque (ITA)",
+      "jtitle": "Grotesqqque (ITA)",
+      "slug": "grotesqqque-ita.JbDB2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYNIQxXRwtCVw.jpg",
+      "type": "Movie",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "0.00",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Drammatico",
+        "Sci-Fi",
+        "Slice of Life",
+        "Soprannaturale"
+      ],
+      "isDub": true
     }
   ]
 }
