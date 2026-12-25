@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 730,
-  "updatedAt": "2026-12-22T16:04:31.613Z",
+  "version": 731,
+  "updatedAt": "2026-12-25T00:18:57.731Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T17:41:50.223Z",
     "hero": "2026-12-16T11:36:21.141Z",
@@ -79137,6 +79137,26 @@
         "Shin no Seijo banished"
       ],
       "updatedAt": "2026-12-19T15:27:00.195Z"
+    },
+    "touhai ura rate mahjong touhairoku": {
+      "key": "touhai ura rate mahjong touhairoku",
+      "title": "Touhai: Ura Rate Mahjong Touhairoku",
+      "jtitle": "Touhai: Ura Rate Mahjong Touhairoku",
+      "aliases": [
+        "Touhai",
+        "Touhai Ura Rate Mahjong",
+        "Touhairoku",
+        "Tohai",
+        "Toohai Ura Rate",
+        "Touhai anime",
+        "Touhai mahjong anime",
+        "Tohai Ura Rate Mahjong Touhairoku",
+        "Touhai UraRate",
+        "Touhai Raito Mahjong",
+        "Tohai Ura Rate Mahjong",
+        "Touhai ura rate"
+      ],
+      "updatedAt": "2026-12-25T00:18:57.731Z"
     }
   },
   "searchIndex": {},
