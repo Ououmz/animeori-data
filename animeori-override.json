@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 731,
-  "updatedAt": "2026-12-25T00:18:57.731Z",
+  "version": 732,
+  "updatedAt": "2026-12-25T00:33:53.994Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T17:41:50.223Z",
     "hero": "2026-12-16T11:36:21.141Z",
@@ -79157,6 +79157,25 @@
         "Touhai ura rate"
       ],
       "updatedAt": "2026-12-25T00:18:57.731Z"
+    },
+    "grotesqqque": {
+      "key": "grotesqqque",
+      "title": "Grotesqqque",
+      "jtitle": "Grotesqqque",
+      "aliases": [
+        "Grotesque",
+        "Grottesque",
+        "Grotesqe",
+        "Grotesque anime",
+        "Grotesqq",
+        "Grotte sque",
+        "Grotesk",
+        "Grotesche",
+        "Grottesqqque",
+        "Grotesq",
+        "Serie Grotesqqque"
+      ],
+      "updatedAt": "2026-12-25T00:33:53.993Z"
     }
   },
   "searchIndex": {},
