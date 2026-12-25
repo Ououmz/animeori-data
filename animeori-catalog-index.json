@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:18:50.391Z",
+  "fetchedAt": "2026-12-25T00:28:51.786Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126334,6 +126334,26 @@
         "Drammatico",
         "Psicologico",
         "Seinen"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Grotesqqque",
+      "jtitle": "Grotesqqque",
+      "slug": "grotesqqque.Tdli3",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYNIQxXRwtCVw.jpg",
+      "type": "Movie",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "0.00",
+      "episodesInfo": "Finito",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Drammatico",
+        "Sci-Fi",
+        "Slice of Life",
+        "Soprannaturale"
       ],
       "isDub": false
     }
