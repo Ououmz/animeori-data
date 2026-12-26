@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 735,
-  "updatedAt": "2026-12-25T17:49:44.062Z",
+  "version": 736,
+  "updatedAt": "2026-12-26T15:39:41.593Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T17:41:50.223Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-25T17:49:44.062Z"
+    "calendar": "2026-12-26T15:39:41.593Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89552,24 +89552,25 @@
     "days": {
       "sat": {
         "hiddenSlugs": [],
+        "hiddenEntries": {},
         "addedItems": [
           {
-            "time": "17:30",
-            "timestamp": 1798302600000,
-            "scheduledTimestamp": 1798302600000,
+            "time": "16:11",
+            "timestamp": 1798297860000,
+            "scheduledTimestamp": 1798297860000,
             "title": "#I'm Looking For a Zombie",
             "slug": "im-looking-for-zombie.PuzK7",
             "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg",
             "episode": "Episodio 12",
             "tags": [],
-            "status": "Programmato",
-            "isReleased": false,
-            "releaseState": "upcoming",
+            "status": "Uscito",
+            "isReleased": true,
+            "releaseState": "released",
             "scope": "episode",
             "targetEpisode": "Episodio 12",
             "targetDateLabel": "26 dic",
             "targetWeekLabel": "Settimana 21 dic – 27 dic",
-            "targetTimestamp": 1798302600000,
+            "targetTimestamp": 1798297860000,
             "expiresAt": 1798412400000
           }
         ],
@@ -89581,6 +89582,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798299581628-gkfmm",
+      "timestamp": "2026-12-26T15:39:41.593Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
+    },
     {
       "id": "1798199809462-9s10x",
       "timestamp": "2026-12-25T11:56:49.418Z",
@@ -89874,12 +89881,6 @@
       "timestamp": "2026-12-19T03:47:18.621Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1797651493439-1jsl8",
-      "timestamp": "2026-12-19T03:38:13.402Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
