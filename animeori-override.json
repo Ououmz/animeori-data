@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 736,
-  "updatedAt": "2026-12-26T15:39:41.593Z",
+  "version": 737,
+  "updatedAt": "2026-12-27T04:36:23.540Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-19T17:41:50.223Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-26T15:39:41.593Z"
+    "calendar": "2026-12-27T04:36:23.540Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89549,34 +89549,7 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "sat": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [
-          {
-            "time": "16:11",
-            "timestamp": 1798297860000,
-            "scheduledTimestamp": 1798297860000,
-            "title": "#I'm Looking For a Zombie",
-            "slug": "im-looking-for-zombie.PuzK7",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCIcNy5TRwtCVw.jpg",
-            "episode": "Episodio 12",
-            "tags": [],
-            "status": "Uscito",
-            "isReleased": true,
-            "releaseState": "released",
-            "scope": "episode",
-            "targetEpisode": "Episodio 12",
-            "targetDateLabel": "26 dic",
-            "targetWeekLabel": "Settimana 21 dic – 27 dic",
-            "targetTimestamp": 1798297860000,
-            "expiresAt": 1798412400000
-          }
-        ],
-        "editedItems": {}
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
