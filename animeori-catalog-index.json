@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:33:50.360Z",
+  "fetchedAt": "2026-12-27T04:36:28.171Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -124868,10 +124868,6 @@
       "slug": "super-cube-ita.keAcA",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEFQHlU9RwtCVw.jpg",
       "type": "ONA",
-      "year": "2025",
-      "status": "In corso",
-      "rating": "6.96",
-      "episodesInfo": "In corso",
       "genres": [
         "Avventura",
         "Azione",
@@ -124885,10 +124881,6 @@
       "slug": "the-all-devouring-whale-homecoming-ita.ZPe5V",
       "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBkrGjAARwtCVw.jpg",
       "type": "ONA",
-      "year": "2025",
-      "status": "In corso",
-      "rating": "6.66",
-      "episodesInfo": "In corso",
       "genres": [
         "Azione",
         "Fantasy"
@@ -126006,7 +125998,7 @@
       "type": "TV",
       "year": "2026",
       "status": "In corso",
-      "rating": "6.10",
+      "rating": "6.79",
       "episodesInfo": "In corso",
       "genres": [
         "Avventura",
@@ -126242,39 +126234,77 @@
       "isDub": false
     },
     {
-      "title": "The One Piece (ITA)",
-      "jtitle": "The One Piece (ITA)",
-      "slug": "the-one-piece-ita.20M9t",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBAnASQCRwtCVw.jpg",
-      "type": "ONA",
-      "year": "2027",
-      "status": "Non rilasciato",
-      "rating": "N/A",
-      "episodesInfo": "Non rilasciato",
+      "title": "Grotesqqque (ITA)",
+      "jtitle": "Grotesqqque (ITA)",
+      "slug": "grotesqqque-ita.JbDB2",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYNIQxXRwtCVw.jpg",
+      "type": "Movie",
+      "year": "2026",
+      "status": "Finito",
+      "rating": "6.55",
+      "episodesInfo": "Finito",
       "genres": [
-        "Avventura",
         "Azione",
         "Commedia",
-        "Fantasy",
-        "Shounen"
+        "Drammatico",
+        "Sci-Fi",
+        "Slice of Life",
+        "Soprannaturale"
       ],
       "isDub": true
     },
     {
-      "title": "One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni (ITA)",
-      "jtitle": "One Piece 3D2Y: Ace no shi wo Koete! Luffy Nakama Tono Chikai (ITA)",
-      "slug": "one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAFBwgVRwtCVw.jpg",
-      "type": "Special",
-      "year": "2014",
+      "title": "Grotesqqque",
+      "jtitle": "Grotesqqque",
+      "slug": "grotesqqque.Tdli3",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYNIQxXRwtCVw.jpg",
+      "type": "Movie",
+      "year": "2026",
       "status": "Finito",
-      "rating": "3.00",
+      "rating": "7.29",
       "episodesInfo": "Finito",
       "genres": [
-        "Avventura",
+        "Azione",
         "Commedia",
+        "Drammatico",
+        "Sci-Fi",
+        "Slice of Life",
+        "Soprannaturale"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Touhai: Ura Rate Mahjong Touhairoku",
+      "jtitle": "Touhai: Ura Rate Mahjong Touhairoku",
+      "slug": "touhai-ura-rate-mahjong-touhairoku.2Ib1T",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAgL1QwRwtCVw.jpg",
+      "type": "TV",
+      "year": "2024",
+      "status": "In corso",
+      "rating": "6.09",
+      "episodesInfo": "In corso",
+      "genres": [
+        "Drammatico",
+        "Psicologico",
+        "Seinen"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Farming Life in Another World 2 (ITA)",
+      "jtitle": "Isekai Nonbiri Nouka 2 (ITA)",
+      "slug": "farming-life-in-another-world-2-ita.xeeJy",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCE_eDJURwtCVw.jpg",
+      "type": "TV",
+      "year": "2026",
+      "status": "In corso",
+      "rating": "7.97",
+      "episodesInfo": "In corso",
+      "genres": [
+        "Avventura",
         "Fantasy",
-        "Shounen"
+        "Isekai",
+        "Slice of Life"
       ],
       "isDub": true
     },
@@ -126282,11 +126312,11 @@
       "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
       "jtitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
       "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRYdSYMRwtCVw.jpg",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEELIxwxRwtCVw.jpg",
       "type": "ONA",
       "year": "2026",
       "status": "In corso",
-      "rating": "0.00",
+      "rating": "5.80",
       "episodesInfo": "In corso",
       "genres": [
         "Avventura",
@@ -126303,77 +126333,39 @@
       "isDub": true
     },
     {
-      "title": "Farming Life in Another World 2 (ITA)",
-      "jtitle": "Isekai Nonbiri Nouka 2 (ITA)",
-      "slug": "farming-life-in-another-world-2-ita.xeeJy",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCE_eDJURwtCVw.jpg",
-      "type": "TV",
-      "year": "2026",
-      "status": "In corso",
-      "rating": "0.00",
-      "episodesInfo": "In corso",
+      "title": "One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni (ITA)",
+      "jtitle": "One Piece 3D2Y: Ace no shi wo Koete! Luffy Nakama Tono Chikai (ITA)",
+      "slug": "one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAFBwgVRwtCVw.jpg",
+      "type": "Special",
+      "year": "2014",
+      "status": "Finito",
+      "rating": "6.68",
+      "episodesInfo": "Finito",
       "genres": [
         "Avventura",
+        "Commedia",
         "Fantasy",
-        "Isekai",
-        "Slice of Life"
+        "Shounen"
       ],
       "isDub": true
     },
     {
-      "title": "Touhai: Ura Rate Mahjong Touhairoku",
-      "jtitle": "Touhai: Ura Rate Mahjong Touhairoku",
-      "slug": "touhai-ura-rate-mahjong-touhairoku.2Ib1T",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEAgL1QwRwtCVw.jpg",
-      "type": "TV",
-      "year": "2024",
-      "status": "In corso",
-      "rating": "0.00",
-      "episodesInfo": "In corso",
+      "title": "The One Piece (ITA)",
+      "jtitle": "The One Piece (ITA)",
+      "slug": "the-one-piece-ita.20M9t",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYBAnASQCRwtCVw.jpg",
+      "type": "ONA",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
       "genres": [
-        "Drammatico",
-        "Psicologico",
-        "Seinen"
-      ],
-      "isDub": false
-    },
-    {
-      "title": "Grotesqqque",
-      "jtitle": "Grotesqqque",
-      "slug": "grotesqqque.Tdli3",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYNIQxXRwtCVw.jpg",
-      "type": "Movie",
-      "year": "2026",
-      "status": "Finito",
-      "rating": "0.00",
-      "episodesInfo": "Finito",
-      "genres": [
+        "Avventura",
         "Azione",
         "Commedia",
-        "Drammatico",
-        "Sci-Fi",
-        "Slice of Life",
-        "Soprannaturale"
-      ],
-      "isDub": false
-    },
-    {
-      "title": "Grotesqqque (ITA)",
-      "jtitle": "Grotesqqque (ITA)",
-      "slug": "grotesqqque-ita.JbDB2",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYNIQxXRwtCVw.jpg",
-      "type": "Movie",
-      "year": "2026",
-      "status": "Finito",
-      "rating": "0.00",
-      "episodesInfo": "Finito",
-      "genres": [
-        "Azione",
-        "Commedia",
-        "Drammatico",
-        "Sci-Fi",
-        "Slice of Life",
-        "Soprannaturale"
+        "Fantasy",
+        "Shounen"
       ],
       "isDub": true
     }
