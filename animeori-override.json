@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 749,
-  "updatedAt": "2026-12-28T23:43:23.896Z",
+  "version": 750,
+  "updatedAt": "2026-12-28T23:45:54.907Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-28T23:43:23.896Z",
     "hero": "2026-12-16T11:36:21.141Z",
@@ -3506,9 +3506,10 @@
         "Cusuriya no Hitorigoto 3",
         "Kusuriya no Itorigoto 3",
         "The Apotecary Diaries 3",
-        "Maomao 3"
+        "Maomao 3",
+        "Kusuriya no Hitorigoto 2nd Season"
       ],
-      "updatedAt": "2026-12-06T02:11:12.179Z"
+      "updatedAt": "2026-12-28T23:45:54.907Z"
     },
     "the exiled heavy knight knows how to game the system": {
       "key": "the exiled heavy knight knows how to game the system",
@@ -89557,6 +89558,12 @@
   },
   "changelog": [
     {
+      "id": "1798501554950-u8j31",
+      "timestamp": "2026-12-28T23:45:54.907Z",
+      "section": "anime",
+      "summary": "Aggiornati 21 alias per la serie \"The Apothecary Diaries\""
+    },
+    {
       "id": "1798501403926-uu1db",
       "timestamp": "2026-12-28T23:43:23.896Z",
       "section": "settings",
@@ -89849,12 +89856,6 @@
       "timestamp": "2026-12-19T15:22:10.575Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1797692481075-302hd",
-      "timestamp": "2026-12-19T15:01:21.032Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
