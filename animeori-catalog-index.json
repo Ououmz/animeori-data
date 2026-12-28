@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T03:24:51.538Z",
+  "fetchedAt": "2026-12-28T20:37:55.006Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126368,6 +126368,16 @@
         "Vampiri"
       ],
       "isDub": false
+    },
+    {
+      "title": "Sakamoto Days 2 (ITA)",
+      "jtitle": "Sakamoto Days 2 (ITA)",
+      "slug": "sakamoto-days-2-ita.eiYti",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEUuGzQcRwtCVw.jpg",
+      "type": "TV",
+      "status": "Non rilasciato",
+      "episodesInfo": "Non rilasciato",
+      "isDub": true
     }
   ]
 }
