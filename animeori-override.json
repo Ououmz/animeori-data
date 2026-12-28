@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 741,
-  "updatedAt": "2026-12-28T03:39:38.390Z",
+  "version": 742,
+  "updatedAt": "2026-12-28T03:47:32.985Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-28T03:39:38.390Z",
+    "settings": "2026-12-28T03:47:32.985Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -15,7 +15,7 @@
     "announcementText": "",
     "announcementVariant": "info",
     "announcementLink": "",
-    "maintenanceMode": false,
+    "maintenanceMode": true,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
     "christmasVersion": false,
@@ -89557,6 +89557,12 @@
   },
   "changelog": [
     {
+      "id": "1798429653023-fleto",
+      "timestamp": "2026-12-28T03:47:32.985Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni banner e stato sito"
+    },
+    {
       "id": "1798429178431-fv8ug",
       "timestamp": "2026-12-28T03:39:38.390Z",
       "section": "settings",
@@ -89849,12 +89855,6 @@
       "timestamp": "2026-12-19T03:49:38.809Z",
       "section": "settings",
       "summary": "Selezionata palette natalizia: Oro Alpino"
-    },
-    {
-      "id": "1797652140947-h9wk6",
-      "timestamp": "2026-12-19T03:49:00.901Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
