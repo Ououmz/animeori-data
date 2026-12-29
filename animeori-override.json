@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 753,
-  "updatedAt": "2026-12-29T20:22:52.283Z",
+  "version": 754,
+  "updatedAt": "2026-12-29T20:23:05.820Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-29T20:22:52.283Z",
+    "settings": "2026-12-29T20:23:05.820Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89584,6 +89584,12 @@
   },
   "changelog": [
     {
+      "id": "1798575785848-apmme",
+      "timestamp": "2026-12-29T20:23:05.820Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1798575772337-z4da9",
       "timestamp": "2026-12-29T20:22:52.283Z",
       "section": "settings",
@@ -89876,12 +89882,6 @@
       "timestamp": "2026-12-19T15:27:34.584Z",
       "section": "calendar",
       "summary": "Ripristinata Prossima uscita originale"
-    },
-    {
-      "id": "1797694045919-8kxts",
-      "timestamp": "2026-12-19T15:27:25.875Z",
-      "section": "calendar",
-      "summary": "Ripristinato orario originale per \"#I'm Looking For a Zombie\""
     }
   ]
 }
