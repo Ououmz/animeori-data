@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 750,
-  "updatedAt": "2026-12-28T23:45:54.907Z",
+  "version": 751,
+  "updatedAt": "2026-12-29T17:42:56.091Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-28T23:43:23.896Z",
     "hero": "2026-12-16T11:36:21.141Z",
@@ -6516,9 +6516,35 @@
         "Nisekoy 2",
         "Nisekoi II",
         "Nise koi 2",
-        "Nisecoi 2"
+        "Nisecoi 2",
+        "Nnnnnm",
+        "Nisekoi",
+        "Nisekoi anime",
+        "Nisekoi False Love anime",
+        "Nisekoi 2",
+        "Nisekoi ova",
+        "Nise koi anime",
+        "Nisekoi ita",
+        "Nisekoi sub ita",
+        "Nise coi",
+        "Nisekoi sub",
+        "Nisekoi streaming",
+        "Nisekoi False Love sub ita",
+        "Nisekoi ep",
+        "Nisekoi episodes",
+        "Nisekoi anime series",
+        "Nisekoi story",
+        "Nisekoi manga",
+        "Nisikoi",
+        "Nisikoe",
+        "Nisekoi romance",
+        "Nisekoi comedy",
+        "Nisekoi plot",
+        "Nisekoi characters",
+        "Nisekoi all episodes",
+        "Nisekoi watch online"
       ],
-      "updatedAt": "2026-12-06T10:00:21.651Z"
+      "updatedAt": "2026-12-29T17:42:56.091Z"
     },
     "no game no life": {
       "key": "no game no life",
@@ -89558,6 +89584,12 @@
   },
   "changelog": [
     {
+      "id": "1798566176159-a79nw",
+      "timestamp": "2026-12-29T17:42:56.091Z",
+      "section": "anime",
+      "summary": "Ricerca AI memorizzata per serie (\"Nnnnnm\" -> \"Nisekoi\")"
+    },
+    {
       "id": "1798501554950-u8j31",
       "timestamp": "2026-12-28T23:45:54.907Z",
       "section": "anime",
@@ -89850,12 +89882,6 @@
       "timestamp": "2026-12-19T15:23:36.294Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
-    },
-    {
-      "id": "1797693730610-lr3sy",
-      "timestamp": "2026-12-19T15:22:10.575Z",
-      "section": "settings",
-      "summary": "Disattivata Christmas Version globale"
     }
   ]
 }
