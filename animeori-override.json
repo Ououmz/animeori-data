@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 754,
-  "updatedAt": "2026-12-29T20:23:05.820Z",
+  "version": 755,
+  "updatedAt": "2026-12-29T20:24:02.439Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-29T20:23:05.820Z",
+    "settings": "2026-12-29T20:24:02.439Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": true,
+    "christmasVersion": false,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true
@@ -89584,6 +89584,12 @@
   },
   "changelog": [
     {
+      "id": "1798575842501-hmzcx",
+      "timestamp": "2026-12-29T20:24:02.439Z",
+      "section": "settings",
+      "summary": "Disattivata Christmas Version globale"
+    },
+    {
       "id": "1798575785848-apmme",
       "timestamp": "2026-12-29T20:23:05.820Z",
       "section": "settings",
@@ -89876,12 +89882,6 @@
       "timestamp": "2026-12-19T15:27:56.573Z",
       "section": "calendar",
       "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
-    },
-    {
-      "id": "1797694054614-aitsd",
-      "timestamp": "2026-12-19T15:27:34.584Z",
-      "section": "calendar",
-      "summary": "Ripristinata Prossima uscita originale"
     }
   ]
 }
