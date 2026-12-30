@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 793,
-  "updatedAt": "2026-12-30T11:34:46.366Z",
+  "version": 794,
+  "updatedAt": "2026-12-30T11:36:38.178Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:34:46.366Z"
+    "calendar": "2026-12-30T11:36:38.178Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89598,7 +89598,27 @@
             "expiresAt": 1799017200000
           }
         },
-        "addedItems": [],
+        "addedItems": [
+          {
+            "time": "09:20",
+            "timestamp": 1798618832000,
+            "scheduledTimestamp": 1798618832000,
+            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+            "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw.F18Ch",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRYdSYMRwtCVw.jpg",
+            "episode": "Episodio 2",
+            "tags": [],
+            "status": "Uscito",
+            "isReleased": true,
+            "releaseState": "released",
+            "scope": "episode",
+            "targetEpisode": "Episodio 2",
+            "targetDateLabel": "30 dic",
+            "targetWeekLabel": "Settimana 28 dic – 3 gen",
+            "targetTimestamp": 1798618832000,
+            "expiresAt": 1799017200000
+          }
+        ],
         "editedItems": {
           "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
             "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
@@ -89622,6 +89642,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798630598222-trzsj",
+      "timestamp": "2026-12-30T11:36:38.178Z",
+      "section": "calendar",
+      "summary": "Aggiunto \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\" (Episodio 2) al giorno WED"
+    },
     {
       "id": "1798630486397-npia6",
       "timestamp": "2026-12-30T11:34:46.366Z",
@@ -89913,12 +89939,6 @@
     {
       "id": "1798429788132-d8sl0",
       "timestamp": "2026-12-28T03:49:48.094Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1798429674903-tbz6t",
-      "timestamp": "2026-12-28T03:47:54.876Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
