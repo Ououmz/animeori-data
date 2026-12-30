@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 758,
-  "updatedAt": "2026-12-30T02:35:09.025Z",
+  "version": 759,
+  "updatedAt": "2026-12-30T02:35:45.547Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:35:09.025Z",
+    "settings": "2026-12-30T02:35:45.547Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -22,7 +22,7 @@
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": false,
+    "ramadanVersion": true,
     "ramadanPalette": "midnight_emerald",
     "ramadanStars": true,
     "ramadanLanterns": true
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598145628-hl75m",
+      "timestamp": "2026-12-30T02:35:45.547Z",
+      "section": "settings",
+      "summary": "Attivata Ramadan Version globale"
+    },
+    {
       "id": "1798598109066-u2kor",
       "timestamp": "2026-12-30T02:35:09.025Z",
       "section": "settings",
@@ -89878,12 +89884,6 @@
     {
       "id": "1797694848227-xqz1c",
       "timestamp": "2026-12-19T15:40:48.179Z",
-      "section": "calendar",
-      "summary": "Aggiornate impostazioni intestazione Calendario"
-    },
-    {
-      "id": "1797694780756-pil1s",
-      "timestamp": "2026-12-19T15:39:40.707Z",
       "section": "calendar",
       "summary": "Aggiornate impostazioni intestazione Calendario"
     }
