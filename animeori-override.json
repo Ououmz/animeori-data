@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 770,
-  "updatedAt": "2026-12-30T02:56:17.025Z",
+  "version": 771,
+  "updatedAt": "2026-12-30T02:56:26.335Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:56:17.025Z",
+    "settings": "2026-12-30T02:56:26.335Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,11 +18,11 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": true,
+    "ramadanVersion": false,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599386367-zmhfq",
+      "timestamp": "2026-12-30T02:56:26.335Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1798599377055-iysme",
       "timestamp": "2026-12-30T02:56:17.025Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T17:36:12.162Z",
       "section": "settings",
       "summary": "Attivata Christmas Version globale"
-    },
-    {
-      "id": "1797701738213-l2qxk",
-      "timestamp": "2026-12-19T17:35:38.188Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
     }
   ]
 }
