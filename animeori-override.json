@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 816,
-  "updatedAt": "2026-12-30T12:03:53.600Z",
+  "version": 817,
+  "updatedAt": "2026-12-30T12:18:35.560Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-16T11:36:21.141Z",
@@ -79208,6 +79208,43 @@
         "Serie Grotesqqque"
       ],
       "updatedAt": "2026-12-25T00:33:53.993Z"
+    },
+    "brynhildr in the darkness": {
+      "key": "brynhildr in the darkness",
+      "title": "Brynhildr in the Darkness",
+      "jtitle": "Gokukoku no Brynhildr",
+      "aliases": [
+        "Brynhilder in the Darkness",
+        "Brinhilder",
+        "Brinhildr",
+        "Gokukoku no Brinhildr",
+        "Gokukoku no Brynhilder",
+        "Brynhildr",
+        "Brynhilder",
+        "Gokukoku Brynhildr",
+        "Brinhildr in the Darkness"
+      ],
+      "updatedAt": "2026-12-30T12:18:35.560Z"
+    },
+    "in a world filled with zombies i m the only one they won t attack": {
+      "key": "in a world filled with zombies i m the only one they won t attack",
+      "title": "In a World Filled with Zombies I'm the Only One They Won't Attack",
+      "jtitle": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "aliases": [
+        "In a World Filled with Zombies",
+        "Zombie no Afureta Sekai de",
+        "Ore dake ga Osowarenai",
+        "In a World Filled with Zombies Im the Only One",
+        "Zombie no Afureta Sekai de Ore dake",
+        "Only One They Wont Attack",
+        "Zombie anime",
+        "Zombies Im the Only One",
+        "In a World Filled with Zombi",
+        "Zombie no Afureta",
+        "Ore dake ga Osowarenai anime",
+        "In a World Filled with Zombies I am the Only One"
+      ],
+      "updatedAt": "2026-12-30T12:18:35.560Z"
     }
   },
   "searchIndex": {},
