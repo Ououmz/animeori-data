@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 787,
-  "updatedAt": "2026-12-30T11:31:27.397Z",
+  "version": 788,
+  "updatedAt": "2026-12-30T11:32:03.284Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:31:27.397Z"
+    "calendar": "2026-12-30T11:32:03.284Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89581,12 +89581,40 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {},
+    "days": {
+      "wed": {
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
+        "addedItems": [],
+        "editedItems": {
+          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
+            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+            "tags": [
+              "ONA"
+            ],
+            "scope": "episode",
+            "targetEpisodeId": "FPwNuwzAv6",
+            "targetEpisodeNum": "2",
+            "targetEpisode": "Episodio 2",
+            "targetDateLabel": "30 dic",
+            "targetWeekLabel": "Settimana 28 dic – 3 gen",
+            "targetTimestamp": 1798618832000,
+            "expiresAt": 1799017200000
+          }
+        }
+      }
+    },
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798630323322-t3tfn",
+      "timestamp": "2026-12-30T11:32:03.284Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\" (solo questa settimana)"
+    },
     {
       "id": "1798630287428-p23d5",
       "timestamp": "2026-12-30T11:31:27.397Z",
@@ -89880,12 +89908,6 @@
       "timestamp": "2026-12-28T03:25:43.482Z",
       "section": "settings",
       "summary": "Restore maintenance state"
-    },
-    {
-      "id": "1798428338793-egw7t",
-      "timestamp": "2026-12-28T03:25:38.753Z",
-      "section": "settings",
-      "summary": "Test maintenance hash ON"
     }
   ]
 }
