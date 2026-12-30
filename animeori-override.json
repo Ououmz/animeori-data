@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 761,
-  "updatedAt": "2026-12-30T02:35:59.922Z",
+  "version": 762,
+  "updatedAt": "2026-12-30T02:36:04.870Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:35:59.922Z",
+    "settings": "2026-12-30T02:36:04.870Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -23,7 +23,7 @@
     "christmasSnowfall": true,
     "christmasLights": true,
     "ramadanVersion": true,
-    "ramadanPalette": "desert_amber",
+    "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
   },
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598164908-qrlr5",
+      "timestamp": "2026-12-30T02:36:04.870Z",
+      "section": "settings",
+      "summary": "Selezionata palette Ramadan: Indaco Reale"
+    },
+    {
       "id": "1798598159970-dylon",
       "timestamp": "2026-12-30T02:35:59.922Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T15:58:34.861Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
-    },
-    {
-      "id": "1797695574066-7hyv6",
-      "timestamp": "2026-12-19T15:52:54.025Z",
-      "section": "calendar",
-      "summary": "Ripristinata Prossima uscita originale"
     }
   ]
 }
