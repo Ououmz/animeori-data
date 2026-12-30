@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 806,
-  "updatedAt": "2026-12-30T11:51:59.270Z",
+  "version": 807,
+  "updatedAt": "2026-12-30T11:52:00.070Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T11:51:59.270Z",
+    "settings": "2026-12-30T11:52:00.070Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-30T11:43:35.793Z"
@@ -22,7 +22,7 @@
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": true,
+    "ramadanVersion": false,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": false,
     "ramadanLanterns": false
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798631520118-nxmyg",
+      "timestamp": "2026-12-30T11:52:00.070Z",
+      "section": "settings",
+      "summary": "Ripristinato tema standard AnimeOri"
+    },
+    {
       "id": "1798631519323-ji7w5",
       "timestamp": "2026-12-30T11:51:59.270Z",
       "section": "settings",
@@ -89878,12 +89884,6 @@
     {
       "id": "1798598109066-u2kor",
       "timestamp": "2026-12-30T02:35:09.025Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni globali AnimeOri"
-    },
-    {
-      "id": "1798598105033-cbs16",
-      "timestamp": "2026-12-30T02:35:04.990Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni globali AnimeOri"
     }
