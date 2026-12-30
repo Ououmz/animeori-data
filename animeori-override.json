@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 786,
-  "updatedAt": "2026-12-30T11:30:57.454Z",
+  "version": 787,
+  "updatedAt": "2026-12-30T11:31:27.397Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:30:57.454Z"
+    "calendar": "2026-12-30T11:31:27.397Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89581,33 +89581,18 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "wed": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
-            "tags": [
-              "ONA"
-            ],
-            "scope": "episode",
-            "targetEpisodeId": "FPwNuwzAv6",
-            "targetEpisodeNum": "2",
-            "targetEpisode": "Episodio 2",
-            "targetDateLabel": "30 dic",
-            "targetWeekLabel": "Settimana 28 dic – 3 gen",
-            "targetTimestamp": 1798618832000,
-            "expiresAt": 1799017200000
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798630287428-p23d5",
+      "timestamp": "2026-12-30T11:31:27.397Z",
+      "section": "calendar",
+      "summary": "Ripristinato orario originale per \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\""
+    },
     {
       "id": "1798630257488-d3jdi",
       "timestamp": "2026-12-30T11:30:57.454Z",
@@ -89901,12 +89886,6 @@
       "timestamp": "2026-12-28T03:25:38.753Z",
       "section": "settings",
       "summary": "Test maintenance hash ON"
-    },
-    {
-      "id": "1798299581628-gkfmm",
-      "timestamp": "2026-12-26T15:39:41.593Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
     }
   ]
 }
