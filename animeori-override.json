@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 782,
-  "updatedAt": "2026-12-30T02:58:59.790Z",
+  "version": 783,
+  "updatedAt": "2026-12-30T02:59:17.993Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:58:59.790Z",
+    "settings": "2026-12-30T02:59:17.993Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -23,7 +23,7 @@
     "christmasSnowfall": true,
     "christmasLights": true,
     "ramadanVersion": true,
-    "ramadanPalette": "desert_amber",
+    "ramadanPalette": "royal_indigo",
     "ramadanStars": false,
     "ramadanLanterns": false
   },
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599558033-m7us1",
+      "timestamp": "2026-12-30T02:59:17.993Z",
+      "section": "settings",
+      "summary": "Selezionata palette Ramadan: Indaco Reale"
+    },
+    {
       "id": "1798599539818-wnx29",
       "timestamp": "2026-12-30T02:58:59.790Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-22T16:04:31.613Z",
       "section": "anime",
       "summary": "Modificato anime \"One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni\""
-    },
-    {
-      "id": "1797955465842-zzjyh",
-      "timestamp": "2026-12-22T16:04:25.807Z",
-      "section": "anime",
-      "summary": "Aggiornati 20 alias per la serie \"One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni\""
     }
   ]
 }
