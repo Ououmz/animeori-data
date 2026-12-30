@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 823,
-  "updatedAt": "2026-12-30T12:40:41.621Z",
+  "version": 824,
+  "updatedAt": "2026-12-30T12:41:26.292Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T12:40:41.621Z"
+    "calendar": "2026-12-30T12:41:26.292Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89655,6 +89655,12 @@
   },
   "changelog": [
     {
+      "id": "1798634486341-vivmq",
+      "timestamp": "2026-12-30T12:41:26.292Z",
+      "section": "calendar",
+      "summary": "Prossima uscita ripristinata in automatico"
+    },
+    {
       "id": "1798634441670-p7jfc",
       "timestamp": "2026-12-30T12:40:41.621Z",
       "section": "calendar",
@@ -89947,12 +89953,6 @@
       "timestamp": "2026-12-30T02:56:53.283Z",
       "section": "settings",
       "summary": "Attivate lanterne dorate header"
-    },
-    {
-      "id": "1798599412304-c2lu9",
-      "timestamp": "2026-12-30T02:56:52.273Z",
-      "section": "settings",
-      "summary": "Disattivate lanterne dorate header"
     }
   ]
 }
