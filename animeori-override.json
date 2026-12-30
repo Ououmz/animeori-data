@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 765,
-  "updatedAt": "2026-12-30T02:46:57.132Z",
+  "version": 766,
+  "updatedAt": "2026-12-30T02:47:12.487Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:46:57.132Z",
+    "settings": "2026-12-30T02:47:12.487Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,11 +18,11 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": true,
+    "christmasVersion": false,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": false,
+    "ramadanVersion": true,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598832517-41loc",
+      "timestamp": "2026-12-30T02:47:12.487Z",
+      "section": "settings",
+      "summary": "Attivata Ramadan Version globale"
+    },
+    {
       "id": "1798598817234-1t95k",
       "timestamp": "2026-12-30T02:46:57.132Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T16:03:03.089Z",
       "section": "calendar",
       "summary": "Test sync nextRelease"
-    },
-    {
-      "id": "1797696171562-4hzq2",
-      "timestamp": "2026-12-19T16:02:51.513Z",
-      "section": "calendar",
-      "summary": "Ripristinato calendario originale"
     }
   ]
 }
