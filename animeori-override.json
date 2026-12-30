@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 769,
-  "updatedAt": "2026-12-30T02:55:59.136Z",
+  "version": 770,
+  "updatedAt": "2026-12-30T02:56:17.025Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:55:59.136Z",
+    "settings": "2026-12-30T02:56:17.025Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -23,7 +23,7 @@
     "christmasSnowfall": true,
     "christmasLights": true,
     "ramadanVersion": true,
-    "ramadanPalette": "midnight_emerald",
+    "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
   },
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599377055-iysme",
+      "timestamp": "2026-12-30T02:56:17.025Z",
+      "section": "settings",
+      "summary": "Selezionata palette Ramadan: Indaco Reale"
+    },
+    {
       "id": "1798599359187-0fqz1",
       "timestamp": "2026-12-30T02:55:59.136Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T17:35:38.188Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1797696384020-rgtij",
-      "timestamp": "2026-12-19T16:06:23.960Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
     }
   ]
 }
