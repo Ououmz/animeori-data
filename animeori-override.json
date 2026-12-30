@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 755,
-  "updatedAt": "2026-12-29T20:24:02.439Z",
+  "version": 756,
+  "updatedAt": "2026-12-30T02:34:59.549Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-29T20:24:02.439Z",
+    "settings": "2026-12-30T02:34:59.549Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -21,7 +21,11 @@
     "christmasVersion": false,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
-    "christmasLights": true
+    "christmasLights": true,
+    "ramadanVersion": true,
+    "ramadanPalette": "royal_indigo",
+    "ramadanStars": true,
+    "ramadanLanterns": true
   },
   "animeOverrides": {
     "one-piece-ita.d5nahE": {
@@ -89584,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598099584-6p8t9",
+      "timestamp": "2026-12-30T02:34:59.549Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni globali AnimeOri"
+    },
+    {
       "id": "1798575842501-hmzcx",
       "timestamp": "2026-12-29T20:24:02.439Z",
       "section": "settings",
@@ -89876,12 +89886,6 @@
       "timestamp": "2026-12-19T15:29:01.377Z",
       "section": "calendar",
       "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
-    },
-    {
-      "id": "1797694076620-rbhf4",
-      "timestamp": "2026-12-19T15:27:56.573Z",
-      "section": "calendar",
-      "summary": "Rimosso \"#I'm Looking For a Zombie\" dal calendario (SAT)"
     }
   ]
 }
