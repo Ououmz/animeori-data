@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 814,
-  "updatedAt": "2026-12-30T11:52:26.024Z",
+  "version": 815,
+  "updatedAt": "2026-12-30T11:52:48.448Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T11:52:26.024Z",
+    "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-30T11:43:35.793Z"
@@ -24,8 +24,8 @@
     "christmasLights": true,
     "ramadanVersion": false,
     "ramadanPalette": "royal_indigo",
-    "ramadanStars": true,
-    "ramadanLanterns": true
+    "ramadanStars": false,
+    "ramadanLanterns": false
   },
   "animeOverrides": {
     "one-piece-ita.d5nahE": {
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798631568499-2pt00",
+      "timestamp": "2026-12-30T11:52:48.448Z",
+      "section": "settings",
+      "summary": "Ripristinato tema standard AnimeOri"
+    },
+    {
       "id": "1798631546069-dblba",
       "timestamp": "2026-12-30T11:52:26.024Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-30T02:47:12.487Z",
       "section": "settings",
       "summary": "Attivata Ramadan Version globale"
-    },
-    {
-      "id": "1798598817234-1t95k",
-      "timestamp": "2026-12-30T02:46:57.132Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
