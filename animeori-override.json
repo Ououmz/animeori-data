@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 821,
-  "updatedAt": "2026-12-30T12:39:21.555Z",
+  "version": 822,
+  "updatedAt": "2026-12-30T12:39:29.605Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T12:39:21.555Z"
+    "calendar": "2026-12-30T12:39:29.605Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89620,32 +89620,22 @@
   "calendarOverrides": {
     "days": {
       "wed": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [
-          {
-            "time": "09:20",
-            "timestamp": 1798618832000,
-            "scheduledTimestamp": 1798618832000,
-            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
-            "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEELIxwxRwtCVw.jpg",
-            "episode": "Episodio 2",
-            "tags": [
-              "ONA",
-              "ITA"
-            ],
-            "status": "Uscito",
-            "isReleased": true,
-            "releaseState": "released",
+        "hiddenSlugs": [
+          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU"
+        ],
+        "hiddenEntries": {
+          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
             "scope": "episode",
+            "targetEpisodeId": "FPwNuwzAv6",
+            "targetEpisodeNum": "2",
             "targetEpisode": "Episodio 2",
             "targetDateLabel": "30 dic",
             "targetWeekLabel": "Settimana 28 dic – 3 gen",
             "targetTimestamp": 1798618832000,
             "expiresAt": 1799017200000
           }
-        ],
+        },
+        "addedItems": [],
         "editedItems": {}
       }
     },
@@ -89654,6 +89644,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798634369633-0in5v",
+      "timestamp": "2026-12-30T12:39:29.605Z",
+      "section": "calendar",
+      "summary": "\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\" eliminato per questa settimana"
+    },
     {
       "id": "1798634361618-cxhjb",
       "timestamp": "2026-12-30T12:39:21.555Z",
@@ -89947,12 +89943,6 @@
       "timestamp": "2026-12-30T02:56:39.800Z",
       "section": "settings",
       "summary": "Attivata Ramadan Version globale"
-    },
-    {
-      "id": "1798599386367-zmhfq",
-      "timestamp": "2026-12-30T02:56:26.335Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
