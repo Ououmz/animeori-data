@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 809,
-  "updatedAt": "2026-12-30T11:52:02.429Z",
+  "version": 811,
+  "updatedAt": "2026-12-30T11:52:08.842Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T11:52:02.429Z",
+    "settings": "2026-12-30T11:52:08.842Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-30T11:43:35.793Z"
@@ -24,8 +24,8 @@
     "christmasLights": true,
     "ramadanVersion": true,
     "ramadanPalette": "royal_indigo",
-    "ramadanStars": false,
-    "ramadanLanterns": false
+    "ramadanStars": true,
+    "ramadanLanterns": true
   },
   "animeOverrides": {
     "one-piece-ita.d5nahE": {
@@ -89588,6 +89588,18 @@
   },
   "changelog": [
     {
+      "id": "1798631528870-a0v23",
+      "timestamp": "2026-12-30T11:52:08.842Z",
+      "section": "settings",
+      "summary": "Attivate lanterne Ramadan"
+    },
+    {
+      "id": "1798631528726-couqa",
+      "timestamp": "2026-12-30T11:52:08.657Z",
+      "section": "settings",
+      "summary": "Attivate stelle Ramadan"
+    },
+    {
       "id": "1798631522473-25o91",
       "timestamp": "2026-12-30T11:52:02.429Z",
       "section": "settings",
@@ -89872,18 +89884,6 @@
     {
       "id": "1798598164908-qrlr5",
       "timestamp": "2026-12-30T02:36:04.870Z",
-      "section": "settings",
-      "summary": "Selezionata palette Ramadan: Indaco Reale"
-    },
-    {
-      "id": "1798598159970-dylon",
-      "timestamp": "2026-12-30T02:35:59.922Z",
-      "section": "settings",
-      "summary": "Selezionata palette Ramadan: Ambra del Deserto"
-    },
-    {
-      "id": "1798598153546-xvica",
-      "timestamp": "2026-12-30T02:35:53.505Z",
       "section": "settings",
       "summary": "Selezionata palette Ramadan: Indaco Reale"
     }
