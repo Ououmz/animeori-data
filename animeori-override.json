@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 760,
-  "updatedAt": "2026-12-30T02:35:53.505Z",
+  "version": 761,
+  "updatedAt": "2026-12-30T02:35:59.922Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:35:53.505Z",
+    "settings": "2026-12-30T02:35:59.922Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -23,7 +23,7 @@
     "christmasSnowfall": true,
     "christmasLights": true,
     "ramadanVersion": true,
-    "ramadanPalette": "royal_indigo",
+    "ramadanPalette": "desert_amber",
     "ramadanStars": true,
     "ramadanLanterns": true
   },
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598159970-dylon",
+      "timestamp": "2026-12-30T02:35:59.922Z",
+      "section": "settings",
+      "summary": "Selezionata palette Ramadan: Ambra del Deserto"
+    },
+    {
       "id": "1798598153546-xvica",
       "timestamp": "2026-12-30T02:35:53.505Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T15:52:54.025Z",
       "section": "calendar",
       "summary": "Ripristinata Prossima uscita originale"
-    },
-    {
-      "id": "1797694867546-3rnt5",
-      "timestamp": "2026-12-19T15:41:07.498Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
     }
   ]
 }
