@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 762,
-  "updatedAt": "2026-12-30T02:36:04.870Z",
+  "version": 763,
+  "updatedAt": "2026-12-30T02:40:14.078Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:36:04.870Z",
+    "settings": "2026-12-30T02:40:14.078Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -22,7 +22,7 @@
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": true,
+    "ramadanVersion": false,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598414104-hfpdx",
+      "timestamp": "2026-12-30T02:40:14.078Z",
+      "section": "settings",
+      "summary": "Disattivata Ramadan Version globale"
+    },
+    {
       "id": "1798598164908-qrlr5",
       "timestamp": "2026-12-30T02:36:04.870Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T16:02:34.587Z",
       "section": "calendar",
       "summary": "Test sync nextRelease"
-    },
-    {
-      "id": "1797695914899-anfjt",
-      "timestamp": "2026-12-19T15:58:34.861Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
     }
   ]
 }
