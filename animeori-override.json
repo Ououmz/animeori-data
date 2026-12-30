@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 779,
-  "updatedAt": "2026-12-30T02:58:42.825Z",
+  "version": 780,
+  "updatedAt": "2026-12-30T02:58:53.578Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:58:42.825Z",
+    "settings": "2026-12-30T02:58:53.578Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -23,7 +23,7 @@
     "christmasSnowfall": true,
     "christmasLights": true,
     "ramadanVersion": true,
-    "ramadanPalette": "royal_indigo",
+    "ramadanPalette": "midnight_emerald",
     "ramadanStars": true,
     "ramadanLanterns": false
   },
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599533610-s73ki",
+      "timestamp": "2026-12-30T02:58:53.578Z",
+      "section": "settings",
+      "summary": "Selezionata palette Ramadan: Smeraldo Notturno"
+    },
+    {
       "id": "1798599522862-qaelu",
       "timestamp": "2026-12-30T02:58:42.825Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-21T21:57:44.228Z",
       "section": "anime",
       "summary": "Aggiornati 20 alias per la serie \"One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni\""
-    },
-    {
-      "id": "1797878974983-nhgo6",
-      "timestamp": "2026-12-21T18:49:34.903Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
     }
   ]
 }
