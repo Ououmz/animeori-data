@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 790,
-  "updatedAt": "2026-12-30T11:33:05.117Z",
+  "version": 791,
+  "updatedAt": "2026-12-30T11:33:48.514Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:33:05.117Z"
+    "calendar": "2026-12-30T11:33:48.514Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89583,21 +89583,8 @@
   "calendarOverrides": {
     "days": {
       "wed": {
-        "hiddenSlugs": [
-          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU"
-        ],
-        "hiddenEntries": {
-          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
-            "scope": "episode",
-            "targetEpisodeId": "FPwNuwzAv6",
-            "targetEpisodeNum": "2",
-            "targetEpisode": "Episodio 2",
-            "targetDateLabel": "30 dic",
-            "targetWeekLabel": "Settimana 28 dic – 3 gen",
-            "targetTimestamp": 1798618832000,
-            "expiresAt": 1799017200000
-          }
-        },
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
         "addedItems": [],
         "editedItems": {
           "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
@@ -89622,6 +89609,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798630428555-wnyu2",
+      "timestamp": "2026-12-30T11:33:48.514Z",
+      "section": "calendar",
+      "summary": "Ripristinato \"disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU\" nel calendario"
+    },
     {
       "id": "1798630385149-vlyqw",
       "timestamp": "2026-12-30T11:33:05.117Z",
@@ -89913,12 +89906,6 @@
     {
       "id": "1798429653023-fleto",
       "timestamp": "2026-12-28T03:47:32.985Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1798429178431-fv8ug",
-      "timestamp": "2026-12-28T03:39:38.390Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
