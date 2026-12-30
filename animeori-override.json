@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 777,
-  "updatedAt": "2026-12-30T02:57:01.266Z",
+  "version": 778,
+  "updatedAt": "2026-12-30T02:57:05.867Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:57:01.266Z",
+    "settings": "2026-12-30T02:57:05.867Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -24,7 +24,7 @@
     "christmasLights": true,
     "ramadanVersion": true,
     "ramadanPalette": "royal_indigo",
-    "ramadanStars": true,
+    "ramadanStars": false,
     "ramadanLanterns": false
   },
   "animeOverrides": {
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599425943-zbkkc",
+      "timestamp": "2026-12-30T02:57:05.867Z",
+      "section": "settings",
+      "summary": "Disattivate stelle Ramadan"
+    },
+    {
       "id": "1798599421327-1ts6h",
       "timestamp": "2026-12-30T02:57:01.266Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-21T18:47:59.950Z",
       "section": "calendar",
       "summary": "Aggiunto \"#I'm Looking For a Zombie\" (Episodio 12) al giorno SAT"
-    },
-    {
-      "id": "1797878740143-ait7o",
-      "timestamp": "2026-12-21T18:45:40.094Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" (solo questa settimana)"
     }
   ]
 }
