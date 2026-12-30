@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 768,
-  "updatedAt": "2026-12-30T02:54:45.249Z",
+  "version": 769,
+  "updatedAt": "2026-12-30T02:55:59.136Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:54:45.249Z",
+    "settings": "2026-12-30T02:55:59.136Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -23,7 +23,7 @@
     "christmasSnowfall": true,
     "christmasLights": true,
     "ramadanVersion": true,
-    "ramadanPalette": "royal_indigo",
+    "ramadanPalette": "midnight_emerald",
     "ramadanStars": true,
     "ramadanLanterns": true
   },
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599359187-0fqz1",
+      "timestamp": "2026-12-30T02:55:59.136Z",
+      "section": "settings",
+      "summary": "Selezionata palette Ramadan: Smeraldo Notturno"
+    },
+    {
       "id": "1798599285277-a3ksn",
       "timestamp": "2026-12-30T02:54:45.249Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T16:06:23.960Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"#I'm Looking For a Zombie\" (solo questa settimana)"
-    },
-    {
-      "id": "1797696193319-jrsx1",
-      "timestamp": "2026-12-19T16:03:13.288Z",
-      "section": "calendar",
-      "summary": "Ripristinato calendario originale"
     }
   ]
 }
