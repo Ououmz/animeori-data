@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 772,
-  "updatedAt": "2026-12-30T02:56:39.800Z",
+  "version": 773,
+  "updatedAt": "2026-12-30T02:56:52.273Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:56:39.800Z",
+    "settings": "2026-12-30T02:56:52.273Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -25,7 +25,7 @@
     "ramadanVersion": true,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
-    "ramadanLanterns": true
+    "ramadanLanterns": false
   },
   "animeOverrides": {
     "one-piece-ita.d5nahE": {
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599412304-c2lu9",
+      "timestamp": "2026-12-30T02:56:52.273Z",
+      "section": "settings",
+      "summary": "Disattivate lanterne dorate header"
+    },
+    {
       "id": "1798599399831-98srb",
       "timestamp": "2026-12-30T02:56:39.800Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T17:37:10.713Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1797701812727-pkwul",
-      "timestamp": "2026-12-19T17:36:52.685Z",
-      "section": "settings",
-      "summary": "Disattivata Christmas Version globale"
     }
   ]
 }
