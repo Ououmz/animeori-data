@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 812,
-  "updatedAt": "2026-12-30T11:52:20.476Z",
+  "version": 813,
+  "updatedAt": "2026-12-30T11:52:23.205Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T11:52:20.476Z",
+    "settings": "2026-12-30T11:52:23.205Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-30T11:43:35.793Z"
@@ -22,7 +22,7 @@
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": false,
+    "ramadanVersion": true,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798631543258-27gjm",
+      "timestamp": "2026-12-30T11:52:23.205Z",
+      "section": "settings",
+      "summary": "Attivata Ramadan Version globale"
+    },
+    {
       "id": "1798631540516-2emd0",
       "timestamp": "2026-12-30T11:52:20.476Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-30T02:46:15.877Z",
       "section": "settings",
       "summary": "Attivata Ramadan Version globale"
-    },
-    {
-      "id": "1798598414104-hfpdx",
-      "timestamp": "2026-12-30T02:40:14.078Z",
-      "section": "settings",
-      "summary": "Disattivata Ramadan Version globale"
     }
   ]
 }
