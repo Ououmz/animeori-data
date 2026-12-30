@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 825,
-  "updatedAt": "2026-12-30T12:41:42.519Z",
+  "version": 826,
+  "updatedAt": "2026-12-30T13:01:07.177Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T12:41:42.519Z"
+    "calendar": "2026-12-30T13:01:07.177Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89618,42 +89618,18 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "wed": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [
-          {
-            "time": "09:20",
-            "timestamp": 1798618832000,
-            "scheduledTimestamp": 1798618832000,
-            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
-            "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEELIxwxRwtCVw.jpg",
-            "episode": "Episodio 2",
-            "tags": [
-              "ONA",
-              "ITA"
-            ],
-            "status": "Uscito",
-            "isReleased": true,
-            "releaseState": "released",
-            "scope": "episode",
-            "targetEpisode": "Episodio 2",
-            "targetDateLabel": "30 dic",
-            "targetWeekLabel": "Settimana 28 dic – 3 gen",
-            "targetTimestamp": 1798618832000,
-            "expiresAt": 1799017200000
-          }
-        ],
-        "editedItems": {}
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798635667208-tnhrj",
+      "timestamp": "2026-12-30T13:01:07.177Z",
+      "section": "calendar",
+      "summary": "Settimana ripristinata completamente al calendario originale di AnimeOri"
+    },
     {
       "id": "1798634502562-aif76",
       "timestamp": "2026-12-30T12:41:42.519Z",
@@ -89947,12 +89923,6 @@
       "timestamp": "2026-12-30T02:56:56.388Z",
       "section": "settings",
       "summary": "Attivate lanterne dorate header"
-    },
-    {
-      "id": "1798599416388-4zinn",
-      "timestamp": "2026-12-30T02:56:56.353Z",
-      "section": "settings",
-      "summary": "Disattivate lanterne dorate header"
     }
   ]
 }
