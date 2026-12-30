@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 799,
-  "updatedAt": "2026-12-30T11:42:03.614Z",
+  "version": 800,
+  "updatedAt": "2026-12-30T11:42:21.498Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:42:03.614Z"
+    "calendar": "2026-12-30T11:42:21.498Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89590,27 +89590,6 @@
             "time": "09:20",
             "timestamp": 1798618832000,
             "scheduledTimestamp": 1798618832000,
-            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-            "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw.F18Ch",
-            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDRYdSYMRwtCVw.jpg",
-            "episode": "Episodio 2",
-            "tags": [
-              "ONA"
-            ],
-            "status": "Uscito",
-            "isReleased": true,
-            "releaseState": "released",
-            "scope": "episode",
-            "targetEpisode": "Episodio 2",
-            "targetDateLabel": "30 dic",
-            "targetWeekLabel": "Settimana 28 dic – 3 gen",
-            "targetTimestamp": 1798618832000,
-            "expiresAt": 1799017200000
-          },
-          {
-            "time": "09:20",
-            "timestamp": 1798618832000,
-            "scheduledTimestamp": 1798618832000,
             "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
             "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU",
             "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEELIxwxRwtCVw.jpg",
@@ -89653,6 +89632,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798630941528-dqpsg",
+      "timestamp": "2026-12-30T11:42:21.498Z",
+      "section": "calendar",
+      "summary": "Rimosso \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\" dal calendario (WED)"
+    },
     {
       "id": "1798630923658-25e4u",
       "timestamp": "2026-12-30T11:42:03.614Z",
@@ -89946,12 +89931,6 @@
       "timestamp": "2026-12-29T17:42:56.091Z",
       "section": "anime",
       "summary": "Ricerca AI memorizzata per serie (\"Nnnnnm\" -> \"Nisekoi\")"
-    },
-    {
-      "id": "1798501554950-u8j31",
-      "timestamp": "2026-12-28T23:45:54.907Z",
-      "section": "anime",
-      "summary": "Aggiornati 21 alias per la serie \"The Apothecary Diaries\""
     }
   ]
 }
