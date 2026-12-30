@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 788,
-  "updatedAt": "2026-12-30T11:32:03.284Z",
+  "version": 789,
+  "updatedAt": "2026-12-30T11:32:15.093Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:32:03.284Z"
+    "calendar": "2026-12-30T11:32:15.093Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89581,34 +89581,18 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "wed": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
-            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-            "tags": [
-              "ONA"
-            ],
-            "scope": "episode",
-            "targetEpisodeId": "FPwNuwzAv6",
-            "targetEpisodeNum": "2",
-            "targetEpisode": "Episodio 2",
-            "targetDateLabel": "30 dic",
-            "targetWeekLabel": "Settimana 28 dic – 3 gen",
-            "targetTimestamp": 1798618832000,
-            "expiresAt": 1799017200000
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798630335128-nynnx",
+      "timestamp": "2026-12-30T11:32:15.093Z",
+      "section": "calendar",
+      "summary": "Ripristinato orario originale per \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\""
+    },
     {
       "id": "1798630323322-t3tfn",
       "timestamp": "2026-12-30T11:32:03.284Z",
@@ -89902,12 +89886,6 @@
       "timestamp": "2026-12-28T03:38:38.526Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1798428343511-hzsty",
-      "timestamp": "2026-12-28T03:25:43.482Z",
-      "section": "settings",
-      "summary": "Restore maintenance state"
     }
   ]
 }
