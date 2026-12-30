@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 764,
-  "updatedAt": "2026-12-30T02:46:15.877Z",
+  "version": 765,
+  "updatedAt": "2026-12-30T02:46:57.132Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:46:15.877Z",
+    "settings": "2026-12-30T02:46:57.132Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,11 +18,11 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": true,
+    "ramadanVersion": false,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598817234-1t95k",
+      "timestamp": "2026-12-30T02:46:57.132Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1798598775924-lq27k",
       "timestamp": "2026-12-30T02:46:15.877Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T16:02:51.513Z",
       "section": "calendar",
       "summary": "Ripristinato calendario originale"
-    },
-    {
-      "id": "1797696165006-9poj8",
-      "timestamp": "2026-12-19T16:02:44.967Z",
-      "section": "calendar",
-      "summary": "Test sync earlier"
     }
   ]
 }
