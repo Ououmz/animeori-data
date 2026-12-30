@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 757,
-  "updatedAt": "2026-12-30T02:35:04.990Z",
+  "version": 758,
+  "updatedAt": "2026-12-30T02:35:09.025Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:35:04.990Z",
+    "settings": "2026-12-30T02:35:09.025Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": true,
+    "christmasVersion": false,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598109066-u2kor",
+      "timestamp": "2026-12-30T02:35:09.025Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni globali AnimeOri"
+    },
+    {
       "id": "1798598105033-cbs16",
       "timestamp": "2026-12-30T02:35:04.990Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T15:39:40.707Z",
       "section": "calendar",
       "summary": "Aggiornate impostazioni intestazione Calendario"
-    },
-    {
-      "id": "1797694155615-inxxt",
-      "timestamp": "2026-12-19T15:29:15.582Z",
-      "section": "calendar",
-      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
     }
   ]
 }
