@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 807,
-  "updatedAt": "2026-12-30T11:52:00.070Z",
+  "version": 808,
+  "updatedAt": "2026-12-30T11:52:01.324Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T11:52:00.070Z",
+    "settings": "2026-12-30T11:52:01.324Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-30T11:43:35.793Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798631521370-4re04",
+      "timestamp": "2026-12-30T11:52:01.324Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1798631520118-nxmyg",
       "timestamp": "2026-12-30T11:52:00.070Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-30T02:35:45.547Z",
       "section": "settings",
       "summary": "Attivata Ramadan Version globale"
-    },
-    {
-      "id": "1798598109066-u2kor",
-      "timestamp": "2026-12-30T02:35:09.025Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni globali AnimeOri"
     }
   ]
 }
