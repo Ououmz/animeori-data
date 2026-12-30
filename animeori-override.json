@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 783,
-  "updatedAt": "2026-12-30T02:59:17.993Z",
+  "version": 784,
+  "updatedAt": "2026-12-30T03:00:31.004Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:59:17.993Z",
+    "settings": "2026-12-30T03:00:31.004Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,11 +18,11 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": true,
+    "ramadanVersion": false,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": false,
     "ramadanLanterns": false
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599631035-94syn",
+      "timestamp": "2026-12-30T03:00:31.004Z",
+      "section": "settings",
+      "summary": "Attivata Christmas Version globale"
+    },
+    {
       "id": "1798599558033-m7us1",
       "timestamp": "2026-12-30T02:59:17.993Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-25T11:56:14.782Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" (solo questa settimana)"
-    },
-    {
-      "id": "1797955471647-mmjuk",
-      "timestamp": "2026-12-22T16:04:31.613Z",
-      "section": "anime",
-      "summary": "Modificato anime \"One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni\""
     }
   ]
 }
