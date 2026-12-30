@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 756,
-  "updatedAt": "2026-12-30T02:34:59.549Z",
+  "version": 757,
+  "updatedAt": "2026-12-30T02:35:04.990Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:34:59.549Z",
+    "settings": "2026-12-30T02:35:04.990Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -18,12 +18,12 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": false,
+    "christmasVersion": true,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": true,
-    "ramadanPalette": "royal_indigo",
+    "ramadanVersion": false,
+    "ramadanPalette": "midnight_emerald",
     "ramadanStars": true,
     "ramadanLanterns": true
   },
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798598105033-cbs16",
+      "timestamp": "2026-12-30T02:35:04.990Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni globali AnimeOri"
+    },
+    {
       "id": "1798598099584-6p8t9",
       "timestamp": "2026-12-30T02:34:59.549Z",
       "section": "settings",
@@ -89878,12 +89884,6 @@
     {
       "id": "1797694155615-inxxt",
       "timestamp": "2026-12-19T15:29:15.582Z",
-      "section": "calendar",
-      "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
-    },
-    {
-      "id": "1797694141412-dwtpu",
-      "timestamp": "2026-12-19T15:29:01.377Z",
       "section": "calendar",
       "summary": "Ripristinato \"im-looking-for-zombie.PuzK7\" nel calendario"
     }
