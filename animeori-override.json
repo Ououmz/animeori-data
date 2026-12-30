@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 828,
-  "updatedAt": "2026-12-30T13:02:30.962Z",
+  "version": 829,
+  "updatedAt": "2026-12-30T13:03:55.378Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T13:02:30.962Z"
+    "calendar": "2026-12-30T13:03:55.378Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89656,6 +89656,28 @@
             "targetWeekLabel": "Settimana 28 dic – 3 gen",
             "targetTimestamp": 1798618832000,
             "expiresAt": 1799017200000
+          },
+          {
+            "time": "09:20",
+            "timestamp": 1798618832000,
+            "scheduledTimestamp": 1798618832000,
+            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
+            "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEELIxwxRwtCVw.jpg",
+            "episode": "Episodio 2",
+            "tags": [
+              "ONA",
+              "ITA"
+            ],
+            "status": "Uscito",
+            "isReleased": true,
+            "releaseState": "released",
+            "scope": "episode",
+            "targetEpisode": "Episodio 2",
+            "targetDateLabel": "30 dic",
+            "targetWeekLabel": "Settimana 28 dic – 3 gen",
+            "targetTimestamp": 1798618832000,
+            "expiresAt": 1799017200000
           }
         ],
         "editedItems": {}
@@ -89666,6 +89688,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798635835438-2u2ex",
+      "timestamp": "2026-12-30T13:03:55.378Z",
+      "section": "calendar",
+      "summary": "Aggiunto \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\" (Episodio 2)"
+    },
     {
       "id": "1798635750996-ub7hq",
       "timestamp": "2026-12-30T13:02:30.962Z",
@@ -89959,12 +89987,6 @@
       "timestamp": "2026-12-30T02:58:42.825Z",
       "section": "settings",
       "summary": "Attivate stelle Ramadan"
-    },
-    {
-      "id": "1798599425943-zbkkc",
-      "timestamp": "2026-12-30T02:57:05.867Z",
-      "section": "settings",
-      "summary": "Disattivate stelle Ramadan"
     }
   ]
 }
