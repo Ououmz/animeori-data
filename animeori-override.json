@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 795,
-  "updatedAt": "2026-12-30T11:37:44.365Z",
+  "version": 796,
+  "updatedAt": "2026-12-30T11:39:06.025Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:37:44.365Z"
+    "calendar": "2026-12-30T11:39:06.025Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89583,21 +89583,8 @@
   "calendarOverrides": {
     "days": {
       "wed": {
-        "hiddenSlugs": [
-          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU"
-        ],
-        "hiddenEntries": {
-          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
-            "scope": "episode",
-            "targetEpisodeId": "FPwNuwzAv6",
-            "targetEpisodeNum": "2",
-            "targetEpisode": "Episodio 2",
-            "targetDateLabel": "30 dic",
-            "targetWeekLabel": "Settimana 28 dic – 3 gen",
-            "targetTimestamp": 1798618832000,
-            "expiresAt": 1799017200000
-          }
-        },
+        "hiddenSlugs": [],
+        "hiddenEntries": {},
         "addedItems": [
           {
             "time": "09:20",
@@ -89609,6 +89596,28 @@
             "episode": "Episodio 2",
             "tags": [
               "ONA"
+            ],
+            "status": "Uscito",
+            "isReleased": true,
+            "releaseState": "released",
+            "scope": "episode",
+            "targetEpisode": "Episodio 2",
+            "targetDateLabel": "30 dic",
+            "targetWeekLabel": "Settimana 28 dic – 3 gen",
+            "targetTimestamp": 1798618832000,
+            "expiresAt": 1799017200000
+          },
+          {
+            "time": "09:20",
+            "timestamp": 1798618832000,
+            "scheduledTimestamp": 1798618832000,
+            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)",
+            "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU",
+            "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEELIxwxRwtCVw.jpg",
+            "episode": "Episodio 2",
+            "tags": [
+              "ONA",
+              "ITA"
             ],
             "status": "Uscito",
             "isReleased": true,
@@ -89644,6 +89653,12 @@
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798630746065-90zbp",
+      "timestamp": "2026-12-30T11:39:06.025Z",
+      "section": "calendar",
+      "summary": "Aggiunto \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\" (Episodio 2) al giorno WED"
+    },
     {
       "id": "1798630664406-rxzz8",
       "timestamp": "2026-12-30T11:37:44.365Z",
@@ -89935,12 +89950,6 @@
     {
       "id": "1798501379370-wd8e6",
       "timestamp": "2026-12-28T23:42:59.343Z",
-      "section": "settings",
-      "summary": "Aggiornate impostazioni banner e stato sito"
-    },
-    {
-      "id": "1798501354627-3idy9",
-      "timestamp": "2026-12-28T23:42:34.583Z",
       "section": "settings",
       "summary": "Aggiornate impostazioni banner e stato sito"
     }
