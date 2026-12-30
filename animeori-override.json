@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 801,
-  "updatedAt": "2026-12-30T11:42:31.488Z",
+  "version": 802,
+  "updatedAt": "2026-12-30T11:43:35.793Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T03:00:35.491Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
-    "calendar": "2026-12-30T11:42:31.488Z"
+    "calendar": "2026-12-30T11:43:35.793Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
   "siteSettings": {
@@ -89581,34 +89581,18 @@
     "hiddenOngoingSlugs": []
   },
   "calendarOverrides": {
-    "days": {
-      "wed": {
-        "hiddenSlugs": [],
-        "hiddenEntries": {},
-        "addedItems": [],
-        "editedItems": {
-          "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ita.3bnyU": {
-            "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-            "tags": [
-              "ONA"
-            ],
-            "scope": "episode",
-            "targetEpisodeId": "FPwNuwzAv6",
-            "targetEpisodeNum": "2",
-            "targetEpisode": "Episodio 2",
-            "targetDateLabel": "30 dic",
-            "targetWeekLabel": "Settimana 28 dic – 3 gen",
-            "targetTimestamp": 1798618832000,
-            "expiresAt": 1799017200000
-          }
-        }
-      }
-    },
+    "days": {},
     "hiddenUnscheduledSlugs": [],
     "addedUnscheduledItems": [],
     "editedUnscheduledItems": {}
   },
   "changelog": [
+    {
+      "id": "1798631015824-nb76z",
+      "timestamp": "2026-12-30T11:43:35.793Z",
+      "section": "calendar",
+      "summary": "Aggiornata voce \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\" (solo questa settimana)"
+    },
     {
       "id": "1798630951551-astf6",
       "timestamp": "2026-12-30T11:42:31.488Z",
@@ -89902,12 +89886,6 @@
       "timestamp": "2026-12-29T20:22:52.283Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1798575675260-7z6pp",
-      "timestamp": "2026-12-29T20:21:15.233Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
