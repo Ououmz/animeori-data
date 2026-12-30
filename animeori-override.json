@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 776,
-  "updatedAt": "2026-12-30T02:56:56.388Z",
+  "version": 777,
+  "updatedAt": "2026-12-30T02:57:01.266Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:56:56.388Z",
+    "settings": "2026-12-30T02:57:01.266Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -25,7 +25,7 @@
     "ramadanVersion": true,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
-    "ramadanLanterns": true
+    "ramadanLanterns": false
   },
   "animeOverrides": {
     "one-piece-ita.d5nahE": {
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599421327-1ts6h",
+      "timestamp": "2026-12-30T02:57:01.266Z",
+      "section": "settings",
+      "summary": "Disattivate lanterne dorate header"
+    },
+    {
       "id": "1798599416438-q216a",
       "timestamp": "2026-12-30T02:56:56.388Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-21T18:45:40.094Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc (ITA)\" (solo questa settimana)"
-    },
-    {
-      "id": "1797878717802-eapxs",
-      "timestamp": "2026-12-21T18:45:17.758Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Tokyo Revengers: War of the Three Titan Arc\" (solo questa settimana)"
     }
   ]
 }
