@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 766,
-  "updatedAt": "2026-12-30T02:47:12.487Z",
+  "version": 767,
+  "updatedAt": "2026-12-30T02:54:35.775Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T02:47:12.487Z",
+    "settings": "2026-12-30T02:54:35.775Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-27T04:36:23.540Z"
@@ -22,7 +22,7 @@
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": true,
+    "ramadanVersion": false,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": true,
     "ramadanLanterns": true
@@ -89588,6 +89588,12 @@
   },
   "changelog": [
     {
+      "id": "1798599275816-cru8f",
+      "timestamp": "2026-12-30T02:54:35.775Z",
+      "section": "settings",
+      "summary": "Disattivata Ramadan Version globale"
+    },
+    {
       "id": "1798598832517-41loc",
       "timestamp": "2026-12-30T02:47:12.487Z",
       "section": "settings",
@@ -89880,12 +89886,6 @@
       "timestamp": "2026-12-19T16:03:08.623Z",
       "section": "calendar",
       "summary": "Test sync earlier"
-    },
-    {
-      "id": "1797696183139-efono",
-      "timestamp": "2026-12-19T16:03:03.089Z",
-      "section": "calendar",
-      "summary": "Test sync nextRelease"
     }
   ]
 }
