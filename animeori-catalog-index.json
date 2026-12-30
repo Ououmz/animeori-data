@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T20:37:55.006Z",
+  "fetchedAt": "2026-12-30T02:30:54.280Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -125991,6 +125991,24 @@
       "isDub": false
     },
     {
+      "title": "Sakamoto Days 2 (ITA)",
+      "jtitle": "Sakamoto Days 2 (ITA)",
+      "slug": "sakamoto-days-2-ita.eiYti",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEUuGzQcRwtCVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Commedia",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "isDub": true
+    },
+    {
       "title": "Grotesqqque (ITA)",
       "jtitle": "Grotesqqque (ITA)",
       "slug": "grotesqqque-ita.JbDB2",
@@ -125998,7 +126016,7 @@
       "type": "Movie",
       "year": "2026",
       "status": "Finito",
-      "rating": "6.61",
+      "rating": "6.73",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -126018,7 +126036,7 @@
       "type": "Movie",
       "year": "2026",
       "status": "Finito",
-      "rating": "7.24",
+      "rating": "7.33",
       "episodesInfo": "Finito",
       "genres": [
         "Azione",
@@ -126038,7 +126056,7 @@
       "type": "TV",
       "year": "2024",
       "status": "In corso",
-      "rating": "5.92",
+      "rating": "5.94",
       "episodesInfo": "In corso",
       "genres": [
         "Drammatico",
@@ -126055,7 +126073,7 @@
       "type": "TV",
       "year": "2026",
       "status": "In corso",
-      "rating": "7.79",
+      "rating": "7.71",
       "episodesInfo": "In corso",
       "genres": [
         "Avventura",
@@ -126073,7 +126091,7 @@
       "type": "ONA",
       "year": "2026",
       "status": "In corso",
-      "rating": "5.85",
+      "rating": "5.69",
       "episodesInfo": "In corso",
       "genres": [
         "Avventura",
@@ -126097,7 +126115,7 @@
       "type": "Special",
       "year": "2014",
       "status": "Finito",
-      "rating": "6.68",
+      "rating": "6.63",
       "episodesInfo": "Finito",
       "genres": [
         "Avventura",
@@ -126152,7 +126170,7 @@
       "type": "TV",
       "year": "2026",
       "status": "Finito",
-      "rating": "6.56",
+      "rating": "6.63",
       "episodesInfo": "Finito",
       "genres": [
         "Commedia",
@@ -126265,7 +126283,7 @@
       "type": "ONA",
       "year": "2026",
       "status": "In corso",
-      "rating": "6.02",
+      "rating": "5.90",
       "episodesInfo": "In corso",
       "genres": [
         "Avventura",
@@ -126361,23 +126379,13 @@
       "type": "ONA",
       "year": "2026",
       "status": "In corso",
-      "rating": "5.97",
+      "rating": "5.92",
       "episodesInfo": "In corso",
       "genres": [
         "Soprannaturale",
         "Vampiri"
       ],
       "isDub": false
-    },
-    {
-      "title": "Sakamoto Days 2 (ITA)",
-      "jtitle": "Sakamoto Days 2 (ITA)",
-      "slug": "sakamoto-days-2-ita.eiYti",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYEUuGzQcRwtCVw.jpg",
-      "type": "TV",
-      "status": "Non rilasciato",
-      "episodesInfo": "Non rilasciato",
-      "isDub": true
     }
   ]
 }
