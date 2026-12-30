@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 802,
-  "updatedAt": "2026-12-30T11:43:35.793Z",
+  "version": 804,
+  "updatedAt": "2026-12-30T11:50:20.016Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T03:00:35.491Z",
+    "settings": "2026-12-30T11:50:20.016Z",
     "hero": "2026-12-16T11:36:21.141Z",
     "home": "2026-12-16T11:36:21.141Z",
     "calendar": "2026-12-30T11:43:35.793Z"
@@ -89588,6 +89588,18 @@
   },
   "changelog": [
     {
+      "id": "1798631420049-kynho",
+      "timestamp": "2026-12-30T11:50:20.016Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni globali AnimeOri"
+    },
+    {
+      "id": "1798631419764-s5670",
+      "timestamp": "2026-12-30T11:50:19.723Z",
+      "section": "settings",
+      "summary": "Aggiornate impostazioni globali AnimeOri"
+    },
+    {
       "id": "1798631015824-nb76z",
       "timestamp": "2026-12-30T11:43:35.793Z",
       "section": "calendar",
@@ -89872,18 +89884,6 @@
     {
       "id": "1798575842501-hmzcx",
       "timestamp": "2026-12-29T20:24:02.439Z",
-      "section": "settings",
-      "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1798575785848-apmme",
-      "timestamp": "2026-12-29T20:23:05.820Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
-    },
-    {
-      "id": "1798575772337-z4da9",
-      "timestamp": "2026-12-29T20:22:52.283Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
     }
