@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 834,
-  "updatedAt": "2026-12-31T11:57:40.681Z",
+  "version": 835,
+  "updatedAt": "2026-12-31T11:58:18.142Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-31T11:57:40.703Z",
@@ -3440,24 +3440,6 @@
         }
       },
       "updatedAt": "2026-12-31T03:23:11.906Z"
-    },
-    "urusei-yatsura-haru-da-tobidase-ita.NLR3E0": {
-      "slug": "urusei-yatsura-haru-da-tobidase-ita.NLR3E0",
-      "episodeOverrides": {
-        "ALYkE0": {
-          "episodeNum": "1",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special-ita/ep_001.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        },
-        "RYZ9fO": {
-          "episodeNum": "2",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special-ita/ep_002.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        }
-      },
-      "updatedAt": "2026-12-31T11:56:52.061Z"
     }
   },
   "seriesAliases": {
@@ -89739,6 +89721,12 @@
   },
   "changelog": [
     {
+      "id": "1798718298171-93uj3",
+      "timestamp": "2026-12-31T11:58:18.142Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"urusei-yatsura-haru-da-tobidase-ita.NLR3E0\""
+    },
+    {
       "id": "1798718260703-hqufr",
       "timestamp": "2026-12-31T11:57:40.681Z",
       "section": "anime",
@@ -90031,12 +90019,6 @@
       "timestamp": "2026-12-30T03:00:35.491Z",
       "section": "settings",
       "summary": "Disattivata Christmas Version globale"
-    },
-    {
-      "id": "1798599631035-94syn",
-      "timestamp": "2026-12-30T03:00:31.004Z",
-      "section": "settings",
-      "summary": "Attivata Christmas Version globale"
     }
   ]
 }
