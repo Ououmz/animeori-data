@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": 831,
-  "updatedAt": "2026-12-31T03:26:52.123Z",
+  "version": 832,
+  "updatedAt": "2026-12-31T11:56:52.042Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
-    "hero": "2026-12-31T03:26:52.167Z",
-    "home": "2026-12-31T03:26:52.167Z",
+    "hero": "2026-12-31T11:56:52.061Z",
+    "home": "2026-12-31T11:56:52.061Z",
     "calendar": "2026-12-30T13:03:55.378Z"
   },
   "sourceOrigin": "https://animeori.ai.studio",
@@ -3443,10 +3443,6 @@
     },
     "urusei-yatsura-haru-da-tobidase-ita.NLR3E0": {
       "slug": "urusei-yatsura-haru-da-tobidase-ita.NLR3E0",
-      "latestEpisodesMode": "all",
-      "episodesCount": 2,
-      "episodeStart": "1",
-      "episodeEnd": "2",
       "episodeOverrides": {
         "ALYkE0": {
           "episodeNum": "1",
@@ -3461,7 +3457,7 @@
           "episodeKind": "normal"
         }
       },
-      "updatedAt": "2026-12-31T03:26:52.167Z"
+      "updatedAt": "2026-12-31T11:56:52.061Z"
     }
   },
   "seriesAliases": {
@@ -79028,10 +79024,7 @@
         "Uruse Yatsura Haruda Tobidase",
         "Urusei Yatsura Haru da Tobidase Streaming",
         "Urusei Yatsura Haru da Tobidase 1982",
-        "Urusei Yatsura Haru da Tobidase episodio",
-        "Urusei Yatsura Haru da Tobidase Sub Ita",
-        "Urusei Yatsura Haru da Tobidase Ita",
-        "Urusei Yatsura Haru da Tobidase SUB"
+        "Urusei Yatsura Haru da Tobidase episodio"
       ],
       "updatedAt": "2026-12-31T03:26:52.168Z"
     },
@@ -79534,7 +79527,8 @@
       "episodeStart": "1",
       "episodeEnd": "2",
       "createdAt": "2026-12-31T03:24:42.947Z",
-      "updatedAt": "2026-12-31T03:26:52.123Z"
+      "updatedAt": "2026-12-31T03:26:52.123Z",
+      "hidden": false
     },
     {
       "title": "Urusei Yatsura: Haru da, Tobidase!",
@@ -90399,6 +90393,12 @@
   },
   "changelog": [
     {
+      "id": "1798718212061-vohv1",
+      "timestamp": "2026-12-31T11:56:52.042Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"urusei-yatsura-haru-da-tobidase-ita.NLR3E0\""
+    },
+    {
       "id": "1798687612168-0zaiu",
       "timestamp": "2026-12-31T03:26:52.123Z",
       "section": "anime",
@@ -90691,12 +90691,6 @@
       "timestamp": "2026-12-30T02:58:59.790Z",
       "section": "settings",
       "summary": "Disattivate stelle Ramadan"
-    },
-    {
-      "id": "1798599538358-56xy4",
-      "timestamp": "2026-12-30T02:58:58.325Z",
-      "section": "settings",
-      "summary": "Selezionata palette Ramadan: Ambra del Deserto"
     }
   ]
 }
