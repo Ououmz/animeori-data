@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 835,
-  "updatedAt": "2026-12-31T11:58:18.142Z",
+  "version": 836,
+  "updatedAt": "2026-12-31T11:58:29.261Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-31T11:57:40.703Z",
@@ -3424,22 +3424,6 @@
       "isDub": false,
       "hidden": false,
       "featured": false
-    },
-    "urusei-yatsura-haru-da-tobidase.gR4u4n": {
-      "slug": "urusei-yatsura-haru-da-tobidase.gR4u4n",
-      "latestEpisodesMode": "all",
-      "episodesCount": 1,
-      "episodeStart": "1",
-      "episodeEnd": "1",
-      "episodeOverrides": {
-        "qgO9O3": {
-          "episodeNum": "1",
-          "customStreamUrl": "https://cdn.budgethosting.online/anime/au-lamu-la-ragazza-dello-spazio-tv-special/ep_001.mp4",
-          "isDirectMp4": true,
-          "episodeKind": "normal"
-        }
-      },
-      "updatedAt": "2026-12-31T03:23:11.906Z"
     }
   },
   "seriesAliases": {
@@ -89721,6 +89705,12 @@
   },
   "changelog": [
     {
+      "id": "1798718309281-4205u",
+      "timestamp": "2026-12-31T11:58:29.261Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"urusei-yatsura-haru-da-tobidase.gR4u4n\""
+    },
+    {
       "id": "1798718298171-93uj3",
       "timestamp": "2026-12-31T11:58:18.142Z",
       "section": "anime",
@@ -90013,12 +90003,6 @@
       "timestamp": "2026-12-30T11:30:57.454Z",
       "section": "calendar",
       "summary": "Aggiornata voce \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\" (solo questa settimana)"
-    },
-    {
-      "id": "1798599635557-ctlk8",
-      "timestamp": "2026-12-30T03:00:35.491Z",
-      "section": "settings",
-      "summary": "Disattivata Christmas Version globale"
     }
   ]
 }
