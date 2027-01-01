@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T13:57:52.779Z",
+  "fetchedAt": "2027-01-01T18:17:53.115Z",
   "totalPages": 174,
   "totalResults": 6960,
   "items": [
@@ -126627,6 +126627,23 @@
         "Mistero",
         "Soprannaturale",
         "Vampiri"
+      ],
+      "isDub": false
+    },
+    {
+      "title": "Kagurabachi",
+      "jtitle": "Kagurabachi",
+      "slug": "kagurabachi.TH-w5",
+      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYCYhYBJRRwtCVw.jpg",
+      "type": "TV",
+      "year": "2027",
+      "status": "Non rilasciato",
+      "rating": "N/A",
+      "episodesInfo": "Non rilasciato",
+      "genres": [
+        "Azione",
+        "Fantasy",
+        "Shounen"
       ],
       "isDub": false
     }
