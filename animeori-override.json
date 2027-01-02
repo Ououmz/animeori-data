@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 844,
-  "updatedAt": "2027-01-02T12:19:11.771Z",
+  "version": 845,
+  "updatedAt": "2027-01-02T12:20:06.070Z",
   "sectionUpdatedAt": {
     "settings": "2027-01-02T12:19:11.771Z",
     "hero": "2026-12-31T11:57:40.703Z",
@@ -111,47 +111,6 @@
         "Magic Repo Man Ita",
         "Kashita Maryoku Ita",
         "Revo Barai Ita"
-      ]
-    },
-    "my-girlfriends-friend.JZBR4": {
-      "slug": "my-girlfriends-friend.JZBR4",
-      "updatedAt": "2026-12-06T01:58:03.678Z",
-      "title": "My Girlfriend's Friend",
-      "jtitle": "Kanojo no Tomodachi",
-      "poster": "https://animeori.ai.studio/media/animeori/animeori-IAFYEQ07Bhk-X0tGCF9XHFcvBwQIEiAABSlLBQpOXl9RVy8KAAMAYDgzDzdQRwtCVw.jpg",
-      "type": "ONA",
-      "isDub": false,
-      "searchAliases": [
-        "test",
-        "My Girlfriends Friend",
-        "My Girlfriend Friend",
-        "My Girlfrend's Friend",
-        "My Girlfrends Friend",
-        "My Girlfriends Frend",
-        "My Girlfrend Frend",
-        "My Girlfreind's Friend",
-        "My Girlfriend's Freind",
-        "My Girlfrind's Friend",
-        "My Girlfriend's Frind",
-        "MyGirlfriendsFriend",
-        "Girlfriend's Friend",
-        "Girlfriends Friend",
-        "L'amica della mia ragazza",
-        "L amica della mia ragazza",
-        "Amica della mia ragazza",
-        "L'amica della mia ragaza",
-        "Kanojono Tomodachi",
-        "Kanojo Tomodachi",
-        "Kanojo no Tomodaci",
-        "Canogio no Tomodachi",
-        "Kanojo no Tomodaki",
-        "Kanojo no Tomodashi",
-        "Kanojo no Tomodach",
-        "Kanojo no Tomodacchi",
-        "Kanojyo no Tomodachi",
-        "Kanjo no Tomodachi",
-        "Kanojo no Tomdachi",
-        "Kanojo no Tomodchi"
       ]
     },
     "test-hash-verify.a1B2c3": {
@@ -89689,6 +89648,12 @@
   },
   "changelog": [
     {
+      "id": "1798892406121-jnxom",
+      "timestamp": "2027-01-02T12:20:06.070Z",
+      "section": "anime",
+      "summary": "Ripristinati valori originali per \"my-girlfriends-friend.JZBR4\""
+    },
+    {
       "id": "1798892351803-ta7ol",
       "timestamp": "2027-01-02T12:19:11.771Z",
       "section": "settings",
@@ -89981,12 +89946,6 @@
       "timestamp": "2026-12-30T11:36:38.178Z",
       "section": "calendar",
       "summary": "Aggiunto \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\" (Episodio 2) al giorno WED"
-    },
-    {
-      "id": "1798630486397-npia6",
-      "timestamp": "2026-12-30T11:34:46.366Z",
-      "section": "calendar",
-      "summary": "Rimosso \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\" dal calendario (WED)"
     }
   ]
 }
