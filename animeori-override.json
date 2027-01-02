@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 843,
-  "updatedAt": "2027-01-02T12:18:35.010Z",
+  "version": 844,
+  "updatedAt": "2027-01-02T12:19:11.771Z",
   "sectionUpdatedAt": {
-    "settings": "2027-01-02T12:18:35.010Z",
+    "settings": "2027-01-02T12:19:11.771Z",
     "hero": "2026-12-31T11:57:40.703Z",
     "home": "2026-12-31T11:57:40.703Z",
     "calendar": "2027-01-02T02:49:23.154Z"
@@ -18,7 +18,7 @@
     "maintenanceMode": false,
     "maintenanceMessage": "Manutenzione programmata in corso. Torneremo online a breve.",
     "maintenanceHash": "#/maintenance",
-    "christmasVersion": true,
+    "christmasVersion": false,
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
@@ -89689,6 +89689,12 @@
   },
   "changelog": [
     {
+      "id": "1798892351803-ta7ol",
+      "timestamp": "2027-01-02T12:19:11.771Z",
+      "section": "settings",
+      "summary": "Ripristinato tema standard AnimeOri"
+    },
+    {
       "id": "1798892315041-at6z0",
       "timestamp": "2027-01-02T12:18:35.010Z",
       "section": "settings",
@@ -89981,12 +89987,6 @@
       "timestamp": "2026-12-30T11:34:46.366Z",
       "section": "calendar",
       "summary": "Rimosso \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (ITA)\" dal calendario (WED)"
-    },
-    {
-      "id": "1798630450445-n4dam",
-      "timestamp": "2026-12-30T11:34:10.397Z",
-      "section": "calendar",
-      "summary": "Ripristinato orario originale per \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\""
     }
   ]
 }
