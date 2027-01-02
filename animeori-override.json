@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 839,
-  "updatedAt": "2027-01-02T02:49:23.154Z",
+  "version": 840,
+  "updatedAt": "2027-01-02T12:17:03.852Z",
   "sectionUpdatedAt": {
-    "settings": "2026-12-30T11:52:48.448Z",
+    "settings": "2027-01-02T12:17:03.852Z",
     "hero": "2026-12-31T11:57:40.703Z",
     "home": "2026-12-31T11:57:40.703Z",
     "calendar": "2027-01-02T02:49:23.154Z"
@@ -22,7 +22,7 @@
     "christmasPalette": "velvet_crimson",
     "christmasSnowfall": true,
     "christmasLights": true,
-    "ramadanVersion": false,
+    "ramadanVersion": true,
     "ramadanPalette": "royal_indigo",
     "ramadanStars": false,
     "ramadanLanterns": false
@@ -89689,6 +89689,12 @@
   },
   "changelog": [
     {
+      "id": "1798892223877-ehl93",
+      "timestamp": "2027-01-02T12:17:03.852Z",
+      "section": "settings",
+      "summary": "Attivata Ramadan Version globale"
+    },
+    {
       "id": "1798858163185-536ee",
       "timestamp": "2027-01-02T02:49:23.154Z",
       "section": "calendar",
@@ -89981,12 +89987,6 @@
       "timestamp": "2026-12-30T11:32:15.093Z",
       "section": "calendar",
       "summary": "Ripristinato orario originale per \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\""
-    },
-    {
-      "id": "1798630323322-t3tfn",
-      "timestamp": "2026-12-30T11:32:03.284Z",
-      "section": "calendar",
-      "summary": "Aggiornata voce \"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\" (solo questa settimana)"
     }
   ]
 }
