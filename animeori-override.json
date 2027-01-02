@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 837,
-  "updatedAt": "2027-01-02T02:10:54.906Z",
+  "version": 838,
+  "updatedAt": "2027-01-02T02:11:04.944Z",
   "sectionUpdatedAt": {
     "settings": "2026-12-30T11:52:48.448Z",
     "hero": "2026-12-31T11:57:40.703Z",
@@ -79261,6 +79261,25 @@
         "In a World Filled with Zombies I am the Only One"
       ],
       "updatedAt": "2026-12-30T12:18:35.560Z"
+    },
+    "kagurabachi": {
+      "key": "kagurabachi",
+      "title": "Kagurabachi",
+      "jtitle": "Kagurabachi",
+      "aliases": [
+        "Kagura bachi",
+        "Kagurabaci",
+        "Kagura baci",
+        "Kagura-bachi",
+        "Kagurabachi manga",
+        "Cagurabachi",
+        "Kagurabaki",
+        "Kagurabachii",
+        "Kagurabachi anime",
+        "Kagurabachi ita",
+        "Kagurabachi sub ita"
+      ],
+      "updatedAt": "2027-01-02T02:11:04.944Z"
     }
   },
   "searchIndex": {},
